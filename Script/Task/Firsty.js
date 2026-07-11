@@ -11,9 +11,9 @@
  *
  * 2. 环境变量配置 (.env / 脚本管理器持久化数据):
  *    - Firsty_Cookies: 推荐使用，JSON 格式
- *      单账号示例:
+ *      单ICCID示例:
  *      {"googleapisKey":"xxx","iccid":"xxx","refreshToken":"xxx","appcheck":"xxx","sessionid":"xxx","devicedid":"xxx"}
- *      多账号示例:
+ *      多ICCID示例:
  *      {"accounts":[{"googleapisKey":"xxx","iccid":"xxx","refreshToken":"xxx","appcheck":"xxx","sessionid":"xxx","devicedid":"xxx"}]}
  *
  * 3. 自动抓取配置 (Quantumult X):
@@ -52,7 +52,7 @@ if (isNode) {
 const $ = new Env('Firsty');
 const COOKIE_KEY = 'Firsty_Cookies';
 const notify = $.isNode() ? require('./sendNotify') : '';
-
+const x = 10;//要刷的次数，一次30分钟，
 // ====================
 // 1. 变量提取
 // ====================
@@ -141,12 +141,12 @@ function debugLog(title, data) {
     })));
 
     const accountSummaries = [];
-    // 用来汇总所有账号的文本，方便 Node.js 一次性推送到通知渠道
+    // 用来汇总所有ICCID的文本，方便 Node.js 一次性推送到通知渠道
     let notifyMessage = '';
 
     for (let i = 0; i < accounts.length; i++) {
         const config = accounts[i];
-        debugLog(`账号 ${i + 1} 配置`, {
+        debugLog(`ICCID ${config.iccid.slice(-4)} 配置`, {
             iccid: maskValue(config.iccid),
             rToken: maskValue(config.rToken),
             appcheck: maskValue(config.appcheck),
@@ -155,7 +155,7 @@ function debugLog(title, data) {
             gKey: maskValue(config.gKey)
         });
 
-        $.log(`\n【账号 ${i + 1}】${config.iccid.slice(-4)} 正在初始化...`);
+        $.log(`\n【ICCID ${config.iccid.slice(-4)}】 正在初始化...`);
 
         // --- 在循环外刷新一次 Token ---
         const newAuth = await fetchNewAuth(config.rToken, config.gKey);
@@ -172,9 +172,9 @@ function debugLog(title, data) {
             };
 
             // --- 进入循环执行看广告 ---
-            for (let c = 0; c < 10; c++) {
+            for (let c = 0; c < x; c++) {
                 $.index = c + 1;
-                $.log(`\n[进度 ${$.index}/10] 正在请求流量...`);
+                $.log(`\n[进度 ${$.index}/${x}] 正在请求流量...`);
 
                 // 使用同一个 authHeader 执行任务
                 const ok = await Ad(config, authHeader);
@@ -195,16 +195,16 @@ function debugLog(title, data) {
 
             accountSummaries.push(result);
 
-            const msgSub = `成功 ${result.success}/10 次，累计 ${formatDuration(result.totalMinutes)}`;
-            const msgDesc = `ICCID 后四位 ${result.iccid.slice(-4)}｜失败 ${result.fail} 次`;
+            const msgSub = `🟢 成功 ${result.success}/${x} 次\n🟡 累计 ${formatDuration(result.totalMinutes)}`;
+            const msgDesc = `🔴 失败 ${result.fail} 次`;
 
-            // App 环境单账号弹窗
-            $.msg(`${$.name} 账号 ${result.account}`, msgSub, msgDesc);
+            // App 环境单ICCID弹窗
+            $.msg(`${$.name} ICCID ${config.iccid.slice(-4)}`, msgSub, msgDesc);
             // 拼接文本供 Node 使用
-            notifyMessage += `【账号 ${result.account}】${msgSub}\n${msgDesc}\n\n`;
+            notifyMessage += `【ICCID ${config.iccid.slice(-4)}】\n${msgSub}\n${msgDesc}\n\n`;
 
         } else {
-            $.log(`❌ 刷新 Token 失败，跳过该账号`);
+            $.log(`❌ 刷新 Token 失败，跳过该ICCID`);
             accountSummaries.push({
                 account: i + 1,
                 iccid: config.iccid,
@@ -214,14 +214,14 @@ function debugLog(title, data) {
                 tokenFailed: true
             });
 
-            const msgSub = `Token 刷新失败`;
-            const msgDesc = `ICCID 后四位 ${config.iccid.slice(-4)}｜本次未领取流量`;
+            const msgSub = `🔴 Token 刷新失败`;
+            const msgDesc = `⚪️ 本次未领取流量`;
 
-            $.msg(`${$.name} 账号 ${i + 1}`, msgSub, msgDesc);
-            notifyMessage += `【账号 ${i + 1}】❌ ${msgSub}\n${msgDesc}\n\n`;
+            $.msg(`${$.name} ICCID${config.iccid.slice(-4)}`, msgSub, msgDesc);
+            notifyMessage += `【ICCID ${config.iccid.slice(-4)}】❌ ${msgSub}\n${msgDesc}\n\n`;
         }
 
-        await $.wait(2000); // 账号间切换的固定延迟
+        await $.wait(2000); // ICCID间切换的固定延迟
     }
 
     // 汇总通知
@@ -230,8 +230,8 @@ function debugLog(title, data) {
         const totalFail = accountSummaries.reduce((sum, item) => sum + item.fail, 0);
         const totalMinutes = accountSummaries.reduce((sum, item) => sum + item.totalMinutes, 0);
 
-        const sumSub = `成功 ${totalSuccess} 次，累计 ${formatDuration(totalMinutes)}`;
-        const sumDesc = `失败 ${totalFail} 次｜共 ${accountSummaries.length} 个账号`;
+        const sumSub = `🟢 成功 ${totalSuccess} 次，累计 ${formatDuration(totalMinutes)}`;
+        const sumDesc = `🔴 失败 ${totalFail} 次｜共 ${accountSummaries.length} 个ICCID`;
 
         $.msg(`${$.name} 汇总`, sumSub, sumDesc);
         notifyMessage += `【总体汇总】\n${sumSub}\n${sumDesc}`;
