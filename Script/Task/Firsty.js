@@ -162,7 +162,7 @@ function debugLog(title, data) {
 
         if (newAuth) {
             const authHeader = `Bearer ${newAuth}`;
-            $.log(`✅ Token 刷新成功，开始执行 10 次流量领取任务...`);
+            $.log(`✅ Token 刷新成功，开始执行 ${x} 次流量领取任务...`);
             const result = {
                 account: i + 1,
                 iccid: config.iccid,
