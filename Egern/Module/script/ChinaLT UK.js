@@ -20,9 +20,12 @@
  *   https://www.ctexcel.com/newcteuk/balance/balanceInfo  （余额查询）
  */
 
-'use strict';
+/*
+ * 中国利亚UK小组件（Egern 版，单文件三模式）· 透明版
+ * 修复：正确解析 bundleUsageList / data.data 双结构，余额取 bundle 响应
+ */
 
-/* ==================== 常量 ==================== */
+'use strict';
 
 const STORE = {
     paramsEnc: 'uk_params_enc',
@@ -38,7 +41,6 @@ const STORE = {
 
 const API_BUNDLE = 'https://www.ctexcel.com/newcteuk/logged/getMyBundleInfo/0';
 const API_BUNDLE_INFO = 'https://www.ctexcel.com/newcteuk/citiAutoRenewal/arBundleInfo';
-const API_BALANCE = 'https://www.ctexcel.com/newcteuk/balance/balanceInfo';
 const UA_WAP = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148/wkwebview';
 
 /* ==================== 工具 ==================== */
@@ -68,15 +70,15 @@ function getHeader(headers, name) {
     return '';
 }
 
-function randomDigits(n) {
-    let s = '';
-    for (let i = 0; i < n; i++) s += Math.floor(Math.random() * 10);
-    return s;
+function num(v) {
+    const n = Number(v);
+    return Number.isFinite(n) ? n : 0;
 }
 
-/* ==================== 捕获 ==================== */
+function safeStr(v, fallback = '') {
+    return (v !== null && v !== undefined) ? String(v).trim() : fallback;
+}
 
-// 登录/续费相关路径
 function isCaptureUrl(url) {
     return /ctexcel\.com\/newcteuk\/(logged|citiAutoRenewal|balance|userinfo)/i.test(url);
 }
@@ -86,6 +88,14 @@ function dlog(ctx, msg) {
         try { console.log(`[UK] ${msg}`); } catch (e) {}
     }
 }
+
+function randomDigits(n) {
+    let s = '';
+    for (let i = 0; i < n; i++) s += Math.floor(Math.random() * 10);
+    return s;
+}
+
+/* ==================== 捕获 ==================== */
 
 // http_request：抓加密参数
 async function handleCapture(ctx) {
@@ -155,42 +165,84 @@ function getPhone(ctx) {
     return '';
 }
 
-function parseBundle(raw) {
-    try {
-        const data = (raw && raw.data && raw.data.data) ? raw.data.data : (raw && raw.data) || {};
-        return {
-            msisdn: String(data.msisdn || ''),
-            bundleCode: String(data.bundleCode || ''),
-            bundleName: String(data.bundleName || ''),
-            localData: String(data.localData || '0'),
-            dataEu: String(data.dataEu || '0'),
-            dataCh: String(data.dataCh || '0'),
-            localSms: String(data.localSms || 'Unlimited'),
-            localVoice: String(data.localVoice || '0'),
-            price: String(data.price || '0'),
-            validity: String(data.validity || '0'),
-            autoTime: String(data.autoTime || ''),
-            ts: Date.now(),
-        };
-    } catch (e) {
-        return { ts: Date.now(), error: String(e.message || e) };
-    }
+/**
+ * 合并 bundle 数据：
+ *   - bundleUsageList[0] （getMyBundleInfo）：余额、eu/voice/当前用量、套餐名、效期
+ *   - data （arBundleInfo）：localData/dataEu 等总包口径
+ */
+function mergeBundle(bundle, bundleInfo) {
+    const main = (bundle && bundle.list) || {};
+    const mainData = (bundle && bundle.raw) || {};
+    const extra = (bundleInfo && bundleInfo.raw) || {};
+    return Object.assign({}, main, {
+        balance: mainData.balance || extra.balance || '0.00',
+        msisdn: safeStr(mainData.msisdn || mainData.mobile || extra.msisdn || main.msisdn),
+        bundleName: safeStr(main.bundleName || extra.bundleName || mainData.bundleName),
+        bundleCode: safeStr(main.bundleCode || extra.bundleCode || mainData.bundleCode),
+        validity: safeStr(main.validity || extra.validity || mainData.validity || '0'),
+        autoTime: safeStr(main.bundleTime || extra.autoTime || mainData.autoTime || ''),
+    });
 }
 
-function parseBalance(raw) {
+// 解析 getMyBundleInfo，数据在 data.bundleUsageList[0]
+function parseBundleList(raw) {
     try {
         const data = raw && raw.data ? raw.data : raw;
+        const list = Array.isArray(data && data.bundleUsageList) ? data.bundleUsageList : [];
+        const item = list.length > 0 ? list[0] : {};
         return {
-            balance: String(data.balance || '0.00'),
-            status: String(data.status || ''),
-            ts: Date.now(),
+            list: {
+                msisdn: safeStr(item.msisdn),
+                bundleCode: safeStr(item.bundleCode),
+                bundleName: safeStr(item.bundleName),
+                dataUsed: num(item.data),           // 已用
+                dataTotal: num(item.dataTotal),     // 总
+                data: num(item.data),
+                dataTotalTotal: num(item.dataTotal),
+                eurData: num(item.eurData),               // 欧洲剩余 MB
+                eurDataTotal: num(item.eurDataTotal),     // 欧洲总 MB
+                ukVoice: num(item.ukVoice),      // 英国语音剩余
+                cnVoice: num(item.cnVoice),
+                sms: safeStr(item.sms || 'Unlimited'),
+                validity: safeStr(item.validity || '0'),
+                bundleTime: safeStr(item.bundleTime || ''),
+                bundlePrice: num(item.bundlePrice || 0),
+            },
+            raw: data,
+            balance: safeStr(data.balance || '0.00'),
         };
     } catch (e) {
-        return { ts: Date.now(), error: String(e.message || e) };
+        dlog(null, `parseBundleList error: ${e.message}`);
+        return { list: {}, raw: {}, balance: '0.00' };
     }
 }
 
-// 查询：套餐 + 余额
+// 解析 arBundleInfo，数据在 data.data 内
+function parseBundleInfo(raw) {
+    try {
+        const data = raw && raw.data && raw.data.data ? raw.data.data : (raw && raw.data) || {};
+        return {
+            raw: data,
+            msisdn: safeStr(data.msisdn),
+            bundleCode: safeStr(data.bundleCode),
+            bundleName: safeStr(data.bundleName),
+            localData: num(data.localData),     // GB
+            dataEu: num(data.dataEu),           // GB
+            dataCh: num(data.dataCh),
+            localSms: safeStr(data.localSms || 'Unlimited'),
+            localVoice: num(data.localVoice),   // 分钟
+            validity: safeStr(data.validity || '0'),
+            autoTime: safeStr(data.autoTime || ''),
+            price: num(data.price || 0),
+            balance: safeStr(data.balance || '0.00'),
+        };
+    } catch (e) {
+        dlog(null, `parseBundleInfo error: ${e.message}`);
+        return { raw: {}, balance: '0.00' };
+    }
+}
+
+// 查询：套餐 + 套餐详情
 async function queryData(ctx) {
     const cookie = ctx.storage.get(STORE.cookie) || '';
     if (!cookie) {
@@ -206,37 +258,31 @@ async function queryData(ctx) {
         'x-time': String(Date.now()),
     };
 
-    // 套餐详情
-    let bundle = { ts: 0 };
+    let bundle = { list: {}, raw: {}, balance: '0.00' };
     try {
         const resp = await ctx.http.post(API_BUNDLE, { headers, timeout: 15000 });
         if (resp && resp.status === 200) {
             const text = typeof resp.text === 'function' ? await resp.text() : String(resp.body || '');
-            bundle = parseBundle(JSON.parse(text));
+            bundle = parseBundleList(JSON.parse(text));
+            dlog(ctx, `套餐: ${JSON.stringify(bundle.list).slice(0, 200)}`);
         }
-    } catch (e) { /* ignore */ }
+    } catch (e) { dlog(ctx, `套餐查询失败: ${e.message}`); }
 
-    // 自动续费套餐（通用流量/语音/短信）
-    let bundleInfo = { ts: 0 };
+    let bundleInfo = { raw: {}, balance: '0.00' };
     try {
         const resp = await ctx.http.post(API_BUNDLE_INFO, { headers, timeout: 15000 });
         if (resp && resp.status === 200) {
             const text = typeof resp.text === 'function' ? await resp.text() : String(resp.body || '');
-            bundleInfo = parseBundle(JSON.parse(text));
+            bundleInfo = parseBundleInfo(JSON.parse(text));
+            dlog(ctx, `套餐详情: ${JSON.stringify(bundleInfo.raw).slice(0, 200)}`);
         }
-    } catch (e) { /* ignore */ }
+    } catch (e) { dlog(ctx, `套餐详情查询失败: ${e.message}`); }
 
-    // 余额
-    let balance = { ts: 0 };
-    try {
-        const resp = await ctx.http.get(API_BALANCE, { headers, timeout: 15000 });
-        if (resp && resp.status === 200) {
-            const text = typeof resp.text === 'function' ? await resp.text() : String(resp.body || '');
-            balance = parseBalance(JSON.parse(text));
-        }
-    } catch (e) { /* ignore */ }
-
-    return { bundle, bundleInfo, balance };
+    return {
+        bundle: mergeBundle(bundle, bundleInfo),
+        bundleRaw: bundle,
+        bundleInfo,
+    };
 }
 
 /* ==================== 渲染层 ==================== */
@@ -333,10 +379,6 @@ function feeBig(ds, ins, size) {
             { type: 'stack', direction: 'row', alignItems: 'end', gap: 1, children: [t('£', 'subheadline', 'semibold', ins.lowFee ? WARN : SUB), t(ds.fee.number, size || 28, 'bold', color)] },
         ],
     };
-}
-
-function load() {
-    try { return JSON.parse(String(ctx.storage.get(STORE.datasource) || 'null')); } catch (e) { return null; }
 }
 
 /* ==================== 小组件（generic） ==================== */
@@ -457,7 +499,7 @@ function buildLockScreen(title, ds, family, ctx) {
         };
     }
     return { type: 'widget', padding: [2, 4], gap: 2, children: [
-            { type: 'text', text: `£${ds.fee.number}${ins.lowFee ? ' · 话费不足' : ''}`, font: { size: 'footnote', weight: 'bold' }, maxLines: 1, minScale: 0.6 },
+            { type: 'text', text: `£${ds.fee.number}${ins.lowFee ? ' · 话币不足' : ''}`, font: { size: 'footnote', weight: 'bold' }, maxLines: 1, minScale: 0.6 },
             { type: 'text', text: `流量 ${ds.flow.number} ${ds.flow.unit} · 语音 ${ds.voice.number}分`, font: { size: 'caption2', weight: 'semibold' }, maxLines: 1, minScale: 0.6 },
             { type: 'text', text: ins.todayMB != null ? `今日 ${ins.todayMB} · 日均 ${ins.dailyMB}` : `剩 ${ins.daysLeft} 天`, font: { size: 'caption2' }, opacity: 0.7, maxLines: 1, minScale: 0.6 },
         ]};
@@ -490,7 +532,6 @@ function insights(ctx, ds) {
 
 async function loadData(ctx) {
     const debug = String((ctx.env && ctx.env.UK_DEBUG) || '').toLowerCase() === 'true';
-    const phone = getPhone(ctx);
     const hasParams = !!(ctx.storage.get(STORE.paramsEnc));
     const hasCookie = !!(ctx.storage.get(STORE.cookie));
     if (!hasParams) return { configured: false, reason: 'capture', debug };
@@ -500,13 +541,25 @@ async function loadData(ctx) {
     try { ds = ctx.storage.getJSON(STORE.datasource); } catch (e) { ds = null; }
 
     try {
-        const { bundle, bundleInfo, balance } = await queryData(ctx);
-        const totalFlow = (Number(bundle.localData) + Number(bundle.dataEu) + Number(bundle.dataCh)) * 1024;
+        const { bundle, bundleRaw, bundleInfo } = await queryData(ctx);
+        const b = bundleRaw.list;
+        const extra = bundleInfo.raw;
+
+        // 主流量：优先取 localData（GB），其次 dataTotal（MB）→ 统一转 MB
+        const totalFlowMB = (extra.localData > 0 ? extra.localData * 1024 : (b.dataTotalTotal || b.eurDataTotal || num(b.dataTotal))) + num(b.eurData);
+        const euFlowMB = num(b.eurData);
+        const voiceRemain = num(b.ukVoice || extra.localVoice);
+        const totalFlow = Number.isFinite(totalFlowMB) ? totalFlowMB : 0;
+        const euFlow = Number.isFinite(euFlowMB) ? euFlowMB : 0;
+        const voice = Number.isFinite(voiceRemain) ? voiceRemain : 0;
+
+        const flowPercent = totalFlow > 0 && (num(extra.localData) * 1024) > 0 ? Math.min(1, totalFlow / (num(extra.localData) * 1024)) : 0;
+
         ds = {
-            fee: { title: '剩余话费', number: balance.balance || '0.00', unit: '元', percent: 1 },
-            flow: { title: '剩余流量', number: String((totalFlow / 1024).toFixed(2)), unit: 'MB', percent: 0 },
-            dataEu: { title: '欧洲流量', number: String(bundle.dataEu), unit: 'GB', percent: 0 },
-            voice: { title: '剩余语音', number: String(bundle.localVoice), unit: '分钟', percent: 0 },
+            fee: { title: '剩余话费', number: String(balance), unit: '£', percent: 1 },
+            flow: { title: '剩余流量', number: Number.isFinite(totalFlow) ? totalFlow.toFixed(2) : '--', unit: 'MB', percent: flowPercent },
+            dataEu: { title: '欧洲流量', number: Number.isFinite(euFlow) ? euFlow.toFixed(2) : '--', unit: 'GB', percent: euFlow > 0 ? 1 : 0 },
+            voice: { title: '剩余语音', number: Number.isFinite(voice) ? voice.toFixed(0) : '--', unit: '分钟', percent: 1 },
             bundle: { code: bundle.bundleCode, name: bundle.bundleName, validity: bundle.validity, autoTime: bundle.autoTime },
             updatedAt: Date.now(),
             stale: false,
