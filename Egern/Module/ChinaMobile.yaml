@@ -1,0 +1,89 @@
+name: "中国移动（Hark 融合版·透明版）"
+description: "桌面/锁屏小组件：剩余话费、流量/其他流量/语音半圆仪表、近 7 天流量柱状图、今日已用、日均可用与用完预测；仪表盘与 iOS 两种版式可选。先在「中国移动」App 用短信验证码登录一次自动捕获参数。"
+icon: https://raw.githubusercontent.com/Aswoth/Egern--Widget/main/icon/China-Mobile-Merged-Icon.png
+author: "Hark（基于 zhaohantao1360-hash v20 改版，iOS 液态玻璃风格 + 用量洞察）"
+
+# Egern 模块设置页自动生成的开关/输入框（模块级 env，优先级最高）
+env_schema:
+  CM_CAPTURE:
+    name: "抓取登录信息"
+    description: "打开「中国移动」App 时自动更新登录信息。关掉后不再抓取，登录过期也不会自动恢复"
+    default_value: "true"
+    options: ["true", "false"]
+  CM_CAPTURE_NOTIFY:
+    name: "每次抓取都通知"
+    description: "默认关：只在第一次抓到或登录过期恢复时通知"
+    default_value: "false"
+    options: ["true", "false"]
+  CM_PHONENUMBER:
+    name: "手机号（选填）"
+    description: "11 位移动手机号；不填则用已保存的号码"
+  CM_WIDGET_STYLE:
+    name: "小组件样式"
+    description: "glass 透明（默认）/ classic 原版渐变"
+    default_value: "glass"
+    options: ["glass", "classic"]
+  CM_LAYOUT:
+    name: "版式"
+    description: "dash 仪表盘版（默认）/ ios iOS 风格版"
+    default_value: "dash"
+    options: ["dash", "ios"]
+
+# 需要解密中国移动 App 的 HTTPS 流量：Egern 设置里安装并信任 CA，
+# 再到 iOS「设置→通用→关于本机→证书信任设置」里打开信任
+mitm:
+  hostnames:
+    includes:
+      - client.app.coc.10086.cn
+      - 10086.online-cmcc.cn
+
+scriptings:
+  # 小组件脚本（generic）
+  - generic:
+      name: "china-mobile-hark-merged-glass"
+      script_url: "https://raw.githubusercontent.com/Aswoth/Egern--Widget/main/js/china-mobile-hark-merged-glass.js"
+      update_interval: 3600
+      timeout: 20
+      env:
+        CM_PHONENUMBER: ""           # 必填：11 位移动手机号
+        # CM_SHOW_USED_FLOW: "false" # 'true' 显示已用流量
+        # CM_TITLE: "中国移动"        # 小组件标题
+        # CM_DEBUG: "false"          # 'true' 显示调试信息
+
+  # 会话保活：每 20 分钟后台查询一次，避免长时间不操作被移动注销登录
+  - schedule:
+      name: "中国移动保活-Hark融合版·透明版"
+      cron: "*/20 * * * *"
+      script_url: "https://raw.githubusercontent.com/Aswoth/Egern--Widget/main/js/china-mobile-hark-merged-glass.js"
+      update_interval: 3600
+      timeout: 30
+      env:
+        CM_KEEPALIVE: "true"
+        CM_PHONENUMBER: ""           # 与上面保持一致（留空则用小组件已保存的号码）
+
+  # 登录参数捕获：在「中国移动」App 用短信验证码登录一次（建议关闭指纹/面容登录），看到通知即成功
+  - http_request:
+      name: "中国移动登录捕获-Hark融合版·透明版"
+      match: '^https?:\/\/(client\.app\.coc\.10086\.cn|10086\.online-cmcc\.cn)(:\d+)?\/'
+      script_url: "https://raw.githubusercontent.com/Aswoth/Egern--Widget/main/js/china-mobile-hark-merged-glass.js"
+      update_interval: 3600
+      body_required: true
+      timeout: 10
+      env:
+        CM_CAPTURE: "true"           # 抓取开关：false = 不再抓取（已登录好后可关，过期需再打开）
+        CM_CAPTURE_NOTIFY: "false"   # true = 每次抓到都通知；默认只在首次/过期恢复时通知
+
+  # Cookie 刷新：从登录响应抓 Set-Cookie，保持会话有效
+  - http_response:
+      name: "中国移动Cookie捕获-Hark融合版·透明版"
+      match: '^https?:\/\/(client\.app\.coc\.10086\.cn|10086\.online-cmcc\.cn)(:\d+)?\/'
+      script_url: "https://raw.githubusercontent.com/Aswoth/Egern--Widget/main/js/china-mobile-hark-merged-glass.js"
+      update_interval: 3600
+      timeout: 10
+      env:
+        CM_CAPTURE: "true"           # 抓取开关：false = 不再抓取（已登录好后可关，过期需再打开）
+        CM_CAPTURE_NOTIFY: "false"   # true = 每次抓到都通知；默认只在首次/过期恢复时通知
+
+widgets:
+  - name: "中国移动"
+    script_name: "china-mobile-hark-merged-glass"

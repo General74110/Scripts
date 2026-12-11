@@ -1,0 +1,77 @@
+name: 中国联通英国（透明版）
+description: 英国手机号话费/流量/语音小程序（ctexcel.com 透明版）：仪表盘/套餐详情页 × glass 透明 / classic 原版。先打开关联 App 或用 Safari 登录一次自动捕获参数。
+icon: https://iili.io/nEuB6Jt.png
+author: Hark（布局，基于 zhaohantao1360-hash 改版）
+
+# Egern 模块设置页自动生成的开关/输入框（模块级 env，优先级最高）
+env_schema:
+  UK_CAPTURE:
+    name: "抓取登录信息"
+    description: "打开关联页面时自动更新登录信息。关掉后不再抓取，登录过期也不会自动恢复"
+    default_value: "true"
+    options: ["true", "false"]
+  UK_CAPTURE_NOTIFY:
+    name: "每次抓取都通知"
+    description: "默认关：只在第一次抓到或登录过期恢复时通知"
+    default_value: "false"
+    options: ["true", "false"]
+  UK_PHONENUMBER:
+    name: "手机号（选填）"
+    description: "英国手机号；不填则用已保存的号码"
+  UK_WIDGET_STYLE:
+    name: "小组件样式"
+    description: "glass 透明（默认）/ classic 原版渐变"
+    default_value: "glass"
+    options: ["glass", "classic"]
+  UK_LAYOUT:
+    name: "版式"
+    description: "dash 仪表盘版（默认）/ ios iOS 风格版"
+    default_value: "dash"
+    options: ["dash", "ios"]
+
+# 需要解密英国 App 的 HTTPS 流量：Egern 设置里安装并信任 CA，
+# 再到 iOS「设置→通用→关于本机→证书信任设置」里打开信任
+mitm:
+  hostnames:
+    includes:
+      - www.ctexcel.com
+
+scriptings:
+  # 小组件脚本（generic）
+  - generic:
+      name: "china-lt-uk"
+      script_url: "https://raw.githubusercontent.com/General74110/Scripts/master/Egern/Module/script/ChinaLT UK.js"
+      update_interval: 21600
+      timeout: 20
+      env:
+        UK_PHONENUMBER: ""           # 必填：英国手机号
+        # UK_SHOW_USED_FLOW: "false" # 'true' 显示已用流量
+        # UK_TITLE: "中国利亚UK"     # 小组件标题
+        # UK_DEBUG: "false"          # 'true' 显示调试信息
+
+  # 登录参数捕获：登录一次自动存下加密参数（params）与 Cookie
+  - http_request:
+      name: "中国联通英国登录捕获"
+      match: '^https?:\/\/(www\.ctexcel\.com|newcteuk\.ctexcel\.com)(:\d+)?\/'
+      script_url: "https://raw.githubusercontent.com/General74110/Scripts/master/Egern/Module/script/ChinaLT UK.js"
+      update_interval: 21600
+      body_required: true
+      timeout: 10
+      env:
+        UK_CAPTURE: "true"           # 抓取开关：false = 不再抓取（已登录好后可关，过期需再打开）
+        UK_CAPTURE_NOTIFY: "false"   # true = 每次抓到都通知；默认只在首次/过期恢复时通知
+
+  # Cookie 刷新：从登录响应抓 Set-Cookie，保持会话有效
+  - http_response:
+      name: "中国联通英国Cookie捕获"
+      match: '^https?:\/\/(www\.ctexcel\.com|newcteuk\.ctexcel\.com)(:\d+)?\/'
+      script_url: "https://raw.githubusercontent.com/General74110/Scripts/master/Egern/Module/script/ChinaLT UK.js"
+      update_interval: 21600
+      timeout: 10
+      env:
+        UK_CAPTURE: "true"           # 抓取开关：false = 不再抓取（已登录好后可关，过期需再打开）
+        UK_CAPTURE_NOTIFY: "false"   # true = 每次抓到都通知；默认只在首次/过期恢复时通知
+
+widgets:
+  - name: "中国联通英国"
+    script_name: "china-lt-uk"
