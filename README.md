@@ -12,7 +12,7 @@
 
 ---
 
-自己用的脚本合集，包括定时任务、VIP解锁、广告过滤等。  
+自己用的脚本合集，以定时任务为主。  
 以 **Loon** 为主，任务脚本同时支持 **Quantumult X** 与 **Node.js（青龙）**。
 
 ---
@@ -21,12 +21,9 @@
 
 | 目录 | 说明 |
 |------|------|
-| `Script/Task` | 定时任务脚本 |
-| `Script/UnlockVip` | 应用解锁VIP脚本 |
-| `Script/Adblock` | 广告过滤脚本 |
-| `Script/Event` | 网络事件脚本（Quantumult X） |
+| `Loon/Scripts` | 任务脚本（QQ阅读、酷我音乐） |
 | `Loon/Plugins` | Loon 插件 |
-| `Loon/Configs` `Loon/Rules` `Loon/Rewrite` `Loon/Scripts` | Loon 配置 / 规则 / 重写 / 专属脚本 |
+| `Loon/Configs` `Loon/Rules` `Loon/Rewrite` | Loon 配置 / 规则 / 重写 |
 | `boxjs/` | BoxJS 订阅 |
 | `images/` | 图标与图片 |
 | `index/` | 通用脚本模板 |
@@ -41,41 +38,18 @@
 
 | 脚本 | 说明 | 状态 | 平台 |
 |------|------|:----:|------|
-| [QQreader.js](Script/Task/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱/三连广告/广告抽奖、等级权益与高阶夺宝、抽奖 | 🟢 | Loon / QX / Node |
-| [kuwo.js](Script/Task/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改） | 🟢 | Loon / QX / Node |
-| [Kuwomusic.js](Script/Task/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长 | 🟢 | Loon / QX / Node |
-| [kuwo_Cookies.js](Script/Task/kuwo_Cookies.js) | 酷我音乐 Cookie 获取 | 🟢 | Loon / QX |
-| [xmly.js](Script/Task/xmly.js) | 喜马拉雅签到、点赞、收藏、评论等（原 MartinsKing） | 🟡 | Loon / QX / Node |
-| [Firsty.js](Script/Task/Firsty.js) | Firsty 看广告获取免费流量 | 🟢 | Node.js |
-| [sendNotify.js](Script/Task/sendNotify.js) | Node.js 环境通知发送（依赖） | 🟢 | Node.js |
+| [QQreader.js](Loon/Scripts/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱/三连广告/广告抽奖、等级权益与高阶夺宝、抽奖 | 🟢 | Loon / QX / Node |
+| [kuwo.js](Loon/Scripts/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改） | 🟢 | Loon / QX / Node |
+| [Kuwomusic.js](Loon/Scripts/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长 | 🟢 | Loon / QX / Node |
+| [kuwo_Cookies.js](Loon/Scripts/kuwo_Cookies.js) | 酷我音乐 Cookie 获取 | 🟢 | Loon / QX |
+| [sendNotify.js](Loon/Scripts/sendNotify.js) | Node.js 环境通知发送（依赖） | 🟢 | Node.js |
 
-### 🔓 UnlockVip（VIP解锁）
-
-| 脚本 | 说明 | 状态 |
-|------|------|:----:|
-| [QQreader.vip.js](Script/UnlockVip/QQreader.vip.js) | QQ阅读 VIP 解锁 | 🔴 |
-| [kuwo.svip.js](Script/UnlockVip/kuwo.svip.js) | 酷我音乐 SVIP 解锁 | 🟡 |
-| [Kuwo_NobyDa.js](Script/UnlockVip/Kuwo_NobyDa.js) | 酷我音乐 VIP（NobyDa 版） | 🟡 |
-| [kugou.svip.js](Script/UnlockVip/kugou.svip.js) | 酷狗音乐 VIP 解锁 | 🟡 |
-| [kugou.song.svip.js](Script/UnlockVip/kugou.song.svip.js) | 酷狗音乐歌曲 VIP | 🟡 |
-| [xunlei.js](Script/UnlockVip/xunlei.js) | 迅雷 VIP 解锁 | — |
-| [xl.js](Script/UnlockVip/xl.js) | 迅雷相关 | — |
-| [9169.js](Script/UnlockVip/9169.js) | 9169 解锁 | — |
-
-### 🚫 Adblock（广告过滤）
-
-| 脚本 | 说明 | 状态 |
-|------|------|:----:|
-| [AnxinjiAd.js](Script/Adblock/AnxinjiAd.js) | 安心记广告过滤 | 🟢 |
-| [SqxsAd.js](Script/Adblock/SqxsAd.js) | 书旗小说广告过滤 | 🟡 |
-
----
 
 ## 🔌 Loon 插件
 
 | 插件 | 说明 | 安装 |
 |------|------|------|
-| [GetCookies.plugin](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 喜马拉雅 / 万达智慧商业 / Firsty 获取 Cookie，每个 App 独立开关 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/GetCookies.plugin) |
+| [GetCookies.plugin](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 万达智慧商业获取 Cookie，每个 App 独立开关 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/GetCookies.plugin) |
 
 获取成功后关闭对应开关或停用插件，避免无意义的 MitM。
 
@@ -90,17 +64,17 @@
 **Loon：**
 ```
 [Script]
-http-request ^https:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Script/Task/QQreader.js, timeout=10, enabled=true, tag=QQ阅读获取Cookies
-cron "30 6 * * *" script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Script/Task/QQreader.js, timeout=3600, tag=QQ阅读
+http-request ^https:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, timeout=10, enabled=true, tag=QQ阅读获取Cookies
+cron "30 6 * * *" script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, timeout=3600, tag=QQ阅读
 ```
 
 **Quantumult X：**
 ```
 [task_local]
-30 6 * * * https://raw.githubusercontent.com/General74110/Scripts/master/Script/Task/QQreader.js, tag=QQ阅读, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/QQ.png, enabled=true
+30 6 * * * https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, tag=QQ阅读, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/QQ.png, enabled=true
 
 [http_backend]
-^https:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? url script-request-header https://raw.githubusercontent.com/General74110/Scripts/master/Script/Task/QQreader.js, tag=QQ阅读获取Cookies, enabled=true
+^https:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? url script-request-header https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, tag=QQ阅读获取Cookies, enabled=true
 ```
 
 ### 2. 获取 Cookie
