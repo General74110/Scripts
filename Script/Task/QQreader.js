@@ -2,29 +2,36 @@
 APP：QQ阅读 v8.5.10
 作者：General℡
 
-脚本功能：签到 + 阅读奖励 + 听书奖励 + 宝箱视频 + 等级福利 + 周/月抽奖 + 书架福利 + 自定义任务
+脚本功能：签到 + 阅读/听书/漫画奖励 + 宝箱视频 + 看3次广告 + 广告抽奖 +
+          浏览任务选好礼 + 等级广告/福利 + 抽奖(按状态) + 书架福利 + 自定义任务
 
-修复内容：
-  - 版本号更新 8.1.62 → 8.5.10.0720（从HAR抓取获取）
-  - 修复 listenTime 和 week 抽奖变量冲突（$.awardWeek 被重复覆盖）
-  - 修复 GetVideoinit 变量赋值错误（$.videoInit 独立）
-  - 新增 getWeekReadTime 每周阅读进度查询
-  - 新增 personal 页面信息解析（阅读时长、等级等）
-  - 修复 Msg 通知中 listenTime 和 week 抽奖结果混淆的问题
-  - 视频奖励增加 scan 前置检查（修复领取失败问题）
-  - 新增书架福利查询（bookShelf welfare）
-  - 新增每日签到信息查询（component signInInfo）
-  - 新增自定义任务列表（custom task list）
-  - 新增 adPositionId=50 的广告奖励
+2026-12-22 修复与新增（依据当日抓包与任务中心前端代码）：
+  - 修复 Node/青龙下成功也退出码 1（Env.done 写死 process.exit(1)）
+  - 修复签到连续天数读错字段（continueSignDay → signCount）
+  - 宝箱视频改为每礼物单独 scan → 等待观看时长 → getGift，
+    遇到「视频未看完」立即停止，不再连刷 11 次失败
+  - 听书改为先查 taskInitListenTime，达标才领（含第二个听书任务）
+  - 新增：看3次广告得赠币(scanThreeVideo)、广告抽奖(lotteryGetGift)、
+    浏览任务选好礼(giftList/getGift)、漫画视频、连续看视频、
+    连续签到奖励查询、自定义任务可领时自动领(pickCustomTask)
+  - 抽奖改为查 drawTaskListV2，有 drawChance 才抽，不再按固定日期猜
+  - 等级页（我的-等级）：按状态领全部 type=1 权益（旧版只领 1/4/13）、
+    高阶夺宝自动刮、小视频积分广告(pos60)、积分任务清单汇报
+  - dotenv / sendNotify 改为可选依赖，青龙没装包也不会崩
+  - 通知汇总重写，修复「阅读…| 读过 读过41本本」等重复字样
 
-Boxjs订阅(https://raw.githubusercontent.com/General74110/Quantumult-X/master/Boxjs/General74110.json)
+青龙环境变量：
+  QQYD_COOKIE={"ywkey":"...","ywguid":"...","ywtoken":"...","csigs":"..."}
+  QQYD_VIDEO_WAIT=25        每个视频任务模拟观看秒数（默认25，0=不等待）
+  QQYD_VIDEO_TASKS=1        是否做视频类任务（默认1，0=跳过全部视频任务）
+  QQYD_MAX_VIDEO_GIFTS=12   宝箱最多领几个（默认12）
+  QQYD_TASKCENTER_GIFT=赠币 浏览任务选礼物关键词（默认赠币）
+  QQYD_LEVEL_REWARD=1       等级页权益/夺宝是否自动领（默认1，0=跳过）
 
-操作：
-Loon:点击 【我的】 获取Cookies！获取完后关掉重写，避免不必要的MITM
-青龙：抓取ywguid, ywkey,ywtoken,csigs填入环境变量
-QQYD_COOKIE={"ywkey":"your_ywkey","ywguid":"your_ywguid","ywtoken":"your_ywtoken","csigs":"your_csigs"}
-
-注意⚠️：当前脚本只测试Loon，node.js 其他自测！
+Loon: 点击【我的】获取 Cookies，获取完后关掉重写，避免不必要的 MITM
+注意⚠️：视频奖励服务端校验激励视频观看状态，脚本按 App 流程
+       scan → 等待 → 领取；若服务端要求广告 SDK 回调，仍可能领不到，
+       日志会明确提示并停止，不会假报成功。
 使用声明：⚠️⚠️⚠️此脚本仅供学习与交流，转载请注明出处 请勿贩卖！⚠️⚠️⚠️
 
 [Script]
@@ -41,1011 +48,564 @@ hostname = *.reader.qq.com
 */
 const $ = new Env('QQ阅读');
 const zh_name = 'QQ阅读';
-const logs = 0;  // 设置0关闭日志, 1开启日志
-const notify = $.isNode() ? require('./sendNotify') : '';
-const isNode = typeof process !== "undefined" && process.env;
-let t = '';
-let availableGifts = [];
-if (isNode) {
-  const dotenv = require('dotenv');
-  dotenv.config();
+const logs = 0; // 设置0关闭日志, 1开启日志
+const isNode = typeof process !== 'undefined' && !!process.env;
+
+let notify = '';
+if ($.isNode()) {
+  try { notify = require('./sendNotify'); } catch (e) { /* 青龙无 sendNotify 时仅打日志 */ }
+  try { require('dotenv').config(); } catch (e) { /* dotenv 可选 */ }
+}
+
+function envInt(name, def) {
+  const v = isNode ? parseInt(process.env[name], 10) : NaN;
+  return Number.isFinite(v) ? v : def;
+}
+const VIDEO_WAIT_MS = Math.max(0, envInt('QQYD_VIDEO_WAIT', 25)) * 1000;
+const VIDEO_TASKS = envInt('QQYD_VIDEO_TASKS', 1) !== 0;
+const MAX_VIDEO_GIFTS = Math.max(0, envInt('QQYD_MAX_VIDEO_GIFTS', 12));
+const TASKCENTER_GIFT_KEYWORD = (isNode && process.env.QQYD_TASKCENTER_GIFT) || '赠币';
+const LEVEL_REWARD = envInt('QQYD_LEVEL_REWARD', 1) !== 0;
+
+const ACT = 'https://eventv3.reader.qq.com/activity/';
+const H5 = 'https://ih5.reader.qq.com/api/';
+const COMMON = 'https://commontgw.reader.qq.com/';
+
+const results = [];
+function logResult(icon, name, msg) {
+  const line = `${icon} ${name}${msg ? '：' + msg : ''}`;
+  console.log(line);
+  results.push(line);
 }
 
 let globalCookie = '';
 let cookieData = {};
-let ckStr = '';
-
-if (isNode) {
-  ckStr = process.env.QQYD_COOKIE || '';
-} else {
-  ckStr = $.getdata('QQYD_COOKIE') || '';
-}
-
+let ckStr = isNode ? (process.env.QQYD_COOKIE || '') : ($.getdata('QQYD_COOKIE') || '');
 if (ckStr) {
-  try {
-    cookieData = JSON.parse(ckStr);
-  } catch (e) {
-    console.log('❌ 解析 QQYD_COOKIE 出错:', e);
-  }
+  try { cookieData = JSON.parse(ckStr); }
+  catch (e) { console.log('❌ 解析 QQYD_COOKIE 出错:', e); }
 }
 
 !(async () => {
-  if (typeof $request !== "undefined") {
+  if (typeof $request !== 'undefined') {
     GetCookies();
-  } else {
-    console.log(
-        `\n\n=============================================== 脚本执行 - 北京时间(UTC+8)：${new Date(
-            new Date().getTime() +
-            new Date().getTimezoneOffset() * 60 * 1000 +
-            8 * 60 * 60 * 1000
-        ).toLocaleString()} ===============================================\n`
-    );
-
-    if (cookieData.ywguid && cookieData.ywkey && cookieData.ywtoken && cookieData.csigs) {
-      globalCookie = buildCookie(cookieData.ywguid, cookieData.ywkey, cookieData.ywtoken, cookieData.csigs);
-    }
-
-    if (logs == 1) {
-      console.log(`生成全局 Cookie: ${globalCookie}`);
-    }
-
-    if (cookieData.ywguid && cookieData.ywkey && cookieData.ywtoken) {
-      $.index = 1;
-      console.log(`\n\n开始【QQ阅读任务】`);
-
-      // 1. 检测昵称，判断 Cookie 是否有效
-      await NickName(globalCookie);
-      const content = "⚠️ Cookie 已失效，请更新\n";
-
-      if ($.nickName && $.nickName.msg === "登录鉴权失败") {
-        if ($.isNode()) {
-          await notify.sendNotify(zh_name, content);
-        } else if ($.isLoon() || $.isQuanX() || $.isSurge()) {
-          $.msg(zh_name, "", content);
-        } else {
-          console.log(zh_name, content);
-        }
-        $.done();
-        return;
-      }
-
-      // 2. 签到
-      await $.wait(1000);
-      await CheckinSign(globalCookie);
-
-      // 3. 阅读时间任务
-      await $.wait(1000);
-      await ReadTime(globalCookie);
-
-      // 4. 每周阅读进度查询
-      await $.wait(1000);
-      await WeekReadTime(globalCookie);
-
-      // 5. 听书奖励
-      await $.wait(1000);
-      await GetAwardlistenTime(globalCookie);
-
-      // 6. 每日听书30分钟
-      await $.wait(1000);
-      await ReceiveListenTime(globalCookie);
-
-      // 7. 宝箱视频任务（扫描+领取）
-      await $.wait(1000);
-      await BoxVideo(globalCookie);
-
-      // 8. 等级广告视频任务 (adPositionId=18)
-      await $.wait(1000);
-      await QuerVideo(globalCookie, 18);
-
-      // 9. 等级广告视频任务 (adPositionId=50)
-      await $.wait(500);
-      await QuerVideo(globalCookie, 50);
-
-      // 15. 抽奖逻辑
-      const currentDay = new Date().getDay();
-      const currentDate = new Date().getDate();
-
-      if (currentDay === 0) {
-        await GetAwardWeek(globalCookie); // 周抽奖
-      }
-
-      if (currentDate === 15) {
-        await GetAwardMonth(globalCookie); // 月抽奖 签到满10天可抽奖一次
-      }
-
-      if (currentDate === 1) {
-        await Reward(globalCookie);     // 等级福利-赠币
-        await Rewardq(globalCookie);    // 等级福利-听书券
-        await RewardVip(globalCookie);  // 等级福利-体验会员
-      }
-
-      // 10. 书架福利
-      await $.wait(800);
-      await BookShelfWelfare(globalCookie);
-
-      // 11. 签到信息
-      await $.wait(500);
-      await SignInInfo(globalCookie);
-
-      // 12. 自定义任务列表
-      await $.wait(500);
-      await CustomTaskList(globalCookie);
-
-      // 13. 个人信息/阅读总时长
-      await $.wait(500);
-      await PersonalInfo(globalCookie);
-
-      // 14. 发送任务总结
-      await $.wait(1000);
-      await Msg();
-    }
+    return;
   }
+  console.log(`\n=============================================== 脚本执行 - 北京时间(UTC+8)：${new Date(Date.now() + new Date().getTimezoneOffset() * 60000 + 8 * 3600000).toLocaleString()} ===============================================\n`);
+
+  if (!cookieData.ywguid || !cookieData.ywkey || !cookieData.ywtoken) {
+    console.log('❌ 未配置 QQYD_COOKIE（需 ywguid/ywkey/ywtoken，csigs 可选）');
+    if ($.isNode() && notify) await notify.sendNotify(zh_name, '⚠️ 未配置 QQYD_COOKIE');
+    return;
+  }
+  globalCookie = buildCookie(cookieData.ywguid, cookieData.ywkey, cookieData.ywtoken, cookieData.csigs || '');
+  console.log('开始【QQ阅读任务】');
+
+  // 1. 鉴权
+  const nick = await httpGet(COMMON + 'account/h5/level/mine');
+  if (!nick || (nick.code !== 0 && nick.code !== '0')) {
+    const msg = (nick && nick.msg) || '请求失败';
+    console.log(`❌ 登录鉴权失败：${msg}，请更新 Cookie`);
+    if ($.isNode() && notify) await notify.sendNotify(zh_name, `⚠️ Cookie 已失效，请更新（${msg}）`);
+    else if ($.isLoon() || $.isQuanX() || $.isSurge()) $.msg(zh_name, '', '⚠️ Cookie 已失效，请更新');
+    return;
+  }
+  $.nickName = nick.data && nick.data.nickName;
+  if ($.nickName) console.log(`👤 账户：${$.nickName}`);
+
+  // 2. 签到
+  await CheckinSign();
+  // 3. 阅读 / 每周阅读 / 听书 / 漫画
+  await ReadTime();
+  await WeekReadTime();
+  await ListenTime();
+  await ComicVideo();
+  await CtnVideo();
+  // 4. 福利中心 init（宝箱/三连视频/广告抽奖/浏览任务状态都在这里）
+  const init = await WelfareInit();
+  // 5. 视频类任务
+  if (VIDEO_TASKS) {
+    await BoxVideo(init);
+    await ThreeVideo(init);
+    await VideoLottery(init);
+    await TaskCenterAd(init);
+  } else {
+    logResult('⏭️', '视频任务', '已按 QQYD_VIDEO_TASKS=0 跳过');
+  }
+  // 6. 等级广告
+  await QuerVideo(18);
+  await QuerVideo(50);
+  // 7. 抽奖（按 drawTaskListV2 状态）
+  await DrawLottery();
+  // 8. 等级页：权益领取 + 高阶夺宝 + 积分任务汇报（按状态领，不限日期）
+  if (LEVEL_REWARD) await LevelPage();
+  // 9. 书架福利 / 签到信息 / 自定义任务 / 连续签到奖励
+  await BookShelfWelfare();
+  await SignInInfo();
+  await CustomTasks();
+  await ContinuePrize();
+  // 10. 个人信息 + 通知
+  await PersonalInfo();
+  await Msg();
 })()
-    .catch((e) => $.logErr(e))
-    .finally(() => $.done());
+  .catch((e) => $.logErr(e))
+  .finally(() => $.done());
 
 // ===================== 工具函数 =====================
 
+function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
+
 function buildCookie(ywguid, ywkey, ywtoken, csigs) {
-  function trs() {
-    return Date.now().toString();
-  }
-  function ts() {
-    return Math.floor(Date.now() / 1000).toString();
-  }
-
-  let IFDA = udid();
-  let qrsn = udid2();
-
-  // 版本号8.5.10.0720（从新HAR获取，用户APP已更新）
-  let Cookie = `IFDA=${IFDA}; c_version=qqreader_8.5.10.0720_iphone; csigs=${csigs}; loginType=1; platform=ioswp; qrsn=${qrsn}; qrsn_new=${qrsn}; qrtm=${ts()}; ttime=${trs()}; ywguid=${ywguid}; ywkey=${ywkey}; ywtoken=${ywtoken}`;
-
-  return Cookie;
+  const IFDA = udid();
+  const qrsn = udid2();
+  return `IFDA=${IFDA}; c_version=qqreader_8.5.10.0720_iphone; csigs=${csigs}; loginType=1; platform=ioswp; qrsn=${qrsn}; qrsn_new=${qrsn}; qrtm=${Math.floor(Date.now() / 1000)}; ttime=${Date.now()}; ywguid=${ywguid}; ywkey=${ywkey}; ywtoken=${ywtoken}`;
 }
 
 function udid() {
-  var s = [];
-  var hexDigits = "0123456789ABCDEF";
-  for (var i = 0; i < 36; i++) {
-    s[i] = hexDigits.substr(Math.floor(Math.random() * 0x10), 1);
-  }
-  s[14] = "4";
-  s[19] = hexDigits.substr((s[19] & 0x3) | 0x8, 1);
-  s[8] = s[13] = s[18] = s[23] = "-";
-  return s.join("");
+  const s = [];
+  const hex = '0123456789ABCDEF';
+  for (let i = 0; i < 36; i++) s[i] = hex.substr(Math.floor(Math.random() * 0x10), 1);
+  s[14] = '4';
+  s[19] = hex.substr((s[19] & 0x3) | 0x8, 1);
+  s[8] = s[13] = s[18] = s[23] = '-';
+  return s.join('');
 }
 
 function udid2() {
-  function S4() {
-    return (((1 + Math.random()) * 0x10000) | 0).toString(16).substring(1);
-  }
-  return (S4() + S4() + "-" + S4() + "-" + S4() + "-" + S4() + "-" + S4() + S4() + S4());
+  const S4 = () => (((1 + Math.random()) * 0x10000) | 0).toString(16).substring(1);
+  return S4() + S4() + '-' + S4() + '-' + S4() + '-' + S4() + '-' + S4() + S4() + S4();
 }
 
-function sleep(ms) {
-  return new Promise(resolve => setTimeout(resolve, ms));
-}
+const AD_HEADERS = {
+  'User-Agent': 'QQReaderUI/52154 CFNetwork/3860.500.112 Darwin/25.4.0',
+  'ua': 'iPhone 16 Pro Max-iOS26.4',
+};
 
-function decorateUnit(unit, awardType) {
-  const emojiMap = {
-    1: '💰', 2: '📖', 4: '🎧', 7: '📕',
-    10: '📈', 11: '🃏', 13: '🎫'
-  };
-  return `${emojiMap[awardType] || '🎁'}${unit}`;
-}
-
-function extractUnitMap(giftList) {
-  const unitMap = {};
-  giftList.forEach(gift => {
-    if (gift.awardType && gift.giftName) {
-      const unitMatch = gift.giftName.match(/(.+?)(?:x\d+)?$/);
-      if (unitMatch && unitMatch[1]) {
-        const unit = unitMatch[1].trim();
-        unitMap[gift.awardType] = decorateUnit(unit, gift.awardType);
-      }
-    }
+/** GET 并解析 JSON；失败返回 {code:-999,msg}，不抛错。 */
+function httpGet(url, adHeaders) {
+  return new Promise((resolve) => {
+    const headers = Object.assign(
+      { 'Accept': 'application/json, text/plain, */*', 'cookie': globalCookie },
+      adHeaders ? AD_HEADERS : {}
+    );
+    $.get({ url, headers }, (err, resp, data) => {
+      if (err) { resolve({ code: -999, msg: String(err) }); return; }
+      if (logs === 1) console.log(`【${url}】${data}`);
+      try { resolve(JSON.parse(data)); }
+      catch (e) { resolve({ code: -998, msg: '响应解析失败' }); }
+    });
   });
-  return unitMap;
+}
+
+function ok(res) { return res && (res.code === 0 || res.code === '0'); }
+
+/** 模拟看完一个激励视频：scan 上报开始 → 等待 → 由调用方 scan 上报结束/领取。 */
+async function watchVideo(label) {
+  if (VIDEO_WAIT_MS > 0) {
+    console.log(`📺 ${label}：模拟观看 ${VIDEO_WAIT_MS / 1000} 秒…`);
+    await sleep(VIDEO_WAIT_MS);
+  }
 }
 
 // ===================== Cookie 获取 =====================
 
 function GetCookies() {
-  const ywkey = $request.headers['ywkey'];
-  const ywguid = $request.headers['ywguid'];
-  const ywtoken = $request.headers['ywtoken'];
-  const csigs = $request.headers['csigs'];
-
   const obj = {
-    ywkey: ywkey || '',
-    ywguid: ywguid || '',
-    ywtoken: ywtoken || '',
-    csigs: csigs || ''
+    ywkey: $request.headers['ywkey'] || '',
+    ywguid: $request.headers['ywguid'] || '',
+    ywtoken: $request.headers['ywtoken'] || '',
+    csigs: $request.headers['csigs'] || '',
   };
   $.setdata(JSON.stringify(obj), 'QQYD_COOKIE');
-  $.log(`获取到的 QQYD_COOKIE: ${JSON.stringify(obj)}`);
-  $.msg($.name, "", `QQ阅读获取 Cookie 成功`);
-}
-
-// ===================== 用户信息检测 =====================
-
-async function NickName(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://commontgw.reader.qq.com/account/h5/level/mine",
-      headers: { "cookie": Cookie }
-    };
-
-    $.get(Url, async (err, resp, data) => {
-      if (err) {
-        console.log(`请求失败: ${err}`);
-        resolve();
-        return;
-      }
-      if (logs == 1) console.log(`【昵称】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        if (logs == 1) console.log(`⚠️获取【昵称】数据: ${data.data.nickName}`);
-        $.nickName = data;
-      } catch (e) {
-        console.log(`解析【昵称】 JSON 出错: ${e}`);
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 书架福利查询 =====================
-
-async function BookShelfWelfare(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://commontgw.reader.qq.com/v7_6_6/sign/welfare/bookShelf",
-      headers: { "cookie": Cookie }
-    };
-
-    $.get(Url, async (err, resp, data) => {
-      if (err) { console.log('【书架福利】请求失败'); resolve(); return; }
-      try {
-        data = JSON.parse(data);
-        if (data.code === 0 && data.data) {
-          $.bookShelf = data.data;
-          console.log(`📚 书架福利: 今日阅读${data.data.dayReadTime}分钟 | 可领${data.data.receiveCount || 0}赠币`);
-        }
-      } catch (e) {
-        console.log(`【书架福利】解析出错: ${e}`);
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 每日签到信息 =====================
-
-async function SignInInfo(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://commontgw.reader.qq.com/account/component/getSignInInfo",
-      headers: { "cookie": Cookie }
-    };
-
-    $.get(Url, async (err, resp, data) => {
-      if (err) { console.log('【签到信息】请求失败'); resolve(); return; }
-      try {
-        data = JSON.parse(data);
-        if (data.code === 0 && data.data) {
-          $.signInInfo = data.data;
-          console.log(`📅 连续签到: ${data.data.num || 0}天`);
-        }
-      } catch (e) {
-        console.log(`【签到信息】解析出错: ${e}`);
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 自定义任务列表 =====================
-
-async function CustomTaskList(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://eventv3.reader.qq.com/activity/new_welfare/getCustomTaskList?notify=0",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie
-      }
-    };
-
-    $.get(Url, async (err, resp, data) => {
-      if (err) { console.log('【自定义任务】请求失败'); resolve(); return; }
-      try {
-        data = JSON.parse(data);
-        if (data.code === 0 && data.data) {
-          const beforeTasks = data.data.beforeTasks || [];
-          const afterTasks = data.data.afterTasks || [];
-          if (beforeTasks.length || afterTasks.length) {
-            console.log(`📋 自定义任务: ${beforeTasks.length + afterTasks.length}个 (需APP内操作)`);
-            beforeTasks.forEach(t => {
-              if (logs == 1) console.log(`  ├─ ${t.title} (state=${t.state})`);
-            });
-            afterTasks.forEach(t => {
-              if (logs == 1) console.log(`  └─ ${t.title} (state=${t.state})`);
-            });
-          }
-        }
-      } catch (e) {
-        console.log(`【自定义任务】解析出错: ${e}`);
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 个人信息 =====================
-
-async function PersonalInfo(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://commontgw.reader.qq.com/v7_6_6/nativepage/personal?lastMsgTime=0&lastCouponTime=0&rechargeCouponSwith=1",
-      headers: { "cookie": Cookie }
-    };
-
-    $.get(Url, async (err, resp, data) => {
-      if (err) {
-        console.log(`【个人信息】请求失败: ${err}`);
-        resolve();
-        return;
-      }
-      if (logs == 1) console.log(`【个人信息】响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        if (data.code === "0" && data.personal) {
-          $.personalInfo = data.personal;
-          if (data.personal.userInfo) {
-            const ui = data.personal.userInfo;
-            console.log(`📊 用户等级: ${ui.normalUserLevel || '?'}级 | 阅读: ${ui.readTime || '?'} | 读过 ${ui.readBook || '?'}本`);
-          }
-        }
-      } catch (e) {
-        console.log(`【个人信息】解析出错: ${e}`);
-      } finally {
-        resolve();
-      }
-    });
-  });
+  $.msg($.name, '', 'QQ阅读获取 Cookie 成功');
 }
 
 // ===================== 签到 =====================
 
-async function CheckinSign(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://eventv3.reader.qq.com/activity/new_welfare/sign",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) {
-        console.log(`【签到】原始响应体: ${data}`);
-      }
-      try {
-        data = JSON.parse(data);
-        if (data.code === 0 && data.data) {
-          console.log(`✅ 签到成功 | 连续签到: ${data.data.continueSignDay || 0}天`);
-        } else {
-          console.log(`📌 签到: ${data.msg}`);
-        }
-        $.checkin = data;
-      } catch (e) {
-        console.log(`解析【签到】 JSON 出错: ${e}`);
-        $.checkin = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
+async function CheckinSign() {
+  const res = await httpGet(ACT + 'new_welfare/sign');
+  if (ok(res)) {
+    const d = res.data || {};
+    // 抓包确认字段为 signCount（本周签到天数），旧脚本读 continueSignDay 恒为 0
+    let msg = `签到成功，本周已签 ${d.signCount != null ? d.signCount : '?'} 天`;
+    if (d.drawCount) msg += `，获得抽奖机会 +${d.drawCount}`;
+    if (d.inflateCount) msg += `，膨胀 +${d.inflateCount}`;
+    logResult('✅', '签到', msg);
+  } else {
+    logResult('📌', '签到', res.msg || `code=${res.code}`);
+  }
 }
 
 // ===================== 阅读任务 =====================
 
-async function ReadTime(Cookie) {
-  return new Promise(async (resolve) => {
-    const url = `https://eventv3.reader.qq.com/activity/new_welfare/taskInitV2`;
-    const headers = {
-      'Accept': 'application/json, text/plain, */*',
-      'cookie': Cookie
-    };
+const READ_TASK_NAMES = {
+  70526237: '每日阅读10分钟',
+  70526238: '每日阅读30分钟',
+  70526239: '每周阅读600分钟',
+};
 
-    $.readTimeResult = [];
-
-    $.get({ url, headers }, async (err, resp, data) => {
-      try {
-        data = JSON.parse(data);
-        if (logs === 1) {
-          console.log(`【查询阅读任务】响应: ${JSON.stringify(data)}`);
-        }
-
-        if (data.code === 0 && data.data?.taskVoList) {
-          // 动态识别任务名（从接口返回）
-          // 已确认的 task id:
-          // 70526237 = 每日阅读10分钟
-          // 70526238 = 每日阅读30分钟
-          // 70526239 = 每周阅读600分钟
-          const fallbackMap = {
-            "70526237": "📖 每日阅读10分钟",
-            "70526238": "📖 每日阅读30分钟",
-            "70526239": "📖 每周阅读600分钟"
-          };
-
-          for (let task of data.data.taskVoList) {
-            const { id, needReadTime, title } = task;
-            const taskName = title || fallbackMap[id] || `任务(${id})`;
-
-            if (needReadTime === 0) {
-              const claimUrl = `https://eventv3.reader.qq.com/activity/new_welfare/receiveReadTime?type=${id}`;
-              await new Promise((res) => {
-                $.get({ url: claimUrl, headers }, (err2, resp2, data2) => {
-                  try {
-                    const result = JSON.parse(data2);
-                    if (logs === 1) console.log(`【${taskName}】领取响应: ${JSON.stringify(result)}`);
-                    $.readTimeResult.push({ name: taskName, code: result.code, msg: result.msg });
-                  } catch (e) {
-                    $.readTimeResult.push({ name: taskName, code: -1, msg: "领取接口解析失败" });
-                  } finally {
-                    res();
-                  }
-                });
-              });
-            } else {
-              $.readTimeResult.push({
-                name: taskName,
-                code: -2,
-                msg: `还需阅读 ${needReadTime} 分钟`
-              });
-            }
-          }
-        } else {
-          $.readTimeResult.push({ name: "阅读任务查询", code: -1, msg: "查询失败或数据为空" });
-        }
-      } catch (e) {
-        console.log(`解析【查询阅读任务】 JSON 出错: ${e}`);
-        $.readTimeResult.push({ name: "阅读任务查询", code: -1, msg: "数据解析异常" });
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 每周阅读进度 =====================
-
-async function WeekReadTime(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://iostgw.reader.qq.com/v7_6_6/getWeekReadTime?loadColor=1",
-      headers: { "cookie": Cookie }
-    };
-
-    $.get(Url, async (err, resp, data) => {
-      try {
-        data = JSON.parse(data);
-        if (data.code === "0") {
-          const weekMin = data.weekReadTime || 0;
-          console.log(`📅 本周已读: ${weekMin} 分钟 (${(weekMin / 60).toFixed(1)} 小时)`);
-          $.weekReadTime = weekMin;
-        }
-      } catch (e) {
-        console.log(`【每周阅读进度】解析出错: ${e}`);
-        $.weekReadTime = 0;
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 每日听书30分钟 =====================
-
-async function ReceiveListenTime(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://eventv3.reader.qq.com/activity/new_welfare/receiveListenTime?type=70543157",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) console.log(`【每日听书30分钟】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        if (logs == 1) console.log(`【每日听书30分钟】结果: ${data.msg}`);
-        $.awardDay = data;
-      } catch (e) {
-        console.log(`解析【每日听书30分钟】 JSON 出错: ${e}`);
-        $.awardDay = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 每周5天听书抽奖 =====================
-
-async function GetAwardlistenTime(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://eventv3.reader.qq.com/activity/new_welfare/getAward?entrance=listenTime",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) console.log(`【每周听书抽奖】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        if (logs == 1) console.log(`【每周听书抽奖】结果: ${data.msg}`);
-        $.listenAward = data;  // ⚠️ 修复：改用独立变量，避免和$.awardWeek冲突
-      } catch (e) {
-        console.log(`解析【每周听书抽奖】 JSON 出错: ${e}`);
-        $.listenAward = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 周抽奖 =====================
-
-async function GetAwardWeek(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://eventv3.reader.qq.com/activity/new_welfare/getAward?entrance=week",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) console.log(`【周抽奖】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        $.awardWeek = data;
-      } catch (e) {
-        console.log(`解析【周抽奖】 JSON 出错: ${e}`);
-        $.awardWeek = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 月抽奖 =====================
-
-async function GetAwardMonth(Cookie) {
-  return new Promise((resolve) => {
-    const Url = {
-      url: `https://eventv3.reader.qq.com/activity/new_welfare/getAward?entrance=month`,
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) QQReader',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) console.log(`【月抽奖】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        $.awardMonth = data;
-      } catch (e) {
-        console.log(`解析【月抽奖】 JSON 出错: ${e}`);
-        $.awardMonth = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 视频初始化（查询宝箱） =====================
-
-async function GetVideoinit(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://eventv3.reader.qq.com/activity/new_welfare/init",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie
-      }
-    };
-
-    $.get(Url, async (err, resp, data) => {
-      try {
-        data = JSON.parse(data);
-        if (data.code === 0 && data.data?.multiVideoRewardVo?.giftInfoList) {
-          const unitMap = extractUnitMap(data.data.multiVideoRewardVo.giftInfoList);
-
-          $.availableGifts = data.data.multiVideoRewardVo.giftInfoList
-              .filter(gift => !gift.received)
-              .map(gift => ({
-                giftId: gift.giftId,
-                packageCount: gift.packageCount,
-                giftName: gift.giftName,
-                awardType: gift.awardType,
-                unit: unitMap[gift.awardType] || '🎁'
-              }));
-
-          console.log(`🎁 宝箱: ${$.availableGifts.length} 个可领取`);
-        } else {
-          $.availableGifts = [];
-          console.log(`🎁 宝箱: 无可领取礼物`);
-        }
-        $.videoInit = data;  // ⚠️ 修复：改用独立变量
-      } catch (e) {
-        console.log(`解析 GetVideoinit JSON 出错: ${e}`);
-        $.availableGifts = [];
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 视频扫一扫（前置检查） =====================
-
-async function ScanVideo(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://ih5.reader.qq.com/api/comAds/scan?mark=0&scene=1",
-      headers: {
-        'User-Agent': 'QQReaderUI/52154 CFNetwork/3860.500.112 Darwin/25.4.0',
-        'ua': 'iPhone 16 Pro Max-iOS26.4',
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie
-      }
-    };
-
-    $.get(Url, async (err, resp, data) => {
-      if (err) { console.log('【视频扫描】请求失败'); resolve(); return; }
-      try {
-        data = JSON.parse(data);
-        if (data.code === 0) {
-          console.log('📡 视频扫描完成，准备领取礼物');
-        }
-      } catch (e) {
-        console.log(`【视频扫描】解析出错: ${e}`);
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
-
-// ===================== 宝箱视频任务 =====================
-
-async function BoxVideo(Cookie) {
-  await GetVideoinit(Cookie);
-
-  if (!$.availableGifts?.length) {
-    console.log("🎁 宝箱视频: 当前没有可领取的礼物\n");
-    return;
-  }
-
-  // 🔥 关键修复：先调用 scan 前置检查（HAR证实这是领取前必须的步骤）
-  await ScanVideo(Cookie);
-  await sleep(1000);
-
-  const rewardsSummary = {};
-  let successCount = 0;
-
-  console.log(`\n📦 发现 ${$.availableGifts.length} 个可领取礼物`);
-
-  for (let i = 0; i < $.availableGifts.length; i++) {
-    const gift = $.availableGifts[i];
-    console.log(`\n🎁 正在领取 ${i+1}/${$.availableGifts.length}: ${gift.giftName} x${gift.packageCount}`);
-
-    const result = await runBoxVideo(Cookie, gift.giftId, i+1);
-
-    if (result.code === 0) {
-      successCount++;
-      if (!rewardsSummary[gift.awardType]) {
-        rewardsSummary[gift.awardType] = {
-          name: gift.giftName.replace(/x\d+$/, "").trim(),
-          total: 0,
-          unit: gift.unit || "🎁"
-        };
-      }
-      rewardsSummary[gift.awardType].total += gift.packageCount;
-      console.log(`✅ 领取成功 +${gift.packageCount}${gift.unit}`);
+async function ReadTime() {
+  const res = await httpGet(ACT + 'new_welfare/taskInitV2');
+  const list = (ok(res) && res.data && res.data.taskVoList) || [];
+  if (!list.length) { logResult('📖', '阅读任务', '无任务数据'); return; }
+  for (const task of list) {
+    const name = task.title || READ_TASK_NAMES[task.id] || `阅读任务(${task.id})`;
+    if (task.picked) { logResult('✅', name, '已领取'); continue; }
+    if (Number(task.needReadTime) === 0) {
+      const claim = await httpGet(`${ACT}new_welfare/receiveReadTime?type=${task.id}`);
+      logResult(ok(claim) ? '✅' : '❌', name, ok(claim) ? `领取成功 +${task.count || ''}赠币` : (claim.msg || `code=${claim.code}`));
     } else {
-      const errHint = result.code === -5 ? " (需要先看广告)" :
-          result.code === -3 ? " (条件不满足)" : "";
-      console.log(`❌ 领取失败 [${result.code}]: ${result.msg || '未知错误'}${errHint}`);
+      logResult('🕒', name, `还需阅读 ${task.needReadTime} 分钟`);
     }
+  }
+}
 
-    await sleep(1500);
+async function WeekReadTime() {
+  const res = await httpGet('https://iostgw.reader.qq.com/v7_6_6/getWeekReadTime?loadColor=1');
+  if (res && res.code === '0') {
+    const min = Number(res.weekReadTime) || 0;
+    logResult('📅', '本周已读', `${min} 分钟 (${(min / 60).toFixed(1)} 小时)`);
+  }
+}
+
+// ===================== 听书任务 =====================
+
+async function ListenTime() {
+  const res = await httpGet(ACT + 'new_welfare/taskInitListenTime');
+  const list = (ok(res) && res.data && res.data.taskVoList) || [];
+  if (!list.length) { logResult('🎧', '听书任务', '无任务数据'); return; }
+  for (const task of list) {
+    const name = `听书${task.readTime || '?'}分钟`;
+    if (task.picked) { logResult('✅', name, '已领取'); continue; }
+    if (Number(task.needReadTime) === 0 && Number(task.count) > 0) {
+      const claim = await httpGet(`${ACT}new_welfare/receiveListenTime?type=${task.id}`);
+      logResult(ok(claim) ? '✅' : '❌', name, ok(claim) ? `领取成功 +${task.count}赠币` : (claim.msg || `code=${claim.code}`));
+    } else if (Number(task.needReadTime) === 0) {
+      logResult('🎧', name, '已达标（无赠币奖励）');
+    } else {
+      logResult('🕒', name, `还需听书 ${task.needReadTime} 分钟`);
+    }
+  }
+}
+
+// ===================== 漫画视频 / 连续看视频 =====================
+
+async function ComicVideo() {
+  const res = await httpGet(ACT + 'new_welfare/taskInitComicVideo');
+  const list = (ok(res) && res.data && res.data.taskVoList) || [];
+  if (!list.length) return; // 无漫画任务时不打扰
+  for (const task of list) {
+    const name = task.title || `漫画视频任务(${task.id})`;
+    if (task.picked) { logResult('✅', name, '已领取'); continue; }
+    if (Number(task.needReadTime) === 0) {
+      const claim = await httpGet(`${ACT}new_welfare/receiveComicVideo?type=${task.id}`);
+      logResult(ok(claim) ? '✅' : '❌', name, ok(claim) ? '领取成功' : (claim.msg || `code=${claim.code}`));
+    } else {
+      logResult('🕒', name, `还需 ${task.needReadTime} 分钟`);
+    }
+  }
+}
+
+async function CtnVideo() {
+  const res = await httpGet(ACT + 'new_welfare/getCtnVideoTask');
+  const d = (ok(res) && res.data) || {};
+  if (!d.week) return; // 当日无连续看视频任务（抓包时为空）
+  const today = d.week[d.curWeekNum - 1] || {};
+  if (today.state === 1 && d.dayTask) {
+    const claim = await httpGet(ACT + 'new_welfare/receiveCtnVideo');
+    logResult(ok(claim) ? '✅' : '❌', '每日小视频', ok(claim) ? `领取成功 ${(claim.data && claim.data.name) || ''}` : (claim.msg || `code=${claim.code}`));
+  } else {
+    logResult('📺', '每日小视频', `本周已看 ${d.watchCnt || 0}/${d.curWeekNum || '?'} 天`);
+  }
+}
+
+// ===================== 福利中心 init =====================
+
+async function WelfareInit() {
+  const res = await httpGet(ACT + 'new_welfare/init?notify=0');
+  if (!ok(res) || !res.data) { logResult('🎁', '福利中心', res.msg || '查询失败'); return {}; }
+  const d = res.data;
+  if (d.titleNumber != null) {
+    logResult('🎁', '今日赠币', `已获 ${d.receive || 0}，还可领 ${d.titleNumber}`);
+  }
+  return d;
+}
+
+// ===================== 宝箱视频（12 礼物） =====================
+
+async function BoxVideo(init) {
+  const vo = init.multiVideoRewardVo || {};
+  const gifts = (vo.giftInfoList || []).filter((g) => !g.received);
+  if (!gifts.length) { logResult('🎁', '宝箱视频', '无可领取礼物'); return; }
+  console.log(`🎁 宝箱：${gifts.length} 个礼物待领（已完成 ${vo.finished || 0}/${(vo.giftInfoList || []).length}）`);
+
+  let success = 0;
+  const todo = gifts.slice(0, MAX_VIDEO_GIFTS);
+  for (let i = 0; i < todo.length; i++) {
+    const gift = todo[i];
+    // App 流程：先 scan(mark=0,scene=1) 上报开始看，再播广告，回调后 getGift
+    await httpGet(H5 + 'comAds/scan?mark=0&scene=1', true);
+    await watchVideo(`宝箱 ${i + 1}/${todo.length} ${gift.giftName}`);
+    const res = await httpGet(`${H5}comAds/getGift?giftId=${gift.giftId}&scene=1`, true);
+    if (ok(res)) {
+      success++;
+      console.log(`✅ 宝箱 ${i + 1}/${todo.length}：${gift.giftName} 领取成功`);
+    } else {
+      console.log(`❌ 宝箱 ${i + 1}/${todo.length}：${gift.giftName} 领取失败 [${res.code}] ${res.msg || ''}`);
+      if (res.code === -3 || res.code === -5) {
+        logResult('🎁', '宝箱视频', `成功 ${success}/${todo.length}，服务端要求真实广告观看回调，停止继续尝试（剩余 ${todo.length - i - 1} 个需在 App 内看视频领取）`);
+        return;
+      }
+    }
+    await sleep(1000);
+  }
+  logResult('🎁', '宝箱视频', `成功 ${success}/${todo.length}`);
+}
+
+// ===================== 看3次广告得赠币 =====================
+
+async function ThreeVideo(init) {
+  const vo = init.threeVideoRewardVo;
+  if (!vo) return;
+  let finished = Number(vo.finished) || 0;
+  const total = Number(vo.total) || 3;
+  const round = vo.currentRound != null ? vo.currentRound : 1;
+  if (finished >= total) { logResult('📺', '看3次广告', '本轮已完成'); return; }
+  console.log(`📺 看3次广告：${vo.subTitle || ''}（${finished}/${total}）`);
+  while (finished < total) {
+    // App 流程：scanThreeVideo(mark=0) → 播广告 → scanThreeVideo(mark=1)
+    const start = await httpGet(`${H5}comAds/scanThreeVideo?mark=0&currentRound=${round}`, true);
+    if (!ok(start)) { logResult('📺', '看3次广告', `开始上报失败 [${start.code}] ${start.msg || ''}`); return; }
+    await watchVideo(`看3次广告 ${finished + 1}/${total}`);
+    const end = await httpGet(`${H5}comAds/scanThreeVideo?mark=1&currentRound=${round}`, true);
+    const d = (end && end.data) || {};
+    if (ok(end) && (d.rewardGranted || Number(d.finished) > finished)) {
+      finished = Number(d.finished) || finished + 1;
+      console.log(`✅ 看3次广告：进度 ${finished}/${total}${d.rewardGranted ? '，奖励已发放' : ''}`);
+    } else {
+      logResult('📺', '看3次广告', `进度未推进 [${end && end.code}] ${(end && end.msg) || ''}，服务端可能要求真实广告回调，停止`);
+      return;
+    }
+    await sleep(1000);
+  }
+  logResult('📺', '看3次广告', '本轮完成');
+}
+
+// ===================== 广告抽奖 =====================
+
+async function VideoLottery(init) {
+  const vo = init.adLotteryVo || {};
+  let chance = Number(vo.chanceCount) || 0;
+  if (chance <= 0) {
+    const list = await httpGet(H5 + 'comAds/lotteryGiftList', true);
+    chance = Number(list && list.data && list.data.chanceCount) || 0;
+  }
+  if (chance <= 0) { logResult('🎰', '广告抽奖', '今日无抽奖机会'); return; }
+  console.log(`🎰 广告抽奖：${chance} 次机会`);
+  let done = 0;
+  for (let i = 0; i < chance; i++) {
+    // App 流程：scan(scene=2,mark=0) → 播广告 → scan(scene=2,mark=1) → lotteryGetGift
+    await httpGet(H5 + 'comAds/scan?scene=2&mark=0', true);
+    await watchVideo(`广告抽奖 ${i + 1}/${chance}`);
+    await httpGet(H5 + 'comAds/scan?scene=2&mark=1', true);
+    const res = await httpGet(H5 + 'comAds/lotteryGetGift', true);
+    if (ok(res) && res.lotteryGift) {
+      done++;
+      console.log(`✅ 广告抽奖 ${i + 1}/${chance}：获得 ${res.lotteryGift.giftName || '礼物'}`);
+    } else {
+      logResult('🎰', '广告抽奖', `第 ${i + 1} 次失败 [${res && res.code}] ${(res && res.msg) || ''}，停止`);
+      return;
+    }
+    await sleep(1000);
+  }
+  logResult('🎰', '广告抽奖', `完成 ${done}/${chance} 次`);
+}
+
+// ===================== 浏览任务选好礼 =====================
+
+async function TaskCenterAd(init) {
+  if (!init.taskCenterVo) return;
+  for (let round = 0; round < 4; round++) {
+    const res = await httpGet(H5 + 'comAds/giftList', true);
+    const d = (ok(res) && res.data) || {};
+    const info = d.taskInfo || {};
+    if (info.userStatus === 1) {
+      const gifts = d.giftList || [];
+      const gift = gifts.find((g) => (g.giftName || '').includes(TASKCENTER_GIFT_KEYWORD)) || gifts[0];
+      if (!gift) { logResult('🎁', '浏览任务', '可领但礼物列表为空'); return; }
+      const claim = await httpGet(`${H5}comAds/getGift?giftId=${gift.giftId}`, true);
+      logResult(ok(claim) ? '✅' : '❌', '浏览任务', ok(claim) ? `领取成功：${gift.giftName}` : `领取失败 [${claim.code}] ${claim.msg || ''}`);
+      return;
+    }
+    if (info.userStatus === 2) { logResult('🎁', '浏览任务', '今日已完成'); return; }
+    // userStatus=0：scan(mark=0) → 播广告 → scan(mark=1)，然后刷新状态
+    console.log(`🎁 浏览任务：已完成 ${info.finished || 0} 次，继续观看…`);
+    await httpGet(H5 + 'comAds/scan?mark=0', true);
+    await watchVideo('浏览任务');
+    const end = await httpGet(H5 + 'comAds/scan?mark=1', true);
+    if (!ok(end)) { logResult('🎁', '浏览任务', `观看上报失败 [${end.code}] ${end.msg || ''}，停止`); return; }
+    await sleep(1000);
+  }
+  logResult('🎁', '浏览任务', '已尝试 4 轮仍未到可领状态，停止');
+}
+
+// ===================== 等级广告 =====================
+
+async function QuerVideo(adPosId) {
+  const res = await httpGet(`${COMMON}v7_6_6/giveadreward?adPositionId=${adPosId}`);
+  if (ok(res)) {
+    logResult('📺', `等级广告(pos:${adPosId})`, `${res.isValid ? '可领取' : '不可领取'}${res.revardMsg ? ' ' + res.revardMsg : ''}`);
+  } else {
+    logResult('📺', `等级广告(pos:${adPosId})`, res.msg || `code=${res.code}`);
+  }
+}
+
+// ===================== 抽奖（按状态） =====================
+
+async function DrawLottery() {
+  const res = await httpGet(ACT + 'new_welfare/drawTaskListV2');
+  const d = (ok(res) && res.data && res.data.data) || {};
+  const list = d.list || [];
+  for (const task of list) {
+    // status: 0/3 未达成，1/2 已达成（前端文案：1/2 显示已获得抽奖机会）
+    const stateText = task.status === 1 || task.status === 2 ? '已达成' : `进度 ${task.count != null ? task.count : '?'}`;
+    console.log(`🎰 抽奖任务【${task.taskName}】${stateText}，可抽 ${task.drawChance || 0}/${task.totalChance || 0}`);
+  }
+  const entrances = (d.entrance || []).filter((e) => Number(e.drawChance) > 0);
+  if (!entrances.length) { logResult('🎰', '抽奖', '当前无可用抽奖机会'); return; }
+  for (const e of entrances) {
+    for (let i = 0; i < Number(e.drawChance); i++) {
+      const claim = await httpGet(`${ACT}new_welfare/getAward?entrance=${encodeURIComponent(e.entrance)}&vipChance=${e.vipChance || 0}`);
+      if (ok(claim)) {
+        logResult('🎉', `抽奖(${e.entrance})`, `获得 ${(claim.data && claim.data.name) || claim.msg || '奖励'}`);
+      } else {
+        logResult('🎰', `抽奖(${e.entrance})`, claim.msg || `code=${claim.code}`);
+        break;
+      }
+      await sleep(1000);
+    }
+  }
+}
+
+// ===================== 等级页（我的-等级） =====================
+
+async function LevelPage() {
+  const res = await httpGet(COMMON + 'account/h5/level/page/info');
+  if (!ok(res)) { logResult('🏅', '等级页', res.msg || `code=${res.code}`); return; }
+  const info = res.info || {};
+  logResult('🏅', '等级', `Lv${info.level != null ? info.level : '?'}，积分 ${info.point != null ? info.point : '?'}，今日新增 ${info.dayIncr || 0}`);
+
+  // 权益：type=1 且 awardStatus=0 且已解锁 = 可领取（前端红点逻辑），
+  // 含赠币/折扣券/漫画券/听书券/卡牌券等，旧脚本只领 1/4/13 三个。
+  const claimable = (res.equityList || []).filter((e) => e.type === 1 && e.awardStatus === 0 && e.unlock);
+  if (res.vipCard && res.vipCard.awardStatus === 0 && res.vipCard.unlock) claimable.push(res.vipCard);
+  if (!claimable.length) {
+    logResult('🏅', '等级权益', '本月已领完');
+  }
+  for (const equity of claimable) {
+    const claim = await httpGet(`${COMMON}account/h5/level/receiveReward?equityId=${equity.id}`);
+    logResult(ok(claim) ? '✅' : '❌', `等级权益-${equity.name}`, ok(claim) ? '领取成功' : (claim.msg || `code=${claim.code}`));
+    await sleep(500);
   }
 
-  $.videoRewards = rewardsSummary;
-  console.log(`\n📊 宝箱视频任务完成: 成功 ${successCount}/${$.availableGifts.length}`);
+  // 积分任务（阅读/签到/加书架/点赞/投票等）：积分由行为自动发放，
+  // 无领取接口；签到、小视频已由本脚本完成，其余需 App 内操作。
+  const tasks = res.taskList || [];
+  if (tasks.length) {
+    console.log(`🏅 等级积分任务 ${tasks.length} 个：${tasks.map((t) => t.title).join('；')}`);
+  }
+
+  // 完成小视频任务 +5 积分（adPositionId=60）
+  const pointAd = res.pointRewardVideoAdInfo || {};
+  if (VIDEO_TASKS && pointAd.isVideoAdAvailable && !pointAd.isVideoAdViewed && pointAd.adPositionId) {
+    await QuerVideo(pointAd.adPositionId);
+  }
+
+  // 高阶夺宝：查剩余抽奖次数，有次数就刮
+  const gift = await httpGet(COMMON + 'growlevel/monthGiftList');
+  const adv = (gift && gift.advancedLotteryGift) || {};
+  const left = Number(adv.leftLotteryCount) || 0;
+  if (gift && gift.codeX === 0 && left > 0) {
+    for (let i = 0; i < left; i++) {
+      const draw = await httpGet(COMMON + 'growlevel/obtainGift?position=3');
+      if (ok(draw)) {
+        const record = (draw.record && draw.record[0]) || {};
+        const prize = (adv.giftList || []).find((g) => g.giftId === record.giftId);
+        logResult('🎉', '高阶夺宝', `获得 ${(prize && (prize.giftName || prize.name)) || '礼物'}`);
+      } else {
+        logResult('🎰', '高阶夺宝', draw.msg || `code=${draw.code}`);
+        break;
+      }
+      await sleep(1000);
+    }
+  } else if (gift && gift.codeX === 0) {
+    logResult('🎰', '高阶夺宝', '无抽奖次数');
+  }
 }
 
-async function runBoxVideo(Cookie, giftId, attempt) {
-  return new Promise((resolve) => {
-    const Url = {
-      url: `https://ih5.reader.qq.com/api/comAds/getGift?giftId=${giftId}&scene=1`,
-      headers: {
-        'User-Agent': 'QQReaderUI/52154 CFNetwork/3860.500.112 Darwin/25.4.0',
-        'ua': 'iPhone 16 Pro Max-iOS26.4',
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie
-      }
-    };
+// ===================== 书架福利 / 签到信息 =====================
 
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) {
-        console.log(`第 ${attempt} 次请求状态码: ${resp?.status}`);
-        console.log(`原始响应: ${data}`);
-      }
-
-      try {
-        data = JSON.parse(data);
-        resolve(data);
-      } catch (e) {
-        console.log(`解析响应出错: ${e}`);
-        resolve({ code: -1, msg: '解析响应失败' });
-      }
-    });
-  });
+async function BookShelfWelfare() {
+  const res = await httpGet(COMMON + 'v7_6_6/sign/welfare/bookShelf');
+  if (!ok(res) || !res.data) return;
+  const d = res.data;
+  logResult('📚', '书架福利', `今日阅读 ${d.dayReadTime || 0} 分钟（达标 ${d.dayTimeConfig || '?'} 分钟领 ${d.dayRewardConfig || '?'} 赠币），今日还可领 ${d.receiveCount || 0} 赠币`);
 }
 
-// ===================== 等级广告视频 =====================
-
-async function QuerVideo(Cookie, adPosId) {
-  const posLabel = adPosId || 18;
-  return new Promise((resolve) => {
-    let Url = {
-      url: `https://commontgw.reader.qq.com/v7_6_6/giveadreward?adPositionId=${adPosId || 18}`,
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      const posStr = `等级广告(pos:${posLabel})`;
-      if (logs == 1) console.log(`【${posStr}】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        if (data.code === 0) {
-          console.log(`📺 ${posStr}: ${data.isValid ? '可领取' : '不可领取'} ${data.revardMsg || ''}`);
-        }
-        if (!$.querVideoResults) $.querVideoResults = {};
-        $.querVideoResults[posLabel] = data;
-      } catch (e) {
-        console.log(`解析【${posStr}】 JSON 出错: ${e}`);
-        if (!$.querVideoResults) $.querVideoResults = {};
-        $.querVideoResults[posLabel] = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
+async function SignInInfo() {
+  const res = await httpGet(COMMON + 'account/component/getSignInInfo');
+  if (!ok(res) || !res.data) return;
+  const d = res.data;
+  logResult('📅', '连续签到', `${d.num || 0} 天${d.taskDescription ? '，' + d.taskDescription : ''}`);
 }
 
-// ===================== 等级福利 =====================
+// ===================== 自定义任务 =====================
 
-async function Reward(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://commontgw.reader.qq.com/account/h5/level/receiveReward?equityId=1",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) console.log(`【赠币】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        $.reward = data;
-      } catch (e) {
-        console.log(`解析【赠币】 JSON 出错: ${e}`);
-        $.reward = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
+async function CustomTasks() {
+  const res = await httpGet(ACT + 'new_welfare/getCustomTaskList?notify=0');
+  if (!ok(res) || !res.data) { logResult('📋', '自定义任务', res.msg || '查询失败'); return; }
+  const tasks = [...(res.data.beforeTasks || []), ...(res.data.afterTasks || []), ...(res.data.videoTasks || [])];
+  if (!tasks.length) { logResult('📋', '自定义任务', '无'); return; }
+  let claimed = 0;
+  for (const task of tasks) {
+    // state: 1=待完成（需 App 内操作），2=可领取，3=已完成
+    if (task.state === 2) {
+      const claim = await httpGet(`${ACT}new_welfare/pickCustomTask?id=${task.id}&notify=0`);
+      if (ok(claim)) { claimed++; console.log(`✅ 自定义任务【${task.title}】领取成功 ${task.prizeDescription || ''}`); }
+      else console.log(`❌ 自定义任务【${task.title}】领取失败 [${claim.code}] ${claim.msg || ''}`);
+      await sleep(500);
+    }
+  }
+  const pending = tasks.filter((t) => t.state === 1).map((t) => t.title);
+  logResult('📋', '自定义任务', `共 ${tasks.length} 个${claimed ? `，自动领取 ${claimed} 个` : ''}${pending.length ? `，待 App 内完成：${pending.join('、')}` : ''}`);
 }
 
-async function Rewardq(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://commontgw.reader.qq.com/account/h5/level/receiveReward?equityId=4",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) console.log(`【听书券】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        $.rewardq = data;
-      } catch (e) {
-        console.log(`解析【听书券】 JSON 出错: ${e}`);
-        $.rewardq = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
+// ===================== 连续签到奖励 =====================
+
+async function ContinuePrize() {
+  const res = await httpGet(ACT + 'new_welfare/continue/prizeList');
+  const list = (ok(res) && res.data && (res.data.list || res.data.prizeList || res.data)) || [];
+  if (!Array.isArray(list) || !list.length) return;
+  const claimable = list.filter((p) => p && (p.state === 2 || p.status === 2 || p.canReceive === true));
+  logResult('🏆', '连续签到奖励', claimable.length ? `${claimable.length} 个可领（请在 App 内确认领取）` : '暂无可领');
 }
 
-async function RewardVip(Cookie) {
-  return new Promise((resolve) => {
-    let Url = {
-      url: "https://commontgw.reader.qq.com/account/h5/level/receiveReward?equityId=13",
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'cookie': Cookie,
-      }
-    };
-    $.get(Url, async (err, resp, data) => {
-      if (logs == 1) console.log(`【领会员】原始响应体: ${data}`);
-      try {
-        data = JSON.parse(data);
-        $.rewardvip = data;
-      } catch (e) {
-        console.log(`解析【领会员】 JSON 出错: ${e}`);
-        $.rewardvip = { code: -1, msg: "解析失败" };
-      } finally {
-        resolve();
-      }
-    });
-  });
-}
+// ===================== 个人信息 / 通知 =====================
 
-// ===================== 通知 =====================
+async function PersonalInfo() {
+  const res = await httpGet(COMMON + 'v7_6_6/nativepage/personal?lastMsgTime=0&lastCouponTime=0&rechargeCouponSwith=1');
+  const ui = res && res.personal && res.personal.userInfo;
+  if (!ui) return;
+  const readTime = String(ui.readTime || '?').replace(/^阅读/, '');
+  const readBook = String(ui.readBook || '?').replace(/^读过/, '').replace(/本$/, '');
+  logResult('📊', '用户等级', `${ui.normalUserLevel || '?'}级 | 阅读 ${readTime} | 读过 ${readBook} 本`);
+}
 
 async function Msg() {
-  // 账户昵称
-  if ($.nickName?.code === 0)
-    t += `【账户昵称】${$.nickName.data.nickName}\n`;
-
-  // 签到
-  if ($.checkin?.code === -4) {
-    t += `【首页签到】${$.checkin.msg}\n`;
-  } else if ($.checkin?.code === 0) {
-    const days = $.checkin.data?.continueSignDay ? `(连续${$.checkin.data.continueSignDay}天)` : '';
-    t += `【首页签到】签到成功✅${days}\n`;
-  }
-
-  // 阅读时间任务
-  if ($.readTimeResult?.length) {
-    for (let r of $.readTimeResult) {
-      if (r.code === 0) {
-        t += `【${r.name}】领取成功✅\n`;
-      } else if (r.code === -2) {
-        t += `【${r.name}】${r.msg} 🕒\n`;
-      } else {
-        t += `【${r.name}】${r.msg || "领取失败"}\n`;
-      }
-    }
-  }
-
-  // 每周阅读进度
-  if ($.weekReadTime !== undefined) {
-    t += `【本周已读】${$.weekReadTime} 分钟 (${($.weekReadTime / 60).toFixed(1)}小时)\n`;
-  }
-
-  // 每日听书30分钟
-  if ($.awardDay?.code === 0) {
-    t += `【每日听书30分钟】领取成功✅\n`;
-  } else if ($.awardDay?.code === -1) {
-    t += `【每日听书30分钟】${$.awardDay.msg}\n`;
-  }
-
-  // 每周听书抽奖（独立变量 $.listenAward）
-  if ($.listenAward?.code === 0) {
-    const awardName = $.listenAward.data?.name || $.listenAward.msg;
-    t += `【每周听书抽奖】获得 ${awardName} 🎉\n`;
-  } else if ($.listenAward?.code === -3) {
-    t += `【每周听书抽奖】${$.listenAward.msg}\n`;
-  } else if ($.listenAward?.code && $.listenAward?.code !== -1) {
-    t += `【每周听书抽奖】${$.listenAward.msg}\n`;
-  }
-
-  // 宝箱视频
-  if ($.videoRewards && Object.keys($.videoRewards).length > 0) {
-    t += `【宝箱视频】领取详情:\n`;
-    Object.values($.videoRewards).forEach(reward => {
-      t += `├─ ${reward.name} x${reward.total}${reward.unit}\n`;
-    });
-  } else {
-    t += `【宝箱视频】今日无新礼物可领取\n`;
-  }
-
-  // 等级福利-赠币
-  if ($.reward?.code === 0)
-    t += `【等级福利-赠币】领取成功✅\n`;
-  else if ($.reward?.code === -2)
-    t += `【等级福利-赠币】${$.reward.msg}\n`;
-
-  // 等级福利-听书券
-  if ($.rewardq?.code === 0)
-    t += `【等级福利-听书券】领取成功✅\n`;
-  else if ($.rewardq?.code === -2)
-    t += `【等级福利-听书券】${$.rewardq.msg}\n`;
-
-  // 等级福利-体验会员
-  if ($.rewardvip?.code === 0)
-    t += `【等级福利-体验会员】领取成功✅\n`;
-  else if ($.rewardvip?.code === -2)
-    t += `【等级福利-体验会员】${$.rewardvip.msg}\n`;
-
-  // 书架福利
-  if ($.bookShelf) {
-    t += `【书架福利】今日阅读 ${$.bookShelf.dayReadTime || 0} 分钟 | 可领 ${$.bookShelf.receiveCount || 0} 赠币\n`;
-  }
-
-  // 连续签到
-  if ($.signInInfo) {
-    t += `【连续签到】${$.signInInfo.num || 0} 天\n`;
-  }
-
-  // 等级广告视频
-  if ($.querVideoResults) {
-    for (const [pos, result] of Object.entries($.querVideoResults)) {
-      if (result.code === 0) {
-        t += `【等级广告(pos:${pos})】${result.isValid ? '可领取' : '不可领取'} ${result.revardMsg || ''}\n`;
-      } else if (result.code === -5) {
-        t += `【等级广告(pos:${pos})】今天的已看完\n`;
-      } else if (result.code !== -1) {
-        t += `【等级广告(pos:${pos})】${result.msg || ''}\n`;
-      }
-    }
-  }
-
-  // 周抽奖
-  if ($.awardWeek?.code === 0) {
-    const awardName = $.awardWeek.data?.name || $.awardWeek.msg;
-    t += `【周抽奖】获得 ${awardName} 🎉\n`;
-  } else if ($.awardWeek?.code === -3) {
-    t += `【周抽奖】${$.awardWeek.msg}\n`;
-  }
-
-  // 月抽奖
-  if ($.awardMonth?.code === 0) {
-    const awardName = $.awardMonth.data?.name || $.awardMonth.msg;
-    t += `【月抽奖】获得 ${awardName} 🎉\n`;
-  } else if ($.awardMonth?.code === -3) {
-    t += `【月抽奖】${$.awardMonth.msg}\n`;
-  }
-
-  // 个人信息摘要
-  if ($.personalInfo?.userInfo) {
-    const ui = $.personalInfo.userInfo;
-    t += `【阅读总时长】${ui.readTime || '?'} | 读过 ${ui.readBook || '?'}本\n`;
-  }
-
-  // 发送通知
-  if ($.isLoon() || $.isQuanX() || $.isSurge()) {
-    $.msg(zh_name, "", t);
-  } else if ($.isNode()) {
-    await notify.sendNotify(zh_name, t);
-  }
+  const t = ($.nickName ? `【账户昵称】${$.nickName}\n` : '') + results.join('\n');
+  if ($.isLoon() || $.isQuanX() || $.isSurge()) $.msg(zh_name, '', t);
+  else if ($.isNode() && notify) await notify.sendNotify(zh_name, t);
+  else console.log(`\n${t}`);
 }
 
 // ===================== Env API (保留原样) =====================
@@ -1307,7 +867,7 @@ function Env(t, e) {
       const e = new Date().getTime(), s = (e - this.startTime) / 1e3;
       switch (this.log('', `🔔${this.name}, 结束! 🕛 ${s} 秒`), this.log(), this.getEnv()) {
         case 'Surge': case 'Loon': case 'Stash': case 'Shadowrocket': case 'Quantumult X': default: $done(t); break;
-        case 'Node.js': process.exit(1);
+        case 'Node.js': process.exit(0);
       }
     }
   })(t, e);
