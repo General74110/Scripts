@@ -1,5 +1,6 @@
 /* 
 脚本功能: 获取酷我音乐 loginUid loginSid
+作者: General℡
 此Cookie同时兼容酷我音乐(时长)和酷我音乐(积分)
 获取Cookies方式: 
     需要在网页酷我音乐上登陆，登陆成功后自动获取Cookies！

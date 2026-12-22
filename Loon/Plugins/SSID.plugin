@@ -1,0 +1,25 @@
+#!name = 网络环境自动切换
+#!desc = 网络变化时检测公网 IP 所在地区，大陆切规则模式，非大陆切直接连接，模式与参数均可在插件设置中调整
+#!author = General℡
+#!homepage = https://github.com/General74110/Scripts
+#!icon = https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Loon_02.png
+#!loon_version = 3.5.4
+#!date = 2026-12-22
+#!tag = 网络,工具
+#!type = normal
+
+[Argument]
+enabled = switch,true,type=boolean,tag=启用,desc=关闭后网络变化时不再自动切换模式
+notify = switch,true,type=boolean,tag=切换通知,desc=模式切换或 IP 检测失败时发送通知
+debug = switch,false,type=boolean,tag=调试日志,desc=在脚本日志中输出详细调试信息
+delay = input,3000,type=number,tag=启动延迟毫秒,desc=网络变化后等待多久再检测公网 IP
+confirm = input,1,type=number,tag=地区确认次数,desc=同一地区连续判定达到该次数才切换模式
+ipRetry = input,3,type=number,tag=IP 获取重试次数,desc=公网 IP 查询失败时的最大尝试次数
+ipRetryDelay = input,3000,type=number,tag=重试间隔毫秒,desc=每次 IP 查询失败后等待多久再重试
+cnMode = select,"filter","direct","proxy",type=string,tag=大陆模式,desc=公网 IP 位于中国大陆时切换的运行模式
+nonCnMode = select,"direct","filter","proxy",type=string,tag=非大陆模式,desc=公网 IP 不在中国大陆时切换的运行模式
+ipApiUrl = input,"https://myip.ipip.net/json",type=string,tag=IP 查询接口,desc=需返回与 ipip 相同格式的 JSON
+scriptTimeout = input,180,type=number,tag=脚本超时秒,desc=脚本单次运行的最长允许时间
+
+[Script]
+network-changed then script("https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/SSID.js", {${enabled}, ${notify}, ${debug}, ${delay}, ${confirm}, ${ipRetry}, ${ipRetryDelay}, ${cnMode}, ${nonCnMode}, ${ipApiUrl}}) with enable=${enabled}, tag="SSID.js", img_url="https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Loon_02.png", timeout=${scriptTimeout}, debug=${debug}
