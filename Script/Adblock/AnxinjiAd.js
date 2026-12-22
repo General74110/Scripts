@@ -10,7 +10,7 @@ APP: 安心记加班
 ⚠️脚本仅作为学习，请勿拿去牟利⚠️
 
 [rewrite_local]
-^https?:\/\/jjbapi\.julanling\.com\/(advertConfig\/queryCutOverScreenConfig|splash_screen\/jjb_splash_screen_v3|switch_my\/vip_banner_info|invite_share_v2\/switch_my|switch\/init_config_v2)\?/ url script-response-body https://raw.githubusercontent.com/General74110/Scripts/master/Quantumult%20X/Script/Adblock/AnxinjiAd.js
+^https?:\/\/jjbapi\.julanling\.com\/(advertConfig\/queryCutOverScreenConfig|splash_screen\/jjb_splash_screen_v3|switch_my\/vip_banner_info|invite_share_v2\/switch_my|switch\/init_config_v2)\?/ url script-response-body https://raw.githubusercontent.com/General74110/Scripts/master/Script/Adblock/AnxinjiAd.js
 
 ^https:\/\/jjbapi\.julanling\.com\/market\/home_config url reject-200
 

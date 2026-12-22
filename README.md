@@ -8,13 +8,12 @@
   <img src="https://img.shields.io/github/last-commit/General74110/Scripts?style=flat-square" alt="last commit">
   <img src="https://img.shields.io/badge/Loon-支持-brightgreen?style=flat-square" alt="Loon">
   <img src="https://img.shields.io/badge/Quantumult%20X-支持-brightgreen?style=flat-square" alt="Quantumult X">
-  <img src="https://img.shields.io/badge/Surge-支持-brightgreen?style=flat-square" alt="Surge">
 </p>
 
 ---
 
 自己用的脚本合集，包括定时任务、VIP解锁、广告过滤等。  
-支持 **Loon** · **Quantumult X** · **Surge** 三大代理客户端。
+以 **Loon** 为主，任务脚本同时支持 **Quantumult X** 与 **Node.js（青龙）**。
 
 ---
 
@@ -25,7 +24,11 @@
 | `Script/Task` | 定时任务脚本 |
 | `Script/UnlockVip` | 应用解锁VIP脚本 |
 | `Script/Adblock` | 广告过滤脚本 |
-| `Script/Enevt` | 各平台事件配置 |
+| `Script/Event` | 网络事件脚本（Quantumult X） |
+| `Loon/Plugins` | Loon 插件 |
+| `Loon/Configs` `Loon/Rules` `Loon/Rewrite` `Loon/Scripts` | Loon 配置 / 规则 / 重写 / 专属脚本 |
+| `boxjs/` | BoxJS 订阅 |
+| `images/` | 图标与图片 |
 | `index/` | 通用脚本模板 |
 
 ---
@@ -38,11 +41,11 @@
 
 | 脚本 | 说明 | 状态 | 平台 |
 |------|------|:----:|------|
-| [QQreader.js](Script/Task/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱视频、等级福利、周/月抽奖 | 🟢 | Loon / QX / Surge / Node |
-| [kuwo.js](Script/Task/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改） | 🟢 | Loon / QX / Surge / Node |
-| [Kuwomusic.js](Script/Task/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长 | 🟢 | Loon / QX / Surge / Node |
-| [kuwo_Cookies.js](Script/Task/kuwo_Cookies.js) | 酷我音乐 Cookie 获取 | 🟢 | Loon / QX / Surge |
-| [xmly.js](Script/Task/xmly.js) | 喜马拉雅签到、点赞、收藏、评论等（原 MartinsKing） | 🟡 | Loon / QX / Surge / Node |
+| [QQreader.js](Script/Task/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱/三连广告/广告抽奖、等级权益与高阶夺宝、抽奖 | 🟢 | Loon / QX / Node |
+| [kuwo.js](Script/Task/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改） | 🟢 | Loon / QX / Node |
+| [Kuwomusic.js](Script/Task/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长 | 🟢 | Loon / QX / Node |
+| [kuwo_Cookies.js](Script/Task/kuwo_Cookies.js) | 酷我音乐 Cookie 获取 | 🟢 | Loon / QX |
+| [xmly.js](Script/Task/xmly.js) | 喜马拉雅签到、点赞、收藏、评论等（原 MartinsKing） | 🟡 | Loon / QX / Node |
 | [Firsty.js](Script/Task/Firsty.js) | Firsty 看广告获取免费流量 | 🟢 | Node.js |
 | [sendNotify.js](Script/Task/sendNotify.js) | Node.js 环境通知发送（依赖） | 🟢 | Node.js |
 
@@ -68,6 +71,16 @@
 
 ---
 
+## 🔌 Loon 插件
+
+| 插件 | 说明 | 安装 |
+|------|------|------|
+| [GetCookies.plugin](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 喜马拉雅 / 万达智慧商业 / Firsty 获取 Cookie，每个 App 独立开关 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/GetCookies.plugin) |
+
+获取成功后关闭对应开关或停用插件，避免无意义的 MitM。
+
+---
+
 ## 🚀 使用方式
 
 以 **QQ阅读** 为例：
@@ -90,13 +103,6 @@ cron "30 6 * * *" script-path=https://raw.githubusercontent.com/General74110/Scr
 ^https:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? url script-request-header https://raw.githubusercontent.com/General74110/Scripts/master/Script/Task/QQreader.js, tag=QQ阅读获取Cookies, enabled=true
 ```
 
-**Surge：**
-```
-[Script]
-http-request ^https:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Script/Task/QQreader.js
-cron "30 6 * * *" script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Script/Task/QQreader.js
-```
-
 ### 2. 获取 Cookie
 
 在 APP 中点击 **「我的」** → 脚本自动抓取 Cookie 并保存。  
@@ -115,7 +121,7 @@ hostname = *.reader.qq.com
 ## 🧩 BoxJS 订阅
 
 ```text
-https://raw.githubusercontent.com/General74110/Quantumult-X/master/Boxjs/General74110.json
+https://raw.githubusercontent.com/General74110/Scripts/master/boxjs/General.json
 ```
 
 ---

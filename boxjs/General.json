@@ -100,7 +100,7 @@
           "desc": "脚本会自动解析，每条 key=value，direct 默认为 DIRECT"
         }
       ],
-      "script": "https://raw.githubusercontent.com/General74110/Scripts/master/Script/Enevt/SSID.js",
+      "script": "https://raw.githubusercontent.com/General74110/Scripts/master/Script/Event/QuantumultX/SSID.js",
       "icons": [
         "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/netgoldstar.png",
         "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/netgoldstar.png"

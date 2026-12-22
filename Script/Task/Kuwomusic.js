@@ -26,7 +26,7 @@ APP：酷我音乐
  Cookie获取已和 【酷我音乐积分】合并
 
 [Task]
-cron "3 6 * * * script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Quantumult%20X/Script/Task/Kuwomusic.js, timeout=3600, tag=酷我音乐(时长), images-url=https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Bebo.png
+cron "3 6 * * * script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Script/Task/Kuwomusic.js, timeout=3600, tag=酷我音乐(时长), images-url=https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Bebo.png
 
 
 */
