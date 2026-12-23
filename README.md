@@ -50,10 +50,10 @@
 
 ## 🔌 Loon 插件
 
-| 插件                                                  | 说明 | 安装 |
-|-----------------------------------------------------|------|------|
-| [网络环境切换.plugin](Loon/Plugins/SSID.plugin)           | 网络环境自动切换：按公网 IP 地区切换运行模式，参数可调 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/SSID.plugin) |
-| [获取Cookie工具.plugin](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 万达智慧商业获取 Cookie，每个 App 独立开关 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/GetCookies.plugin) |
+| 插件                                                  | 说明 | 安装                                                                                                                                                 |
+|-----------------------------------------------------|------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| [网络环境切换.plugin](Loon/Plugins/SSID.plugin)           | 网络环境自动切换：按公网 IP 地区切换运行模式，参数可调 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/网络环境切换.plugin)     |
+| [获取Cookie工具.plugin](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 万达智慧商业获取 Cookie，每个 App 独立开关 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/获取Cookie工具.plugin) |
 
 获取成功后关闭对应开关或停用插件，避免无意义的 MitM。
 
