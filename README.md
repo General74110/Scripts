@@ -54,6 +54,7 @@
 |---------------------------------------------|------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 | [网络环境切换](Loon/Plugins/Network.plugin)       | 网络环境自动切换：按公网 IP 地区切换运行模式，参数可调 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/Network.plugin)    |
 | [获取Cookies](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 万达智慧商业获取 Cookie，每个 App 独立开关 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/GetCookies.plugin) |
+| [Reloc 网络定位](Loon/Plugins/Reloc.plugin) | Apple / 高德网络定位域名分流到 Reloc 服务端改写坐标，免证书免 MITM（需自备服务端，安装时策略选「网络定位」，主配置需先加节点/代理链/策略组，见插件内注释） | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/Reloc.plugin) |
 
 获取成功后关闭对应开关或停用插件，避免无意义的 MitM。
 
