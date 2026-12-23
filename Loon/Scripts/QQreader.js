@@ -394,25 +394,43 @@ async function ThreeVideo(init) {
 // ===================== 广告抽奖 =====================
 
 async function VideoLottery(init) {
+  const refreshChance = async () => {
+    const list = await httpGet(H5 + 'comAds/lotteryGiftList', true);
+    return Number(list && list.data && list.data.chanceCount) || 0;
+  };
   const vo = init.adLotteryVo || {};
   let chance = Number(vo.chanceCount) || 0;
-  if (chance <= 0) {
-    const list = await httpGet(H5 + 'comAds/lotteryGiftList', true);
-    chance = Number(list && list.data && list.data.chanceCount) || 0;
-  }
+  if (chance <= 0) chance = await refreshChance();
   if (chance <= 0) { logResult('🎰', '广告抽奖', '今日无抽奖机会'); return; }
   console.log(`🎰 广告抽奖：${chance} 次机会`);
   let done = 0;
   for (let i = 0; i < chance; i++) {
-    // App 流程：scan(scene=2,mark=0) → 播广告 → scan(scene=2,mark=1) → lotteryGetGift
-    await httpGet(H5 + 'comAds/scan?scene=2&mark=0', true);
-    await watchVideo(`广告抽奖 ${i + 1}/${chance}`);
-    await httpGet(H5 + 'comAds/scan?scene=2&mark=1', true);
-    const res = await httpGet(H5 + 'comAds/lotteryGetGift', true);
-    if (ok(res) && res.lotteryGift) {
-      done++;
-      console.log(`✅ 广告抽奖 ${i + 1}/${chance}：获得 ${res.lotteryGift.giftName || '礼物'}`);
-    } else {
+    let retried = false;
+    while (true) {
+      // App 流程：scan(scene=2,mark=0) → 播广告 → scan(scene=2,mark=1) → lotteryGetGift
+      await httpGet(H5 + 'comAds/scan?scene=2&mark=0', true);
+      await watchVideo(`广告抽奖 ${i + 1}/${chance}`);
+      await httpGet(H5 + 'comAds/scan?scene=2&mark=1', true);
+      const res = await httpGet(H5 + 'comAds/lotteryGetGift', true);
+      if (ok(res) && res.lotteryGift) {
+        done++;
+        console.log(`✅ 广告抽奖 ${i + 1}/${chance}：获得 ${res.lotteryGift.giftName || '礼物'}`);
+        break;
+      }
+      const expired = res && (res.code === -9 || (res.msg || '').includes('过期'));
+      if (expired && !retried) {
+        // 礼物列表过期：刷新抽奖状态后重试一次，不直接放弃剩余机会
+        retried = true;
+        console.log(`🎰 广告抽奖 ${i + 1}/${chance}：礼物已过期，刷新列表后重试`);
+        const fresh = await refreshChance();
+        if (fresh <= 0) {
+          logResult('🎰', '广告抽奖', `刷新后无剩余机会，已完成 ${done} 次，停止`);
+          return;
+        }
+        chance = Math.max(chance, done + fresh);
+        await sleep(1000);
+        continue;
+      }
       logResult('🎰', '广告抽奖', `第 ${i + 1} 次失败 [${res && res.code}] ${(res && res.msg) || ''}，停止`);
       return;
     }
