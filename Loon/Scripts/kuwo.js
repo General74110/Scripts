@@ -85,7 +85,7 @@ const kw_headers = {
     'Sec-Fetch-Mode' : `cors`,
     'Accept' : `application/json, text/plain, */*`,
     'Host' : `integralapi.kuwo.cn`,
-    'User-Agent' : `Mozilla/5.0 (iPhone; CPU iPhone OS 18_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 KWMusic/11.2.3.0 DeviceModel/iPhone15,3 NetType/WIFI kuwopage`,
+    'User-Agent' : `Mozilla/5.0 (iPhone; CPU iPhone OS 18_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 KWMusic/12.2.8.0 DeviceModel/iPhone15,3 NetType/WIFI kuwopage`,
     'Sec-Fetch-Site' : `same-site`,
     'Referer' : `https://h5app.kuwo.cn/`,
     'Sec-Fetch-Dest' : `empty`,
@@ -764,7 +764,9 @@ let surpriseState = new Map();
 
 function getAccountState(ID) {
     if (!surpriseState.has(ID)) {
-        surpriseState.set(ID, {
+        let saved = null;
+        try { saved = JSON.parse($.getval('kuwoSurpriseState_' + ID) || 'null'); } catch (e) {}
+        surpriseState.set(ID, saved || {
             runCount: 0,           // 已运行次数
             lastRunTime: 0,        // 上次运行时间
             lastResetDay: new Date().getDate(),
@@ -772,6 +774,10 @@ function getAccountState(ID) {
         });
     }
     return surpriseState.get(ID);
+}
+
+function saveAccountState(ID, state) {
+    try { $.setval(JSON.stringify(state), 'kuwoSurpriseState_' + ID); } catch (e) {}
 }
 
 // 生成一个新的随机间隔 (30 ~ 60 分钟)
@@ -827,7 +833,7 @@ async function surprise(ID, time) {
     const goldNum = Math.random() < 0.3 ? 68 : (Math.random() < 0.6 ? 69 : 70);
 
     let options = {
-        url: `https://integralapi.kuwo.cn/api/v1/online/sign/v1/earningSignIn/newDoListen?loginUid=${loginUid}&loginSid=${loginSid}&from=surprise&goldNum=${goldNum}&time=${time}&surpriseType=1`,
+        url: `https://integralapi.kuwo.cn/api/v1/online/sign/v1/earningSignIn/newDoListen?loginUid=${loginUid}&loginSid=${loginSid}&from=surprise&goldNum=${goldNum}&surpriseType=1`,
         headers: kw_headers,
     };
 
@@ -852,6 +858,7 @@ async function surprise(ID, time) {
             state.runCount++;
             state.lastRunTime = nowTime;
             state.currentMinInterval = getRandomInterval();  // 更新为新的随机间隔
+            saveAccountState(ID, state);
             $.log(`🔀 下次最小间隔已随机设置为 ${state.currentMinInterval} 分钟)`);
 
         } else {
@@ -977,7 +984,7 @@ async function BoxTask(ID, time) {
 
     // 查询奖励金额
     let listOptions = {
-        url: `https://integralapi.kuwo.cn/api/v1/online/sign/new/newBoxList?loginUid=${loginUid}&loginSid=${loginSid}&from=sign&extraGoldNum=110`,
+        url: `https://integralapi.kuwo.cn/api/v1/online/sign/new/newBoxList?position=task&loginUid=${loginUid}&loginSid=${loginSid}&version=12.2.8.0&terminal=2&platform=ios&t=${Math.random()}&apiv=1`,
         headers: kw_headers,
     };
 
@@ -991,6 +998,10 @@ async function BoxTask(ID, time) {
         if (data.code === 200 && data.msg === "success" && data.success === true) {
             goldNum = data.data.goldNum;
             console.log(`🟢可获得金币: ${goldNum}`);
+            if (data.data.status !== 1 || (data.data.countdown && data.data.countdown > 0)) {
+                console.log(`🟢活动宝箱暂不可领 (status=${data.data.status}, countdown=${data.data.countdown})，跳过`);
+                return;
+            }
         } else {
             console.log(`❌宝箱奖励查询失败: ${data.msg}`);
             notifyMsg.push(`❌宝箱奖励查询失败: ${data.msg}`);
@@ -999,7 +1010,7 @@ async function BoxTask(ID, time) {
 
         // 用查询到的 goldNum 补领奖励
         let finishOptions = {
-            url: `https://integralapi.kuwo.cn/api/v1/online/sign/new/newBoxFinish?loginUid=${loginUid}&loginSid=${loginSid}&action=new&time=${time}&goldNum=${goldNum}&baseTaskGold=0&extraGoldNum=0&clickExtraGoldNum=0&yyzdSecondRewardFlag=0&secondRewardFlag=0&apiv=6`,
+            url: `https://integralapi.kuwo.cn/api/v1/online/sign/new/newBoxFinish?apiversion=53&loginUid=${loginUid}&loginSid=${loginSid}&source=kwplayer_ip_12.2.8.0_testflight.ipa&version=kwplayer_ip_12.2.8.0&dynamicVer=53&kver=1&r=${Math.random()}&action=new&goldNum=${goldNum}&baseTaskGold=0&extraGoldnum=0&clickExtraGoldNum=0&yyzdSecondRewardFlag=0&secondRewardFlag=0&apiv=6`,
             headers: kw_headers,
         };
 
@@ -1012,6 +1023,7 @@ async function BoxTask(ID, time) {
             if (obj.code === 200 && obj.msg === "success" && obj.success === true) {
                 desc = obj.data.description;
                 if (desc === "成功") desc = `🎉活动宝箱: ${desc} (获得金币 ${goldNum})`;
+                else if (desc.includes("失败")) desc = `🔴活动宝箱: ${desc}`;
                 else if (obj.data.status === 0) desc = `🟢活动宝箱: ${desc}`;
                 else if (desc === "用户未登录") desc = `🔴活动宝箱: ${desc}`;
                 else desc = `⚠️活动宝箱: ${desc}`;
