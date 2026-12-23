@@ -23,7 +23,8 @@
 |------|------|
 | `Loon/Scripts` | 任务脚本（QQ阅读、酷我音乐） |
 | `Loon/Plugins` | Loon 插件 |
-| `Loon/Configs` `Loon/Rules` `Loon/Rewrite` | Loon 配置 / 规则 / 重写 |
+| `Loon/Configs` | Loon 配置（[Config.conf](Loon/Configs/Config.conf)，订阅与证书已剔除） |
+| `Loon/Rules` `Loon/Rewrite` | Loon 规则 / 重写 |
 | `Loon/IconSet` | 图标集订阅链接（fmz200の图标库，图标不镜像、直连原作者订阅） |
 | `boxjs/` | BoxJS 订阅 |
 | `images/` | 图标与图片 |
