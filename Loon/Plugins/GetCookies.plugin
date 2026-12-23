@@ -1,23 +1,21 @@
-#!name = Get Cookies
-#!desc = 酷我音乐、QQ阅读、万达智慧商业获取 Cookie。成功后关闭对应开关或停用插件，避免无意义的 MitM。具体获取方法见各脚本头部注释。
+#!name = 获取Cookies
+#!desc = 酷我音乐、QQ阅读。成功后关闭对应开关或停用插件，避免无意义的 MitM。具体获取方法见各脚本头部注释。
 #!author = General℡
 #!homepage = https://github.com/General74110/Scripts
-#!icon = https://raw.githubusercontent.com/General74110/Scripts/master/images/profile.png
+#!icon = https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/KQS.png
 #!tag = 获取Cookies
 #!type = normal
 
 [Argument]
 kuwo = switch,true,type=boolean,tag=酷我音乐,desc=获取酷我音乐（积分/时长）Cookie
 qqreader = switch,true,type=boolean,tag=QQ阅读,desc=获取 QQ阅读 Cookie
-wanda = switch,true,type=boolean,tag=万达智慧商业,desc=获取万达智慧商业 Cookie
 
 [Script]
 # 酷我音乐（积分|时长）
 http-request ^https:\/\/.*\/(newh5app\/singers\/0\?|openapi\/v1\/www\/search\/searchKey\?) script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kuwo_Cookies.js, timeout=60, enabled={kuwo}, tag=酷我音乐获取Cookie
 # QQ阅读
 http-request ^https?:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, timeout=60, enabled={qqreader}, tag=QQ阅读获取Cookie
-# 万达智慧商业
-http-response ^https?:\/\/www\.wandawic\.com\/api\/wic\-member\-application\/api\/user\/queryUser script-path=https://raw.githubusercontent.com/leiyiyan/resource/main/script/wdzhsy/wdzhsy.js, requires-body=true, timeout=30, enabled={wanda}, tag=万达智慧商业获取Cookie
+
 
 [MitM]
-hostname = *.reader.qq.com, *.wandawic.com, *.kuwo.cn
+hostname = *.reader.qq.com, *.kuwo.cn

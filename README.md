@@ -44,16 +44,16 @@
 | [kuwo.js](Loon/Scripts/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改）               | 🟢 | Loon / QX / Node |
 | [Kuwomusic.js](Loon/Scripts/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长                          | 🟢 | Loon / QX / Node |
 | [kuwo_Cookies.js](Loon/Scripts/kuwo_Cookies.js) | 酷我音乐 Cookie 获取                           | 🟢 | Loon / QX |
-| [SSID.js](Loon/Scripts/SSID.js) | 网络环境自动切换脚本（配合 网络环境切换.plugin）             | 🟢 | Loon |
+| [SSID.js](Loon/Scripts/SSID.js) | 网络环境自动切换脚本（配合 Network.plugin）            | 🟢 | Loon |
 | [sendNotify.js](Loon/Scripts/sendNotify.js) | Node.js 环境通知发送（依赖）                       | 🟢 | Node.js |
 
 
 ## 🔌 Loon 插件
 
-| 插件                                                  | 说明 | 安装                                                                                                                                                 |
-|-----------------------------------------------------|------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| [网络环境切换.plugin](Loon/Plugins/SSID.plugin)           | 网络环境自动切换：按公网 IP 地区切换运行模式，参数可调 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/网络环境切换.plugin)     |
-| [获取Cookie工具.plugin](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 万达智慧商业获取 Cookie，每个 App 独立开关 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/获取Cookie工具.plugin) |
+| 插件                                          | 说明 | 安装                                                                                                                                                 |
+|---------------------------------------------|------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| [网络环境切换](Loon/Plugins/Network.plugin)       | 网络环境自动切换：按公网 IP 地区切换运行模式，参数可调 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/Network.plugin)    |
+| [获取Cookies](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 万达智慧商业获取 Cookie，每个 App 独立开关 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/GetCookies.plugin) |
 
 获取成功后关闭对应开关或停用插件，避免无意义的 MitM。
 
