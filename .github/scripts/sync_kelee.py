@@ -105,6 +105,13 @@ def main() -> int:
         if write_if_changed(SCRIPT_DIR / sub, data):
             changed.append(f"Loon/Scripts/kelee/{sub}")
 
+    # Drop mirrored plugins removed from the manifest.
+    if PLUGIN_DIR.exists():
+        for path in sorted(PLUGIN_DIR.glob("*.lpx")):
+            if path.name not in plugins:
+                path.unlink()
+                changed.append(f"removed {path.relative_to(ROOT)}")
+
     # Drop mirrored scripts upstream no longer references (README stays).
     if SCRIPT_DIR.exists():
         keep = {SCRIPT_DIR / s for s in scripts} | {SCRIPT_DIR / "README.md"}
