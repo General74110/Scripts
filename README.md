@@ -50,8 +50,9 @@
 
 ## 🔌 Loon 插件
 
+<!-- KELEE-PLUGINS:START -->
 | 插件 | 说明 | 作者 | 安装 |
-|------|------|------|------| <!-- KELEE-PLUGINS:START -->
+|------|------|------|------|
 | [广告平台拦截器](Loon/Plugins/kelee/BlockAdvertisers.lpx) | 此插件是所有去广告插件的依赖，只针对广告平台处理。你依然需要安装其他去广告插件来搭配使用，并确保此插件始终排序在顶部。 支持拦截腾讯、字节跳动、快手、百度、邑盟、倍孜、艾狄墨搏、袤博、极光、个推、友盟、阿里巴巴、阿里妈妈、阿里百川、超级汇川、优比客思、秒针、网易、美团、小米、京东、天目、讯飞、泛连、锐讯灵通、聚次方、美数、嗨量、维快网络、变现猫、章鱼、分秒、泰之菩、翼信、快易、数萤技术、方麟、益起、上量优选、新义互联、腾云天下、布里奇、塔酷、丽声、推啊、旺脉、新度博望、新多广告、快易科技、封狐信息、互裕科技、旺脉信息、佳量动力、享点科技、游昆信息、小川科技、旺脉科技、萃弈、泛为、米漫、易量跃动、秒针、贵士移动、星讯、倍业科技、创聚科技、硬核聚视、数因科技、芒拓网络、上海领页、神蓍科技、酷盈、凡提科技、亿帆、作业帮、畅行未来、华夏乐游、邑维、趣小猫、极准网络、元气智广、Google、SupersonicAds、APPSAD、Adjust、Sigmob、TradPlus、Fancy、MedPro、AppLovin、Unity3D、Tapjoy、Liftoff、Vungle、Moloco、Smadex、Tapad、Appier、InMobi、AppsFlyer、AppLovin、Moloco、RayJump、RixEngine、Amazon、Skarb、Amplitude、ToBid、UMS等广告平台的广告请求，更适合iOS平台的应用。 | [可莉🅥](https://t.me/ibilibili) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/BlockAdvertisers.lpx) |
 | [HTTPDNS拦截器](Loon/Plugins/kelee/Block_HTTPDNS.lpx) | 此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。 | [可莉🅥](https://t.me/ibilibili)<br>[VirgilClyne](https://github.com/VirgilClyne) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Block_HTTPDNS.lpx) |
 | [网络环境切换](Loon/Plugins/Network.plugin) | 网络环境自动切换：按公网 IP 地区切换运行模式，参数可调 | [General℡](https://t.me/General74110_bot) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/Network.plugin) |
@@ -85,7 +86,7 @@
 | [微信外部链接解锁](Loon/Plugins/kelee/Weixin_external_links_unlock.lpx) | 解锁微信外部链接访问限制，跳过中间界面。支付宝链接、被封禁链接进行通知弹窗跳转，在微信中用快照显示被封禁的链接（可选），在微信中进行强制重定向（可选），群聊及扫码均可使用，可选项可在脚本的2~3行更改，也可在BoxJs中更改。 | [zZPiglet](https://github.com/zZPiglet) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Weixin_external_links_unlock.lpx) |
 | [微信小程序去广告](Loon/Plugins/kelee/WexinMiniPrograms_Remove_ads.lpx) | 收录常用小程序的去广告，作者署名在插件内。 | [可莉🅥](https://t.me/ibilibili) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/WexinMiniPrograms_Remove_ads.lpx) |
 | [YouTube去广告](Loon/Plugins/kelee/YouTube_remove_ads.lpx) | 移除YouTube视频、瀑布流、搜索和Shorts中的广告，移除底栏的Shorts按钮和上传按钮，增加画中画及字幕翻译功能。移除YouTube Music底栏的上传、选段和升级按钮，增加歌词翻译，支持二者的后台播放。此插件需要启用MitM over HTTP/2和QUIC回退保护。支持Premium订阅用户使用，不支持tvOS设备。 | [Maasea](https://github.com/Maasea)<br>[VirgilClyne](https://github.com/VirgilClyne)<br>[Choler](https://github.com/Choler)<br>[DivineEngine](https://github.com/DivineEngine)<br>[app2smile](https://github.com/app2smile) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/YouTube_remove_ads.lpx) |
-| [中国移动云盘去广告](Loon/Plugins/kelee/mobileClouds_remove_ads.lpx) | 移除中国移动云盘开屏广告及应用内广告，首页的多余卡片可滑到最底部自定义隐藏掉，插件对此不做处理。 | [RuCu6](https://github.com/RuCu6) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/mobileClouds_remove_ads.lpx) | <!-- KELEE-PLUGINS:END -->
+| [中国移动云盘去广告](Loon/Plugins/kelee/mobileClouds_remove_ads.lpx) | 移除中国移动云盘开屏广告及应用内广告，首页的多余卡片可滑到最底部自定义隐藏掉，插件对此不做处理。 | [RuCu6](https://github.com/RuCu6) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/mobileClouds_remove_ads.lpx) |
 
 
 获取成功后关闭对应开关或停用插件，避免无意义的 MitM。kelee 插件镜像自 [kelee 插件中心](https://hub.kelee.one/)，由 GitHub Action 每周同步，作者与版权归原作者。

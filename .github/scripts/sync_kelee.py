@@ -57,7 +57,7 @@ def update_readme(plugins: dict[str, bytes]) -> bool:
     """Regenerate the kelee plugin table in the root README."""
     readme = ROOT / "README.md"
     text = readme.read_text()
-    rows = []
+    rows = ["| 插件 | 说明 | 作者 | 安装 |", "|------|------|------|------|"]
     priority = {"BlockAdvertisers.lpx": 0, "Block_HTTPDNS.lpx": 1}
     for name in sorted(plugins, key=lambda n: (priority.get(n, 2), n)):
         head = plugins[name].decode("utf-8", "replace")
@@ -79,8 +79,8 @@ def update_readme(plugins: dict[str, bytes]) -> bool:
         install = f"[一键安装](https://www.nsloon.com/openloon/import?plugin={raw})"
         rows.append(f"| [{pname}](Loon/Plugins/kelee/{name}) | {desc} | {authors} | {install} |")
     OWN_ROWS = ['| [网络环境切换](Loon/Plugins/Network.plugin) | 网络环境自动切换：按公网 IP 地区切换运行模式，参数可调 | [General℡](https://t.me/General74110_bot) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/Network.plugin) |', '| [获取Cookies](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 万达智慧商业获取 Cookie，每个 App 独立开关 | [General℡](https://t.me/General74110_bot) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/GetCookies.plugin) |', '| [Reloc 网络定位](Loon/Plugins/Reloc.plugin) | Apple / 高德网络定位域名分流到 Reloc 服务端改写坐标，免证书免 MITM（需自备服务端，安装时策略选「网络定位」，主配置需先加节点/代理链/策略组，见插件内注释） | [Reukix](https://github.com/Reukix/Reloc2) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/Reloc.plugin) |']
-    rows = rows[:2] + OWN_ROWS + rows[2:]
-    block = "<!-- KELEE-PLUGINS:START -->\n" + "\n".join(rows) + " <!-- KELEE-PLUGINS:END -->"
+    rows = rows[:4] + OWN_ROWS + rows[4:]
+    block = "<!-- KELEE-PLUGINS:START -->\n" + "\n".join(rows) + "\n<!-- KELEE-PLUGINS:END -->"
     new = re.sub(r"<!-- KELEE-PLUGINS:START -->.*?<!-- KELEE-PLUGINS:END -->", lambda m: block, text, flags=re.S)
     if new == text:
         return False
