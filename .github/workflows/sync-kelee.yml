@@ -1,6 +1,9 @@
 name: Sync kelee plugins
 
 on:
+  push:
+    paths:
+      - ".github/kelee-plugins.txt"
   schedule:
     # Every 7 days (Mondays 03:17 UTC / 11:17 Asia/Shanghai)
     - cron: "17 3 * * 1"
@@ -36,15 +39,34 @@ jobs:
         env:
           BARK_KEY: ${{ secrets.BARK_KEY }}
           CHANGED: ${{ steps.commit.outputs.changed }}
-          FILES: ${{ steps.commit.outputs.files }}
         run: |
           [ -z "$BARK_KEY" ] && exit 0
-          if [ "$CHANGED" = "true" ]; then
-            MSG="本次更新 $FILES 个文件"
-          else
-            MSG="上游无更新"
-          fi
-          curl -s --get --data-urlencode "group=GitHub" "https://api.day.app/$BARK_KEY/kelee插件同步完成/$MSG" > /dev/null || true
+          python3 - <<'PYEOF'
+          import json, os, subprocess, urllib.request
+          if os.environ.get("CHANGED") == "true":
+              diff = subprocess.check_output(["git", "diff", "--name-status", "HEAD~1"], text=True)
+              lines, urls = [], []
+              for ln in diff.splitlines():
+                  status, path = ln.split("\t", 1)
+                  label = {"A": "新增", "M": "更新", "D": "删除"}.get(status[0], status)
+                  lines.append(f"{label} {path}")
+                  if status.startswith("A") and path.startswith("Loon/Plugins/kelee/"):
+                      urls.append("https://raw.githubusercontent.com/General74110/Scripts/master/" + path)
+              body = "\n".join(lines)
+              if urls:
+                  body += "\n新插件地址（添加到 Loon）:\n" + "\n".join(urls)
+              title = "kelee插件同步完成"
+          else:
+              title, body = "kelee插件同步完成", "上游无更新"
+          payload = json.dumps({"device_key": os.environ["BARK_KEY"], "title": title,
+                                "body": body, "group": "GitHub"}).encode()
+          req = urllib.request.Request("https://api.day.app/push", data=payload,
+                                       headers={"Content-Type": "application/json"})
+          try:
+              urllib.request.urlopen(req, timeout=15).read()
+          except Exception as e:
+              print("bark failed:", e)
+          PYEOF
       - name: Bark notify on failure
         if: failure()
         env:
