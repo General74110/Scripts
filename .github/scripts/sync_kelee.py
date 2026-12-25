@@ -62,6 +62,7 @@ def main() -> int:
 
     # Download plugins first; abort before writing on any failure.
     raw_plugins = {name: fetch(UPSTREAM + name) for name in names}
+    print(f"fetched {len(raw_plugins)} plugins from {UPSTREAM}")
 
     # Only script-rewrite references get mirrored scripts.
     wanted = sorted({sub for raw in raw_plugins.values()
@@ -84,6 +85,7 @@ def main() -> int:
             if looks_like_html(data):
                 continue
             scripts[sub] = data
+            print(f"script {sub} <- {url.split('/')[2]}")
             break
         else:
             print(f"warning: no real script content from any source, keeping upstream URL: {sub}")
