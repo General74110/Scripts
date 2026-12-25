@@ -150,7 +150,7 @@ function sortPlugins(list) {
     .sort((a, b) => {
       if (a.c !== b.c) return a.c - b.c;
       if (a.c === 0) return pinned.indexOf(a.p.name) - pinned.indexOf(b.p.name);
-      return a.i - b.i; // 组内保持原相对顺序
+      return a.p.name.localeCompare(b.p.name, 'zh-Hans-CN', { numeric: true, sensitivity: 'base' }); // 组内按名称排序
     })
     .map(x => x.p);
 }
