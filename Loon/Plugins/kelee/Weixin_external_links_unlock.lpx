@@ -11,7 +11,7 @@
 #!date=2026-10-02 13:57:49
 
 [Script]
-response if ${url} ~= /^https\:\/\/(weixin110\.qq|security.wechat)\.com\/cgi-bin\/mmspamsupport-bin\/newredirectconfirmcgi\?/i then script("https://hub.kelee.one/plugins/js/Weixin/Weixin_external_links_unlock.js") with tag="微信外部链接解锁", requires_body=true
+response if ${url} ~= /^https\:\/\/(weixin110\.qq|security.wechat)\.com\/cgi-bin\/mmspamsupport-bin\/newredirectconfirmcgi\?/i then script("https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kelee/js/Weixin/Weixin_external_links_unlock.js") with tag="微信外部链接解锁", requires_body=true
 
 [MitM]
 hostname=weixin110.qq.com, security.wechat.com

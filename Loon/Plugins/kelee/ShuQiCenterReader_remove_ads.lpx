@@ -26,7 +26,7 @@ request if ${url} ~= /^https:\/\/ocean\.shuqireader\.com\/api\/render\/load\/res
 
 [Script]
 # 书城横幅和阅读广告
-response if ${url} ~= /^https:\/\/ocean\.shuqireader\.com\/sqios\/render\/render\/page\/bookstore$/i then script("https://hub.kelee.one/plugins/js/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js") with tag="移除书城横幅和阅读广告", requires_body=true
+response if ${url} ~= /^https:\/\/ocean\.shuqireader\.com\/sqios\/render\/render\/page\/bookstore$/i then script("https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kelee/js/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js") with tag="移除书城横幅和阅读广告", requires_body=true
 
 [MitM]
 hostname=ocean.shuqireader.com, huichuan.sm.cn

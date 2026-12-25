@@ -11,4 +11,4 @@
 #!date=2026-10-02 13:57:49
 
 [Script]
-generic then script("https://hub.kelee.one/plugins/js/NodeLinkCheck/NodeLinkCheck.js") with tag="代理链路检测", img_url="link.circle.system"
+generic then script("https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kelee/js/NodeLinkCheck/NodeLinkCheck.js") with tag="代理链路检测", img_url="link.circle.system"

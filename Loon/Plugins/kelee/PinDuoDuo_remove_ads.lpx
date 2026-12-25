@@ -80,7 +80,7 @@ response if ${url} ~= /^https:\/\/api\.pinduoduo\.com\/api\/aristotle\/order_lis
 
 [Script]
 # 移除扫码取件页面商品推荐及弹窗
-response if ${url} ~= /^https:\/\/m\.pinduoduo\.net\/mdkd\/package\?from_app_scan/i then script("https://hub.kelee.one/plugins/js/PinDuoDuo/PinDuoDuo_remove_ads.js") with tag="移除扫码取件页面商品推荐及弹窗", requires_body=true
+response if ${url} ~= /^https:\/\/m\.pinduoduo\.net\/mdkd\/package\?from_app_scan/i then script("https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kelee/js/PinDuoDuo/PinDuoDuo_remove_ads.js") with tag="移除扫码取件页面商品推荐及弹窗", requires_body=true
 
 [MitM]
 hostname=api.pinduoduo.com, m.pinduoduo.net

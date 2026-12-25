@@ -22,7 +22,7 @@ request if ${url} ~= /^https:\/\/mp\.weixin\.qq\.com\/mp\/(cps_product_info|geta
 request if ${url} ~= /^https:\/\/mp\.weixin\.qq\.com\/mp\/relatedsearchword/i then reject_dict(200)
 
 # [Script]
-# http-response ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad script-path=https://hub.kelee.one/plugins/js/Weixin/Weixin_Official_Accounts_remove_ads.js, requires-body=true, tag=微信公众号去广告
+# http-response ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kelee/js/Weixin/Weixin_Official_Accounts_remove_ads.js, requires-body=true, tag=微信公众号去广告
 
 [MitM]
 hostname=mp.weixin.qq.com

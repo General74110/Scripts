@@ -10,9 +10,10 @@ live inside the plugin file itself and need no script folder. Icons and
 homepage links stay pointing upstream.
 
 Upstream script hosting has been returning the plugin-center HTML page
-instead of script content (observed 2026-12-25). A script download that
-looks like HTML is skipped with a warning and the plugin keeps its upstream
-script URL, so a later run mirrors it automatically once upstream recovers.
+instead of script content (observed 2026-12-25), so script downloads fall
+back to public mirrors of the kelee resource tree (fkingikelee/fkikelee,
+then axtyet/Luminous). A script that cannot be fetched as real content from
+any source is skipped with a warning and the plugin keeps its upstream URL.
 
 Files are only written when their content changed, so a run with no
 upstream update produces no git diff. A failed plugin download aborts the
@@ -67,15 +68,25 @@ def main() -> int:
                      for sub in SCRIPT_URL_RE.findall(raw.decode("utf-8"))})
     scripts: dict[str, bytes] = {}
     for sub in wanted:
-        try:
-            data = fetch(UPSTREAM + sub)
-        except Exception as exc:  # keep upstream URL, retry next run
-            print(f"warning: script download failed, keeping upstream URL: {sub} ({exc})")
-            continue
-        if looks_like_html(data):
-            print(f"warning: upstream returned HTML instead of script, keeping upstream URL: {sub}")
-            continue
-        scripts[sub] = data
+        kind, rest = sub.split("/", 1)
+        tree = "JavaScript" if kind == "js" else "JQLang"
+        candidates = [
+            UPSTREAM + sub,
+            f"https://raw.githubusercontent.com/fkingikelee/fkikelee/main/Resource/kelee/{tree}/{rest}",
+            f"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Kelee/Resource/kelee/{tree}/{rest}",
+            f"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KeLee/Resource/Script/{rest}",
+        ]
+        for url in candidates:
+            try:
+                data = fetch(url)
+            except Exception:
+                continue
+            if looks_like_html(data):
+                continue
+            scripts[sub] = data
+            break
+        else:
+            print(f"warning: no real script content from any source, keeping upstream URL: {sub}")
 
     plugins: dict[str, bytes] = {}
     for name, raw in raw_plugins.items():
