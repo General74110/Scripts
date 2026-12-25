@@ -78,7 +78,7 @@ cron "30 6 * * *" script-path=https://raw.githubusercontent.com/General74110/Scr
 [task_local]
 30 6 * * * https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, tag=QQ阅读, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/QQ.png, enabled=true
 
-[http_backend]
+[rewrite_local]
 ^https:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? url script-request-header https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, tag=QQ阅读获取Cookies, enabled=true
 ```
 
