@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/github/forks/General74110/Scripts?style=flat-square" alt="forks">
   <img src="https://img.shields.io/github/last-commit/General74110/Scripts?style=flat-square" alt="last commit">
   <img src="https://img.shields.io/badge/Loon-支持-brightgreen?style=flat-square" alt="Loon">
+  <img src="https://img.shields.io/badge/Surge-支持-brightgreen?style=flat-square" alt="Surge">
   <img src="https://img.shields.io/badge/Quantumult%20X-支持-brightgreen?style=flat-square" alt="Quantumult X">
 </p>
 
@@ -93,7 +94,7 @@
 
 ---
 
-## 🚀 使用方式
+## 🚀 本地手动添加
 
 以 **QQ阅读** 为例：
 
