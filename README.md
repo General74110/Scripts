@@ -157,7 +157,3 @@ https://raw.githubusercontent.com/General74110/Scripts/master/boxjs/General.json
 任何以任何方式查看此项目的人或直接或间接使用该项目的任何脚本的使用者都应仔细阅读此声明。我保留随时更改或补充此免责声明的权利。一旦使用并复制了任何本仓库相关脚本或其他内容，则视为您已接受此免责声明。
 
 ---
-
-<p align="center">
-  <a href="https://github.com/General74110/Scripts">GitHub</a>
-</p>
