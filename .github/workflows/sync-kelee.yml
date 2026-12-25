@@ -44,11 +44,11 @@ jobs:
           else
             MSG="上游无更新"
           fi
-          curl -s "https://api.day.app/$BARK_KEY/kelee插件同步完成/$MSG?group=GitHub" > /dev/null
+          curl -s --get --data-urlencode "group=GitHub" "https://api.day.app/$BARK_KEY/kelee插件同步完成/$MSG" > /dev/null || true
       - name: Bark notify on failure
         if: failure()
         env:
           BARK_KEY: ${{ secrets.BARK_KEY }}
         run: |
           [ -z "$BARK_KEY" ] && exit 0
-          curl -s "https://api.day.app/$BARK_KEY/kelee同步失败/请查看 GitHub Actions 日志?group=GitHub" > /dev/null
+          curl -s --get --data-urlencode "group=GitHub" "https://api.day.app/$BARK_KEY/kelee同步失败/请查看GitHub Actions日志" > /dev/null || true
