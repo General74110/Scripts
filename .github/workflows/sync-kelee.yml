@@ -31,13 +31,20 @@ jobs:
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
           echo "files=$(git diff --name-only HEAD~1 | wc -l)" >> "$GITHUB_OUTPUT"
-      - name: Bark notify on update
-        if: steps.commit.outputs.changed == 'true'
+      - name: Bark notify result
+        if: success()
         env:
           BARK_KEY: ${{ secrets.BARK_KEY }}
+          CHANGED: ${{ steps.commit.outputs.changed }}
+          FILES: ${{ steps.commit.outputs.files }}
         run: |
           [ -z "$BARK_KEY" ] && exit 0
-          curl -s "https://api.day.app/$BARK_KEY/kelee插件已同步/本次更新 ${{ steps.commit.outputs.files }} 个文件?group=GitHub" > /dev/null
+          if [ "$CHANGED" = "true" ]; then
+            MSG="本次更新 $FILES 个文件"
+          else
+            MSG="上游无更新"
+          fi
+          curl -s "https://api.day.app/$BARK_KEY/kelee插件同步完成/$MSG?group=GitHub" > /dev/null
       - name: Bark notify on failure
         if: failure()
         env:
