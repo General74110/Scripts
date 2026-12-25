@@ -58,6 +58,46 @@
 
 获取成功后关闭对应开关或停用插件，避免无意义的 MitM。
 
+### kelee 插件镜像
+
+以下插件镜像自 [kelee 插件中心](https://hub.kelee.one/)，由 GitHub Action 每周同步，作者与版权归原作者。
+
+<!-- KELEE-PLUGINS:START -->
+| 插件 | 说明 | 作者 | 安装 |
+|------|------|------|------|
+| [123云盘去广告](Loon/Plugins/kelee/123NetWorkDisk_remove_ads.lpx) | 移除开屏广告、应用内横幅广告。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/123NetWorkDisk_remove_ads.lpx) |
+| [高德地图去广告](Loon/Plugins/kelee/Amap_remove_ads.lpx) | 移除开屏广告、首页推荐、搜索推荐、打车广告、地点推荐及广告，精简我的页面。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Amap_remove_ads.lpx) |
+| [百度网盘去广告](Loon/Plugins/kelee/BaiduNetDisk_remove_ads.lpx) | 移除开屏广告、首页卡片广告、传输页面广告、各类弹窗，精简侧拉抽屉和我的页面。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/BaiduNetDisk_remove_ads.lpx) |
+| [哔哩哔哩去广告](Loon/Plugins/kelee/Bilibili_remove_ads.lpx) | 过滤哔哩哔哩广告、移除青少年模式弹窗和交互式弹幕、移除无用功能和链接跟踪参数，增加空降助手以便跳过视频中插入的广告。此插件仅建议iOS 15以上设备使用，且必须启用MitM-over-HTTP/2功能。 空降助手是第三方提供的功能，依赖于Android版空降助手的服务器数据运作，可能会存在不准确或者失效的问题，此功能与哔哩哔哩官方无关。 | [kokoryh](https://github.com/kokoryh) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Bilibili_remove_ads.lpx) |
+| [广告平台拦截器](Loon/Plugins/kelee/BlockAdvertisers.lpx) | 此插件是所有去广告插件的依赖，只针对广告平台处理。你依然需要安装其他去广告插件来搭配使用，并确保此插件始终排序在顶部。 支持拦截腾讯、字节跳动、快手、百度、邑盟、倍孜、艾狄墨搏、袤博、极光、个推、友盟、阿里巴巴、阿里妈妈、阿里百川、超级汇川、优比客思、秒针、网易、美团、小米、京东、天目、讯飞、泛连、锐讯灵通、聚次方、美数、嗨量、维快网络、变现猫、章鱼、分秒、泰之菩、翼信、快易、数萤技术、方麟、益起、上量优选、新义互联、腾云天下、布里奇、塔酷、丽声、推啊、旺脉、新度博望、新多广告、快易科技、封狐信息、互裕科技、旺脉信息、佳量动力、享点科技、游昆信息、小川科技、旺脉科技、萃弈、泛为、米漫、易量跃动、秒针、贵士移动、星讯、倍业科技、创聚科技、硬核聚视、数因科技、芒拓网络、上海领页、神蓍科技、酷盈、凡提科技、亿帆、作业帮、畅行未来、华夏乐游、邑维、趣小猫、极准网络、元气智广、Google、SupersonicAds、APPSAD、Adjust、Sigmob、TradPlus、Fancy、MedPro、AppLovin、Unity3D、Tapjoy、Liftoff、Vungle、Moloco、Smadex、Tapad、Appier、InMobi、AppsFlyer、AppLovin、Moloco、RayJump、RixEngine、Amazon、Skarb、Amplitude、ToBid、UMS等广告平台的广告请求，更适合iOS平台的应用。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/BlockAdvertisers.lpx) |
+| [HTTPDNS拦截器](Loon/Plugins/kelee/Block_HTTPDNS.lpx) | 此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。 | 可莉🅥<br>[VirgilClyne](https://github.com/VirgilClyne) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Block_HTTPDNS.lpx) |
+| [猫耳FM去广告](Loon/Plugins/kelee/CatEarFM_remove_ads.lpx) | 移除开屏广告、青少年模式弹窗、首页顶部入口，替换底栏的直播入口为发现入口。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/CatEarFM_remove_ads.lpx) |
+| [酷安去广告](Loon/Plugins/kelee/CoolApk_remove_ads.lpx) | 过滤酷安广告 | [RuCu6](https://github.com/RuCu6)<br>可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/CoolApk_remove_ads.lpx) |
+| [番茄小说去广告](Loon/Plugins/kelee/DragonRead_remove_ads.lpx) | 移除番茄小说开屏广告、移除文章底部和章末广告、移除听书页面广告、移除悬浮部件和底栏多余的福利标签。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/DragonRead_remove_ads.lpx) |
+| [闲鱼去广告](Loon/Plugins/kelee/FleaMarket_remove_ads.lpx) | 移除开屏广告、商品信息流广告、关注推荐、搜索栏填充词、首页签到入口及悬浮广告，精简我的页面。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/FleaMarket_remove_ads.lpx) |
+| [Google搜索重定向](Loon/Plugins/kelee/Google.lpx) | 将Google搜索重定向至.com域名，如遇频繁跳转请禁用本插件。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Google.lpx) |
+| [喜马拉雅去广告](Loon/Plugins/kelee/Himalaya_remove_ads.lpx) | 移除开屏广告、播放器广告、各类推荐内容，精简频道和我的页面。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Himalaya_remove_ads.lpx) |
+| [IPA工具箱助手](Loon/Plugins/kelee/IPATool.lpx) | 这是IPA工具箱的辅助插件，用于下载IPA包和应用降级。IPA工具箱是运行在Scripting应用中的脚本，需要购买Scripting的Pro版本才能运行。 | 小白脸 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/IPATool.lpx) |
+| [京东去广告](Loon/Plugins/kelee/JD_remove_ads.lpx) | 移除京东开屏广告，精简我的页面产品推广。 | [RuCu6](https://github.com/RuCu6)<br>[Maasea](https://github.com/Maasea) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/JD_remove_ads.lpx) |
+| [酷狗概念版去广告](Loon/Plugins/kelee/KuGouYouth_remove_ads.lpx) | 移除广告服务模块、播放器广告，精简乐库及搜索页面。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/KuGouYouth_remove_ads.lpx) |
+| [快手去广告](Loon/Plugins/kelee/KuaiShou_remove_ads.lpx) | 移除开屏广告、视频流广告、底栏皮肤、右下角悬浮推广，精简我的页面。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/KuaiShou_remove_ads.lpx) |
+| [酷我音乐去广告](Loon/Plugins/kelee/Kuwo_remove_ads.lpx) | 移除开屏广告、各类弹窗、悬浮窗、各类横幅广告、信息流广告、歌词评论区广告和播放器界面广告，精简侧边栏。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Kuwo_remove_ads.lpx) |
+| [代理链路检测](Loon/Plugins/kelee/NodeLinkCheck.lpx) | 查看目标节点的代理走向，在插件列表中点击此插件上的链接查看使用方法。 | [I-am-R-E](https://github.com/I-am-R-E) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/NodeLinkCheck.lpx) |
+| [节点检测工具](Loon/Plugins/kelee/Node_detection_tool.lpx) | 适用于Loon的节点检测工具，可进行地理位置、节点解锁、入口落地等查询。请在所有节点页面选择一个节点长按，出现菜单后进行测试。 | [xream](https://github.com/xream)<br>[Keywos](https://github.com/Keywos)<br>[KOP-XIAO](https://github.com/KOP-XIAO)<br>[dcpengx](https://github.com/dcpengx) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Node_detection_tool.lpx) |
+| [拼多多去广告](Loon/Plugins/kelee/PinDuoDuo_remove_ads.lpx) | 移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。 | [ZenmoFeiShi](https://github.com/ZenmoFeiShi)<br>可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/PinDuoDuo_remove_ads.lpx) |
+| [QQ链接解锁](Loon/Plugins/kelee/QQ_Redirect.lpx) | 解除QQ内访问非白名单之外的地址提示停止访问该页面的限制，并移除跟踪参数，使用前需要清除QQ的缓存数据。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/QQ_Redirect.lpx) |
+| [夸克去广告](Loon/Plugins/kelee/QuarkBrowser_remove_ads.lpx) | 移除阅读广告、各页面弹窗及横幅，精简我的页面。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/QuarkBrowser_remove_ads.lpx) |
+| [小红书去广告](Loon/Plugins/kelee/RedPaper_remove_ads.lpx) | 过滤信息流推广，移除图片及视频水印，如有异常，请先清除缓存再尝试。 | [RuCu6](https://github.com/RuCu6)<br>[fmz200](https://github.com/fmz200) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/RedPaper_remove_ads.lpx) |
+| [可莉广告过滤器](Loon/Plugins/kelee/Remove_ads_by_keli.lpx) | 可莉自用的广告过滤器 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Remove_ads_by_keli.lpx) |
+| [书旗小说去广告](Loon/Plugins/kelee/ShuQiCenterReader_remove_ads.lpx) | 移除书城横幅广告、听书广告、阅读广告、章末推荐、福利入口、悬浮窗、推荐搜索词，精简我的页面。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/ShuQiCenterReader_remove_ads.lpx) |
+| [淘宝去广告](Loon/Plugins/kelee/Taobao_remove_ads.lpx) | 过滤淘宝开屏广告 | [RuCu6](https://github.com/RuCu6) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Taobao_remove_ads.lpx) |
+| [微信公众号去广告](Loon/Plugins/kelee/Weixin_Official_Accounts_remove_ads.lpx) | 过滤微信公众号广告 | [RuCu6](https://github.com/RuCu6) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Weixin_Official_Accounts_remove_ads.lpx) |
+| [微信外部链接解锁](Loon/Plugins/kelee/Weixin_external_links_unlock.lpx) | 解锁微信外部链接访问限制，跳过中间界面。支付宝链接、被封禁链接进行通知弹窗跳转，在微信中用快照显示被封禁的链接（可选），在微信中进行强制重定向（可选），群聊及扫码均可使用，可选项可在脚本的2~3行更改，也可在BoxJs中更改。 | [zZPiglet](https://github.com/zZPiglet) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Weixin_external_links_unlock.lpx) |
+| [微信小程序去广告](Loon/Plugins/kelee/WexinMiniPrograms_Remove_ads.lpx) | 收录常用小程序的去广告，作者署名在插件内。 | 可莉🅥 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/WexinMiniPrograms_Remove_ads.lpx) |
+| [YouTube去广告](Loon/Plugins/kelee/YouTube_remove_ads.lpx) | 移除YouTube视频、瀑布流、搜索和Shorts中的广告，移除底栏的Shorts按钮和上传按钮，增加画中画及字幕翻译功能。移除YouTube Music底栏的上传、选段和升级按钮，增加歌词翻译，支持二者的后台播放。此插件需要启用MitM over HTTP/2和QUIC回退保护。支持Premium订阅用户使用，不支持tvOS设备。 | [Maasea](https://github.com/Maasea)<br>[VirgilClyne](https://github.com/VirgilClyne)<br>[Choler](https://github.com/Choler)<br>[DivineEngine](https://github.com/DivineEngine)<br>[app2smile](https://github.com/app2smile) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/YouTube_remove_ads.lpx) |
+| [中国移动云盘去广告](Loon/Plugins/kelee/mobileClouds_remove_ads.lpx) | 移除中国移动云盘开屏广告及应用内广告，首页的多余卡片可滑到最底部自定义隐藏掉，插件对此不做处理。 | [RuCu6](https://github.com/RuCu6) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/mobileClouds_remove_ads.lpx) |
+<!-- KELEE-PLUGINS:END -->
+
 ---
 
 ## 🚀 使用方式
@@ -78,7 +118,7 @@ cron "30 6 * * *" script-path=https://raw.githubusercontent.com/General74110/Scr
 [task_local]
 30 6 * * * https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, tag=QQ阅读, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/QQ.png, enabled=true
 
-[rewrite_local]
+[http_backend]
 ^https:\/\/iostgw\.reader\.qq\.com\/v7_6_6\/userinfo\? url script-request-header https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js, tag=QQ阅读获取Cookies, enabled=true
 ```
 

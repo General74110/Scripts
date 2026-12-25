@@ -53,6 +53,35 @@ def write_if_changed(path: Path, data: bytes) -> bool:
     return True
 
 
+def update_readme(plugins: dict[str, bytes]) -> bool:
+    """Regenerate the kelee plugin table in the root README."""
+    readme = ROOT / "README.md"
+    text = readme.read_text()
+    rows = ["| 插件 | 说明 | 作者 | 安装 |", "|------|------|------|------|"]
+    for name in sorted(plugins):
+        head = plugins[name].decode("utf-8", "replace")
+        def field(key):
+            m = re.search(rf"^#!{key}=(.*?)(?=^#![A-Za-z_]+=|\Z)", head, re.M | re.S)
+            return m.group(1).strip() if m else ""
+        pname = field("name") or name
+        desc = re.sub(r"\s+", " ", field("desc").replace("\\n", " ")).replace("|", "\\|")
+        def fmt_author(a):
+            m = re.match(r"^(.*?)\[(https?://[^\]]+)\]$", a.strip())
+            if m and not re.match(r"https?://(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|127\.)", m.group(2)):
+                return f"[{m.group(1).strip()}]({m.group(2)})"
+            return m.group(1).strip() if m else a.strip()
+        authors = "<br>".join(fmt_author(a) for a in re.split(r",\s*(?![^\[]*\])", field("author")) if a.strip())
+        raw = f"https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/{name}"
+        install = f"[一键安装](https://www.nsloon.com/openloon/import?plugin={raw})"
+        rows.append(f"| [{pname}](Loon/Plugins/kelee/{name}) | {desc} | {authors} | {install} |")
+    block = "<!-- KELEE-PLUGINS:START -->\n" + "\n".join(rows) + "\n<!-- KELEE-PLUGINS:END -->"
+    new = re.sub(r"<!-- KELEE-PLUGINS:START -->.*?<!-- KELEE-PLUGINS:END -->", lambda m: block, text, flags=re.S)
+    if new == text:
+        return False
+    readme.write_text(new)
+    return True
+
+
 def main() -> int:
     names = [ln.strip() for ln in MANIFEST.read_text().splitlines()
              if ln.strip() and not ln.startswith("#")]
@@ -119,6 +148,9 @@ def main() -> int:
             if path.is_file() and path not in keep and scripts:
                 path.unlink()
                 changed.append(f"removed {path.relative_to(ROOT)}")
+
+    if update_readme(plugins):
+        changed.append("README.md")
 
     if changed:
         print("changed:")
