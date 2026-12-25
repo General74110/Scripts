@@ -19,6 +19,7 @@ Files are only written when their content changed, so a run with no
 upstream update produces no git diff. A failed plugin download aborts the
 run without touching existing files.
 """
+import json
 import re
 import sys
 import urllib.request
@@ -88,12 +89,35 @@ def update_readme(plugins: dict[str, bytes]) -> bool:
     return True
 
 
+def resolve_manifest(entries: list[str]) -> list[str]:
+    """Manifest lines may be plugin names (e.g. 高德地图去广告) or filenames."""
+    if all(e.endswith((".lpx", ".plugin")) for e in entries):
+        return entries
+    data = json.loads(fetch("https://hub.kelee.one/list.json"))
+    by_name: dict[str, str] = {}
+    for item in data.get("lists", []):
+        filename = item.get("url", "").rsplit("/", 1)[-1]
+        if filename:
+            by_name[item.get("name", "")] = filename
+    names = []
+    for e in entries:
+        if e.endswith((".lpx", ".plugin")):
+            names.append(e)
+        elif e in by_name:
+            names.append(by_name[e])
+        else:
+            close = [n for n in by_name if e in n or n in e][:5]
+            raise RuntimeError(f"manifest 里找不到插件「{e}」" + (f"，相近的有: {', '.join(close)}" if close else ""))
+    return names
+
+
 def main() -> int:
     names = [ln.strip() for ln in MANIFEST.read_text().splitlines()
              if ln.strip() and not ln.startswith("#")]
     if not names:
         print("manifest is empty", file=sys.stderr)
         return 1
+    names = resolve_manifest(names)
 
     # Download plugins first; abort before writing on any failure.
     raw_plugins = {name: fetch(UPSTREAM + name) for name in names}
