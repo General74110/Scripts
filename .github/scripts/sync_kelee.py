@@ -58,7 +58,8 @@ def update_readme(plugins: dict[str, bytes]) -> bool:
     readme = ROOT / "README.md"
     text = readme.read_text()
     rows = ["| 插件 | 说明 | 作者 | 安装 |", "|------|------|------|------|"]
-    for name in sorted(plugins):
+    priority = {"BlockAdvertisers.lpx": 0, "Block_HTTPDNS.lpx": 1}
+    for name in sorted(plugins, key=lambda n: (priority.get(n, 2), n)):
         head = plugins[name].decode("utf-8", "replace")
         def field(key):
             m = re.search(rf"^#!{key}=(.*?)(?=^#![A-Za-z_]+=|\Z)", head, re.M | re.S)
