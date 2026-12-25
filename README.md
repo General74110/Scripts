@@ -42,9 +42,9 @@
 
 | 脚本 | 说明                                       | 状态 | 平台 |
 |------|------------------------------------------|:----:|------|
-| [QQ阅读](Loon/Scripts/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱/三连广告/广告抽奖、等级权益与高阶夺宝、抽奖 | 🟢 | Loon / QX / Node |
-| [酷我音乐-积分](Loon/Scripts/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改）               | 🟢 | Loon / QX / Node |
-| [酷我音乐-时长](Loon/Scripts/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长                          | 🟢 | Loon / QX / Node |
+| [QQreader.js](Loon/Scripts/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱/三连广告/广告抽奖、等级权益与高阶夺宝、抽奖 | 🟢 | Loon / QX / Node |
+| [kuwo.js](Loon/Scripts/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改）               | 🟢 | Loon / QX / Node |
+| [Kuwomusic.js](Loon/Scripts/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长                          | 🟢 | Loon / QX / Node |
 
 
 ## 🔌 Loon 插件
@@ -56,7 +56,6 @@
 | [HTTPDNS拦截器](Loon/Plugins/kelee/Block_HTTPDNS.lpx) | 此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。 | [可莉🅥](https://t.me/ibilibili)<br>[VirgilClyne](https://github.com/VirgilClyne) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Block_HTTPDNS.lpx) |
 | [网络环境切换](Loon/Plugins/Network.plugin) | 网络环境自动切换：按公网 IP 地区切换运行模式，参数可调 | [General℡](https://t.me/General74110_bot) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/Network.plugin) |
 | [获取Cookies](Loon/Plugins/GetCookies.plugin) | 酷我音乐 / QQ阅读 / 万达智慧商业获取 Cookie，每个 App 独立开关 | [General℡](https://t.me/General74110_bot) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/GetCookies.plugin) |
-| [插件安装器](Loon/Plugins/PluginInstaller.plugin) | 按名称在插件源（kelee 插件中心 / GitHub 仓库）搜索并安装插件 | [General℡](https://t.me/General74110_bot) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/PluginInstaller.plugin) |
 | [Reloc 网络定位](Loon/Plugins/Reloc.plugin) | Apple / 高德网络定位域名分流到 Reloc 服务端改写坐标，免证书免 MITM（需自备服务端，安装时策略选「网络定位」，主配置需先加节点/代理链/策略组，见插件内注释） | [Reukix](https://github.com/Reukix/Reloc2) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/Reloc.plugin) |
 | [123云盘去广告](Loon/Plugins/kelee/123NetWorkDisk_remove_ads.lpx) | 移除开屏广告、应用内横幅广告。 | [可莉🅥](https://t.me/ibilibili) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/123NetWorkDisk_remove_ads.lpx) |
 | [高德地图去广告](Loon/Plugins/kelee/Amap_remove_ads.lpx) | 移除开屏广告、首页推荐、搜索推荐、打车广告、地点推荐及广告，精简我的页面。 | [可莉🅥](https://t.me/ibilibili) | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/Amap_remove_ads.lpx) |
