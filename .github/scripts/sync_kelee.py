@@ -70,7 +70,10 @@ def update_readme(plugins: dict[str, bytes]) -> bool:
             m = re.match(r"^(.*?)\[(https?://[^\]]+)\]$", a.strip())
             if m and not re.match(r"https?://(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|127\.)", m.group(2)):
                 return f"[{m.group(1).strip()}]({m.group(2)})"
-            return m.group(1).strip() if m else a.strip()
+            name = m.group(1).strip() if m else a.strip()
+            if name.startswith("可莉"):
+                return f"[{name}](https://t.me/ibilibili)"
+            return name
         authors = "<br>".join(fmt_author(a) for a in re.split(r",\s*(?![^\[]*\])", field("author")) if a.strip())
         raw = f"https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Plugins/kelee/{name}"
         install = f"[一键安装](https://www.nsloon.com/openloon/import?plugin={raw})"
