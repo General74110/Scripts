@@ -30,3 +30,4 @@ Weixin_external_links_unlock.lpx
 WexinMiniPrograms_Remove_ads.lpx
 YouTube_remove_ads.lpx
 mobileClouds_remove_ads.lpx
+IThome_remove_ads.lpx
