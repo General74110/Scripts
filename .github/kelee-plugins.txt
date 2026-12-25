@@ -1,5 +1,4 @@
 # kelee 插件同步清单：一行一个插件文件名，提交后自动同步
-1.1.1.1.lpx
 123NetWorkDisk_remove_ads.lpx
 Amap_remove_ads.lpx
 BaiduNetDisk_remove_ads.lpx
