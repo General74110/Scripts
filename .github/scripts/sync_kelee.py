@@ -111,9 +111,14 @@ def main() -> int:
             f"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KeLee/Resource/Script/{rest}",
         ]
         for url in candidates:
-            try:
-                data = fetch(url)
-            except Exception:
+            data = None
+            for _ in range(3):
+                try:
+                    data = fetch(url)
+                    break
+                except Exception:
+                    continue
+            if data is None:
                 continue
             if looks_like_html(data):
                 continue
