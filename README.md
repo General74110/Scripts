@@ -46,8 +46,6 @@
 | [kuwo.js](Loon/Scripts/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改）               | 🟢 | Loon / QX / Node |
 | [Kuwomusic.js](Loon/Scripts/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长                          | 🟢 | Loon / QX / Node |
 | [kuwo_Cookies.js](Loon/Scripts/kuwo_Cookies.js) | 酷我音乐 Cookie 获取                           | 🟢 | Loon / QX |
-| [SSID.js](Loon/Scripts/SSID.js) | 网络环境自动切换脚本（配合 Network.plugin）            | 🟢 | Loon |
-| [sendNotify.js](Loon/Scripts/sendNotify.js) | Node.js 环境通知发送（依赖）                       | 🟢 | Node.js |
 
 
 ## 🔌 Loon 插件
