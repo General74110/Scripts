@@ -17,4 +17,3 @@ request if ${url} ~= /^https?:\/\/(ditu|maps).google\.cn/i then redirect(307, "h
 
 [MitM]
 hostname=www.google.cn
-# test
