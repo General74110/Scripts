@@ -34,22 +34,6 @@
 
 ---
 
-## 📜 脚本列表
-
-> **状态说明：** 🟢 有效　🔴 失效　🟡 待修复　— 未测试
-
-### ⏰ Task（定时任务）
-
-| 脚本 | 说明                                       | 状态 | 平台 |
-|------|------------------------------------------|:----:|------|
-| [QQreader.js](Loon/Scripts/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱/三连广告/广告抽奖、等级权益与高阶夺宝、抽奖 | 🟢 | Loon / QX / Node |
-| [kuwo.js](Loon/Scripts/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改）               | 🟢 | Loon / QX / Node |
-| [Kuwomusic.js](Loon/Scripts/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长                          | 🟢 | Loon / QX / Node |
-| [kuwo_Cookies.js](Loon/Scripts/kuwo_Cookies.js) | 酷我音乐 Cookie 获取                           | 🟢 | Loon / QX |
-| [SSID.js](Loon/Scripts/SSID.js) | 网络环境自动切换脚本（配合 Network.plugin）            | 🟢 | Loon |
-| [sendNotify.js](Loon/Scripts/sendNotify.js) | Node.js 环境通知发送（依赖）                       | 🟢 | Node.js |
-
-
 ## 🔌 Loon 插件
 
 <!-- KELEE-PLUGINS:START -->
