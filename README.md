@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/Loon-支持-brightgreen?style=flat-square" alt="Loon">
   <img src="https://img.shields.io/badge/Surge-支持-brightgreen?style=flat-square" alt="Surge">
   <img src="https://img.shields.io/badge/Quantumult%20X-支持-brightgreen?style=flat-square" alt="Quantumult X">
+  <img src="https://img.shields.io/badge/Node.js-支持-brightgreen?style=flat-square" alt="Node.js>
 </p>
 
 ---
