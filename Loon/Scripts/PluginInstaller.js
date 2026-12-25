@@ -135,7 +135,7 @@ async function initMcp() {
 
     if (mode !== 'install') {
       notify('找到 ' + results.length + ' 个插件', '记下编号，模式改 install 并填选择编号再点一次', list);
-      return $done();
+      return $done({ title: '插件安装器 · 找到 ' + results.length + ' 个', content: list + '\n\n记下编号，模式改 install 并填选择编号再点一次' });
     }
 
     const target = results[choice - 1];
