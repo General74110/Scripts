@@ -17,9 +17,11 @@ jobs:
       - name: Sync plugins and script-rewrite files, rewrite paths to this repo
         run: python3 .github/scripts/sync_kelee.py
       - name: Commit if changed
+        id: commit
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "No upstream changes, nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -27,3 +29,19 @@ jobs:
           git add Loon/Plugins/kelee Loon/Scripts/kelee
           git commit -m "同步 kelee 插件更新 $(date -u +%Y-%m-%d)"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "files=$(git diff --name-only HEAD~1 | wc -l)" >> "$GITHUB_OUTPUT"
+      - name: Bark notify on update
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+        run: |
+          [ -z "$BARK_KEY" ] && exit 0
+          curl -s "https://api.day.app/$BARK_KEY/kelee插件已同步/本次更新 ${{ steps.commit.outputs.files }} 个文件?group=GitHub" > /dev/null
+      - name: Bark notify on failure
+        if: failure()
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+        run: |
+          [ -z "$BARK_KEY" ] && exit 0
+          curl -s "https://api.day.app/$BARK_KEY/kelee同步失败/请查看 GitHub Actions 日志?group=GitHub" > /dev/null
