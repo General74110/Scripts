@@ -57,7 +57,7 @@ def update_readme(plugins: dict[str, bytes]) -> bool:
     """Regenerate the kelee plugin table in the root README."""
     readme = ROOT / "README.md"
     text = readme.read_text()
-    rows = ["| 插件 | 说明 | 作者 | 安装 |", "|------|------|------|------|"]
+    rows = []
     priority = {"BlockAdvertisers.lpx": 0, "Block_HTTPDNS.lpx": 1}
     for name in sorted(plugins, key=lambda n: (priority.get(n, 2), n)):
         head = plugins[name].decode("utf-8", "replace")
