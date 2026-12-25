@@ -1,6 +1,6 @@
 #!name = Reloc 网络定位
 #!desc = 将 Apple / 高德网络定位的 5 个域名分流到 Reloc 服务端改写坐标，无需安装证书、无需开启 MITM。安装时策略请选择「网络定位」策略组。服务端项目：Reukix/Reloc2（CVE-2026-114015 + Apple 网络定位响应改写），仅改 Wi-Fi / 基站网络定位，不是 GPS；iOS 27.3.1 / 18.7.13 / 17.7.12 及之后已修复不可用。
-#!author = General℡
+#!author = Reukix
 #!homepage = https://github.com/Reukix/Reloc2
 #!icon = https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Loon_02.png
 #!loon_version = 3.5.4
