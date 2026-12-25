@@ -1,4 +1,6 @@
-<img src="https://raw.githubusercontent.com/General74110/Scripts/master/images/profile.png" alt="logo" width="160" height="160" align="right">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/General74110/Scripts/master/images/avatar.gif" alt="General℡" width="160">
+</p>
 
 <h1 align="center">General℡ Scripts</h1>
 
@@ -7,16 +9,13 @@
   <img src="https://img.shields.io/github/forks/General74110/Scripts?style=flat-square" alt="forks">
   <img src="https://img.shields.io/github/last-commit/General74110/Scripts?style=flat-square" alt="last commit">
   <img src="https://img.shields.io/badge/Loon-支持-brightgreen?style=flat-square" alt="Loon">
-  <img src="https://img.shields.io/badge/Surge-支持-brightgreen?style=flat-square" alt="Surge">
   <img src="https://img.shields.io/badge/Quantumult%20X-支持-brightgreen?style=flat-square" alt="Quantumult X">
-  <img src="https://img.shields.io/badge/Node.js-支持-brightgreen?style=flat-square" alt="Node.js>
-    
+  <img src="https://img.shields.io/badge/Node.js-支持-brightgreen?style=flat-square" alt="Node.js">
 </p>
 
----
+<p align="center">自己用的脚本合集，以定时任务为主。<br>
+以 <b>Loon</b> 为主，任务脚本同时支持 <b>Quantumult X</b> 与 <b>Node.js（青龙）</b>。</p>
 
-自己用的脚本合集
-以 **Loon** 为主，任务脚本同时支持 **Quantumult X** **Surge** 与 **Node.js（青龙）**。
 
 ---
 
@@ -96,7 +95,7 @@
 
 ---
 
-## 🚀 本地手动添加
+## 🚀 使用方式
 
 以 **QQ阅读** 为例：
 
