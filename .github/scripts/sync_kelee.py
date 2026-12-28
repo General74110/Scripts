@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = ROOT / ".github" / "kelee-plugins.txt"
 PLUGIN_DIR = ROOT / "Loon" / "Plugins" / "kelee"
 SCRIPT_DIR = ROOT / "Loon" / "Scripts" / "kelee"
-SCRIPT_URL_RE = re.compile(r"https://hub\.kelee\.one/plugins/((?:js|jq)/[^ ,\")]+)")
+SCRIPT_URL_RE = re.compile(r"https://hub\.kelee\.one/(?:plugins/)?((?:js|jq)/[^ ,\")]+)")
 
 
 def fetch(url: str) -> bytes:
@@ -131,6 +131,7 @@ def main() -> int:
         kind, rest = sub.split("/", 1)
         tree = "JavaScript" if kind == "js" else "JQLang"
         candidates = [
+            "https://hub.kelee.one/" + sub,
             UPSTREAM + sub,
             f"https://raw.githubusercontent.com/fkingikelee/fkikelee/main/Resource/kelee/{tree}/{rest}",
             f"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Kelee/Resource/kelee/{tree}/{rest}",
@@ -157,8 +158,10 @@ def main() -> int:
     plugins: dict[str, bytes] = {}
     for name, raw in raw_plugins.items():
         text = raw.decode("utf-8")
-        for sub in scripts:
-            text = text.replace(UPSTREAM + sub, RAW_BASE + sub)
+        text = SCRIPT_URL_RE.sub(
+            lambda m: RAW_BASE + m.group(1) if m.group(1) in scripts else m.group(0),
+            text,
+        )
         plugins[name] = text.encode("utf-8")
 
     changed = []
