@@ -27,6 +27,7 @@
 | `Loon/Plugins` | Loon 插件 |
 | `Loon/Configs` | Loon 配置（[Config.conf](Loon/Configs/Config.conf)，订阅与证书已剔除） |
 | `Loon/Rules` `Loon/Rewrite` | Loon 规则 / 重写 |
+| `Loon/MitmHub` | mitmhub X 去广告的 Loon 接入（分流插件 + 部署说明，[README](Loon/MitmHub/README.md)） |
 | `Loon/IconSet` | 图标集订阅链接（fmz200の图标库，图标不镜像、直连原作者订阅） |
 | `boxjs/` | BoxJS 订阅 |
 | `images/` | 图标与图片 |
@@ -89,6 +90,12 @@
 
 
 获取成功后关闭对应开关或停用插件，避免无意义的 MitM。kelee 插件镜像自 [kelee 插件中心](https://hub.kelee.one/)，由 GitHub Action 每周同步，作者与版权归原作者。
+
+---
+
+## 🕸 MitmHub X 去广告
+
+把 X / Twitter 域名从 Loon 分流到自建 [mitmhub](https://github.com/Reukix/mitmhub) 服务端，免 CA 解密删除时间线推广条目（CVE-2026-114015，未修复系统限定，iOS 27.3.1 等已修复）。Loon 侧插件与完整部署说明见 [Loon/MitmHub](Loon/MitmHub/README.md)，mitmhub 本体不镜像、版权归原作者 Reukix。
 
 ---
 

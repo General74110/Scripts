@@ -1,0 +1,10 @@
+#!name = MitmHub X 去广告
+#!desc = 把 X/Twitter 域名分流到软路由 mitmhub（免 CA 解密删推广条目）。安装时策略请选择 MITMHUB 代理链；Loon 自身 MITM 不要解密这些域名。
+#!author = General℡
+#!homepage = https://t.me/General74110_bot
+#!date = 2026-12-29
+#!tag = mitmhub,X,Twitter
+
+[Rule]
+DOMAIN-SUFFIX,x.com,PROXY
+DOMAIN-SUFFIX,twitter.com,PROXY
