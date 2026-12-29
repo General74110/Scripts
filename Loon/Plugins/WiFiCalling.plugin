@@ -16,6 +16,8 @@
 real-ip = *.pub.3gppnetwork.org
 
 [Rule]
+DOMAIN,www.ctexcel.com,DIRECT
+DOMAIN,se.sim.ct.ee.co.uk,PROXY
 DOMAIN,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org,PROXY
 DOMAIN,epdg.epc.mnc031.mcc234.pub.3gppnetwork.org,PROXY
 DOMAIN,epdg.epc.mnc032.mcc234.pub.3gppnetwork.org,PROXY
