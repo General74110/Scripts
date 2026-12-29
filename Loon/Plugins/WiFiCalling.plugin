@@ -16,4 +16,15 @@
 real-ip = *.pub.3gppnetwork.org
 
 [Rule]
+DOMAIN,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,epdg.epc.mnc031.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,epdg.epc.mnc032.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,epdg.epc.mnc034.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,ss.epdg.epc.mnc030.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,ss.epdg.epc.mnc031.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,ss.epdg.epc.mnc032.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,ss.epdg.epc.mnc033.mcc234.pub.3gppnetwork.org,PROXY
+DOMAIN,ss.epdg.epc.mnc034.mcc234.pub.3gppnetwork.org,PROXY
 DOMAIN-SUFFIX,pub.3gppnetwork.org,PROXY
+DOMAIN-SUFFIX,3gppnetwork.org,PROXY
