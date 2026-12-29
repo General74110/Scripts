@@ -1,0 +1,19 @@
+#!name = WiFi Calling (EE/CTExcel)
+#!desc = 让英国号码 WiFi Calling 的 ePDG 流量走英国出口：ePDG 域名返回真实 IP 并走所选策略。安装时策略请选择英国节点（须支持 UDP 且节点已开 udp=true）；主配置里若有指向其他策略的 ePDG 本地规则（如 RELOC 链），本地规则优先级高于插件，必须先删除。需规则模式运行。
+#!author = General℡
+#!homepage = https://t.me/General74110_bot
+#!date = 2026-12-29
+#!tag = WiFi Calling,EE,CTExcel
+
+# 前提（插件做不到、需手动确认）：
+# 1. 所选英国节点支持 UDP 转发，节点参数带 udp=true（IPsec 走 UDP 500/4500）
+# 2. 主配置删除已有的 ePDG 本地规则（本地规则优先于插件规则）
+# 3. Loon 规则模式（直连模式下规则不生效）；自动切直连的插件先关
+# 4. 拉起顺序：连英国出口确认 IP 在英国 -> 关 Wi-Fi 通话 -> 飞行模式（Wi-Fi 开）
+#    -> 重启手机 -> 开 Wi-Fi 通话 -> 等满 5 分钟看 EE WiFiCall -> 888 发 BAL 实测
+
+[General]
+real-ip = *.pub.3gppnetwork.org
+
+[Rule]
+DOMAIN-SUFFIX,pub.3gppnetwork.org,PROXY
