@@ -510,9 +510,10 @@ def render_variant(platform, fname, category, rs, labels):
         lines = classical_lines(rs, include_domain=True,
                                 no_resolve=stem.endswith("_No_Resolve"))
     elif stem.endswith("_Resolve"):
-        lines = classical_lines(rs, include_domain=False, no_resolve=False)
-    else:  # main .list: non-domain part, IP with no-resolve
-        lines = classical_lines(rs, include_domain=False, no_resolve=True)
+        # _Resolve: full set incl. domains, IP rules without no-resolve
+        lines = classical_lines(rs, include_domain=True, no_resolve=False)
+    else:  # main .list: full set incl. domains, IP with no-resolve
+        lines = classical_lines(rs, include_domain=True, no_resolve=True)
     return header(category, rs, labels) + "\n".join(lines) + "\n"
 
 
