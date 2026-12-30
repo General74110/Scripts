@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/google
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-31 02:46:42
 # DOMAIN: 262
-# DOMAIN-SUFFIX: 894
-# TOTAL: 1156
+# DOMAIN-SUFFIX: 896
+# TOTAL: 1158
 HOST,2mdn-cn.net,GoogleVoice
 HOST,2mdn.net,GoogleVoice
 HOST,admob-cn.com,GoogleVoice
@@ -281,6 +281,7 @@ HOST-SUFFIX,admeld.com,GoogleVoice
 HOST-SUFFIX,admob-cn.com,GoogleVoice
 HOST-SUFFIX,admob.com,GoogleVoice
 HOST-SUFFIX,ads.youtube.com,GoogleVoice
+HOST-SUFFIX,adsbygoogle.com,GoogleVoice
 HOST-SUFFIX,adsense.com,GoogleVoice
 HOST-SUFFIX,adsensecustomsearchads.com,GoogleVoice
 HOST-SUFFIX,adsenseformobileapps.com,GoogleVoice
@@ -759,6 +760,7 @@ HOST-SUFFIX,googleearth.com,GoogleVoice
 HOST-SUFFIX,googlefiber.com,GoogleVoice
 HOST-SUFFIX,googlefiber.net,GoogleVoice
 HOST-SUFFIX,googlefinland.com,GoogleVoice
+HOST-SUFFIX,googlegroups.com,GoogleVoice
 HOST-SUFFIX,googlemail.com,GoogleVoice
 HOST-SUFFIX,googlemaps.com,GoogleVoice
 HOST-SUFFIX,googleoptimize-cn.com,GoogleVoice

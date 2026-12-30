@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-cn
-# UPDATED: 2026-12-30 08:49:07
+# UPDATED: 2026-12-31 02:46:39
 # DOMAIN: 343
-# DOMAIN-SUFFIX: 113000
+# DOMAIN-SUFFIX: 113003
 # DOMAIN-KEYWORD: 13
 # USER-AGENT: 65
 # PROCESS-NAME: 12
-# TOTAL: 113433
+# TOTAL: 113436
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoIP
 HOST,14033.live.streamtheworld.com,ChinaMaxNoIP
 HOST,156zy.suyunbo.tv,ChinaMaxNoIP
@@ -18967,6 +18967,7 @@ HOST-SUFFIX,casnb.com,ChinaMaxNoIP
 HOST-SUFFIX,casp.hk,ChinaMaxNoIP
 HOST-SUFFIX,caspte.com,ChinaMaxNoIP
 HOST-SUFFIX,casqy.com,ChinaMaxNoIP
+HOST-SUFFIX,cass.cn,ChinaMaxNoIP
 HOST-SUFFIX,casszzy.com,ChinaMaxNoIP
 HOST-SUFFIX,castbd.com,ChinaMaxNoIP
 HOST-SUFFIX,castelu.com,ChinaMaxNoIP
@@ -32391,6 +32392,7 @@ HOST-SUFFIX,eff-soft.com,ChinaMaxNoIP
 HOST-SUFFIX,eff85fd9610292.beer,ChinaMaxNoIP
 HOST-SUFFIX,effapp.com,ChinaMaxNoIP
 HOST-SUFFIX,efficient.hk,ChinaMaxNoIP
+HOST-SUFFIX,effirst.com,ChinaMaxNoIP
 HOST-SUFFIX,efglobal-gy.com,ChinaMaxNoIP
 HOST-SUFFIX,efindtravel.com,ChinaMaxNoIP
 HOST-SUFFIX,efivestar.com,ChinaMaxNoIP
@@ -72261,6 +72263,7 @@ HOST-SUFFIX,osbzr.com,ChinaMaxNoIP
 HOST-SUFFIX,osc.cool,ChinaMaxNoIP
 HOST-SUFFIX,oscaches.com,ChinaMaxNoIP
 HOST-SUFFIX,oscarzhoud.com,ChinaMaxNoIP
+HOST-SUFFIX,oschina.cn,ChinaMaxNoIP
 HOST-SUFFIX,oschina.com,ChinaMaxNoIP
 HOST-SUFFIX,oschina.io,ChinaMaxNoIP
 HOST-SUFFIX,oschina.net,ChinaMaxNoIP

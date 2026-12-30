@@ -2,11 +2,11 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/alibaba
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-31 02:46:47
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 466
+# DOMAIN-SUFFIX: 467
 # USER-AGENT: 2
-# TOTAL: 473
+# TOTAL: 474
 HOST,account-cn.alibabacloud.com,XiamiMusic
 HOST,api.alibabacloud.com,XiamiMusic
 HOST,cn.alibabacloud.com,XiamiMusic
@@ -220,6 +220,7 @@ HOST-SUFFIX,dratio.com,XiamiMusic
 HOST-SUFFIX,dualstack-logs.amap.com,XiamiMusic
 HOST-SUFFIX,duanqu.com,XiamiMusic
 HOST-SUFFIX,e.stat.ykimg.com,XiamiMusic
+HOST-SUFFIX,effirst.com,XiamiMusic
 HOST-SUFFIX,ele.me,XiamiMusic
 HOST-SUFFIX,ele.to,XiamiMusic
 HOST-SUFFIX,eleme.cn,XiamiMusic

@@ -117,6 +117,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/google`
 
-当前规则统计：DOMAIN 261，DOMAIN-KEYWORD 5，DOMAIN-REGEX 2，DOMAIN-SUFFIX 894，IP-CIDR 4，IP-CIDR6 1，PROCESS-NAME 6，USER-AGENT 3，共 1176 条。
+当前规则统计：DOMAIN 261，DOMAIN-KEYWORD 5，DOMAIN-REGEX 2，DOMAIN-SUFFIX 896，IP-CIDR 4，IP-CIDR6 1，PROCESS-NAME 6，USER-AGENT 3，共 1178 条。
 
 <!-- rules-upstream:end -->

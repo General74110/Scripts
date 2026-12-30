@@ -2,16 +2,16 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-cn
-# UPDATED: 2026-12-30 08:59:50
+# UPDATED: 2026-12-31 02:46:47
 # DOMAIN: 341
-# DOMAIN-SUFFIX: 112657
+# DOMAIN-SUFFIX: 112660
 # DOMAIN-KEYWORD: 11
 # USER-AGENT: 65
 # PROCESS-NAME: 12
 # IP-CIDR: 8244
 # IP-CIDR6: 4312
 # IP-ASN: 1
-# TOTAL: 125643
+# TOTAL: 125646
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -18897,6 +18897,7 @@ DOMAIN-SUFFIX,casnb.com
 DOMAIN-SUFFIX,casp.hk
 DOMAIN-SUFFIX,caspte.com
 DOMAIN-SUFFIX,casqy.com
+DOMAIN-SUFFIX,cass.cn
 DOMAIN-SUFFIX,casszzy.com
 DOMAIN-SUFFIX,castbd.com
 DOMAIN-SUFFIX,castelu.com
@@ -32257,6 +32258,7 @@ DOMAIN-SUFFIX,eff-soft.com
 DOMAIN-SUFFIX,eff85fd9610292.beer
 DOMAIN-SUFFIX,effapp.com
 DOMAIN-SUFFIX,efficient.hk
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,efglobal-gy.com
 DOMAIN-SUFFIX,efindtravel.com
 DOMAIN-SUFFIX,efivestar.com
@@ -72032,6 +72034,7 @@ DOMAIN-SUFFIX,osbzr.com
 DOMAIN-SUFFIX,osc.cool
 DOMAIN-SUFFIX,oscaches.com
 DOMAIN-SUFFIX,oscarzhoud.com
+DOMAIN-SUFFIX,oschina.cn
 DOMAIN-SUFFIX,oschina.com
 DOMAIN-SUFFIX,oschina.io
 DOMAIN-SUFFIX,oschina.net

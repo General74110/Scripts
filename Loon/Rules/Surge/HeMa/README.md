@@ -92,6 +92,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 v2fly 无本类专文件，上游为更宽的母类 data/alibaba，与移植版取并集，覆盖面只增不减。
 
-当前规则统计：DOMAIN 5，DOMAIN-SUFFIX 472，共 477 条。
+当前规则统计：DOMAIN 5，DOMAIN-SUFFIX 473，共 478 条。
 
 <!-- rules-upstream:end -->

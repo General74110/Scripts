@@ -2,11 +2,11 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/alibaba
-# UPDATED: 2026-12-30 08:59:50
+# UPDATED: 2026-12-31 02:46:47
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 466
+# DOMAIN-SUFFIX: 467
 # USER-AGENT: 2
-# TOTAL: 473
+# TOTAL: 474
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
 DOMAIN,cn.alibabacloud.com
@@ -220,6 +220,7 @@ DOMAIN-SUFFIX,dratio.com
 DOMAIN-SUFFIX,dualstack-logs.amap.com
 DOMAIN-SUFFIX,duanqu.com
 DOMAIN-SUFFIX,e.stat.ykimg.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,ele.to
 DOMAIN-SUFFIX,eleme.cn

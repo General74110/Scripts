@@ -100,6 +100,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/blizzard`
 
-当前规则统计：DOMAIN 9，DOMAIN-SUFFIX 16，IP-CIDR 23，共 48 条。
+当前规则统计：DOMAIN 9，DOMAIN-SUFFIX 17，IP-CIDR 23，共 49 条。
 
 <!-- rules-upstream:end -->

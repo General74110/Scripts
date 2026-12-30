@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-!cn
-# UPDATED: 2026-12-30 08:49:10
-# DOMAIN: 1444
-# DOMAIN-SUFFIX: 24576
+# UPDATED: 2026-12-31 02:46:42
+# DOMAIN: 1445
+# DOMAIN-SUFFIX: 24584
 # DOMAIN-KEYWORD: 36
 # USER-AGENT: 46
 # PROCESS-NAME: 1
 # IP-CIDR: 115
 # IP-CIDR6: 4
-# TOTAL: 26222
+# TOTAL: 26231
 HOST,1l-hit.mail.ru,Global
 HOST,1l-hit.vkplay.ru,Global
 HOST,1password.drift.click,Global
@@ -332,6 +332,7 @@ HOST,d1fijc56o1fzod.cloudfront.net,Global
 HOST,d1g1f25tn8m2e6.cloudfront.net,Global
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1m7jfoe9zdc1j.cloudfront.net,Global
+HOST,d1mgq2hv32qvw2.cloudfront.net,Global
 HOST,d1mhjrowxxagfy.cloudfront.net,Global
 HOST,d1ndex63qxojbr.cloudfront.net,Global
 HOST,d1nu566dreq9vj.cloudfront.net,Global
@@ -2320,6 +2321,7 @@ HOST-SUFFIX,ads.yandex,Global
 HOST-SUFFIX,ads.yandex.ru,Global
 HOST-SUFFIX,ads.youtube.com,Global
 HOST-SUFFIX,adsadvisor.io,Global
+HOST-SUFFIX,adsbygoogle.com,Global
 HOST-SUFFIX,adsense.com,Global
 HOST-SUFFIX,adsensecustomsearchads.com,Global
 HOST-SUFFIX,adsenseformobileapps.com,Global
@@ -5294,6 +5296,7 @@ HOST-SUFFIX,blurams.app,Global
 HOST-SUFFIX,blurams.com,Global
 HOST-SUFFIX,blylq.buzz,Global
 HOST-SUFFIX,blz-contentstack.com,Global
+HOST-SUFFIX,blzstatic.com,Global
 HOST-SUFFIX,bm-bank.ru,Global
 HOST-SUFFIX,bmi.ir,Global
 HOST-SUFFIX,bmia.org,Global
@@ -11351,6 +11354,7 @@ HOST-SUFFIX,googleearth.com,Global
 HOST-SUFFIX,googlefiber.com,Global
 HOST-SUFFIX,googlefiber.net,Global
 HOST-SUFFIX,googlefinland.com,Global
+HOST-SUFFIX,googlegroups.com,Global
 HOST-SUFFIX,googlemail.com,Global
 HOST-SUFFIX,googlemaps.com,Global
 HOST-SUFFIX,googleoptimize-cn.com,Global
@@ -17489,6 +17493,7 @@ HOST-SUFFIX,nudekenya.com,Global
 HOST-SUFFIX,nudelive.com,Global
 HOST-SUFFIX,nudematurewomenpics.com,Global
 HOST-SUFFIX,nudemilfporn.com,Global
+HOST-SUFFIX,nudeov.com,Global
 HOST-SUFFIX,nudes7.com,Global
 HOST-SUFFIX,nudespree.com,Global
 HOST-SUFFIX,nudeteen.org,Global
@@ -19308,6 +19313,7 @@ HOST-SUFFIX,prostores.com,Global
 HOST-SUFFIX,prostores.com.cn,Global
 HOST-SUFFIX,prostudiobeatscybersale.com,Global
 HOST-SUFFIX,prothots.com,Global
+HOST-SUFFIX,protobuf.dev,Global
 HOST-SUFFIX,proton.me,Global
 HOST-SUFFIX,protondb.com,Global
 HOST-SUFFIX,protonmail.ch,Global
@@ -20399,6 +20405,7 @@ HOST-SUFFIX,screens-lab.jp,Global
 HOST-SUFFIX,screenwisetrends.com,Global
 HOST-SUFFIX,screenwisetrendspanel.com,Global
 HOST-SUFFIX,screw-my-wife.com,Global
+HOST-SUFFIX,scriptcat.org,Global
 HOST-SUFFIX,scripts-for-ucoz.ru,Global
 HOST-SUFFIX,scrolller.com,Global
 HOST-SUFFIX,sculpoly.com,Global
@@ -23796,6 +23803,7 @@ HOST-SUFFIX,vmwsalesrewards.com,Global
 HOST-SUFFIX,vmwservices.com,Global
 HOST-SUFFIX,vmwxw.com,Global
 HOST-SUFFIX,vnanchoi.ca,Global
+HOST-SUFFIX,vneshtbank.ru,Global
 HOST-SUFFIX,vnware.net,Global
 HOST-SUFFIX,voa.gov,Global
 HOST-SUFFIX,voaafaanoromoo.com,Global
@@ -24559,6 +24567,7 @@ HOST-SUFFIX,wordpress.com,Global
 HOST-SUFFIX,wordpress.net,Global
 HOST-SUFFIX,wordpress.org,Global
 HOST-SUFFIX,wordpress.tv,Global
+HOST-SUFFIX,workbuddy.ai,Global
 HOST-SUFFIX,workers.dev,Global
 HOST-SUFFIX,workplace.com,Global
 HOST-SUFFIX,workplaceusecases.com,Global

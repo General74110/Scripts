@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://easylist.to/easylist/easyprivacy.txt
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-31 02:46:42
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 48379
-# TOTAL: 48387
+# DOMAIN-SUFFIX: 48387
+# TOTAL: 48395
 HOST,109.123.233.251,EasyPrivacy
 HOST,185.193.38.148,EasyPrivacy
 HOST,34.215.155.61,EasyPrivacy
@@ -4845,6 +4845,7 @@ HOST-SUFFIX,adcanvas.com,EasyPrivacy
 HOST-SUFFIX,adclear.net,EasyPrivacy
 HOST-SUFFIX,adcontroll.com,EasyPrivacy
 HOST-SUFFIX,adcrowd.com,EasyPrivacy
+HOST-SUFFIX,adddiv.com,EasyPrivacy
 HOST-SUFFIX,addefend-platform.com,EasyPrivacy
 HOST-SUFFIX,addfreestats.com,EasyPrivacy
 HOST-SUFFIX,addictedattention.com,EasyPrivacy
@@ -6417,6 +6418,7 @@ HOST-SUFFIX,answers.teradata.se,EasyPrivacy
 HOST-SUFFIX,answerscloud.com,EasyPrivacy
 HOST-SUFFIX,answerswave.com,EasyPrivacy
 HOST-SUFFIX,antblz.mediaworld.it,EasyPrivacy
+HOST-SUFFIX,antcarter.com,EasyPrivacy
 HOST-SUFFIX,anti-cheat.info,EasyPrivacy
 HOST-SUFFIX,antiblock.info,EasyPrivacy
 HOST-SUFFIX,antibot.wildberries.ru,EasyPrivacy
@@ -8488,6 +8490,7 @@ HOST-SUFFIX,bigworldfashion.com,EasyPrivacy
 HOST-SUFFIX,bijkep.hotelesestelar.com,EasyPrivacy
 HOST-SUFFIX,bijouxbee.com,EasyPrivacy
 HOST-SUFFIX,bikeexerciser.com,EasyPrivacy
+HOST-SUFFIX,bikenapped.com,EasyPrivacy
 HOST-SUFFIX,bikeparade.net,EasyPrivacy
 HOST-SUFFIX,bikepaws.com,EasyPrivacy
 HOST-SUFFIX,bikesboard.com,EasyPrivacy
@@ -11719,6 +11722,7 @@ HOST-SUFFIX,dampdock.com,EasyPrivacy
 HOST-SUFFIX,dancingmarmot.com,EasyPrivacy
 HOST-SUFFIX,dandydune.com,EasyPrivacy
 HOST-SUFFIX,dandyglow.com,EasyPrivacy
+HOST-SUFFIX,dangaholiday.com,EasyPrivacy
 HOST-SUFFIX,danielsmoving.actonservice.com,EasyPrivacy
 HOST-SUFFIX,danorenius.com,EasyPrivacy
 HOST-SUFFIX,danv01ao0kdr2.cloudfront.net,EasyPrivacy
@@ -13025,6 +13029,7 @@ HOST-SUFFIX,distributiontomatoes.com,EasyPrivacy
 HOST-SUFFIX,distributors.balluff.com,EasyPrivacy
 HOST-SUFFIX,disturbedquiet.com,EasyPrivacy
 HOST-SUFFIX,dit.whatsapp.net.iberostar.com,EasyPrivacy
+HOST-SUFFIX,divadd.com,EasyPrivacy
 HOST-SUFFIX,divolution.com,EasyPrivacy
 HOST-SUFFIX,diypxh.tillys.com,EasyPrivacy
 HOST-SUFFIX,djbztw.marimekko.com,EasyPrivacy
@@ -14768,6 +14773,7 @@ HOST-SUFFIX,espy.boehs.org,EasyPrivacy
 HOST-SUFFIX,esqjac.costakreuzfahrten.de,EasyPrivacy
 HOST-SUFFIX,esqxrp.bonprix-fl.be,EasyPrivacy
 HOST-SUFFIX,esri.nl.actonservice.com,EasyPrivacy
+HOST-SUFFIX,essaychambers.com,EasyPrivacy
 HOST-SUFFIX,essaygiants.com,EasyPrivacy
 HOST-SUFFIX,essayplanet.com,EasyPrivacy
 HOST-SUFFIX,essayspin.com,EasyPrivacy
@@ -15545,6 +15551,7 @@ HOST-SUFFIX,fireworkcamp.com,EasyPrivacy
 HOST-SUFFIX,firmasset.com,EasyPrivacy
 HOST-SUFFIX,first-id.fr,EasyPrivacy
 HOST-SUFFIX,firstendpoint.com,EasyPrivacy
+HOST-SUFFIX,firsthoodie.com,EasyPrivacy
 HOST-SUFFIX,firsthoughtstudios.com,EasyPrivacy
 HOST-SUFFIX,firstpac.actonservice.com,EasyPrivacy
 HOST-SUFFIX,firstparty.alloyio.com,EasyPrivacy
@@ -33183,6 +33190,7 @@ HOST-SUFFIX,sense.cliexa.com,EasyPrivacy
 HOST-SUFFIX,sensic.net,EasyPrivacy
 HOST-SUFFIX,sensor.org.ua,EasyPrivacy
 HOST-SUFFIX,sensorsdata.cn,EasyPrivacy
+HOST-SUFFIX,sensorysurvey.com,EasyPrivacy
 HOST-SUFFIX,sentiment.icis.com,EasyPrivacy
 HOST-SUFFIX,sentinelbi.com,EasyPrivacy
 HOST-SUFFIX,sentinelp.com,EasyPrivacy

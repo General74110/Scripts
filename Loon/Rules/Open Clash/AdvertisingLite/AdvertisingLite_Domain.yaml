@@ -2,16 +2,16 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads
-# UPDATED: 2026-12-30 08:59:37
+# UPDATED: 2026-12-31 02:46:29
 # DOMAIN: 24735
-# DOMAIN-SUFFIX: 22762
+# DOMAIN-SUFFIX: 22765
 # DOMAIN-KEYWORD: 187
 # DOMAIN-REGEX: 11
 # IP-CIDR: 186
 # IP-CIDR6: 1
 # AND: 1
 # URL-REGEX: 2
-# TOTAL: 47885
+# TOTAL: 47888
 payload:
   - '+.000dn.com'
   - '+.001union.com'
@@ -2046,6 +2046,7 @@ payload:
   - '+.adsatt.go.starwave.com'
   - '+.adsatt.movies.starwave.com'
   - '+.adsbang.top'
+  - '+.adsbygoogle.com'
   - '+.adsc.wasu.tv'
   - '+.adscaspion.appspot.com'
   - '+.adscdn.baidu.cn'
@@ -7877,6 +7878,7 @@ payload:
   - '+.effectivelyreport.com'
   - '+.effectivemeasure.com'
   - '+.effectivemeasure.net'
+  - '+.effirst.com'
   - '+.eforeantheirma.info'
   - '+.efproject.net'
   - '+.eg-p2.eurogamer.net'
@@ -9746,6 +9748,7 @@ payload:
   - '+.googlefiber.com'
   - '+.googlefiber.net'
   - '+.googlefinland.com'
+  - '+.googlegroups.com'
   - '+.googlemail.com'
   - '+.googlemaps.com'
   - '+.googleoptimize-cn.com'

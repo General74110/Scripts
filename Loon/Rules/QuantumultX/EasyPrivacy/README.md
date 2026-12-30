@@ -95,6 +95,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 EasyPrivacy 官方表，仅提取域名规则。
 
-当前规则统计：DOMAIN 8，DOMAIN-SUFFIX 48379，共 48387 条。
+当前规则统计：DOMAIN 8，DOMAIN-SUFFIX 48387，共 48395 条。
 
 <!-- rules-upstream:end -->

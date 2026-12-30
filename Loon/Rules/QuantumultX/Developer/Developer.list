@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-dev
-# UPDATED: 2026-12-30 08:49:08
+# UPDATED: 2026-12-31 02:46:40
 # DOMAIN: 78
-# DOMAIN-SUFFIX: 648
-# TOTAL: 726
+# DOMAIN-SUFFIX: 649
+# TOTAL: 727
 HOST,amp.akamaized.net,Developer
 HOST,android.googlesource.com,Developer
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,Developer
@@ -503,6 +503,7 @@ HOST-SUFFIX,poshtestgallery.com,Developer
 HOST-SUFFIX,postgresql.org,Developer
 HOST-SUFFIX,postman.com,Developer
 HOST-SUFFIX,prd-lender.cdp.internal.unity3d.com,Developer
+HOST-SUFFIX,protobuf.dev,Developer
 HOST-SUFFIX,pub.dev,Developer
 HOST-SUFFIX,putty.org,Developer
 HOST-SUFFIX,pwabuilder.com,Developer

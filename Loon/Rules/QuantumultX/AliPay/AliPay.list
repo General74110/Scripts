@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/alibaba
-# UPDATED: 2026-12-30 08:49:01
+# UPDATED: 2026-12-31 02:46:30
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 476
-# TOTAL: 481
+# DOMAIN-SUFFIX: 477
+# TOTAL: 482
 HOST,account-cn.alibabacloud.com,AliPay
 HOST,api.alibabacloud.com,AliPay
 HOST,cn.alibabacloud.com,AliPay
@@ -226,6 +226,7 @@ HOST-SUFFIX,dratio.com,AliPay
 HOST-SUFFIX,dualstack-logs.amap.com,AliPay
 HOST-SUFFIX,duanqu.com,AliPay
 HOST-SUFFIX,e.stat.ykimg.com,AliPay
+HOST-SUFFIX,effirst.com,AliPay
 HOST-SUFFIX,ele.me,AliPay
 HOST-SUFFIX,ele.to,AliPay
 HOST-SUFFIX,eleme.cn,AliPay

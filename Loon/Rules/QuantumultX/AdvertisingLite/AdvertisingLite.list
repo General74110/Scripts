@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads
-# UPDATED: 2026-12-30 08:48:58
+# UPDATED: 2026-12-31 02:46:29
 # DOMAIN: 24735
-# DOMAIN-SUFFIX: 22762
+# DOMAIN-SUFFIX: 22765
 # DOMAIN-KEYWORD: 187
 # IP-CIDR: 186
 # IP-CIDR6: 1
 # AND: 1
 # URL-REGEX: 2
-# TOTAL: 47874
+# TOTAL: 47877
 HOST,00-gov.cn,AdvertisingLite
 HOST,0024aadd.com,AdvertisingLite
 HOST,0026645142c89aeb1.com,AdvertisingLite
@@ -26779,6 +26779,7 @@ HOST-SUFFIX,adsatt.familyfun.starwave.com,AdvertisingLite
 HOST-SUFFIX,adsatt.go.starwave.com,AdvertisingLite
 HOST-SUFFIX,adsatt.movies.starwave.com,AdvertisingLite
 HOST-SUFFIX,adsbang.top,AdvertisingLite
+HOST-SUFFIX,adsbygoogle.com,AdvertisingLite
 HOST-SUFFIX,adsc.wasu.tv,AdvertisingLite
 HOST-SUFFIX,adscaspion.appspot.com,AdvertisingLite
 HOST-SUFFIX,adscdn.baidu.cn,AdvertisingLite
@@ -32610,6 +32611,7 @@ HOST-SUFFIX,effectionothere.site,AdvertisingLite
 HOST-SUFFIX,effectivelyreport.com,AdvertisingLite
 HOST-SUFFIX,effectivemeasure.com,AdvertisingLite
 HOST-SUFFIX,effectivemeasure.net,AdvertisingLite
+HOST-SUFFIX,effirst.com,AdvertisingLite
 HOST-SUFFIX,eforeantheirma.info,AdvertisingLite
 HOST-SUFFIX,efproject.net,AdvertisingLite
 HOST-SUFFIX,eg-p2.eurogamer.net,AdvertisingLite
@@ -34479,6 +34481,7 @@ HOST-SUFFIX,googleearth.com,AdvertisingLite
 HOST-SUFFIX,googlefiber.com,AdvertisingLite
 HOST-SUFFIX,googlefiber.net,AdvertisingLite
 HOST-SUFFIX,googlefinland.com,AdvertisingLite
+HOST-SUFFIX,googlegroups.com,AdvertisingLite
 HOST-SUFFIX,googlemail.com,AdvertisingLite
 HOST-SUFFIX,googlemaps.com,AdvertisingLite
 HOST-SUFFIX,googleoptimize-cn.com,AdvertisingLite

@@ -2,12 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/google
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-31 02:46:42
 # DOMAIN: 262
-# DOMAIN-SUFFIX: 896
+# DOMAIN-SUFFIX: 898
 # USER-AGENT: 3
 # PROCESS-NAME: 1
-# TOTAL: 1162
+# TOTAL: 1164
 HOST,2mdn-cn.net,GoogleDrive
 HOST,2mdn.net,GoogleDrive
 HOST,admob-cn.com,GoogleDrive
@@ -283,6 +283,7 @@ HOST-SUFFIX,admeld.com,GoogleDrive
 HOST-SUFFIX,admob-cn.com,GoogleDrive
 HOST-SUFFIX,admob.com,GoogleDrive
 HOST-SUFFIX,ads.youtube.com,GoogleDrive
+HOST-SUFFIX,adsbygoogle.com,GoogleDrive
 HOST-SUFFIX,adsense.com,GoogleDrive
 HOST-SUFFIX,adsensecustomsearchads.com,GoogleDrive
 HOST-SUFFIX,adsenseformobileapps.com,GoogleDrive
@@ -763,6 +764,7 @@ HOST-SUFFIX,googleearth.com,GoogleDrive
 HOST-SUFFIX,googlefiber.com,GoogleDrive
 HOST-SUFFIX,googlefiber.net,GoogleDrive
 HOST-SUFFIX,googlefinland.com,GoogleDrive
+HOST-SUFFIX,googlegroups.com,GoogleDrive
 HOST-SUFFIX,googlemail.com,GoogleDrive
 HOST-SUFFIX,googlemaps.com,GoogleDrive
 HOST-SUFFIX,googleoptimize-cn.com,GoogleDrive

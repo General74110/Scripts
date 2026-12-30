@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/alibaba
-# UPDATED: 2026-12-30 08:49:01
+# UPDATED: 2026-12-31 02:46:30
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 466
+# DOMAIN-SUFFIX: 467
 # PROCESS-NAME: 1
 # IP-CIDR: 53
 # IP-CIDR6: 1
-# TOTAL: 526
+# TOTAL: 527
 .11222.cn
 .1688.com
 .25pp.com
@@ -217,6 +217,7 @@
 .dualstack-logs.amap.com
 .duanqu.com
 .e.stat.ykimg.com
+.effirst.com
 .ele.me
 .ele.to
 .eleme.cn

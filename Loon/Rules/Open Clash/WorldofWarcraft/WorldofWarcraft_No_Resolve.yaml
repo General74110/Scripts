@@ -2,11 +2,11 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/blizzard
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-31 02:46:47
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 16
+# DOMAIN-SUFFIX: 17
 # IP-CIDR: 8
-# TOTAL: 33
+# TOTAL: 34
 payload:
   - IP-CIDR,103.4.115.248/32,no-resolve
   - IP-CIDR,137.221.105.2/32,no-resolve

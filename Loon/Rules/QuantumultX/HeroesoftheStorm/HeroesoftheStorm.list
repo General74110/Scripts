@@ -2,11 +2,11 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/blizzard
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-31 02:46:43
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 16
+# DOMAIN-SUFFIX: 17
 # IP-CIDR: 9
-# TOTAL: 34
+# TOTAL: 35
 HOST,blizzard.nefficient.co.kr,HeroesoftheStorm
 HOST,blizzcon-a.akamaihd.net,HeroesoftheStorm
 HOST,blzddist1-a.akamaihd.net,HeroesoftheStorm
@@ -20,6 +20,7 @@ HOST-SUFFIX,battle.net,HeroesoftheStorm
 HOST-SUFFIX,blizzard.com,HeroesoftheStorm
 HOST-SUFFIX,blizzardgearstore.com,HeroesoftheStorm
 HOST-SUFFIX,blz-contentstack.com,HeroesoftheStorm
+HOST-SUFFIX,blzstatic.com,HeroesoftheStorm
 HOST-SUFFIX,diablo.com,HeroesoftheStorm
 HOST-SUFFIX,diablo3.com,HeroesoftheStorm
 HOST-SUFFIX,diablo4.com,HeroesoftheStorm

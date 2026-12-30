@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-!cn
-# UPDATED: 2026-12-30 08:59:47
-# DOMAIN: 1444
-# DOMAIN-SUFFIX: 24576
+# UPDATED: 2026-12-31 02:46:42
+# DOMAIN: 1445
+# DOMAIN-SUFFIX: 24584
 # DOMAIN-KEYWORD: 36
 # DOMAIN-REGEX: 164
 # PROCESS-NAME: 1
 # IP-CIDR: 115
 # IP-CIDR6: 4
-# TOTAL: 26340
+# TOTAL: 26349
 payload:
   - '+.01.org'
   - '+.02weqj32.com'
@@ -877,6 +877,7 @@ payload:
   - '+.ads.yandex.ru'
   - '+.ads.youtube.com'
   - '+.adsadvisor.io'
+  - '+.adsbygoogle.com'
   - '+.adsense.com'
   - '+.adsensecustomsearchads.com'
   - '+.adsenseformobileapps.com'
@@ -3851,6 +3852,7 @@ payload:
   - '+.blurams.com'
   - '+.blylq.buzz'
   - '+.blz-contentstack.com'
+  - '+.blzstatic.com'
   - '+.bm-bank.ru'
   - '+.bmi.ir'
   - '+.bmia.org'
@@ -9908,6 +9910,7 @@ payload:
   - '+.googlefiber.com'
   - '+.googlefiber.net'
   - '+.googlefinland.com'
+  - '+.googlegroups.com'
   - '+.googlemail.com'
   - '+.googlemaps.com'
   - '+.googleoptimize-cn.com'
@@ -16046,6 +16049,7 @@ payload:
   - '+.nudelive.com'
   - '+.nudematurewomenpics.com'
   - '+.nudemilfporn.com'
+  - '+.nudeov.com'
   - '+.nudes7.com'
   - '+.nudespree.com'
   - '+.nudeteen.org'
@@ -17865,6 +17869,7 @@ payload:
   - '+.prostores.com.cn'
   - '+.prostudiobeatscybersale.com'
   - '+.prothots.com'
+  - '+.protobuf.dev'
   - '+.proton.me'
   - '+.protondb.com'
   - '+.protonmail.ch'
@@ -18956,6 +18961,7 @@ payload:
   - '+.screenwisetrends.com'
   - '+.screenwisetrendspanel.com'
   - '+.screw-my-wife.com'
+  - '+.scriptcat.org'
   - '+.scripts-for-ucoz.ru'
   - '+.scrolller.com'
   - '+.sculpoly.com'
@@ -22353,6 +22359,7 @@ payload:
   - '+.vmwservices.com'
   - '+.vmwxw.com'
   - '+.vnanchoi.ca'
+  - '+.vneshtbank.ru'
   - '+.vnware.net'
   - '+.voa.gov'
   - '+.voaafaanoromoo.com'
@@ -23116,6 +23123,7 @@ payload:
   - '+.wordpress.net'
   - '+.wordpress.org'
   - '+.wordpress.tv'
+  - '+.workbuddy.ai'
   - '+.workers.dev'
   - '+.workplace.com'
   - '+.workplaceusecases.com'
@@ -24909,6 +24917,7 @@ payload:
   - 'd1g1f25tn8m2e6.cloudfront.net'
   - 'd1k2us671qcoau.cloudfront.net'
   - 'd1m7jfoe9zdc1j.cloudfront.net'
+  - 'd1mgq2hv32qvw2.cloudfront.net'
   - 'd1mhjrowxxagfy.cloudfront.net'
   - 'd1ndex63qxojbr.cloudfront.net'
   - 'd1nu566dreq9vj.cloudfront.net'

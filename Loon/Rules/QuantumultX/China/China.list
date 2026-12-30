@@ -3,14 +3,14 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/cn
 # UPSTREAM: https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf
-# UPDATED: 2026-12-30 08:49:02
+# UPDATED: 2026-12-31 02:46:32
 # DOMAIN: 96
-# DOMAIN-SUFFIX: 111546
+# DOMAIN-SUFFIX: 111548
 # DOMAIN-KEYWORD: 9
 # USER-AGENT: 31
 # IP-CIDR: 17
 # IP-CIDR6: 4
-# TOTAL: 111703
+# TOTAL: 111705
 HOST,account-cn.alibabacloud.com,China
 HOST,ads3-normal-hl.zijieapi.com,China
 HOST,ads3-normal.zijieapi.com,China
@@ -18221,6 +18221,7 @@ HOST-SUFFIX,casnb.com,China
 HOST-SUFFIX,casp.hk,China
 HOST-SUFFIX,caspte.com,China
 HOST-SUFFIX,casqy.com,China
+HOST-SUFFIX,cass.cn,China
 HOST-SUFFIX,casszzy.com,China
 HOST-SUFFIX,castbd.com,China
 HOST-SUFFIX,castelu.com,China
@@ -70760,6 +70761,7 @@ HOST-SUFFIX,osbzr.com,China
 HOST-SUFFIX,osc.cool,China
 HOST-SUFFIX,oscaches.com,China
 HOST-SUFFIX,oscarzhoud.com,China
+HOST-SUFFIX,oschina.cn,China
 HOST-SUFFIX,oschina.com,China
 HOST-SUFFIX,oschina.io,China
 HOST-SUFFIX,oschina.net,China

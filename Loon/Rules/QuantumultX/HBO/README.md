@@ -88,6 +88,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/hbo`
 
-当前规则统计：DOMAIN-SUFFIX 65，PROCESS-NAME 1，USER-AGENT 2，共 68 条。
+当前规则统计：DOMAIN 1，DOMAIN-SUFFIX 65，PROCESS-NAME 1，USER-AGENT 2，共 69 条。
 
 <!-- rules-upstream:end -->

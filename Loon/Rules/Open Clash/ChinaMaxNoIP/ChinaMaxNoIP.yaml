@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-cn
-# UPDATED: 2026-12-30 08:49:07
+# UPDATED: 2026-12-31 02:46:38
 # DOMAIN: 343
-# DOMAIN-SUFFIX: 113000
+# DOMAIN-SUFFIX: 113003
 # DOMAIN-KEYWORD: 13
 # DOMAIN-REGEX: 3
 # PROCESS-NAME: 12
-# TOTAL: 113371
+# TOTAL: 113374
 payload:
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn

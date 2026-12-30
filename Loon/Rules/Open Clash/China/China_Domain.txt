@@ -3,14 +3,14 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/cn
 # UPSTREAM: https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf
-# UPDATED: 2026-12-30 08:49:02
+# UPDATED: 2026-12-31 02:46:32
 # DOMAIN: 96
-# DOMAIN-SUFFIX: 111546
+# DOMAIN-SUFFIX: 111548
 # DOMAIN-KEYWORD: 9
 # DOMAIN-REGEX: 3
 # IP-CIDR: 17
 # IP-CIDR6: 4
-# TOTAL: 111675
+# TOTAL: 111677
 .0.xn--czrs0t
 .0.xn--unup4y
 .0.zone
@@ -18125,6 +18125,7 @@
 .casp.hk
 .caspte.com
 .casqy.com
+.cass.cn
 .casszzy.com
 .castbd.com
 .castelu.com
@@ -70664,6 +70665,7 @@
 .osc.cool
 .oscaches.com
 .oscarzhoud.com
+.oschina.cn
 .oschina.com
 .oschina.io
 .oschina.net

@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-cn
-# UPDATED: 2026-12-30 08:49:07
+# UPDATED: 2026-12-31 02:46:39
 # DOMAIN: 343
-# DOMAIN-SUFFIX: 113000
+# DOMAIN-SUFFIX: 113003
 # DOMAIN-KEYWORD: 13
 # DOMAIN-REGEX: 3
 # PROCESS-NAME: 12
-# TOTAL: 113371
+# TOTAL: 113374
 +.0.zone
 +.00.net
 +.000.link
@@ -18624,6 +18624,7 @@
 +.casp.hk
 +.caspte.com
 +.casqy.com
++.cass.cn
 +.casszzy.com
 +.castbd.com
 +.castelu.com
@@ -32048,6 +32049,7 @@
 +.eff85fd9610292.beer
 +.effapp.com
 +.efficient.hk
++.effirst.com
 +.efglobal-gy.com
 +.efindtravel.com
 +.efivestar.com
@@ -71918,6 +71920,7 @@
 +.osc.cool
 +.oscaches.com
 +.oscarzhoud.com
++.oschina.cn
 +.oschina.com
 +.oschina.io
 +.oschina.net

@@ -1,8 +1,8 @@
 ! Title: AdvertisingLite
 ! Author: blackmatrix7 (original), maintained by General74110
 ! Homepage: https://github.com/General74110/Scripts
-! Updated: 2026-12-30 08:48:58
-! Total: 47497
+! Updated: 2026-12-31 02:46:28
+! Total: 47500
 ! Upstream: v2fly/domain-list-community data/category-ads
 
 ||00-gov.cn^
@@ -3759,6 +3759,7 @@
 ||adsbr.info^
 ||adsbro.com^
 ||adsbrook.com^
+||adsbygoogle.com^
 ||adsc.wasu.tv^
 ||adscale.de^
 ||adscampaign.net^
@@ -15174,6 +15175,7 @@
 ||effectivelyreport.com^
 ||effectivemeasure.com^
 ||effectivemeasure.net^
+||effirst.com^
 ||efhlntnvpzi.com^
 ||efhseqgqgl.com^
 ||eficdbhnojt.com^
@@ -18819,6 +18821,7 @@
 ||googlefiber.net^
 ||googlefinland.com^
 ||googleflights-cn.net^
+||googlegroups.com^
 ||googlemail.com^
 ||googlemaps.com^
 ||googleme.eu^

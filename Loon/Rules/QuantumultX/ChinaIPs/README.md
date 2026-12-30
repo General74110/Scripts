@@ -98,6 +98,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 - `https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt`
 - `https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt`
 
-当前规则统计：IP-CIDR 14963，IP-CIDR6 6639，共 21602 条。
+当前规则统计：IP-CIDR 14963，IP-CIDR6 6655，共 21618 条。
 
 <!-- rules-upstream:end -->

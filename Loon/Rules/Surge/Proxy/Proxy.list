@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
-# UPDATED: 2026-12-30 08:59:50
+# UPDATED: 2026-12-31 02:46:46
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 29757
+# DOMAIN-SUFFIX: 29758
 # DOMAIN-KEYWORD: 26
 # USER-AGENT: 8
 # IP-CIDR: 96
 # IP-CIDR6: 4
-# TOTAL: 29900
+# TOTAL: 29901
 DOMAIN,api.waqi.info
 DOMAIN,aqi.aqicn.org
 DOMAIN,assets-priconne-redive-us.akamaized.net
@@ -27023,6 +27023,7 @@ DOMAIN-SUFFIX,vmwsalesrewards.com
 DOMAIN-SUFFIX,vmwservices.com
 DOMAIN-SUFFIX,vmwxw.com
 DOMAIN-SUFFIX,vnanchoi.ca
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vnet.link
 DOMAIN-SUFFIX,vnware.net
 DOMAIN-SUFFIX,voa.gov

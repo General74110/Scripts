@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://easylist.to/easylist/easyprivacy.txt
-# UPDATED: 2026-12-30 08:49:09
+# UPDATED: 2026-12-31 02:46:41
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 48379
-# TOTAL: 48387
+# DOMAIN-SUFFIX: 48387
+# TOTAL: 48395
 payload:
   - '+.0.0.0.0'
   - '+.0.0.0.1'
@@ -4838,6 +4838,7 @@ payload:
   - '+.adclear.net'
   - '+.adcontroll.com'
   - '+.adcrowd.com'
+  - '+.adddiv.com'
   - '+.addefend-platform.com'
   - '+.addfreestats.com'
   - '+.addictedattention.com'
@@ -6410,6 +6411,7 @@ payload:
   - '+.answerscloud.com'
   - '+.answerswave.com'
   - '+.antblz.mediaworld.it'
+  - '+.antcarter.com'
   - '+.anti-cheat.info'
   - '+.antiblock.info'
   - '+.antibot.wildberries.ru'
@@ -8481,6 +8483,7 @@ payload:
   - '+.bijkep.hotelesestelar.com'
   - '+.bijouxbee.com'
   - '+.bikeexerciser.com'
+  - '+.bikenapped.com'
   - '+.bikeparade.net'
   - '+.bikepaws.com'
   - '+.bikesboard.com'
@@ -11712,6 +11715,7 @@ payload:
   - '+.dancingmarmot.com'
   - '+.dandydune.com'
   - '+.dandyglow.com'
+  - '+.dangaholiday.com'
   - '+.danielsmoving.actonservice.com'
   - '+.danorenius.com'
   - '+.danv01ao0kdr2.cloudfront.net'
@@ -13018,6 +13022,7 @@ payload:
   - '+.distributors.balluff.com'
   - '+.disturbedquiet.com'
   - '+.dit.whatsapp.net.iberostar.com'
+  - '+.divadd.com'
   - '+.divolution.com'
   - '+.diypxh.tillys.com'
   - '+.djbztw.marimekko.com'
@@ -14761,6 +14766,7 @@ payload:
   - '+.esqjac.costakreuzfahrten.de'
   - '+.esqxrp.bonprix-fl.be'
   - '+.esri.nl.actonservice.com'
+  - '+.essaychambers.com'
   - '+.essaygiants.com'
   - '+.essayplanet.com'
   - '+.essayspin.com'
@@ -15538,6 +15544,7 @@ payload:
   - '+.firmasset.com'
   - '+.first-id.fr'
   - '+.firstendpoint.com'
+  - '+.firsthoodie.com'
   - '+.firsthoughtstudios.com'
   - '+.firstpac.actonservice.com'
   - '+.firstparty.alloyio.com'
@@ -33176,6 +33183,7 @@ payload:
   - '+.sensic.net'
   - '+.sensor.org.ua'
   - '+.sensorsdata.cn'
+  - '+.sensorysurvey.com'
   - '+.sentiment.icis.com'
   - '+.sentinelbi.com'
   - '+.sentinelp.com'

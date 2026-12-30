@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/google
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-31 02:46:42
 # DOMAIN: 261
-# DOMAIN-SUFFIX: 894
+# DOMAIN-SUFFIX: 896
 # DOMAIN-KEYWORD: 5
 # DOMAIN-REGEX: 2
 # PROCESS-NAME: 6
 # IP-CIDR: 4
 # IP-CIDR6: 1
-# TOTAL: 1173
+# TOTAL: 1175
 payload:
   - DOMAIN-KEYWORD,appspot
   - DOMAIN-KEYWORD,blogspot

@@ -135,6 +135,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/category-games`
 
-当前规则统计：DOMAIN 100，DOMAIN-KEYWORD 4，DOMAIN-REGEX 4，DOMAIN-SUFFIX 1136，IP-CIDR 58，共 1302 条。
+当前规则统计：DOMAIN 100，DOMAIN-KEYWORD 4，DOMAIN-REGEX 4，DOMAIN-SUFFIX 1137，IP-CIDR 58，共 1303 条。
 
 <!-- rules-upstream:end -->

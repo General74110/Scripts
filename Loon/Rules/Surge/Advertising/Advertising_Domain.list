@@ -3,16 +3,16 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads-all
 # UPSTREAM: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
-# UPDATED: 2026-12-30 08:59:36
+# UPDATED: 2026-12-31 02:46:27
 # DOMAIN: 17417
-# DOMAIN-SUFFIX: 315686
+# DOMAIN-SUFFIX: 315688
 # DOMAIN-KEYWORD: 278
 # DOMAIN-REGEX: 11
 # IP-CIDR: 486
 # IP-CIDR6: 3
 # AND: 1
 # URL-REGEX: 14
-# TOTAL: 333896
+# TOTAL: 333898
 .0.avmarket.rs
 .0.myikas.com
 .0.net.easyjet.com
@@ -18390,6 +18390,7 @@
 .adsbtrk.com
 .adsbuddy.net
 .adsbuyclick.com
+.adsbygoogle.com
 .adsbyt1.titus.one
 .adsc.wasu.tv
 .adscads.de
@@ -105558,6 +105559,7 @@
 .googlefiber.net
 .googlefinland.com
 .googleflights-cn.net
+.googlegroups.com
 .googlehm.cc
 .googlemail.com
 .googlemaps.com

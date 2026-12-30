@@ -2,11 +2,11 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/google
-# UPDATED: 2026-12-30 08:49:08
+# UPDATED: 2026-12-31 02:46:40
 # DOMAIN: 261
-# DOMAIN-SUFFIX: 894
+# DOMAIN-SUFFIX: 896
 # DOMAIN-KEYWORD: 1
-# TOTAL: 1156
+# TOTAL: 1158
 HOST,2mdn-cn.net,Chromecast
 HOST,2mdn.net,Chromecast
 HOST,admob-cn.com,Chromecast
@@ -281,6 +281,7 @@ HOST-SUFFIX,admeld.com,Chromecast
 HOST-SUFFIX,admob-cn.com,Chromecast
 HOST-SUFFIX,admob.com,Chromecast
 HOST-SUFFIX,ads.youtube.com,Chromecast
+HOST-SUFFIX,adsbygoogle.com,Chromecast
 HOST-SUFFIX,adsense.com,Chromecast
 HOST-SUFFIX,adsensecustomsearchads.com,Chromecast
 HOST-SUFFIX,adsenseformobileapps.com,Chromecast
@@ -759,6 +760,7 @@ HOST-SUFFIX,googleearth.com,Chromecast
 HOST-SUFFIX,googlefiber.com,Chromecast
 HOST-SUFFIX,googlefiber.net,Chromecast
 HOST-SUFFIX,googlefinland.com,Chromecast
+HOST-SUFFIX,googlegroups.com,Chromecast
 HOST-SUFFIX,googlemail.com,Chromecast
 HOST-SUFFIX,googlemaps.com,Chromecast
 HOST-SUFFIX,googleoptimize-cn.com,Chromecast

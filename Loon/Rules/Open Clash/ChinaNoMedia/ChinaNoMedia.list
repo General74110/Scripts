@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/cn
-# UPDATED: 2026-12-30 08:49:17
+# UPDATED: 2026-12-31 02:46:49
 # DOMAIN: 94
-# DOMAIN-SUFFIX: 9057
+# DOMAIN-SUFFIX: 9061
 # DOMAIN-KEYWORD: 9
 # DOMAIN-REGEX: 3
 # IP-CIDR: 11
 # IP-CIDR6: 4
-# TOTAL: 9178
+# TOTAL: 9182
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,ads3-normal-hl.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
@@ -1729,6 +1729,7 @@ DOMAIN-SUFFIX,carnoc.com
 DOMAIN-SUFFIX,cas.cn
 DOMAIN-SUFFIX,cas.org
 DOMAIN-SUFFIX,casarte.com
+DOMAIN-SUFFIX,cass.cn
 DOMAIN-SUFFIX,cb.baidu.com
 DOMAIN-SUFFIX,cbern.com.cn
 DOMAIN-SUFFIX,cbjq.com
@@ -3072,6 +3073,7 @@ DOMAIN-SUFFIX,eduyun.cn
 DOMAIN-SUFFIX,eebbk.com
 DOMAIN-SUFFIX,eebbk.net
 DOMAIN-SUFFIX,eeyy.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,eflycloud.com
 DOMAIN-SUFFIX,efunds.com.cn
 DOMAIN-SUFFIX,ehaier.com
@@ -5894,6 +5896,7 @@ DOMAIN-SUFFIX,nfoservers.com
 DOMAIN-SUFFIX,nga.cn
 DOMAIN-SUFFIX,ngabbs.com
 DOMAIN-SUFFIX,ngacn.cc
+DOMAIN-SUFFIX,ngarihealth.com
 DOMAIN-SUFFIX,nia-teams.com
 DOMAIN-SUFFIX,nic.xin
 DOMAIN-SUFFIX,nicaifu.com
@@ -6059,6 +6062,7 @@ DOMAIN-SUFFIX,originalstatic.com
 DOMAIN-SUFFIX,originalvod.com
 DOMAIN-SUFFIX,osapublishing.org
 DOMAIN-SUFFIX,osbdf.com
+DOMAIN-SUFFIX,oschina.cn
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,oshwhub.com
 DOMAIN-SUFFIX,oss-ap-northeast-1.aliyuncs.com

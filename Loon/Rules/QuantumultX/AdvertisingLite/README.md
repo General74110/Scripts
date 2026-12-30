@@ -106,6 +106,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 Lite 为原作者精简版，无精确对应上游，与 category-ads 取并集。
 
-当前规则统计：AND 1，DOMAIN 24735，DOMAIN-KEYWORD 187，DOMAIN-REGEX 11，DOMAIN-SUFFIX 22762，IP-CIDR 186，IP-CIDR6 1，URL-REGEX 2，共 47885 条。
+当前规则统计：AND 1，DOMAIN 24735，DOMAIN-KEYWORD 187，DOMAIN-REGEX 11，DOMAIN-SUFFIX 22765，IP-CIDR 186，IP-CIDR6 1，URL-REGEX 2，共 47888 条。
 
 <!-- rules-upstream:end -->

@@ -1,8 +1,8 @@
 ! Title: Advertising
 ! Author: blackmatrix7 (original), maintained by General74110
 ! Homepage: https://github.com/General74110/Scripts
-! Updated: 2026-12-30 08:48:52
-! Total: 333103
+! Updated: 2026-12-31 02:46:20
+! Total: 333105
 ! Upstream: v2fly/domain-list-community data/category-ads-all
 ! Upstream: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 
@@ -19599,6 +19599,7 @@
 ||adsbtrk.com^
 ||adsbuddy.net^
 ||adsbuyclick.com^
+||adsbygoogle.com^
 ||adsbyt1.titus.one^
 ||adsc.wasu.tv^
 ||adscads.de^
@@ -110934,6 +110935,7 @@
 ||googlefiber.net^
 ||googlefinland.com^
 ||googleflights-cn.net^
+||googlegroups.com^
 ||googlehm.cc^
 ||googlemail.com^
 ||googlemaps.com^

@@ -123,7 +123,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/alibaba`
 
-当前规则统计：DOMAIN 5，DOMAIN-SUFFIX 466，IP-CIDR 53，IP-CIDR6 1，PROCESS-NAME 1，共 526 条。
+当前规则统计：DOMAIN 5，DOMAIN-SUFFIX 467，IP-CIDR 53，IP-CIDR6 1，PROCESS-NAME 1，共 527 条。
 
 ### OpenClash / Mihomo 引用示例
 

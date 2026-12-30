@@ -2,11 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/hbo
-# UPDATED: 2026-12-30 08:49:10
-# DOMAIN: 1
+# UPDATED: 2026-12-31 02:46:42
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 65
 # PROCESS-NAME: 1
-# TOTAL: 67
+# TOTAL: 68
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN,wmff.warnermediacdn.com
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv

@@ -99,6 +99,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 AdGuard DNS filter 官方表。
 
-当前规则统计：DOMAIN 62，DOMAIN-SUFFIX 247742，共 247804 条。
+当前规则统计：DOMAIN 62，DOMAIN-SUFFIX 248042，共 248104 条。
 
 <!-- rules-upstream:end -->

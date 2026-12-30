@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://easylist.to/easylist/easyprivacy.txt
-# UPDATED: 2026-12-30 08:49:09
+# UPDATED: 2026-12-31 02:46:41
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 48379
-# TOTAL: 48387
+# DOMAIN-SUFFIX: 48387
+# TOTAL: 48395
 DOMAIN,109.123.233.251
 DOMAIN,185.193.38.148
 DOMAIN,34.215.155.61
@@ -4845,6 +4845,7 @@ DOMAIN-SUFFIX,adcanvas.com
 DOMAIN-SUFFIX,adclear.net
 DOMAIN-SUFFIX,adcontroll.com
 DOMAIN-SUFFIX,adcrowd.com
+DOMAIN-SUFFIX,adddiv.com
 DOMAIN-SUFFIX,addefend-platform.com
 DOMAIN-SUFFIX,addfreestats.com
 DOMAIN-SUFFIX,addictedattention.com
@@ -6417,6 +6418,7 @@ DOMAIN-SUFFIX,answers.teradata.se
 DOMAIN-SUFFIX,answerscloud.com
 DOMAIN-SUFFIX,answerswave.com
 DOMAIN-SUFFIX,antblz.mediaworld.it
+DOMAIN-SUFFIX,antcarter.com
 DOMAIN-SUFFIX,anti-cheat.info
 DOMAIN-SUFFIX,antiblock.info
 DOMAIN-SUFFIX,antibot.wildberries.ru
@@ -8488,6 +8490,7 @@ DOMAIN-SUFFIX,bigworldfashion.com
 DOMAIN-SUFFIX,bijkep.hotelesestelar.com
 DOMAIN-SUFFIX,bijouxbee.com
 DOMAIN-SUFFIX,bikeexerciser.com
+DOMAIN-SUFFIX,bikenapped.com
 DOMAIN-SUFFIX,bikeparade.net
 DOMAIN-SUFFIX,bikepaws.com
 DOMAIN-SUFFIX,bikesboard.com
@@ -11719,6 +11722,7 @@ DOMAIN-SUFFIX,dampdock.com
 DOMAIN-SUFFIX,dancingmarmot.com
 DOMAIN-SUFFIX,dandydune.com
 DOMAIN-SUFFIX,dandyglow.com
+DOMAIN-SUFFIX,dangaholiday.com
 DOMAIN-SUFFIX,danielsmoving.actonservice.com
 DOMAIN-SUFFIX,danorenius.com
 DOMAIN-SUFFIX,danv01ao0kdr2.cloudfront.net
@@ -13025,6 +13029,7 @@ DOMAIN-SUFFIX,distributiontomatoes.com
 DOMAIN-SUFFIX,distributors.balluff.com
 DOMAIN-SUFFIX,disturbedquiet.com
 DOMAIN-SUFFIX,dit.whatsapp.net.iberostar.com
+DOMAIN-SUFFIX,divadd.com
 DOMAIN-SUFFIX,divolution.com
 DOMAIN-SUFFIX,diypxh.tillys.com
 DOMAIN-SUFFIX,djbztw.marimekko.com
@@ -14768,6 +14773,7 @@ DOMAIN-SUFFIX,espy.boehs.org
 DOMAIN-SUFFIX,esqjac.costakreuzfahrten.de
 DOMAIN-SUFFIX,esqxrp.bonprix-fl.be
 DOMAIN-SUFFIX,esri.nl.actonservice.com
+DOMAIN-SUFFIX,essaychambers.com
 DOMAIN-SUFFIX,essaygiants.com
 DOMAIN-SUFFIX,essayplanet.com
 DOMAIN-SUFFIX,essayspin.com
@@ -15545,6 +15551,7 @@ DOMAIN-SUFFIX,fireworkcamp.com
 DOMAIN-SUFFIX,firmasset.com
 DOMAIN-SUFFIX,first-id.fr
 DOMAIN-SUFFIX,firstendpoint.com
+DOMAIN-SUFFIX,firsthoodie.com
 DOMAIN-SUFFIX,firsthoughtstudios.com
 DOMAIN-SUFFIX,firstpac.actonservice.com
 DOMAIN-SUFFIX,firstparty.alloyio.com
@@ -33183,6 +33190,7 @@ DOMAIN-SUFFIX,sense.cliexa.com
 DOMAIN-SUFFIX,sensic.net
 DOMAIN-SUFFIX,sensor.org.ua
 DOMAIN-SUFFIX,sensorsdata.cn
+DOMAIN-SUFFIX,sensorysurvey.com
 DOMAIN-SUFFIX,sentiment.icis.com
 DOMAIN-SUFFIX,sentinelbi.com
 DOMAIN-SUFFIX,sentinelp.com

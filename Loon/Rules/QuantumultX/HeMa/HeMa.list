@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/alibaba
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-31 02:46:43
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 472
-# TOTAL: 477
+# DOMAIN-SUFFIX: 473
+# TOTAL: 478
 HOST,account-cn.alibabacloud.com,HeMa
 HOST,api.alibabacloud.com,HeMa
 HOST,cn.alibabacloud.com,HeMa
@@ -219,6 +219,7 @@ HOST-SUFFIX,dratio.com,HeMa
 HOST-SUFFIX,dualstack-logs.amap.com,HeMa
 HOST-SUFFIX,duanqu.com,HeMa
 HOST-SUFFIX,e.stat.ykimg.com,HeMa
+HOST-SUFFIX,effirst.com,HeMa
 HOST-SUFFIX,ele.me,HeMa
 HOST-SUFFIX,ele.to,HeMa
 HOST-SUFFIX,eleme.cn,HeMa

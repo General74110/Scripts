@@ -96,7 +96,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 - `v2fly/domain-list-community data/category-scholar-!cn`
 - `v2fly/domain-list-community data/category-scholar-cn`
 
-当前规则统计：DOMAIN 90，DOMAIN-SUFFIX 491，共 581 条。
+当前规则统计：DOMAIN 90，DOMAIN-SUFFIX 492，共 582 条。
 
 ### OpenClash / Mihomo 引用示例
 

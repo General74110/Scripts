@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-31 02:46:46
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 29757
+# DOMAIN-SUFFIX: 29758
 # DOMAIN-KEYWORD: 26
 # IP-CIDR: 96
 # IP-CIDR6: 4
-# TOTAL: 29892
+# TOTAL: 29893
 payload:
   - DOMAIN-KEYWORD,1drv
   - DOMAIN-KEYWORD,1e100

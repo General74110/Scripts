@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/cn
-# UPDATED: 2026-12-30 08:49:17
+# UPDATED: 2026-12-31 02:46:49
 # DOMAIN: 94
-# DOMAIN-SUFFIX: 9057
+# DOMAIN-SUFFIX: 9061
 # DOMAIN-KEYWORD: 9
 # DOMAIN-REGEX: 3
 # IP-CIDR: 11
 # IP-CIDR6: 4
-# TOTAL: 9178
+# TOTAL: 9182
 payload:
   - '+.00cdn.com'
   - '+.0123456789.com'
@@ -1636,6 +1636,7 @@ payload:
   - '+.cas.cn'
   - '+.cas.org'
   - '+.casarte.com'
+  - '+.cass.cn'
   - '+.cb.baidu.com'
   - '+.cbern.com.cn'
   - '+.cbjq.com'
@@ -2979,6 +2980,7 @@ payload:
   - '+.eebbk.com'
   - '+.eebbk.net'
   - '+.eeyy.com'
+  - '+.effirst.com'
   - '+.eflycloud.com'
   - '+.efunds.com.cn'
   - '+.ehaier.com'
@@ -5801,6 +5803,7 @@ payload:
   - '+.nga.cn'
   - '+.ngabbs.com'
   - '+.ngacn.cc'
+  - '+.ngarihealth.com'
   - '+.nia-teams.com'
   - '+.nic.xin'
   - '+.nicaifu.com'
@@ -5966,6 +5969,7 @@ payload:
   - '+.originalvod.com'
   - '+.osapublishing.org'
   - '+.osbdf.com'
+  - '+.oschina.cn'
   - '+.oschina.net'
   - '+.oshwhub.com'
   - '+.oss-ap-northeast-1.aliyuncs.com'

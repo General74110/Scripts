@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/cn
-# UPDATED: 2026-12-30 08:49:17
+# UPDATED: 2026-12-31 02:46:49
 # DOMAIN: 94
-# DOMAIN-SUFFIX: 9057
+# DOMAIN-SUFFIX: 9061
 # DOMAIN-KEYWORD: 9
 # USER-AGENT: 31
 # IP-CIDR: 11
 # IP-CIDR6: 4
-# TOTAL: 9206
+# TOTAL: 9210
 HOST,account-cn.alibabacloud.com,ChinaNoMedia
 HOST,ads3-normal-hl.zijieapi.com,ChinaNoMedia
 HOST,ads3-normal.zijieapi.com,ChinaNoMedia
@@ -1729,6 +1729,7 @@ HOST-SUFFIX,carnoc.com,ChinaNoMedia
 HOST-SUFFIX,cas.cn,ChinaNoMedia
 HOST-SUFFIX,cas.org,ChinaNoMedia
 HOST-SUFFIX,casarte.com,ChinaNoMedia
+HOST-SUFFIX,cass.cn,ChinaNoMedia
 HOST-SUFFIX,cb.baidu.com,ChinaNoMedia
 HOST-SUFFIX,cbern.com.cn,ChinaNoMedia
 HOST-SUFFIX,cbjq.com,ChinaNoMedia
@@ -3072,6 +3073,7 @@ HOST-SUFFIX,eduyun.cn,ChinaNoMedia
 HOST-SUFFIX,eebbk.com,ChinaNoMedia
 HOST-SUFFIX,eebbk.net,ChinaNoMedia
 HOST-SUFFIX,eeyy.com,ChinaNoMedia
+HOST-SUFFIX,effirst.com,ChinaNoMedia
 HOST-SUFFIX,eflycloud.com,ChinaNoMedia
 HOST-SUFFIX,efunds.com.cn,ChinaNoMedia
 HOST-SUFFIX,ehaier.com,ChinaNoMedia
@@ -5894,6 +5896,7 @@ HOST-SUFFIX,nfoservers.com,ChinaNoMedia
 HOST-SUFFIX,nga.cn,ChinaNoMedia
 HOST-SUFFIX,ngabbs.com,ChinaNoMedia
 HOST-SUFFIX,ngacn.cc,ChinaNoMedia
+HOST-SUFFIX,ngarihealth.com,ChinaNoMedia
 HOST-SUFFIX,nia-teams.com,ChinaNoMedia
 HOST-SUFFIX,nic.xin,ChinaNoMedia
 HOST-SUFFIX,nicaifu.com,ChinaNoMedia
@@ -6059,6 +6062,7 @@ HOST-SUFFIX,originalstatic.com,ChinaNoMedia
 HOST-SUFFIX,originalvod.com,ChinaNoMedia
 HOST-SUFFIX,osapublishing.org,ChinaNoMedia
 HOST-SUFFIX,osbdf.com,ChinaNoMedia
+HOST-SUFFIX,oschina.cn,ChinaNoMedia
 HOST-SUFFIX,oschina.net,ChinaNoMedia
 HOST-SUFFIX,oshwhub.com,ChinaNoMedia
 HOST-SUFFIX,oss-ap-northeast-1.aliyuncs.com,ChinaNoMedia

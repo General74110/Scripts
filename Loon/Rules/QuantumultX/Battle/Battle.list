@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/blizzard
-# UPDATED: 2026-12-30 08:49:01
+# UPDATED: 2026-12-31 02:46:30
 # DOMAIN: 10
-# DOMAIN-SUFFIX: 17
-# TOTAL: 27
+# DOMAIN-SUFFIX: 18
+# TOTAL: 28
 HOST,blizzard.nefficient.co.kr,Battle
 HOST,blizzcon-a.akamaihd.net,Battle
 HOST,blzddist1-a.akamaihd.net,Battle
@@ -21,6 +21,7 @@ HOST-SUFFIX,battlenet.com.cn,Battle
 HOST-SUFFIX,blizzard.com,Battle
 HOST-SUFFIX,blizzardgearstore.com,Battle
 HOST-SUFFIX,blz-contentstack.com,Battle
+HOST-SUFFIX,blzstatic.com,Battle
 HOST-SUFFIX,diablo.com,Battle
 HOST-SUFFIX,diablo3.com,Battle
 HOST-SUFFIX,diablo4.com,Battle

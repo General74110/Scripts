@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/alibaba
-# UPDATED: 2026-12-30 08:49:01
+# UPDATED: 2026-12-31 02:46:30
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 466
+# DOMAIN-SUFFIX: 467
 # PROCESS-NAME: 1
 # IP-CIDR: 53
 # IP-CIDR6: 1
-# TOTAL: 526
+# TOTAL: 527
 HOST,account-cn.alibabacloud.com,Alibaba
 HOST,api.alibabacloud.com,Alibaba
 HOST,cn.alibabacloud.com,Alibaba
@@ -222,6 +222,7 @@ HOST-SUFFIX,dratio.com,Alibaba
 HOST-SUFFIX,dualstack-logs.amap.com,Alibaba
 HOST-SUFFIX,duanqu.com,Alibaba
 HOST-SUFFIX,e.stat.ykimg.com,Alibaba
+HOST-SUFFIX,effirst.com,Alibaba
 HOST-SUFFIX,ele.me,Alibaba
 HOST-SUFFIX,ele.to,Alibaba
 HOST-SUFFIX,eleme.cn,Alibaba

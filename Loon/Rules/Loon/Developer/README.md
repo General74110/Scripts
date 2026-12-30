@@ -91,6 +91,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/category-dev`
 
-当前规则统计：DOMAIN 78，DOMAIN-REGEX 2，DOMAIN-SUFFIX 648，共 728 条。
+当前规则统计：DOMAIN 78，DOMAIN-REGEX 2，DOMAIN-SUFFIX 649，共 729 条。
 
 <!-- rules-upstream:end -->

@@ -487,6 +487,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 由 geolocation-cn 域名 + 中国 IP 段派生。注意 MetaCubeX 的 geosite:cn 源自本类移植版，不作上游以免循环。
 
-当前规则统计：DOMAIN 344，DOMAIN-KEYWORD 13，DOMAIN-REGEX 3，DOMAIN-SUFFIX 113270，IP-ASN 1，IP-CIDR 10794，IP-CIDR6 5372，PROCESS-NAME 12，USER-AGENT 65，共 129874 条。
+当前规则统计：DOMAIN 344，DOMAIN-KEYWORD 13，DOMAIN-REGEX 3，DOMAIN-SUFFIX 113273，IP-ASN 1，IP-CIDR 10794，IP-CIDR6 5388，PROCESS-NAME 12，USER-AGENT 65，共 129893 条。
 
 <!-- rules-upstream:end -->

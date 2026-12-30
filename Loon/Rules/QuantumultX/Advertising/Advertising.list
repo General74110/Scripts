@@ -3,15 +3,15 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads-all
 # UPSTREAM: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
-# UPDATED: 2026-12-30 08:48:57
+# UPDATED: 2026-12-31 02:46:26
 # DOMAIN: 17417
-# DOMAIN-SUFFIX: 315686
+# DOMAIN-SUFFIX: 315688
 # DOMAIN-KEYWORD: 278
 # IP-CIDR: 486
 # IP-CIDR6: 3
 # AND: 1
 # URL-REGEX: 14
-# TOTAL: 333885
+# TOTAL: 333887
 HOST,0.code.cotsta.ru,Advertising
 HOST,00-gov.cn,Advertising
 HOST,0026645142c89aeb1.com,Advertising
@@ -35806,6 +35806,7 @@ HOST-SUFFIX,adsbro.com,Advertising
 HOST-SUFFIX,adsbtrk.com,Advertising
 HOST-SUFFIX,adsbuddy.net,Advertising
 HOST-SUFFIX,adsbuyclick.com,Advertising
+HOST-SUFFIX,adsbygoogle.com,Advertising
 HOST-SUFFIX,adsbyt1.titus.one,Advertising
 HOST-SUFFIX,adsc.wasu.tv,Advertising
 HOST-SUFFIX,adscads.de,Advertising
@@ -122974,6 +122975,7 @@ HOST-SUFFIX,googlefiber.com,Advertising
 HOST-SUFFIX,googlefiber.net,Advertising
 HOST-SUFFIX,googlefinland.com,Advertising
 HOST-SUFFIX,googleflights-cn.net,Advertising
+HOST-SUFFIX,googlegroups.com,Advertising
 HOST-SUFFIX,googlehm.cc,Advertising
 HOST-SUFFIX,googlemail.com,Advertising
 HOST-SUFFIX,googlemaps.com,Advertising
