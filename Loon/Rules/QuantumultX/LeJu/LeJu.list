@@ -1,26 +1,84 @@
 # NAME: LeJu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:36
-# HOST-SUFFIX: 20
-# TOTAL: 20
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/sina
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 77
+# TOTAL: 77
 HOST-SUFFIX,91leju.cn,LeJu
 HOST-SUFFIX,91leju.com.cn,LeJu
 HOST-SUFFIX,91leju.net,LeJu
+HOST-SUFFIX,97973.com,LeJu
+HOST-SUFFIX,ad.sina.com.cn,LeJu
+HOST-SUFFIX,ad.us.sinaimg.cn,LeJu
+HOST-SUFFIX,adbox.sina.com.cn,LeJu
+HOST-SUFFIX,adimg.mobile.sina.cn,LeJu
+HOST-SUFFIX,adimg.uve.weibo.com,LeJu
+HOST-SUFFIX,ads.sina.com,LeJu
+HOST-SUFFIX,alitui.weibo.com,LeJu
+HOST-SUFFIX,beacon.sina.com.cn,LeJu
+HOST-SUFFIX,biz.weibo.com,LeJu
+HOST-SUFFIX,click.uve.mobile.sina.cn,LeJu
+HOST-SUFFIX,click.uve.weibo.com,LeJu
 HOST-SUFFIX,dichan.com,LeJu
 HOST-SUFFIX,dichan.net,LeJu
 HOST-SUFFIX,esfimg.com,LeJu
 HOST-SUFFIX,fangdudu.com,LeJu
+HOST-SUFFIX,hk.weibo.com,LeJu
 HOST-SUFFIX,houseimg.com,LeJu
 HOST-SUFFIX,ileju.cn,LeJu
 HOST-SUFFIX,ileju.com,LeJu
 HOST-SUFFIX,jiajuimg.com,LeJu
+HOST-SUFFIX,krcom.cn,LeJu
 HOST-SUFFIX,leju.cn,LeJu
 HOST-SUFFIX,leju.com,LeJu
 HOST-SUFFIX,ljimg.com,LeJu
+HOST-SUFFIX,log.mix.sina.com.cn,LeJu
+HOST-SUFFIX,log.sina.cn,LeJu
+HOST-SUFFIX,log2.sina.cn,LeJu
+HOST-SUFFIX,mixer.sina.cn,LeJu
+HOST-SUFFIX,my.weibo.com,LeJu
+HOST-SUFFIX,overseas.weibo.com,LeJu
+HOST-SUFFIX,p4p.sina.com.cn,LeJu
+HOST-SUFFIX,picself.cn,LeJu
 HOST-SUFFIX,quanup.com,LeJu
+HOST-SUFFIX,rs.sinajs.cn,LeJu
+HOST-SUFFIX,sa.sina.cn,LeJu
+HOST-SUFFIX,sbeacon.sina.com.cn,LeJu
+HOST-SUFFIX,sdkclick.mobile.sina.cn,LeJu
+HOST-SUFFIX,sg.weibo.com,LeJu
+HOST-SUFFIX,sina,LeJu
+HOST-SUFFIX,sina.cn,LeJu
+HOST-SUFFIX,sina.com,LeJu
+HOST-SUFFIX,sina.com.cn,LeJu
+HOST-SUFFIX,sina.net,LeJu
+HOST-SUFFIX,sinaapp.com,LeJu
+HOST-SUFFIX,sinaedge.com,LeJu
+HOST-SUFFIX,sinaimg.cn,LeJu
+HOST-SUFFIX,sinaimg.com,LeJu
+HOST-SUFFIX,sinajs.cn,LeJu
+HOST-SUFFIX,sinajs.com,LeJu
+HOST-SUFFIX,slog.sina.cn,LeJu
+HOST-SUFFIX,slog.sina.com.cn,LeJu
 HOST-SUFFIX,sousea.com,LeJu
+HOST-SUFFIX,t.cn,LeJu
+HOST-SUFFIX,th.weibo.com,LeJu
+HOST-SUFFIX,tw.weibo.com,LeJu
+HOST-SUFFIX,us.weibo.com,LeJu
+HOST-SUFFIX,videoself.cn,LeJu
+HOST-SUFFIX,wapwbclick.mobile.sina.cn,LeJu
+HOST-SUFFIX,wbclick.mobile.sina.cn,LeJu
+HOST-SUFFIX,wbimg.cn,LeJu
+HOST-SUFFIX,wbimg.com,LeJu
+HOST-SUFFIX,wcdn.cn,LeJu
+HOST-SUFFIX,weibo,LeJu
+HOST-SUFFIX,weibo.cn,LeJu
+HOST-SUFFIX,weibo.com,LeJu
+HOST-SUFFIX,weibo.com.cn,LeJu
+HOST-SUFFIX,weibocdn.com,LeJu
+HOST-SUFFIX,weibopay.com,LeJu
 HOST-SUFFIX,xhaiwai.com,LeJu
 HOST-SUFFIX,xhwhouse.cn,LeJu
 HOST-SUFFIX,xhwhouse.com,LeJu
+HOST-SUFFIX,xn--9krt00a,LeJu
 HOST-SUFFIX,yiqisooimg.com,LeJu

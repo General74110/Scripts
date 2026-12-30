@@ -1,14 +1,9 @@
 # NAME: Asahi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:53
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/asahi
+# UPDATED: 2026-12-30 08:49:01
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 6
 # TOTAL: 7
-DOMAIN,asahishimbun.sc.omtrdc.net
-DOMAIN-SUFFIX,aiasahi.jp
-DOMAIN-SUFFIX,asagaku.com
-DOMAIN-SUFFIX,asahi.com
-DOMAIN-SUFFIX,asahicom.jp
-DOMAIN-SUFFIX,asakonet.co.jp
-DOMAIN-SUFFIX,nikkansports.com
+

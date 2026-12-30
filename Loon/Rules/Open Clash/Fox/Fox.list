@@ -1,17 +1,17 @@
 # NAME: Fox
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:58
-# DOMAIN-SUFFIX: 256
-# TOTAL: 256
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/fox
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 244
+# TOTAL: 245
+DOMAIN,foxnewsplayer-a.akamaihd.net
 DOMAIN-SUFFIX,afewmomentswith.com
 DOMAIN-SUFFIX,anidom.com
 DOMAIN-SUFFIX,bentobox.tv
 DOMAIN-SUFFIX,casoneexchange.com
-DOMAIN-SUFFIX,cdn-fox-networks-group-green.akamaized.net
 DOMAIN-SUFFIX,coronavirusnow.com
-DOMAIN-SUFFIX,d3cv4a9a9wh0bt.cloudfront.net
-DOMAIN-SUFFIX,dashasiafox.akamaized.net
 DOMAIN-SUFFIX,fox
 DOMAIN-SUFFIX,fox-corporation.com
 DOMAIN-SUFFIX,fox-news.com
@@ -56,7 +56,6 @@ DOMAIN-SUFFIX,foxacrossamerica.com
 DOMAIN-SUFFIX,foxaffiliateportal.com
 DOMAIN-SUFFIX,foxandfriends.com
 DOMAIN-SUFFIX,foxbet.com
-DOMAIN-SUFFIX,foxbroadcasting.zendesk.com
 DOMAIN-SUFFIX,foxbusiness.com
 DOMAIN-SUFFIX,foxbusiness.tv
 DOMAIN-SUFFIX,foxbusinessgo.com
@@ -112,16 +111,13 @@ DOMAIN-SUFFIX,foxnewslatino.com
 DOMAIN-SUFFIX,foxnewsmagazine.com
 DOMAIN-SUFFIX,foxnewsnetwork.com
 DOMAIN-SUFFIX,foxnewsopinion.com
-DOMAIN-SUFFIX,foxnewsplayer-a.akamaihd.net
 DOMAIN-SUFFIX,foxnewspodcasts.com
 DOMAIN-SUFFIX,foxnewspolitics.com
 DOMAIN-SUFFIX,foxnewsradio.com
 DOMAIN-SUFFIX,foxnewsrundown.com
 DOMAIN-SUFFIX,foxnewssunday.com
-DOMAIN-SUFFIX,foxnow.com
 DOMAIN-SUFFIX,foxon.com
 DOMAIN-SUFFIX,foxphiladelphia.com
-DOMAIN-SUFFIX,foxplay.com
 DOMAIN-SUFFIX,foxplus.com
 DOMAIN-SUFFIX,foxpoker.com
 DOMAIN-SUFFIX,foxrad.io
@@ -164,9 +160,6 @@ DOMAIN-SUFFIX,foxsports.net.br
 DOMAIN-SUFFIX,foxsports.pe
 DOMAIN-SUFFIX,foxsports.sv
 DOMAIN-SUFFIX,foxsports.uy
-DOMAIN-SUFFIX,foxsports01-i.akamaihd.net
-DOMAIN-SUFFIX,foxsports02-i.akamaihd.net
-DOMAIN-SUFFIX,foxsports03-i.akamaihd.net
 DOMAIN-SUFFIX,foxsports2.com
 DOMAIN-SUFFIX,foxsportsflorida.com
 DOMAIN-SUFFIX,foxsportsgo.com
@@ -189,8 +182,6 @@ DOMAIN-SUFFIX,foxweatherwatch.com
 DOMAIN-SUFFIX,fse.tv
 DOMAIN-SUFFIX,fssta.com
 DOMAIN-SUFFIX,fxn.ws
-DOMAIN-SUFFIX,fxnetwork.com
-DOMAIN-SUFFIX,fxnetworks.com
 DOMAIN-SUFFIX,geraldoatlarge.com
 DOMAIN-SUFFIX,gooddaychicago.com
 DOMAIN-SUFFIX,joeswall.com
@@ -229,7 +220,6 @@ DOMAIN-SUFFIX,myfoxtwincities.com
 DOMAIN-SUFFIX,myfoxzone.com
 DOMAIN-SUFFIX,myq2.com
 DOMAIN-SUFFIX,newsnowfox.com
-DOMAIN-SUFFIX,now.com
 DOMAIN-SUFFIX,orlandohurricane.com
 DOMAIN-SUFFIX,paradisehotelquizfox.com
 DOMAIN-SUFFIX,q13.com
@@ -247,14 +237,15 @@ DOMAIN-SUFFIX,speeddreamride.com
 DOMAIN-SUFFIX,speedfantasybid.com
 DOMAIN-SUFFIX,speedracegear.com
 DOMAIN-SUFFIX,speedxtra.com
-DOMAIN-SUFFIX,staticasiafox.akamaized.net
 DOMAIN-SUFFIX,teenchoice.com
 DOMAIN-SUFFIX,testonfox.com
 DOMAIN-SUFFIX,theclasshroom.com
 DOMAIN-SUFFIX,thefoxnation.com
 DOMAIN-SUFFIX,thegeorgiascene.com
-DOMAIN-SUFFIX,theplatform.com
-DOMAIN-SUFFIX,uplynk.com
+DOMAIN-SUFFIX,tubi.io
+DOMAIN-SUFFIX,tubi.tv
+DOMAIN-SUFFIX,tubi.video
+DOMAIN-SUFFIX,tubitv.com
 DOMAIN-SUFFIX,whatthefox.com
 DOMAIN-SUFFIX,whosthehost.com
 DOMAIN-SUFFIX,wofl.tv

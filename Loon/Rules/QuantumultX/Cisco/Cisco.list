@@ -1,9 +1,13 @@
 # NAME: Cisco
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# HOST-SUFFIX: 118
-# TOTAL: 118
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/cisco
+# UPDATED: 2026-12-30 08:49:08
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 119
+# TOTAL: 121
+HOST,cisco.evergage.com,Cisco
+HOST,ciscolivehls-i.akamaihd.net,Cisco
 HOST-SUFFIX,academynetriders.com,Cisco
 HOST-SUFFIX,app-dynamics.com,Cisco
 HOST-SUFFIX,appdynamics.co.uk,Cisco
@@ -23,7 +27,6 @@ HOST-SUFFIX,cisco-warrantyfinder.com,Cisco
 HOST-SUFFIX,cisco.cn,Cisco
 HOST-SUFFIX,cisco.com,Cisco
 HOST-SUFFIX,cisco.com.cn,Cisco
-HOST-SUFFIX,cisco.evergage.com,Cisco
 HOST-SUFFIX,cisco.mobi,Cisco
 HOST-SUFFIX,ciscoccservice.com,Cisco
 HOST-SUFFIX,ciscoconnectcloud.com,Cisco
@@ -39,7 +42,6 @@ HOST-SUFFIX,ciscoknowledgenetwork.com,Cisco
 HOST-SUFFIX,ciscolearningsociety.org,Cisco
 HOST-SUFFIX,ciscolearningsystem.com,Cisco
 HOST-SUFFIX,ciscolive.com,Cisco
-HOST-SUFFIX,ciscolivehls-i.akamaihd.net,Cisco
 HOST-SUFFIX,cisconetapp.com,Cisco
 HOST-SUFFIX,cisconetspace.com,Cisco
 HOST-SUFFIX,cisconetspace.info,Cisco
@@ -90,15 +92,18 @@ HOST-SUFFIX,netacad.net,Cisco
 HOST-SUFFIX,network-auth.cn,Cisco
 HOST-SUFFIX,observable.net,Cisco
 HOST-SUFFIX,obsrvbl.com,Cisco
+HOST-SUFFIX,opendns.com,Cisco
 HOST-SUFFIX,parstream.com,Cisco
 HOST-SUFFIX,parstream.net,Cisco
 HOST-SUFFIX,parstream.org,Cisco
 HOST-SUFFIX,services-exchange.com,Cisco
+HOST-SUFFIX,splunk.com,Cisco
 HOST-SUFFIX,static-cisco.com,Cisco
 HOST-SUFFIX,tail-f.com,Cisco
 HOST-SUFFIX,tailf.com,Cisco
 HOST-SUFFIX,tandberg-china.com,Cisco
 HOST-SUFFIX,tandberg.com,Cisco
+HOST-SUFFIX,umbrella.com,Cisco
 HOST-SUFFIX,versly.com,Cisco
 HOST-SUFFIX,videochampion.com,Cisco
 HOST-SUFFIX,virtuata.com,Cisco

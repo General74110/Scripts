@@ -1,10 +1,11 @@
 # NAME: Nintendo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-05-04 02:19:07
-# DOMAIN-SUFFIX: 125
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/nintendo
+# UPDATED: 2026-12-30 08:49:12
+# DOMAIN-SUFFIX: 124
 # IP-CIDR: 1
-# TOTAL: 126
+# TOTAL: 125
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,ac-pocketcamp.com
 DOMAIN-SUFFIX,amiibo.com
@@ -37,6 +38,7 @@ DOMAIN-SUFFIX,mariosupersluggers.com
 DOMAIN-SUFFIX,miitomo.com
 DOMAIN-SUFFIX,miitomo.com.cn
 DOMAIN-SUFFIX,miiverse.com
+DOMAIN-SUFFIX,nentindo.net
 DOMAIN-SUFFIX,newsupermariobrosu.com
 DOMAIN-SUFFIX,nintendo-europe-sales.com
 DOMAIN-SUFFIX,nintendo-europe.com
@@ -48,7 +50,6 @@ DOMAIN-SUFFIX,nintendo.co.kr
 DOMAIN-SUFFIX,nintendo.co.uk
 DOMAIN-SUFFIX,nintendo.co.za
 DOMAIN-SUFFIX,nintendo.com
-DOMAIN-SUFFIX,nintendo.com.au
 DOMAIN-SUFFIX,nintendo.com.hk
 DOMAIN-SUFFIX,nintendo.com.pt
 DOMAIN-SUFFIX,nintendo.de
@@ -58,7 +59,6 @@ DOMAIN-SUFFIX,nintendo.eu
 DOMAIN-SUFFIX,nintendo.fi
 DOMAIN-SUFFIX,nintendo.fr
 DOMAIN-SUFFIX,nintendo.it
-DOMAIN-SUFFIX,nintendo.jp
 DOMAIN-SUFFIX,nintendo.net
 DOMAIN-SUFFIX,nintendo.nl
 DOMAIN-SUFFIX,nintendo.no
@@ -78,7 +78,6 @@ DOMAIN-SUFFIX,nintendoswitch.com
 DOMAIN-SUFFIX,nintendoswitch.com.cn
 DOMAIN-SUFFIX,nintendoswitch.net
 DOMAIN-SUFFIX,nintendoswitchtogether.com
-DOMAIN-SUFFIX,nintendowifi.net
 DOMAIN-SUFFIX,nintendowii.com
 DOMAIN-SUFFIX,personaltrainermath.com
 DOMAIN-SUFFIX,playnintendo.com
@@ -86,6 +85,7 @@ DOMAIN-SUFFIX,pokedex3d.com
 DOMAIN-SUFFIX,pokemon-moon.com
 DOMAIN-SUFFIX,pokemon-sun.com
 DOMAIN-SUFFIX,pokemon-sunmoon.com
+DOMAIN-SUFFIX,pokemon-unitepgame.com
 DOMAIN-SUFFIX,pokemon.com
 DOMAIN-SUFFIX,pokemonbank.com
 DOMAIN-SUFFIX,pokemonblackwhite.com
@@ -130,4 +130,4 @@ DOMAIN-SUFFIX,xenoblade.com
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net
 DOMAIN-SUFFIX,yoshisnewisland.com
-IP-CIDR,35.192.0.0/12,no-resolve
+IP-CIDR,35.192.0.0/12

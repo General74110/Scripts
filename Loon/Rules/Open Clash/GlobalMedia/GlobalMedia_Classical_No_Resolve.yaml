@@ -1,74 +1,180 @@
 # NAME: GlobalMedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:08:06
-# DOMAIN: 37
-# DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 1275
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+# UPSTREAM: v2fly/domain-list-community data/category-media
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 112
+# DOMAIN-SUFFIX: 2451
+# DOMAIN-KEYWORD: 28
+# PROCESS-NAME: 3
 # IP-CIDR: 918
 # IP-CIDR6: 6
-# PROCESS-NAME: 3
-# TOTAL: 2265
+# URL-REGEX: 1
+# TOTAL: 3519
 payload:
+  - DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
   - DOMAIN,ai.google.dev
   - DOMAIN,aistudio.google.com
   - DOMAIN,akmcdnoversea-tw.inter.ptqy.gitv.tv
+  - DOMAIN,aod-dash-uk-live.akamaized.net
+  - DOMAIN,aod-hls-uk-live.akamaized.net
+  - DOMAIN,aod-pod-uk-live.akamaized.net
   - DOMAIN,api.githubcopilot.com
   - DOMAIN,api.groq.com
   - DOMAIN,api.okzy.tv
   - DOMAIN,api.together.xyz
+  - DOMAIN,api.viu.now.com
   - DOMAIN,apm-misaka.biliapi.net
   - DOMAIN,apple.comscoreresearch.com
+  - DOMAIN,as-dash-uk-live.akamaized.net
+  - DOMAIN,as-hls-uk-live.akamaized.net
+  - DOMAIN,asahishimbun.sc.omtrdc.net
+  - DOMAIN,atv-ps.amazon.com
+  - DOMAIN,avodmp4s3ww-a.akamaihd.net
+  - DOMAIN,bahamut.akamaized.net
   - DOMAIN,bcbolt446c5271-a.akamaihd.net
+  - DOMAIN,bcbolthboa-a.akamaihd.net
+  - DOMAIN,cbsi.live.ott.irdeto.com
+  - DOMAIN,cbsplaylistserver.aws.syncbak.com
+  - DOMAIN,cbsservice.aws.syncbak.com
+  - DOMAIN,cdn.registerdisney.go.com
+  - DOMAIN,cf-images.ap-southeast-1.prod.boltdns.net
   - DOMAIN,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv
   - DOMAIN,console.groq.com
+  - DOMAIN,content.jwplatform.com
   - DOMAIN,copilot-proxy.githubusercontent.com
   - DOMAIN,cs428.wpc.edgecastcdn.net
+  - DOMAIN,d151l6v8er5bdm.cloudfront.net
+  - DOMAIN,d1k2us671qcoau.cloudfront.net
+  - DOMAIN,d1v5ir2lpwr8os.cloudfront.net
+  - DOMAIN,d1xfray82862hr.cloudfront.net
+  - DOMAIN,d22qjgkvxw22r6.cloudfront.net
+  - DOMAIN,d25xi40x97liuc.cloudfront.net
+  - DOMAIN,d27xxe7juh1us6.cloudfront.net
+  - DOMAIN,d2anahhhmp1ffz.cloudfront.net
+  - DOMAIN,d3196yreox78o9.cloudfront.net
+  - DOMAIN,d349g9zuie06uo.cloudfront.net
+  - DOMAIN,d3c7rimkq79yfu.cloudfront.net
+  - DOMAIN,dai3fd1oh325y.cloudfront.net
   - DOMAIN,dashasiafox.akamaized.netflix
   - DOMAIN,daznfeeds.com.edgekey.net
   - DOMAIN,dca-lm-livedazn.secure.footprint.net
+  - DOMAIN,deutschewelle.h-cdn.com
+  - DOMAIN,dfp6rglgjqszk.cloudfront.net
+  - DOMAIN,dmqdd6hw24ucf.cloudfront.net
   - DOMAIN,e13252.dscg.akamaiedge.net
+  - DOMAIN,edge.api.brightcove.com
   - DOMAIN,edge.cwtv-vod-ext.top.comcast.net
+  - DOMAIN,foxnewsplayer-a.akamaihd.net
+  - DOMAIN,gamer-cds.cdn.hinet.net
+  - DOMAIN,gamer2-cds.cdn.hinet.net
   - DOMAIN,generativelanguage.googleapis.com
   - DOMAIN,gspe1-ssl.ls.apple.com
   - DOMAIN,h-dazn.online-metrix.net
   - DOMAIN,h-netflix.online-metrix.net
   - DOMAIN,hamifans.emome.net
+  - DOMAIN,hboasia1-i.akamaihd.net
+  - DOMAIN,hboasia2-i.akamaihd.net
+  - DOMAIN,hboasia3-i.akamaihd.net
+  - DOMAIN,hboasia4-i.akamaihd.net
+  - DOMAIN,hboasia5-i.akamaihd.net
+  - DOMAIN,hboasialive.akamaized.net
+  - DOMAIN,hbogoprod-vod.akamaized.net
+  - DOMAIN,hbolb.onwardsmg.com
+  - DOMAIN,hbounify-prod.evergent.com
+  - DOMAIN,himalaya-exchange.zendesk.com
   - DOMAIN,hulu.com.c.footprint.net
   - DOMAIN,hulu.map.fastly.net
   - DOMAIN,images-daznservices-com.cdn.ampproject.org
   - DOMAIN,itvpnpmobile-a.akamaihd.net
+  - DOMAIN,kktv-theater.kk.stream
   - DOMAIN,ktpx.amazon.com
+  - DOMAIN,link.theplatform.com
+  - DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
+  - DOMAIN,music.youtube.com
+  - DOMAIN,mytvsuperlimited.hb.omtrdc.net
+  - DOMAIN,mytvsuperlimited.sc.omtrdc.net
+  - DOMAIN,netflix.com.edgesuite.net
   - DOMAIN,news-client.apple.com
   - DOMAIN,news-edge.apple.com
   - DOMAIN,news-events.apple.com
   - DOMAIN,notebooklm.google.com
+  - DOMAIN,np-edge.itunes.apple.com
   - DOMAIN,ocvideo.apple.com
+  - DOMAIN,play-edge.itunes.apple.com
+  - DOMAIN,players.brightcove.net
   - DOMAIN,rpg.pic-imges.com
   - DOMAIN,rthklive2-lh.akamaihd.net
+  - DOMAIN,s3-ap-southeast-1.amazonaws.com
   - DOMAIN,sydney.bing.com
+  - DOMAIN,theater-kktv.cdn.hinet.net
+  - DOMAIN,ve-dash-uk-live.akamaized.net
+  - DOMAIN,ve-uhd-push-uk-live.akamaized.net
+  - DOMAIN,videos-f.jwpsrv.com
+  - DOMAIN,vod-dash-uk-live.akamaized.net
+  - DOMAIN,vod-dash-ww-live.akamaized.net
+  - DOMAIN,vod-hls-uk-live.akamaized.net
+  - DOMAIN,vod-sub-uk-live.akamaized.net
+  - DOMAIN,vod-thumb-uk-live.akamaized.net
+  - DOMAIN,vod-thumb-ww-live.akamaized.net
+  - DOMAIN,vs-cmaf-push-uk-live.akamaized.net
+  - DOMAIN,vs-cmaf-pushb-ww-live.akamaized.net
+  - DOMAIN,vs-hls-push-uk-live.akamaized.net
+  - DOMAIN,vs-hls-pushb-uk-live.akamaized.net
+  - DOMAIN,youtubei.googleapis.com
+  - DOMAIN,yt3.ggpht.com
+  - DOMAIN,zeenews-fonts.s3.amazonaws.com
   - DOMAIN-SUFFIX,112263.com
+  - DOMAIN-SUFFIX,1917live.red
+  - DOMAIN-SUFFIX,1degree.com.au
+  - DOMAIN-SUFFIX,1prime.ru
   - DOMAIN-SUFFIX,20thcenturystudios.com.au
   - DOMAIN-SUFFIX,20thcenturystudios.com.br
   - DOMAIN-SUFFIX,20thcenturystudios.jp
+  - DOMAIN-SUFFIX,47gyosei.jp
+  - DOMAIN-SUFFIX,47news.jp
   - DOMAIN-SUFFIX,4gtv.tv
   - DOMAIN-SUFFIX,5itv.tv
+  - DOMAIN-SUFFIX,6park.com
+  - DOMAIN-SUFFIX,6parkbbs.com
+  - DOMAIN-SUFFIX,6parknews.com
+  - DOMAIN-SUFFIX,881903.com
+  - DOMAIN-SUFFIX,9cdn.net
+  - DOMAIN-SUFFIX,9nation.com.au
+  - DOMAIN-SUFFIX,9news.com.au
+  - DOMAIN-SUFFIX,9now.com.au
+  - DOMAIN-SUFFIX,9to5google.com
+  - DOMAIN-SUFFIX,9to5mac.com
+  - DOMAIN-SUFFIX,9to5terminal.com
+  - DOMAIN-SUFFIX,9to5toys.com
   - DOMAIN-SUFFIX,abc-studios.com
   - DOMAIN-SUFFIX,abc.com
   - DOMAIN-SUFFIX,abema-tv.com
   - DOMAIN-SUFFIX,abema.io
   - DOMAIN-SUFFIX,abema.tv
+  - DOMAIN-SUFFIX,aboluowang.com
   - DOMAIN-SUFFIX,aboutamazon.com
+  - DOMAIN-SUFFIX,actualidad-rt.com
+  - DOMAIN-SUFFIX,adelaidenow.com.au
+  - DOMAIN-SUFFIX,adhelpnews.com
   - DOMAIN-SUFFIX,adobedtm.com
   - DOMAIN-SUFFIX,adventuresbydisney.com
   - DOMAIN-SUFFIX,adx.promo
   - DOMAIN-SUFFIX,afewmomentswith.com
   - DOMAIN-SUFFIX,afp.com
   - DOMAIN-SUFFIX,afpforum.com
+  - DOMAIN-SUFFIX,agendaweek.com
+  - DOMAIN-SUFFIX,ahilesva.info
   - DOMAIN-SUFFIX,ai.azure.com
+  - DOMAIN-SUFFIX,aiasahi.jp
   - DOMAIN-SUFFIX,aiv-cdn.net
   - DOMAIN-SUFFIX,aiv-delivery.net
+  - DOMAIN-SUFFIX,ajplus.net
   - DOMAIN-SUFFIX,akamaized.net
+  - DOMAIN-SUFFIX,aljazeera.com
+  - DOMAIN-SUFFIX,aljazeera.net
+  - DOMAIN-SUFFIX,am730.com.hk
   - DOMAIN-SUFFIX,amazon.jobs
   - DOMAIN-SUFFIX,amazonaws.co.uk
   - DOMAIN-SUFFIX,amazonaws.com
@@ -91,12 +197,39 @@ payload:
   - DOMAIN-SUFFIX,amerikayidzayn.com
   - DOMAIN-SUFFIX,amerikiskhma.com
   - DOMAIN-SUFFIX,amlg.io
+  - DOMAIN-SUFFIX,androidauthority.com
+  - DOMAIN-SUFFIX,androidpolice.com
+  - DOMAIN-SUFFIX,andysparis.com
   - DOMAIN-SUFFIX,anidom.com
+  - DOMAIN-SUFFIX,anm.co.uk
   - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,ap.org
+  - DOMAIN-SUFFIX,apexprint.com.hk
+  - DOMAIN-SUFFIX,api.news
   - DOMAIN-SUFFIX,api.tv.colnv.com
+  - DOMAIN-SUFFIX,apnews.com
   - DOMAIN-SUFFIX,apple.news
+  - DOMAIN-SUFFIX,appledaily.com
+  - DOMAIN-SUFFIX,appledaily.com.hk
+  - DOMAIN-SUFFIX,appledaily.com.tw
+  - DOMAIN-SUFFIX,appledaily.hk
+  - DOMAIN-SUFFIX,applefruity.com
+  - DOMAIN-SUFFIX,applehealth.com.hk
+  - DOMAIN-SUFFIX,appleinsider.com
   - DOMAIN-SUFFIX,applemusic.com
+  - DOMAIN-SUFFIX,arabicrt.ru
+  - DOMAIN-SUFFIX,aranzadi.es
+  - DOMAIN-SUFFIX,arctic.ru
+  - DOMAIN-SUFFIX,artel.watch
+  - DOMAIN-SUFFIX,arteldoc.com
+  - DOMAIN-SUFFIX,arteldoc.tv
+  - DOMAIN-SUFFIX,asagaku.com
+  - DOMAIN-SUFFIX,asahi.com
+  - DOMAIN-SUFFIX,asahicom.jp
+  - DOMAIN-SUFFIX,asakonet.co.jp
+  - DOMAIN-SUFFIX,asiangooglenetwork.com
   - DOMAIN-SUFFIX,assetshuluimcom-a.akamaihd.net
+  - DOMAIN-SUFFIX,atnext.com
   - DOMAIN-SUFFIX,att.tv
   - DOMAIN-SUFFIX,atttvnow.com
   - DOMAIN-SUFFIX,attwatchtv.com
@@ -108,20 +241,48 @@ payload:
   - DOMAIN-SUFFIX,atv-ps-fe.amazon.co.jp
   - DOMAIN-SUFFIX,atv-ps-fe.amazon.com
   - DOMAIN-SUFFIX,atv-ps.amazon.com
+  - DOMAIN-SUFFIX,autoesporte.com
+  - DOMAIN-SUFFIX,autoesporte.com.br
   - DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
+  - DOMAIN-SUFFIX,aweencore.com
+  - DOMAIN-SUFFIX,awetv.com
+  - DOMAIN-SUFFIX,axios.com
+  - DOMAIN-SUFFIX,azadiradio.com
+  - DOMAIN-SUFFIX,azadliq.org
+  - DOMAIN-SUFFIX,azathabar.com
+  - DOMAIN-SUFFIX,azatliq.org
+  - DOMAIN-SUFFIX,azattyk.org
+  - DOMAIN-SUFFIX,azattyq.org
+  - DOMAIN-SUFFIX,azatutyun.am
+  - DOMAIN-SUFFIX,b37mrtl.ru
   - DOMAIN-SUFFIX,babble.com
   - DOMAIN-SUFFIX,babyzone.com
   - DOMAIN-SUFFIX,bahamut.com.tw
+  - DOMAIN-SUFFIX,baltnews.com
+  - DOMAIN-SUFFIX,baltnews.lt
   - DOMAIN-SUFFIX,bam.nr-data.net
   - DOMAIN-SUFFIX,bam.nr-date.net
   - DOMAIN-SUFFIX,bamgrid.com
+  - DOMAIN-SUFFIX,banned.video
+  - DOMAIN-SUFFIX,bannedbook.net
+  - DOMAIN-SUFFIX,bannedbook.org
+  - DOMAIN-SUFFIX,baranky.com
   - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,barrons-advisor.com
+  - DOMAIN-SUFFIX,barrons-conferences.com
+  - DOMAIN-SUFFIX,barrons.com
+  - DOMAIN-SUFFIX,bastillepost.com
+  - DOMAIN-SUFFIX,bayvoice.net
+  - DOMAIN-SUFFIX,bbc
+  - DOMAIN-SUFFIX,bbc-reporting-api.app
   - DOMAIN-SUFFIX,bbc.co
   - DOMAIN-SUFFIX,bbc.co.uk
   - DOMAIN-SUFFIX,bbc.com
   - DOMAIN-SUFFIX,bbc.in
+  - DOMAIN-SUFFIX,bbc.mp-pxcdn.com
   - DOMAIN-SUFFIX,bbc.net.uk
   - DOMAIN-SUFFIX,bbcchinese.com
+  - DOMAIN-SUFFIX,bbcfmt.hs.llnwd.net
   - DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
   - DOMAIN-SUFFIX,bbci.co
   - DOMAIN-SUFFIX,bbci.co.uk
@@ -129,29 +290,123 @@ payload:
   - DOMAIN-SUFFIX,bbcpersian.com
   - DOMAIN-SUFFIX,bbcverticals.com
   - DOMAIN-SUFFIX,bbg.gov
+  - DOMAIN-SUFFIX,bbgevent.com
+  - DOMAIN-SUFFIX,bbgwatch.com
+  - DOMAIN-SUFFIX,bbhub.io
+  - DOMAIN-SUFFIX,bbthat.com
   - DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
   - DOMAIN-SUFFIX,beautyandthebeastmusical.co.uk
+  - DOMAIN-SUFFIX,benliton.com
   - DOMAIN-SUFFIX,bentobox.tv
+  - DOMAIN-SUFFIX,bestmallawards.com
+  - DOMAIN-SUFFIX,bestrecipes.com.au
+  - DOMAIN-SUFFIX,bgov.com
+  - DOMAIN-SUFFIX,bgr.in
+  - DOMAIN-SUFFIX,bhfm.com.br
   - DOMAIN-SUFFIX,bidi.net.uk
   - DOMAIN-SUFFIX,bigbigchannel.com.hk
   - DOMAIN-SUFFIX,bigbigshop.com
+  - DOMAIN-SUFFIX,bigcharts.com
   - DOMAIN-SUFFIX,biggggg.com
   - DOMAIN-SUFFIX,bilibili.tv
   - DOMAIN-SUFFIX,biliintl.com
   - DOMAIN-SUFFIX,bitmovin.com
+  - DOMAIN-SUFFIX,bloomberg
+  - DOMAIN-SUFFIX,bloomberg.cn
+  - DOMAIN-SUFFIX,bloomberg.co.jp
+  - DOMAIN-SUFFIX,bloomberg.co.kr
+  - DOMAIN-SUFFIX,bloomberg.com
+  - DOMAIN-SUFFIX,bloomberg.com.br
+  - DOMAIN-SUFFIX,bloomberg.fm
+  - DOMAIN-SUFFIX,bloomberg.tv
+  - DOMAIN-SUFFIX,bloombergapps.com
+  - DOMAIN-SUFFIX,bloombergarcade.com
+  - DOMAIN-SUFFIX,bloombergbeta.com
+  - DOMAIN-SUFFIX,bloombergbna.com
+  - DOMAIN-SUFFIX,bloombergbreakaway.com
+  - DOMAIN-SUFFIX,bloombergbriefs.com
+  - DOMAIN-SUFFIX,bloombergchina.com
+  - DOMAIN-SUFFIX,bloombergenvironment.com
+  - DOMAIN-SUFFIX,bloombergforeducation.com
+  - DOMAIN-SUFFIX,bloomberggovernment.com
+  - DOMAIN-SUFFIX,bloombergindices.com
+  - DOMAIN-SUFFIX,bloombergindustry.com
+  - DOMAIN-SUFFIX,bloomberglabs.com
+  - DOMAIN-SUFFIX,bloomberglaw.com
+  - DOMAIN-SUFFIX,bloomberglive.com
+  - DOMAIN-SUFFIX,bloomberglp.com
+  - DOMAIN-SUFFIX,bloombergmedia.com
+  - DOMAIN-SUFFIX,bloombergnext.com
+  - DOMAIN-SUFFIX,bloombergpolarlake.com
+  - DOMAIN-SUFFIX,bloombergprep.com
+  - DOMAIN-SUFFIX,bloombergquint.com
+  - DOMAIN-SUFFIX,bloombergradio.com
+  - DOMAIN-SUFFIX,bloombergsef.com
+  - DOMAIN-SUFFIX,bloombergspace.com
+  - DOMAIN-SUFFIX,bloombergstatus.com
+  - DOMAIN-SUFFIX,bloombergsurvey.com
+  - DOMAIN-SUFFIX,bloombergtax.com
+  - DOMAIN-SUFFIX,bloombergtax1.com
+  - DOMAIN-SUFFIX,bloombergtaxtech.com
+  - DOMAIN-SUFFIX,bloombergtradingchallenge.com
+  - DOMAIN-SUFFIX,bloombergtv.mn
+  - DOMAIN-SUFFIX,bloombergvault.com
+  - DOMAIN-SUFFIX,bloombergview.com
+  - DOMAIN-SUFFIX,blpcareers.com
+  - DOMAIN-SUFFIX,blpevents.com
+  - DOMAIN-SUFFIX,blpprofessional.com
+  - DOMAIN-SUFFIX,bmia.org
+  - DOMAIN-SUFFIX,bnef.com
+  - DOMAIN-SUFFIX,bnext.com.tw
+  - DOMAIN-SUFFIX,bodyandsoul.com.au
+  - DOMAIN-SUFFIX,bollywoodlife.com
+  - DOMAIN-SUFFIX,book-catalog.ru
+  - DOMAIN-SUFFIX,book1917.live
+  - DOMAIN-SUFFIX,bookclubgirl.com
   - DOMAIN-SUFFIX,bootstrapcdn.com
   - DOMAIN-SUFFIX,bowenpress.com
   - DOMAIN-SUFFIX,boxun.com
   - DOMAIN-SUFFIX,bravotv.com
   - DOMAIN-SUFFIX,braze.com
+  - DOMAIN-SUFFIX,breitbart.com
+  - DOMAIN-SUFFIX,bridge-studio.co.uk
+  - DOMAIN-SUFFIX,broadpressinc.com
   - DOMAIN-SUFFIX,bstarstatic.com
   - DOMAIN-SUFFIX,bucketeer.jp
+  - DOMAIN-SUFFIX,business-i.jp
+  - DOMAIN-SUFFIX,businessfocus.io
+  - DOMAIN-SUFFIX,businessinsider.co.za
+  - DOMAIN-SUFFIX,businessinsider.com
+  - DOMAIN-SUFFIX,businessinsider.com.au
+  - DOMAIN-SUFFIX,businessinsider.com.pl
+  - DOMAIN-SUFFIX,businessinsider.de
+  - DOMAIN-SUFFIX,businessinsider.es
+  - DOMAIN-SUFFIX,businessinsider.fr
+  - DOMAIN-SUFFIX,businessinsider.in
+  - DOMAIN-SUFFIX,businessinsider.jp
+  - DOMAIN-SUFFIX,businessinsider.mx
+  - DOMAIN-SUFFIX,businessinsider.my
+  - DOMAIN-SUFFIX,businessinsider.nl
+  - DOMAIN-SUFFIX,businessinsider.sg
+  - DOMAIN-SUFFIX,businesstoday.com.tw
+  - DOMAIN-SUFFIX,businessweek.com
+  - DOMAIN-SUFFIX,businessweekly.com.tw
+  - DOMAIN-SUFFIX,businessweekmag.com
+  - DOMAIN-SUFFIX,bwbx.io
   - DOMAIN-SUFFIX,byspotify.com
   - DOMAIN-SUFFIX,byteoversea.com
+  - DOMAIN-SUFFIX,c-span.org
+  - DOMAIN-SUFFIX,c-spanvideo.org
   - DOMAIN-SUFFIX,c4assets.com
   - DOMAIN-SUFFIX,cabletv.com.hk
+  - DOMAIN-SUFFIX,caijinglengyan.com
+  - DOMAIN-SUFFIX,cairnspost.com.au
   - DOMAIN-SUFFIX,callhulu.com
+  - DOMAIN-SUFFIX,careerfundas.com
+  - DOMAIN-SUFFIX,careerjournal.com
+  - DOMAIN-SUFFIX,cartola.com.br
   - DOMAIN-SUFFIX,casoneexchange.com
+  - DOMAIN-SUFFIX,cbn.com.br
   - DOMAIN-SUFFIX,cbs.com
   - DOMAIN-SUFFIX,cbsaavideo.com
   - DOMAIN-SUFFIX,cbscorporation.com
@@ -175,44 +430,101 @@ payload:
   - DOMAIN-SUFFIX,cbssvideo.com
   - DOMAIN-SUFFIX,cbstelevisioncity.com
   - DOMAIN-SUFFIX,cdn.optimizely.com
+  - DOMAIN-SUFFIX,cdn.registerdisney.go.com
   - DOMAIN-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net
   - DOMAIN-SUFFIX,challenges.cloudflare.com
   - DOMAIN-SUFFIX,channel4.com
   - DOMAIN-SUFFIX,channel5.com
+  - DOMAIN-SUFFIX,chinaaffairs.org
+  - DOMAIN-SUFFIX,chinadecoding.com
+  - DOMAIN-SUFFIX,chinadigitaltimes.net
+  - DOMAIN-SUFFIX,chinaeconomicreview.com
+  - DOMAIN-SUFFIX,chinapress.com.my
+  - DOMAIN-SUFFIX,chinatimes.com
+  - DOMAIN-SUFFIX,chinatimes.com.tw
   - DOMAIN-SUFFIX,chocotv.com.tw
+  - DOMAIN-SUFFIX,chuokoron.jp
   - DOMAIN-SUFFIX,cinemax.com
+  - DOMAIN-SUFFIX,citylab.com
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,claudeusercontent.com
   - DOMAIN-SUFFIX,cloudfront.net
+  - DOMAIN-SUFFIX,cmmedia.com.tw
+  - DOMAIN-SUFFIX,cn-cdn1.skymansion.net
+  - DOMAIN-SUFFIX,cna.com.tw
   - DOMAIN-SUFFIX,cnbc.com
+  - DOMAIN-SUFFIX,cnbccouncils.com
   - DOMAIN-SUFFIX,cnbcfm.com
+  - DOMAIN-SUFFIX,cnbeta.com
+  - DOMAIN-SUFFIX,cnbeta.com.tw
+  - DOMAIN-SUFFIX,cnbetacdn.com
+  - DOMAIN-SUFFIX,cnivogue.com.au
   - DOMAIN-SUFFIX,cnn.com
   - DOMAIN-SUFFIX,cnn.io
   - DOMAIN-SUFFIX,cnn.it
   - DOMAIN-SUFFIX,cnnarabic.com
   - DOMAIN-SUFFIX,cnnlabs.com
   - DOMAIN-SUFFIX,cnnmoney.ch
+  - DOMAIN-SUFFIX,cnnmoney.com
+  - DOMAIN-SUFFIX,cnnmoneystream.com
+  - DOMAIN-SUFFIX,cnnpolitics.com
+  - DOMAIN-SUFFIX,cnyes.com
   - DOMAIN-SUFFIX,cobeuz.fr
   - DOMAIN-SUFFIX,cobuz.fr
   - DOMAIN-SUFFIX,cobuzz.fr
+  - DOMAIN-SUFFIX,cognito-identity.us-east-1.amazonaws.com
+  - DOMAIN-SUFFIX,collegejournal.com
+  - DOMAIN-SUFFIX,collins.co.uk
+  - DOMAIN-SUFFIX,collins.in
   - DOMAIN-SUFFIX,content.jwplatform.com
   - DOMAIN-SUFFIX,control.kochava.com
   - DOMAIN-SUFFIX,conviva.com
   - DOMAIN-SUFFIX,cookielaw.org
+  - DOMAIN-SUFFIX,cool18.com
+  - DOMAIN-SUFFIX,cool3c.com
+  - DOMAIN-SUFFIX,coolloud.org.tw
   - DOMAIN-SUFFIX,copilot.cloud.microsoft
   - DOMAIN-SUFFIX,copilot.microsoft.com
+  - DOMAIN-SUFFIX,corepublishingsolutions.com
   - DOMAIN-SUFFIX,coronavirusnow.com
+  - DOMAIN-SUFFIX,couriermail.com.au
+  - DOMAIN-SUFFIX,cricketcountry.com
   - DOMAIN-SUFFIX,cstatic.net
+  - DOMAIN-SUFFIX,ctee.com.tw
+  - DOMAIN-SUFFIX,ctitv.com.tw
+  - DOMAIN-SUFFIX,ctv.com.tw
+  - DOMAIN-SUFFIX,ctwant.com
+  - DOMAIN-SUFFIX,cup.com.hk
   - DOMAIN-SUFFIX,curbed.com
   - DOMAIN-SUFFIX,curiositystream.com
+  - DOMAIN-SUFFIX,currenttime.tv
   - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,cw.com.tw
+  - DOMAIN-SUFFIX,cws-hulu.conviva.com
+  - DOMAIN-SUFFIX,cws.conviva.com
   - DOMAIN-SUFFIX,cwseed.com
   - DOMAIN-SUFFIX,cwtv.com
+  - DOMAIN-SUFFIX,d100.net
+  - DOMAIN-SUFFIX,d151l6v8er5bdm.cloudfront.net
+  - DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net
+  - DOMAIN-SUFFIX,d1sgwhnao7452x.cloudfront.net
+  - DOMAIN-SUFFIX,d2anahhhmp1ffz.cloudfront.net
+  - DOMAIN-SUFFIX,d3c7rimkq79yfu.cloudfront.net
   - DOMAIN-SUFFIX,d9.flashtalking.com
+  - DOMAIN-SUFFIX,dafahao.com
   - DOMAIN-SUFFIX,dai.ly
+  - DOMAIN-SUFFIX,dailym.ai
+  - DOMAIN-SUFFIX,dailymail.co.uk
+  - DOMAIN-SUFFIX,dailymail.com
+  - DOMAIN-SUFFIX,dailymail.com.au
+  - DOMAIN-SUFFIX,dailymail.dk
+  - DOMAIN-SUFFIX,dailymailonline.com
   - DOMAIN-SUFFIX,dailymotion.com
+  - DOMAIN-SUFFIX,dailytelegraph.com.au
+  - DOMAIN-SUFFIX,dajiyuan.com
+  - DOMAIN-SUFFIX,dajiyuan.eu
   - DOMAIN-SUFFIX,dandalinvoa.com
   - DOMAIN-SUFFIX,darivoa.com
   - DOMAIN-SUFFIX,daum.net
@@ -229,9 +541,23 @@ payload:
   - DOMAIN-SUFFIX,dc2-vodhls-perform.secure.footprint.net
   - DOMAIN-SUFFIX,dca-ll-livedazn-dznlivejp.s.llnwi.net
   - DOMAIN-SUFFIX,dca-ll-voddazn-dznvodjp.s.llnwi.net
+  - DOMAIN-SUFFIX,dcblivedazn.akamaized.net
+  - DOMAIN-SUFFIX,de-rt.com
+  - DOMAIN-SUFFIX,de-rt.org
+  - DOMAIN-SUFFIX,de-rtnews.com
+  - DOMAIN-SUFFIX,de-rtnews.net
   - DOMAIN-SUFFIX,deezer.com
+  - DOMAIN-SUFFIX,delicious.com.au
+  - DOMAIN-SUFFIX,deluxe.com.hk
   - DOMAIN-SUFFIX,dengeamerika.com
   - DOMAIN-SUFFIX,dengiamerika.com
+  - DOMAIN-SUFFIX,dert.online
+  - DOMAIN-SUFFIX,dert.site
+  - DOMAIN-SUFFIX,dert.tech
+  - DOMAIN-SUFFIX,dev-guardianapis.com
+  - DOMAIN-SUFFIX,dev-theguardian.com
+  - DOMAIN-SUFFIX,dfp6rglgjqszk.cloudfront.net
+  - DOMAIN-SUFFIX,digitaltrends.com
   - DOMAIN-SUFFIX,dilcdn.com
   - DOMAIN-SUFFIX,directv.com
   - DOMAIN-SUFFIX,disco-api.com
@@ -243,6 +569,7 @@ payload:
   - DOMAIN-SUFFIX,disney-asia.com
   - DOMAIN-SUFFIX,disney-discount.com
   - DOMAIN-SUFFIX,disney-plus.net
+  - DOMAIN-SUFFIX,disney-portal.my.onetrust.com
   - DOMAIN-SUFFIX,disney-studio.com
   - DOMAIN-SUFFIX,disney-studio.net
   - DOMAIN-SUFFIX,disney.asia
@@ -331,31 +658,110 @@ payload:
   - DOMAIN-SUFFIX,disneyturkiye.com.tr
   - DOMAIN-SUFFIX,disneytvajobs.com
   - DOMAIN-SUFFIX,disneyworld-go.com
+  - DOMAIN-SUFFIX,djreprints.com
   - DOMAIN-SUFFIX,dm-event.net
   - DOMAIN-SUFFIX,dmc.nico
   - DOMAIN-SUFFIX,dmcdn.net
   - DOMAIN-SUFFIX,dmed.technology
+  - DOMAIN-SUFFIX,dmgmediaprivacy.co.uk
   - DOMAIN-SUFFIX,dmm-extension.com
   - DOMAIN-SUFFIX,dmm.co.jp
   - DOMAIN-SUFFIX,dmm.com
   - DOMAIN-SUFFIX,dmxleo.com
+  - DOMAIN-SUFFIX,dnai.in
+  - DOMAIN-SUFFIX,dnaindia.com
   - DOMAIN-SUFFIX,dnitv.com
   - DOMAIN-SUFFIX,dogatch.jp
   - DOMAIN-SUFFIX,dokusho-ojikan.jp
+  - DOMAIN-SUFFIX,donatecarsoh.org
+  - DOMAIN-SUFFIX,donga.com
+  - DOMAIN-SUFFIX,dongtaiwang.com
+  - DOMAIN-SUFFIX,dowjones.com
+  - DOMAIN-SUFFIX,dowjones.io
+  - DOMAIN-SUFFIX,dowjoneson.com
+  - DOMAIN-SUFFIX,dreamteamfc.com
+  - DOMAIN-SUFFIX,dreamworks.com
+  - DOMAIN-SUFFIX,driving.co.uk
+  - DOMAIN-SUFFIX,drobbox.pro
+  - DOMAIN-SUFFIX,dronedj.com
   - DOMAIN-SUFFIX,dssott.com
   - DOMAIN-SUFFIX,dtci.co
   - DOMAIN-SUFFIX,dtci.technology
   - DOMAIN-SUFFIX,dtvce.com
+  - DOMAIN-SUFFIX,dw.com
   - DOMAIN-SUFFIX,dzcdn.net
   - DOMAIN-SUFFIX,e-hentai.org
+  - DOMAIN-SUFFIX,earngeek.com
+  - DOMAIN-SUFFIX,easttouch.com.hk
+  - DOMAIN-SUFFIX,eastweek.com.hk
   - DOMAIN-SUFFIX,eater.com
+  - DOMAIN-SUFFIX,ebc.net.tw
+  - DOMAIN-SUFFIX,economist.com
+  - DOMAIN-SUFFIX,economistgroup.com
+  - DOMAIN-SUFFIX,economistgroupcareers.com
   - DOMAIN-SUFFIX,edge.api.brightcove.com
   - DOMAIN-SUFFIX,edgedatg.com
+  - DOMAIN-SUFFIX,edninfo.com
+  - DOMAIN-SUFFIX,eduplus.hk
+  - DOMAIN-SUFFIX,egmontbooks.co.uk
   - DOMAIN-SUFFIX,ehgt.org
   - DOMAIN-SUFFIX,ehwiki.org
+  - DOMAIN-SUFFIX,eiu.com
+  - DOMAIN-SUFFIX,ekhindi.com
+  - DOMAIN-SUFFIX,ekhokavkaza.com
+  - DOMAIN-SUFFIX,electrek.co
+  - DOMAIN-SUFFIX,elite.com
   - DOMAIN-SUFFIX,eluniverso.com
+  - DOMAIN-SUFFIX,enanyang.my
   - DOMAIN-SUFFIX,encoretvb.com
+  - DOMAIN-SUFFIX,engadget.com
   - DOMAIN-SUFFIX,eonline.com
+  - DOMAIN-SUFFIX,epicreads.com
+  - DOMAIN-SUFFIX,epoca.com.br
+  - DOMAIN-SUFFIX,epocanegocios.com.br
+  - DOMAIN-SUFFIX,epoch.cloud
+  - DOMAIN-SUFFIX,epoch.org.il
+  - DOMAIN-SUFFIX,epochbase.com
+  - DOMAIN-SUFFIX,epochbuy.com
+  - DOMAIN-SUFFIX,epochcar.com
+  - DOMAIN-SUFFIX,epochhk.com
+  - DOMAIN-SUFFIX,epochmall.com
+  - DOMAIN-SUFFIX,epochmediagroup.com
+  - DOMAIN-SUFFIX,epochshop.com
+  - DOMAIN-SUFFIX,epochstories.com
+  - DOMAIN-SUFFIX,epochtime.com
+  - DOMAIN-SUFFIX,epochtimes-bg.com
+  - DOMAIN-SUFFIX,epochtimes-romania.com
+  - DOMAIN-SUFFIX,epochtimes.bg
+  - DOMAIN-SUFFIX,epochtimes.co.il
+  - DOMAIN-SUFFIX,epochtimes.co.kr
+  - DOMAIN-SUFFIX,epochtimes.co.uk
+  - DOMAIN-SUFFIX,epochtimes.com
+  - DOMAIN-SUFFIX,epochtimes.com.au
+  - DOMAIN-SUFFIX,epochtimes.com.br
+  - DOMAIN-SUFFIX,epochtimes.com.sg
+  - DOMAIN-SUFFIX,epochtimes.com.tw
+  - DOMAIN-SUFFIX,epochtimes.com.ua
+  - DOMAIN-SUFFIX,epochtimes.cz
+  - DOMAIN-SUFFIX,epochtimes.de
+  - DOMAIN-SUFFIX,epochtimes.eu
+  - DOMAIN-SUFFIX,epochtimes.fr
+  - DOMAIN-SUFFIX,epochtimes.it
+  - DOMAIN-SUFFIX,epochtimes.jp
+  - DOMAIN-SUFFIX,epochtimes.nl
+  - DOMAIN-SUFFIX,epochtimes.pl
+  - DOMAIN-SUFFIX,epochtimes.ru
+  - DOMAIN-SUFFIX,epochtimes.se
+  - DOMAIN-SUFFIX,epochtimeshk.org
+  - DOMAIN-SUFFIX,epochtimestr.com
+  - DOMAIN-SUFFIX,epochweek.com
+  - DOMAIN-SUFFIX,epochweekly.com
+  - DOMAIN-SUFFIX,eprc.com.hk
+  - DOMAIN-SUFFIX,erabaru.net
+  - DOMAIN-SUFFIX,eracom.com.tw
+  - DOMAIN-SUFFIX,es-rt.com
+  - DOMAIN-SUFFIX,es-visiontimes.com
+  - DOMAIN-SUFFIX,escape.com.au
   - DOMAIN-SUFFIX,espn.co.uk
   - DOMAIN-SUFFIX,espn.com
   - DOMAIN-SUFFIX,espn.hb.omtrdc.net
@@ -363,19 +769,61 @@ payload:
   - DOMAIN-SUFFIX,espncdn.com
   - DOMAIN-SUFFIX,espndotcom.tt.omtrdc.net
   - DOMAIN-SUFFIX,espnqa.com
+  - DOMAIN-SUFFIX,esrt.online
+  - DOMAIN-SUFFIX,esrt.press
+  - DOMAIN-SUFFIX,esrt.site
+  - DOMAIN-SUFFIX,esrt.space
+  - DOMAIN-SUFFIX,esrt.tech
+  - DOMAIN-SUFFIX,esrt.website
+  - DOMAIN-SUFFIX,etbc.com.hk
+  - DOMAIN-SUFFIX,etnet.com.cn
+  - DOMAIN-SUFFIX,etnet.com.hk
+  - DOMAIN-SUFFIX,etnetchina.com.cn
+  - DOMAIN-SUFFIX,etpress.com.hk
+  - DOMAIN-SUFFIX,ettoday.net
+  - DOMAIN-SUFFIX,ettrade.com.hk
+  - DOMAIN-SUFFIX,etviet.com
+  - DOMAIN-SUFFIX,etvonline.hk
+  - DOMAIN-SUFFIX,etwealth.com
+  - DOMAIN-SUFFIX,europalibera.org
+  - DOMAIN-SUFFIX,eventsinfocus.org
+  - DOMAIN-SUFFIX,evropaelire.org
+  - DOMAIN-SUFFIX,excedo.com
+  - DOMAIN-SUFFIX,exec-appointments.com
+  - DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
   - DOMAIN-SUFFIX,exhentai.org
   - DOMAIN-SUFFIX,ext-twitch.tv
   - DOMAIN-SUFFIX,f1esports.com
   - DOMAIN-SUFFIX,f1manager.com
   - DOMAIN-SUFFIX,f1play.com
+  - DOMAIN-SUFFIX,factograph.info
+  - DOMAIN-SUFFIX,factwire.org
+  - DOMAIN-SUFFIX,falundafa.org
+  - DOMAIN-SUFFIX,falundafa.org.tw
+  - DOMAIN-SUFFIX,falundafamuseum.org
+  - DOMAIN-SUFFIX,falungong.club
+  - DOMAIN-SUFFIX,faluninfo.net
+  - DOMAIN-SUFFIX,fantv.hk
   - DOMAIN-SUFFIX,fast.com
+  - DOMAIN-SUFFIX,fawanghuihui.org
+  - DOMAIN-SUFFIX,fayuanbooks.com
+  - DOMAIN-SUFFIX,fdiintelligence.com
   - DOMAIN-SUFFIX,fetnet.net
+  - DOMAIN-SUFFIX,fgmtv.org
+  - DOMAIN-SUFFIX,financialadvisoriq.com
   - DOMAIN-SUFFIX,findyourlimits.com
   - DOMAIN-SUFFIX,firebaseio.com
+  - DOMAIN-SUFFIX,flatmates.com.au
   - DOMAIN-SUFFIX,fls-na.amazon.com
   - DOMAIN-SUFFIX,flxvpn.net
+  - DOMAIN-SUFFIX,fnlondon.com
+  - DOMAIN-SUFFIX,focusfeatures.com
+  - DOMAIN-SUFFIX,forbes.com
+  - DOMAIN-SUFFIX,forbesimg.com
   - DOMAIN-SUFFIX,formula1.com
   - DOMAIN-SUFFIX,forthethrone.com
+  - DOMAIN-SUFFIX,fortuneinsight.com
+  - DOMAIN-SUFFIX,fox
   - DOMAIN-SUFFIX,fox-corporation.com
   - DOMAIN-SUFFIX,fox-news.com
   - DOMAIN-SUFFIX,fox.com
@@ -549,37 +997,117 @@ payload:
   - DOMAIN-SUFFIX,foxtvdvd.com
   - DOMAIN-SUFFIX,foxuv.com
   - DOMAIN-SUFFIX,foxweatherwatch.com
+  - DOMAIN-SUFFIX,freeassange.tech
+  - DOMAIN-SUFFIX,freebeacon.com
+  - DOMAIN-SUFFIX,freede.tech
+  - DOMAIN-SUFFIX,freedert.online
   - DOMAIN-SUFFIX,freedomplatform.tv
   - DOMAIN-SUFFIX,freehulu.com
+  - DOMAIN-SUFFIX,freeviewplus.net.au
   - DOMAIN-SUFFIX,friday.tw
   - DOMAIN-SUFFIX,fse.tv
   - DOMAIN-SUFFIX,fssta.com
+  - DOMAIN-SUFFIX,ft.com
+  - DOMAIN-SUFFIX,ftadviser.com
+  - DOMAIN-SUFFIX,ftchinese.com
+  - DOMAIN-SUFFIX,ftiecla.com
+  - DOMAIN-SUFFIX,ftv.com.tw
+  - DOMAIN-SUFFIX,ftvnews.com.tw
   - DOMAIN-SUFFIX,fubo.tv
   - DOMAIN-SUFFIX,fubotv.com
+  - DOMAIN-SUFFIX,fujinkoron.jp
+  - DOMAIN-SUFFIX,fundfire.com
   - DOMAIN-SUFFIX,funnyordie.com
   - DOMAIN-SUFFIX,fwmrm.net
   - DOMAIN-SUFFIX,fxn.ws
   - DOMAIN-SUFFIX,fxnetwork.com
   - DOMAIN-SUFFIX,fxnetworks.com
+  - DOMAIN-SUFFIX,g-tvapp.com
+  - DOMAIN-SUFFIX,g1.com.br
   - DOMAIN-SUFFIX,gamer.com.tw
+  - DOMAIN-SUFFIX,ganjing.com
+  - DOMAIN-SUFFIX,ganjing.world
+  - DOMAIN-SUFFIX,ganjingworld.com
+  - DOMAIN-SUFFIX,gannett-cdn.com
+  - DOMAIN-SUFFIX,gannett.com
+  - DOMAIN-SUFFIX,gannettdigital.com
+  - DOMAIN-SUFFIX,gatewaytorussia.ru
+  - DOMAIN-SUFFIX,gazetarussa.com.br
+  - DOMAIN-SUFFIX,gbnews.uk
+  - DOMAIN-SUFFIX,gclubs.com
+  - DOMAIN-SUFFIX,geelongadvertiser.com.au
   - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,gendai.net
   - DOMAIN-SUFFIX,geraldoatlarge.com
   - DOMAIN-SUFFIX,getblueshift.com
+  - DOMAIN-SUFFIX,getnews.jp
+  - DOMAIN-SUFFIX,gettr.com
+  - DOMAIN-SUFFIX,getwsj.com
+  - DOMAIN-SUFFIX,gfashion.com
+  - DOMAIN-SUFFIX,ggpht.cn
+  - DOMAIN-SUFFIX,ggpht.com
+  - DOMAIN-SUFFIX,gisplanning.com
   - DOMAIN-SUFFIX,glasamerike.net
+  - DOMAIN-SUFFIX,globalriskregulator.com
+  - DOMAIN-SUFFIX,globalvoices.org
+  - DOMAIN-SUFFIX,globalvoicesonline.org
+  - DOMAIN-SUFFIX,globo.com
+  - DOMAIN-SUFFIX,globo.com.br
+  - DOMAIN-SUFFIX,globoplay.com
+  - DOMAIN-SUFFIX,globoplay.com.br
+  - DOMAIN-SUFFIX,globoradio.com.br
+  - DOMAIN-SUFFIX,globoreporter.com.br
+  - DOMAIN-SUFFIX,globorural.com.br
+  - DOMAIN-SUFFIX,gnews.org
   - DOMAIN-SUFFIX,go-disneyworldgo.com
   - DOMAIN-SUFFIX,go.com
+  - DOMAIN-SUFFIX,goldcoastbulletin.com.au
   - DOMAIN-SUFFIX,golos-ameriki.ru
   - DOMAIN-SUFFIX,golosameriki.com
   - DOMAIN-SUFFIX,gooddaychicago.com
+  - DOMAIN-SUFFIX,googlevideo.com
   - DOMAIN-SUFFIX,gorin.jp
+  - DOMAIN-SUFFIX,gotraffic.net
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grazie.aws.intellij.net
+  - DOMAIN-SUFFIX,green-box-tv.com
+  - DOMAIN-SUFFIX,gshow.com
+  - DOMAIN-SUFFIX,gshow.com.br
+  - DOMAIN-SUFFIX,gtv.org
+  - DOMAIN-SUFFIX,gtv1.org
+  - DOMAIN-SUFFIX,gtvmediagroupfairfund.com
+  - DOMAIN-SUFFIX,gu-web.net
+  - DOMAIN-SUFFIX,guangming.com.my
+  - DOMAIN-SUFFIX,guangming.org
+  - DOMAIN-SUFFIX,guardianapis.com
+  - DOMAIN-SUFFIX,guardianapps.co.uk
+  - DOMAIN-SUFFIX,guim.co.uk
+  - DOMAIN-SUFFIX,guimcode.co.uk
+  - DOMAIN-SUFFIX,guo.media
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gw2ru.com
+  - DOMAIN-SUFFIX,gwiki.net
+  - DOMAIN-SUFFIX,gwins.org
+  - DOMAIN-SUFFIX,hackday.com.au
   - DOMAIN-SUFFIX,haiwaikan.com
   - DOMAIN-SUFFIX,happyon.jp
+  - DOMAIN-SUFFIX,harperacademic.com
+  - DOMAIN-SUFFIX,harperapps.com
+  - DOMAIN-SUFFIX,harpercollins.ca
+  - DOMAIN-SUFFIX,harpercollins.co.in
+  - DOMAIN-SUFFIX,harpercollins.co.uk
+  - DOMAIN-SUFFIX,harpercollins.com
+  - DOMAIN-SUFFIX,harpercollins.com.au
+  - DOMAIN-SUFFIX,harpercollinsadvantage.com
+  - DOMAIN-SUFFIX,harpercollinschildrensbooks.co.uk
+  - DOMAIN-SUFFIX,harpercollinschristian.com
+  - DOMAIN-SUFFIX,harpercollinsspeakersbureau.com
   - DOMAIN-SUFFIX,hath.network
   - DOMAIN-SUFFIX,hayabusa.dev
   - DOMAIN-SUFFIX,hayabusa.io
   - DOMAIN-SUFFIX,hayabusa.media
+  - DOMAIN-SUFFIX,hayu.com
   - DOMAIN-SUFFIX,hbo.com
   - DOMAIN-SUFFIX,hboasia.com
   - DOMAIN-SUFFIX,hboasia1-i.akamaihd.net
@@ -600,14 +1128,36 @@ payload:
   - DOMAIN-SUFFIX,hbomaxcdn.com
   - DOMAIN-SUFFIX,hbonow.com
   - DOMAIN-SUFFIX,hbounify-prod.evergent.com
+  - DOMAIN-SUFFIX,hcpdts.com
+  - DOMAIN-SUFFIX,headlinejobs.hk
   - DOMAIN-SUFFIX,hentaiverse.org
+  - DOMAIN-SUFFIX,heraldsun.com.au
+  - DOMAIN-SUFFIX,herringnetwork.com
   - DOMAIN-SUFFIX,himalaya.com
+  - DOMAIN-SUFFIX,himalaya.exchange
   - DOMAIN-SUFFIX,hinet.net
   - DOMAIN-SUFFIX,hjholdings.jp
+  - DOMAIN-SUFFIX,hk01.com
+  - DOMAIN-SUFFIX,hkcitizenmedia.com
+  - DOMAIN-SUFFIX,hkcnews.com
+  - DOMAIN-SUFFIX,hkej.com
+  - DOMAIN-SUFFIX,hket.com
+  - DOMAIN-SUFFIX,hketgroup.com
+  - DOMAIN-SUFFIX,hkgpao.com
+  - DOMAIN-SUFFIX,hkheadline.com
+  - DOMAIN-SUFFIX,hkopentv.com
+  - DOMAIN-SUFFIX,hochi.news
+  - DOMAIN-SUFFIX,hometrack.com.au
+  - DOMAIN-SUFFIX,hongkongfp.com
   - DOMAIN-SUFFIX,hooloo.tv
   - DOMAIN-SUFFIX,hoolu.com
   - DOMAIN-SUFFIX,hoolu.tv
+  - DOMAIN-SUFFIX,housing.com
+  - DOMAIN-SUFFIX,housingcdn.com
+  - DOMAIN-SUFFIX,hoy.tv
+  - DOMAIN-SUFFIX,hpayshop.com
   - DOMAIN-SUFFIX,hu1u.com
+  - DOMAIN-SUFFIX,huanyuju.com
   - DOMAIN-SUFFIX,huffingtonpost.ca
   - DOMAIN-SUFFIX,huffingtonpost.co.uk
   - DOMAIN-SUFFIX,huffingtonpost.co.za
@@ -661,26 +1211,63 @@ payload:
   - DOMAIN-SUFFIX,hulutv.com
   - DOMAIN-SUFFIX,huluusa.com
   - DOMAIN-SUFFIX,i-cable.com
+  - DOMAIN-SUFFIX,i-cablecomm.com
+  - DOMAIN-SUFFIX,i-scmp.com
   - DOMAIN-SUFFIX,ibytedtos.com
   - DOMAIN-SUFFIX,ibyteimg.com
+  - DOMAIN-SUFFIX,idelreal.org
   - DOMAIN-SUFFIX,iflix.com
+  - DOMAIN-SUFFIX,ign.jp
+  - DOMAIN-SUFFIX,ignites.com
+  - DOMAIN-SUFFIX,ignitesasia.com
+  - DOMAIN-SUFFIX,igniteseurope.com
+  - DOMAIN-SUFFIX,illumination.com
   - DOMAIN-SUFFIX,imkan.tv
+  - DOMAIN-SUFFIX,ind.sh
   - DOMAIN-SUFFIX,indazn.com
   - DOMAIN-SUFFIX,indaznlab.com
+  - DOMAIN-SUFFIX,india.com
+  - DOMAIN-SUFFIX,indiancolleges.com
+  - DOMAIN-SUFFIX,infoglobo.com.br
+  - DOMAIN-SUFFIX,infoq.com
+  - DOMAIN-SUFFIX,infotimes.com.tw
+  - DOMAIN-SUFFIX,infowars.com
+  - DOMAIN-SUFFIX,infowarsmedia.com
+  - DOMAIN-SUFFIX,init.shop
+  - DOMAIN-SUFFIX,inmediahk.net
+  - DOMAIN-SUFFIX,innovations-i.com
+  - DOMAIN-SUFFIX,inosmi.ru
+  - DOMAIN-SUFFIX,inquirer.net
+  - DOMAIN-SUFFIX,inside.com.tw
+  - DOMAIN-SUFFIX,insider-intelligence.com
+  - DOMAIN-SUFFIX,insider.com
+  - DOMAIN-SUFFIX,insiderintelligence.com
   - DOMAIN-SUFFIX,insidevoa.com
   - DOMAIN-SUFFIX,inter.iqiyi.com
+  - DOMAIN-SUFFIX,intheknow.com.au
   - DOMAIN-SUFFIX,intl-rcd.iqiyi.com
   - DOMAIN-SUFFIX,intl-subscription.iqiyi.com
   - DOMAIN-SUFFIX,intl.iqiyi.com
+  - DOMAIN-SUFFIX,inventorship.com.au
+  - DOMAIN-SUFFIX,investorschronicle.co.uk
   - DOMAIN-SUFFIX,iole.tv
+  - DOMAIN-SUFFIX,ippstatic.com
+  - DOMAIN-SUFFIX,iproperty.com
+  - DOMAIN-SUFFIX,iproperty.com.my
+  - DOMAIN-SUFFIX,iproperty.com.sg
   - DOMAIN-SUFFIX,ipstatp.com
   - DOMAIN-SUFFIX,iq.com
+  - DOMAIN-SUFFIX,ironna.jp
   - DOMAIN-SUFFIX,isnssdk.com
   - DOMAIN-SUFFIX,italkbb.com
   - DOMAIN-SUFFIX,italkbbtv.com
+  - DOMAIN-SUFFIX,itmedia.co.jp
+  - DOMAIN-SUFFIX,itripto.com
   - DOMAIN-SUFFIX,itv.com
   - DOMAIN-SUFFIX,itvstatic.com
   - DOMAIN-SUFFIX,iwara.tv
+  - DOMAIN-SUFFIX,iza.ne.jp
+  - DOMAIN-SUFFIX,japan-forward.com
   - DOMAIN-SUFFIX,japonx.com
   - DOMAIN-SUFFIX,japonx.net
   - DOMAIN-SUFFIX,japonx.tv
@@ -690,6 +1277,9 @@ payload:
   - DOMAIN-SUFFIX,japronx.tv
   - DOMAIN-SUFFIX,japronx.vip
   - DOMAIN-SUFFIX,jetbrains.ai
+  - DOMAIN-SUFFIX,jfengtime.com
+  - DOMAIN-SUFFIX,jinrieluosi.cn
+  - DOMAIN-SUFFIX,jobmarket.com.hk
   - DOMAIN-SUFFIX,joeswall.com
   - DOMAIN-SUFFIX,joinmaidez.com
   - DOMAIN-SUFFIX,joox.com
@@ -702,8 +1292,16 @@ payload:
   - DOMAIN-SUFFIX,kakaocdn.net
   - DOMAIN-SUFFIX,kakaocorp.com
   - DOMAIN-SUFFIX,kalhlspd-a.akamaihd.net
+  - DOMAIN-SUFFIX,kannewyork.com
+  - DOMAIN-SUFFIX,kanzhongguo.com
+  - DOMAIN-SUFFIX,kanzhongguo.eu
+  - DOMAIN-SUFFIX,kanzlerdaddy.ru
+  - DOMAIN-SUFFIX,kavkazr.com
+  - DOMAIN-SUFFIX,keiba.net
   - DOMAIN-SUFFIX,kfs.io
+  - DOMAIN-SUFFIX,khangar.net
   - DOMAIN-SUFFIX,kicu.tv
+  - DOMAIN-SUFFIX,kidspot.com.au
   - DOMAIN-SUFFIX,kilmeadeandfriends.com
   - DOMAIN-SUFFIX,kk.stream
   - DOMAIN-SUFFIX,kkbox-prime.com
@@ -713,20 +1311,63 @@ payload:
   - DOMAIN-SUFFIX,kktv.com.tw
   - DOMAIN-SUFFIX,kktv.me
   - DOMAIN-SUFFIX,kmplayer.com
+  - DOMAIN-SUFFIX,knowswho.co.jp
   - DOMAIN-SUFFIX,kobuz.fr
+  - DOMAIN-SUFFIX,krymr.com
+  - DOMAIN-SUFFIX,ktech.team
   - DOMAIN-SUFFIX,ktvu.com
+  - DOMAIN-SUFFIX,kyodo-d.info
+  - DOMAIN-SUFFIX,kyodo-d.jp
+  - DOMAIN-SUFFIX,kyodoimages.jp
+  - DOMAIN-SUFFIX,kyodonews.jp
+  - DOMAIN-SUFFIX,kyodonews.net
+  - DOMAIN-SUFFIX,lagranepoca.com
+  - DOMAIN-SUFFIX,landofhope.tv
+  - DOMAIN-SUFFIX,lecoin.cc
+  - DOMAIN-SUFFIX,legaltracker.com
+  - DOMAIN-SUFFIX,librarylovefest.com
+  - DOMAIN-SUFFIX,limedia.tw
   - DOMAIN-SUFFIX,line-cdn.net
   - DOMAIN-SUFFIX,line-scdn.net
   - DOMAIN-SUFFIX,linetv.tw
   - DOMAIN-SUFFIX,litix.io
   - DOMAIN-SUFFIX,litv.tv
   - DOMAIN-SUFFIX,livestream.com
+  - DOMAIN-SUFFIX,livrariart.com.br
   - DOMAIN-SUFFIX,llnwd.net
+  - DOMAIN-SUFFIX,localpresshk.com
   - DOMAIN-SUFFIX,logx.optimizely.com
+  - DOMAIN-SUFFIX,londonmithraeum.com
   - DOMAIN-SUFFIX,londonreal.tv
+  - DOMAIN-SUFFIX,loveparents.org
+  - DOMAIN-SUFFIX,ltn.com.tw
+  - DOMAIN-SUFFIX,ltsports.com.tw
   - DOMAIN-SUFFIX,m-content-viki.s.llnwi.net
+  - DOMAIN-SUFFIX,macaodaily.com
+  - DOMAIN-SUFFIX,machigoto.jp
+  - DOMAIN-SUFFIX,macrumors.com
+  - DOMAIN-SUFFIX,maidonanews.jp
+  - DOMAIN-SUFFIX,mailhealth.com
+  - DOMAIN-SUFFIX,mailonline.co.uk
+  - DOMAIN-SUFFIX,mailonline.com
+  - DOMAIN-SUFFIX,mailonsunday.co.uk
+  - DOMAIN-SUFFIX,mailonsunday.ie
+  - DOMAIN-SUFFIX,mainichi-athletepartners.jp
+  - DOMAIN-SUFFIX,mainichi.jp
+  - DOMAIN-SUFFIX,mainichibooks.com
+  - DOMAIN-SUFFIX,makaan.com
   - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN-SUFFIX,malayalamanorama.com
+  - DOMAIN-SUFFIX,mandatewire.com
   - DOMAIN-SUFFIX,manifest.prod.boltdns.net
+  - DOMAIN-SUFFIX,manorama.com
+  - DOMAIN-SUFFIX,manoramanews.com
+  - DOMAIN-SUFFIX,manoramaonline.com
+  - DOMAIN-SUFFIX,manoramayearbook.in
+  - DOMAIN-SUFFIX,manoto1.tv
+  - DOMAIN-SUFFIX,manototv.com
+  - DOMAIN-SUFFIX,mansionglobal.com
+  - DOMAIN-SUFFIX,marketwatch.com
   - DOMAIN-SUFFIX,marvel.com
   - DOMAIN-SUFFIX,marvel10thanniversary.com
   - DOMAIN-SUFFIX,marveldimensionofheroes.com
@@ -736,24 +1377,63 @@ payload:
   - DOMAIN-SUFFIX,marvelspotlightplays.com
   - DOMAIN-SUFFIX,marvelsuperheroseptember.com
   - DOMAIN-SUFFIX,marvelsuperwar.com
+  - DOMAIN-SUFFIX,mashaalradio.com
   - DOMAIN-SUFFIX,maskedsingerfox.com
+  - DOMAIN-SUFFIX,matters.news
+  - DOMAIN-SUFFIX,matters.one
+  - DOMAIN-SUFFIX,matters.town
+  - DOMAIN-SUFFIX,mattersprotocol.io
   - DOMAIN-SUFFIX,max.com
   - DOMAIN-SUFFIX,maxgo.com
+  - DOMAIN-SUFFIX,mdnkids.com
   - DOMAIN-SUFFIX,media-amazon.com
+  - DOMAIN-SUFFIX,mediachinese.com
+  - DOMAIN-SUFFIX,medium.com
+  - DOMAIN-SUFFIX,medium.systems
+  - DOMAIN-SUFFIX,meijinsen.jp
   - DOMAIN-SUFFIX,meridian.net
   - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,metro.co.uk
+  - DOMAIN-SUFFIX,metropolitana.tokyo
   - DOMAIN-SUFFIX,mewatch.sg
+  - DOMAIN-SUFFIX,mhradio.org
+  - DOMAIN-SUFFIX,mi9.com.au
+  - DOMAIN-SUFFIX,mi9cdn.com
   - DOMAIN-SUFFIX,mickey.tv
+  - DOMAIN-SUFFIX,minghui.org
+  - DOMAIN-SUFFIX,mingpao.com
+  - DOMAIN-SUFFIX,mingpaocanada.com
+  - DOMAIN-SUFFIX,mingpaomonthly.com
+  - DOMAIN-SUFFIX,mingpaotor.com
+  - DOMAIN-SUFFIX,mingpaovan.com
+  - DOMAIN-SUFFIX,mings-fashion.com
+  - DOMAIN-SUFFIX,mings.hk
+  - DOMAIN-SUFFIX,mingshengbao.com
+  - DOMAIN-SUFFIX,mingwatch.com
+  - DOMAIN-SUFFIX,mirailab.tech
+  - DOMAIN-SUFFIX,mirrormedia.com.tw
+  - DOMAIN-SUFFIX,mirrormedia.mg
   - DOMAIN-SUFFIX,mistral.ai
   - DOMAIN-SUFFIX,mobile-collector.newrelic.com
+  - DOMAIN-SUFFIX,mobileanalytics.us-east-1.amazonaws.com
+  - DOMAIN-SUFFIX,mol.im
+  - DOMAIN-SUFFIX,money-link.com.tw
   - DOMAIN-SUFFIX,moov.hk
+  - DOMAIN-SUFFIX,mostly.jp
+  - DOMAIN-SUFFIX,mottainai.info
+  - DOMAIN-SUFFIX,move.com
+  - DOMAIN-SUFFIX,moveaws.com
   - DOMAIN-SUFFIX,moviesanywhere.com
+  - DOMAIN-SUFFIX,mpfinance.com
+  - DOMAIN-SUFFIX,mpweekly.com
   - DOMAIN-SUFFIX,msnbc.com
   - DOMAIN-SUFFIX,mtvnservices.com
   - DOMAIN-SUFFIX,mudvod.tv
   - DOMAIN-SUFFIX,muscdn.com
   - DOMAIN-SUFFIX,mushymush.tv
   - DOMAIN-SUFFIX,musical.ly
+  - DOMAIN-SUFFIX,my-formosa.com
+  - DOMAIN-SUFFIX,my-magazine.me
   - DOMAIN-SUFFIX,my13la.com
   - DOMAIN-SUFFIX,my20dc.com
   - DOMAIN-SUFFIX,my20houston.com
@@ -784,27 +1464,42 @@ payload:
   - DOMAIN-SUFFIX,myfoxtampabay.com
   - DOMAIN-SUFFIX,myfoxtwincities.com
   - DOMAIN-SUFFIX,myfoxzone.com
+  - DOMAIN-SUFFIX,myfun.com
   - DOMAIN-SUFFIX,myhulu.com
   - DOMAIN-SUFFIX,myq2.com
+  - DOMAIN-SUFFIX,myradio.com.hk
+  - DOMAIN-SUFFIX,myradio.hk
+  - DOMAIN-SUFFIX,mysinchew.com
+  - DOMAIN-SUFFIX,mytimesplus.co.uk
   - DOMAIN-SUFFIX,mytvsuper.com
   - DOMAIN-SUFFIX,mytvsuperlimited.hb.omtrdc.net
   - DOMAIN-SUFFIX,mytvsuperlimited.sc.omtrdc.net
+  - DOMAIN-SUFFIX,natgeokidsbooks.co.uk
   - DOMAIN-SUFFIX,natgeomaps.com
   - DOMAIN-SUFFIX,nationalgeographic.com
   - DOMAIN-SUFFIX,nationalgeographicpartners.com
+  - DOMAIN-SUFFIX,nativeincolour.com.au
   - DOMAIN-SUFFIX,naver.com
   - DOMAIN-SUFFIX,nbc-sports.go-vip.net
   - DOMAIN-SUFFIX,nbc.co
   - DOMAIN-SUFFIX,nbc.com
   - DOMAIN-SUFFIX,nbcnews.com
+  - DOMAIN-SUFFIX,nbcolympics.com
   - DOMAIN-SUFFIX,nbcsports.com
   - DOMAIN-SUFFIX,nbcsports.h-cdn.com
   - DOMAIN-SUFFIX,nbcudigitaladops.com
+  - DOMAIN-SUFFIX,nbcumv.com
   - DOMAIN-SUFFIX,nbcuni.com
+  - DOMAIN-SUFFIX,nbcunicareers.com
+  - DOMAIN-SUFFIX,nbcuniversal.com
+  - DOMAIN-SUFFIX,nbcuniversalprivacy.com
   - DOMAIN-SUFFIX,nbys.tv
   - DOMAIN-SUFFIX,nbys1.tv
   - DOMAIN-SUFFIX,nbyy.tv
   - DOMAIN-SUFFIX,nebula.app
+  - DOMAIN-SUFFIX,neigbuy.com
+  - DOMAIN-SUFFIX,neow.in
+  - DOMAIN-SUFFIX,neowin.net
   - DOMAIN-SUFFIX,netflix.ca
   - DOMAIN-SUFFIX,netflix.com
   - DOMAIN-SUFFIX,netflix.com.au
@@ -824,28 +1519,93 @@ payload:
   - DOMAIN-SUFFIX,netflixstudios.com
   - DOMAIN-SUFFIX,netflixtechblog.com
   - DOMAIN-SUFFIX,nettyinternet.com
+  - DOMAIN-SUFFIX,newcastlenewslocal.com.au
+  - DOMAIN-SUFFIX,neweconomyforum.com
+  - DOMAIN-SUFFIX,newenergyfinance.com
   - DOMAIN-SUFFIX,newpppp.com
+  - DOMAIN-SUFFIX,news.co.uk
+  - DOMAIN-SUFFIX,news.com.au
+  - DOMAIN-SUFFIX,news.net.au
+  - DOMAIN-SUFFIX,newsadds.com.au
+  - DOMAIN-SUFFIX,newsamerica.com
+  - DOMAIN-SUFFIX,newsapi.com.au
+  - DOMAIN-SUFFIX,newscareers.co.uk
+  - DOMAIN-SUFFIX,newscdn.com.au
+  - DOMAIN-SUFFIX,newscommercial.co.uk
+  - DOMAIN-SUFFIX,newsconcierge.com.au
+  - DOMAIN-SUFFIX,newscorp.com
+  - DOMAIN-SUFFIX,newscorpaustralia.com
+  - DOMAIN-SUFFIX,newsgawakaru.com
+  - DOMAIN-SUFFIX,newslicensing.co.uk
+  - DOMAIN-SUFFIX,newsmart.jp
+  - DOMAIN-SUFFIX,newsmax.com
+  - DOMAIN-SUFFIX,newsmax.in
+  - DOMAIN-SUFFIX,newsmaxtv.com
   - DOMAIN-SUFFIX,newsnowfox.com
+  - DOMAIN-SUFFIX,newsprestigenetwork.com.au
+  - DOMAIN-SUFFIX,newsprinters.co.uk
+  - DOMAIN-SUFFIX,newssyndication.com
+  - DOMAIN-SUFFIX,newsukadops.com
+  - DOMAIN-SUFFIX,newsxtend.com.au
+  - DOMAIN-SUFFIX,newtalk.tw
+  - DOMAIN-SUFFIX,newyorker.com
+  - DOMAIN-SUFFIX,next.hk
+  - DOMAIN-SUFFIX,nextapple.com
+  - DOMAIN-SUFFIX,nextdigital.com.hk
+  - DOMAIN-SUFFIX,nextdigital.com.tw
+  - DOMAIN-SUFFIX,nextfilm.com.hk
+  - DOMAIN-SUFFIX,nextmag.com.tw
+  - DOMAIN-SUFFIX,nextmedia.com
+  - DOMAIN-SUFFIX,nextmedia.com.tw
+  - DOMAIN-SUFFIX,nextmgz.com
+  - DOMAIN-SUFFIX,nextplus.com.hk
+  - DOMAIN-SUFFIX,nexttv.com.tw
+  - DOMAIN-SUFFIX,nextwork.com.hk
+  - DOMAIN-SUFFIX,nextwork.com.tw
+  - DOMAIN-SUFFIX,nextwork.hk
+  - DOMAIN-SUFFIX,nextwork.tw
   - DOMAIN-SUFFIX,nflxext.com
   - DOMAIN-SUFFIX,nflximg.com
   - DOMAIN-SUFFIX,nflximg.net
   - DOMAIN-SUFFIX,nflxsearch.net
   - DOMAIN-SUFFIX,nflxso.net
   - DOMAIN-SUFFIX,nflxvideo.net
+  - DOMAIN-SUFFIX,nfsc.global
+  - DOMAIN-SUFFIX,nfscdict.com
+  - DOMAIN-SUFFIX,nfscofficial.com
   - DOMAIN-SUFFIX,ngeo.com
+  - DOMAIN-SUFFIX,nhk
+  - DOMAIN-SUFFIX,nhk.jp
+  - DOMAIN-SUFFIX,nhk.or.jp
+  - DOMAIN-SUFFIX,nhkworld.jp
   - DOMAIN-SUFFIX,nicodic.jp
   - DOMAIN-SUFFIX,nicomanga.jp
   - DOMAIN-SUFFIX,niconico.com
   - DOMAIN-SUFFIX,nicoseiga.jp
   - DOMAIN-SUFFIX,nicovideo.jp
+  - DOMAIN-SUFFIX,nikkan-gendai.com
+  - DOMAIN-SUFFIX,nikkansports.com
+  - DOMAIN-SUFFIX,nikkei-cnbc.co.jp
   - DOMAIN-SUFFIX,nikkei.co.jp
   - DOMAIN-SUFFIX,nikkei.com
   - DOMAIN-SUFFIX,nikkei.jp
+  - DOMAIN-SUFFIX,nikkei4946.com
+  - DOMAIN-SUFFIX,nikkeibp.co.jp
   - DOMAIN-SUFFIX,nimg.jp
+  - DOMAIN-SUFFIX,nine.com.au
+  - DOMAIN-SUFFIX,ninecommentaries.com
+  - DOMAIN-SUFFIX,nineentertainment.com.au
+  - DOMAIN-SUFFIX,nineentertainmentco.com.au
+  - DOMAIN-SUFFIX,ninemediaroom.com.au
+  - DOMAIN-SUFFIX,ninemsn.com.au
   - DOMAIN-SUFFIX,nivod.tv
   - DOMAIN-SUFFIX,nivodi.tv
   - DOMAIN-SUFFIX,nivodz.com
+  - DOMAIN-SUFFIX,nlm.io
+  - DOMAIN-SUFFIX,nna.jp
   - DOMAIN-SUFFIX,nomadlandmovie.ch
+  - DOMAIN-SUFFIX,noticias-rt.com
+  - DOMAIN-SUFFIX,notimundo.press
   - DOMAIN-SUFFIX,now-ashare.com
   - DOMAIN-SUFFIX,now-tv.com
   - DOMAIN-SUFFIX,now.com
@@ -853,6 +1613,30 @@ payload:
   - DOMAIN-SUFFIX,nowe.com
   - DOMAIN-SUFFIX,nowe.hk
   - DOMAIN-SUFFIX,nowestatic.com
+  - DOMAIN-SUFFIX,nownews.com
+  - DOMAIN-SUFFIX,npr.org
+  - DOMAIN-SUFFIX,ntd.com
+  - DOMAIN-SUFFIX,ntd.tv
+  - DOMAIN-SUFFIX,ntdca.com
+  - DOMAIN-SUFFIX,ntdimg.com
+  - DOMAIN-SUFFIX,ntdtv-dc.com
+  - DOMAIN-SUFFIX,ntdtv.ca
+  - DOMAIN-SUFFIX,ntdtv.co.il
+  - DOMAIN-SUFFIX,ntdtv.co.kr
+  - DOMAIN-SUFFIX,ntdtv.com
+  - DOMAIN-SUFFIX,ntdtv.com.tw
+  - DOMAIN-SUFFIX,ntdtv.fr
+  - DOMAIN-SUFFIX,ntdtv.jp
+  - DOMAIN-SUFFIX,ntdtv.kr
+  - DOMAIN-SUFFIX,ntdtv.org
+  - DOMAIN-SUFFIX,ntdtv.ru
+  - DOMAIN-SUFFIX,ntdtv.se
+  - DOMAIN-SUFFIX,ntdtvla.com
+  - DOMAIN-SUFFIX,ntdvideo.tw
+  - DOMAIN-SUFFIX,ntdvn.com
+  - DOMAIN-SUFFIX,ntnews.com.au
+  - DOMAIN-SUFFIX,nxtdig.com.hk
+  - DOMAIN-SUFFIX,nxtdig.com.tw
   - DOMAIN-SUFFIX,nypost.com
   - DOMAIN-SUFFIX,nypost.help
   - DOMAIN-SUFFIX,nypostreprints.com
@@ -866,52 +1650,90 @@ payload:
   - DOMAIN-SUFFIX,nytimg.com
   - DOMAIN-SUFFIX,nytlog.com
   - DOMAIN-SUFFIX,nytstyle.com
+  - DOMAIN-SUFFIX,oanencore.com
+  - DOMAIN-SUFFIX,oann.com
   - DOMAIN-SUFFIX,ocnttv.com
+  - DOMAIN-SUFFIX,oghost.com.br
+  - DOMAIN-SUFFIX,oglobo.com.br
+  - DOMAIN-SUFFIX,oknovrossiu.ru
   - DOMAIN-SUFFIX,olehd.com
   - DOMAIN-SUFFIX,olelive.com
   - DOMAIN-SUFFIX,olevod.com
   - DOMAIN-SUFFIX,olevod.io
   - DOMAIN-SUFFIX,olevod.tv
   - DOMAIN-SUFFIX,olevodtv.com
+  - DOMAIN-SUFFIX,omghk.com
+  - DOMAIN-SUFFIX,omoplanet.com
+  - DOMAIN-SUFFIX,on.cc
+  - DOMAIN-SUFFIX,oncars.in
   - DOMAIN-SUFFIX,onetrust.com
+  - DOMAIN-SUFFIX,onmanorama.com
+  - DOMAIN-SUFFIX,opinionjournal.com
   - DOMAIN-SUFFIX,originalhulu.com
   - DOMAIN-SUFFIX,orlandohurricane.com
   - DOMAIN-SUFFIX,overcast.fm
   - DOMAIN-SUFFIX,oxygen.com
+  - DOMAIN-SUFFIX,ozodi.org
+  - DOMAIN-SUFFIX,ozodlik.org
+  - DOMAIN-SUFFIX,ozvoice.org
   - DOMAIN-SUFFIX,p-cdn.us
+  - DOMAIN-SUFFIX,page3.com
+  - DOMAIN-SUFFIX,palestineremix.com
   - DOMAIN-SUFFIX,pandora.com
   - DOMAIN-SUFFIX,pandora.tv
   - DOMAIN-SUFFIX,paradisehotelquizfox.com
   - DOMAIN-SUFFIX,paramount.com
   - DOMAIN-SUFFIX,paramountplus.com
+  - DOMAIN-SUFFIX,parkvv.com
   - DOMAIN-SUFFIX,pashtovoa.com
+  - DOMAIN-SUFFIX,passiontimes.hk
   - DOMAIN-SUFFIX,payhulu.com
   - DOMAIN-SUFFIX,pbs.org
+  - DOMAIN-SUFFIX,pcmarket.com.hk
   - DOMAIN-SUFFIX,peacocktv.com
+  - DOMAIN-SUFFIX,pegn.com
+  - DOMAIN-SUFFIX,pegn.com.br
+  - DOMAIN-SUFFIX,pensions-expert.com
+  - DOMAIN-SUFFIX,peoplenews.tw
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,persagg.com
+  - DOMAIN-SUFFIX,persianepochtimes.com
   - DOMAIN-SUFFIX,phncdn.com
   - DOMAIN-SUFFIX,phprcdn.com
+  - DOMAIN-SUFFIX,placemyad.com.au
   - DOMAIN-SUFFIX,players.brightcove.net
   - DOMAIN-SUFFIX,playmation.com
   - DOMAIN-SUFFIX,pluto.tv
+  - DOMAIN-SUFFIX,pobeda.page
   - DOMAIN-SUFFIX,polygon.com
+  - DOMAIN-SUFFIX,popo8.com
   - DOMAIN-SUFFIX,pornhub.com
   - DOMAIN-SUFFIX,pornhubpremium.com
+  - DOMAIN-SUFFIX,post852.com
   - DOMAIN-SUFFIX,potplayer.tv
   - DOMAIN-SUFFIX,pplusstatic.com
+  - DOMAIN-SUFFIX,premiumlive.site
+  - DOMAIN-SUFFIX,prepsure.com
+  - DOMAIN-SUFFIX,pressria.ru
   - DOMAIN-SUFFIX,prime-video.com
   - DOMAIN-SUFFIX,primevideo.cc
   - DOMAIN-SUFFIX,primevideo.com
   - DOMAIN-SUFFIX,primevideo.info
   - DOMAIN-SUFFIX,primevideo.org
   - DOMAIN-SUFFIX,primevideo.tv
+  - DOMAIN-SUFFIX,privilege.hk
+  - DOMAIN-SUFFIX,privilege.tw
   - DOMAIN-SUFFIX,prod.hjholdings.tv
+  - DOMAIN-SUFFIX,profile.line-scdn.net
   - DOMAIN-SUFFIX,pronstore.com
+  - DOMAIN-SUFFIX,property.com.au
+  - DOMAIN-SUFFIX,proptiger.com
   - DOMAIN-SUFFIX,pscdn.co
   - DOMAIN-SUFFIX,pv-cdn.net
+  - DOMAIN-SUFFIX,pwmnet.com
   - DOMAIN-SUFFIX,q13.com
   - DOMAIN-SUFFIX,q13fox.com
+  - DOMAIN-SUFFIX,qmap.pub
   - DOMAIN-SUFFIX,qobuz.at
   - DOMAIN-SUFFIX,qobuz.be
   - DOMAIN-SUFFIX,qobuz.biz
@@ -936,51 +1758,255 @@ payload:
   - DOMAIN-SUFFIX,qobuz.se
   - DOMAIN-SUFFIX,qobuz.tv
   - DOMAIN-SUFFIX,qobuz.us
+  - DOMAIN-SUFFIX,quicktake.video
   - DOMAIN-SUFFIX,quobuz.com
   - DOMAIN-SUFFIX,quobuz.fr
   - DOMAIN-SUFFIX,racked.com
+  - DOMAIN-SUFFIX,radiofarda.com
+  - DOMAIN-SUFFIX,radioglobo.com.br
+  - DOMAIN-SUFFIX,radiomango.fm
+  - DOMAIN-SUFFIX,radiomarsho.com
+  - DOMAIN-SUFFIX,radiosputnik.ria.ru
+  - DOMAIN-SUFFIX,radiosputnik.ru
+  - DOMAIN-SUFFIX,radiosvoboda.org
+  - DOMAIN-SUFFIX,radiotavisupleba.ge
   - DOMAIN-SUFFIX,radiyoyacuvoa.com
+  - DOMAIN-SUFFIX,rbth.com
+  - DOMAIN-SUFFIX,rea-asia.com
+  - DOMAIN-SUFFIX,rea-group.com
+  - DOMAIN-SUFFIX,rea.design
+  - DOMAIN-SUFFIX,rea.global
+  - DOMAIN-SUFFIX,rea.io
+  - DOMAIN-SUFFIX,rea.tech
   - DOMAIN-SUFFIX,realamericanstories.com
   - DOMAIN-SUFFIX,realamericanstories.info
   - DOMAIN-SUFFIX,realamericanstories.net
   - DOMAIN-SUFFIX,realamericanstories.org
   - DOMAIN-SUFFIX,realamericanstories.tv
+  - DOMAIN-SUFFIX,realclear.com
+  - DOMAIN-SUFFIX,realclearbooks.com
+  - DOMAIN-SUFFIX,realcleardefense.com
+  - DOMAIN-SUFFIX,realcleareducation.com
+  - DOMAIN-SUFFIX,realclearenergy.org
+  - DOMAIN-SUFFIX,realclearfoundation.org
+  - DOMAIN-SUFFIX,realclearhealth.com
+  - DOMAIN-SUFFIX,realclearhistory.com
+  - DOMAIN-SUFFIX,realclearinvestigations.com
+  - DOMAIN-SUFFIX,realclearlife.com
+  - DOMAIN-SUFFIX,realclearmarkets.com
+  - DOMAIN-SUFFIX,realclearpolicy.com
+  - DOMAIN-SUFFIX,realclearpolitics.com
+  - DOMAIN-SUFFIX,realclearpublicaffairs.com
+  - DOMAIN-SUFFIX,realclearreligion.org
+  - DOMAIN-SUFFIX,realclearscience.com
+  - DOMAIN-SUFFIX,realclearworld.com
+  - DOMAIN-SUFFIX,realcommercial.com.au
+  - DOMAIN-SUFFIX,realestate.com.au
+  - DOMAIN-SUFFIX,realestatejournal.com
   - DOMAIN-SUFFIX,realmilwaukeenow.com
+  - DOMAIN-SUFFIX,realtor.com
+  - DOMAIN-SUFFIX,realvision.com
+  - DOMAIN-SUFFIX,reastatic.net
   - DOMAIN-SUFFIX,recode.net
   - DOMAIN-SUFFIX,registerhulu.com
+  - DOMAIN-SUFFIX,renminbao.com
+  - DOMAIN-SUFFIX,reut.rs
+  - DOMAIN-SUFFIX,reuters.com
+  - DOMAIN-SUFFIX,reuters.tv
+  - DOMAIN-SUFFIX,reutersagency.cn
+  - DOMAIN-SUFFIX,reutersmedia.net
+  - DOMAIN-SUFFIX,revistaepoca.com
+  - DOMAIN-SUFFIX,revistaepoca.com.br
+  - DOMAIN-SUFFIX,revistagalileu.com.br
+  - DOMAIN-SUFFIX,revistapegn.com
+  - DOMAIN-SUFFIX,revistapegn.com.br
+  - DOMAIN-SUFFIX,revistaquem.com.br
+  - DOMAIN-SUFFIX,revistavalor.com.br
+  - DOMAIN-SUFFIX,rexcha.com
+  - DOMAIN-SUFFIX,rfa.org
+  - DOMAIN-SUFFIX,rferl.org
+  - DOMAIN-SUFFIX,rfi.fr
+  - DOMAIN-SUFFIX,ria.ru
+  - DOMAIN-SUFFIX,rolfoundation.org
+  - DOMAIN-SUFFIX,rolsociety.org
+  - DOMAIN-SUFFIX,romanovs100.com
+  - DOMAIN-SUFFIX,rossiyasegodnya.com
   - DOMAIN-SUFFIX,rprimelab.com
+  - DOMAIN-SUFFIX,rsf.org
+  - DOMAIN-SUFFIX,rt-school.online
+  - DOMAIN-SUFFIX,rt.com
+  - DOMAIN-SUFFIX,rt.rs
+  - DOMAIN-SUFFIX,rtarabic.com
+  - DOMAIN-SUFFIX,rtarabic.net
+  - DOMAIN-SUFFIX,rtarabic.org
+  - DOMAIN-SUFFIX,rtarabic.ru
+  - DOMAIN-SUFFIX,rtbrasil.com
+  - DOMAIN-SUFFIX,rtbrasil.info
+  - DOMAIN-SUFFIX,rtde.agency
+  - DOMAIN-SUFFIX,rtde.expert
+  - DOMAIN-SUFFIX,rtde.express
+  - DOMAIN-SUFFIX,rtde.info
+  - DOMAIN-SUFFIX,rtde.life
+  - DOMAIN-SUFFIX,rtde.live
+  - DOMAIN-SUFFIX,rtde.me
+  - DOMAIN-SUFFIX,rtde.media
+  - DOMAIN-SUFFIX,rtde.online
+  - DOMAIN-SUFFIX,rtde.org
+  - DOMAIN-SUFFIX,rtde.press
+  - DOMAIN-SUFFIX,rtde.site
+  - DOMAIN-SUFFIX,rtde.team
+  - DOMAIN-SUFFIX,rtde.tech
+  - DOMAIN-SUFFIX,rtde.website
+  - DOMAIN-SUFFIX,rtde.world
+  - DOMAIN-SUFFIX,rtde.xyz
+  - DOMAIN-SUFFIX,rtdefree.info
+  - DOMAIN-SUFFIX,rtdefree.me
+  - DOMAIN-SUFFIX,rtdefree.online
+  - DOMAIN-SUFFIX,rtdefree.tech
+  - DOMAIN-SUFFIX,rtdoc.tv
+  - DOMAIN-SUFFIX,rtdocumentary.online
+  - DOMAIN-SUFFIX,rteam.dev
+  - DOMAIN-SUFFIX,rteam.tech
+  - DOMAIN-SUFFIX,rtenafrique.tv
+  - DOMAIN-SUFFIX,rtenfrancais.tv
+  - DOMAIN-SUFFIX,rtenfrance.tv
+  - DOMAIN-SUFFIX,rtespanol.com
+  - DOMAIN-SUFFIX,rtfestival.ru
+  - DOMAIN-SUFFIX,rtfrance.tv
   - DOMAIN-SUFFIX,rthk.hk
   - DOMAIN-SUFFIX,rthk.org.hk
+  - DOMAIN-SUFFIX,rtings.com
+  - DOMAIN-SUFFIX,rtnewsde.com
+  - DOMAIN-SUFFIX,rtnewsde.online
+  - DOMAIN-SUFFIX,rtnewsde.pro
+  - DOMAIN-SUFFIX,rtnewsde.site
+  - DOMAIN-SUFFIX,rtnewsde.tech
+  - DOMAIN-SUFFIX,rtnewsru.com
+  - DOMAIN-SUFFIX,rtrunews.com
+  - DOMAIN-SUFFIX,rttv.com
+  - DOMAIN-SUFFIX,rttv.ru
+  - DOMAIN-SUFFIX,rtxv.ru
+  - DOMAIN-SUFFIX,rumah123.com
+  - DOMAIN-SUFFIX,runewsrt.com
+  - DOMAIN-SUFFIX,ruptly.agency
+  - DOMAIN-SUFFIX,ruptly.tv
+  - DOMAIN-SUFFIX,ruptly.video
+  - DOMAIN-SUFFIX,rurtnews.com
+  - DOMAIN-SUFFIX,russiabeyond.com
+  - DOMAIN-SUFFIX,russiaislove.com
+  - DOMAIN-SUFFIX,russiatoday.com
+  - DOMAIN-SUFFIX,russiatoday.net
+  - DOMAIN-SUFFIX,russiatoday.ru
+  - DOMAIN-SUFFIX,russiatoday.tv
+  - DOMAIN-SUFFIX,russieactuelle.fr
+  - DOMAIN-SUFFIX,ryokoyomiuri.co.jp
   - DOMAIN-SUFFIX,s-nbcnews.com
   - DOMAIN-SUFFIX,s.yimg.jp
+  - DOMAIN-SUFFIX,sankei-ad-info.com
+  - DOMAIN-SUFFIX,sankei-ad.net
+  - DOMAIN-SUFFIX,sankei-books.co.jp
+  - DOMAIN-SUFFIX,sankei-call.jp
+  - DOMAIN-SUFFIX,sankei-digital.co.jp
+  - DOMAIN-SUFFIX,sankei-eiga.co.jp
+  - DOMAIN-SUFFIX,sankei-kaihatsu.co.jp
+  - DOMAIN-SUFFIX,sankei-kurashi.com
+  - DOMAIN-SUFFIX,sankei-shougakukai.jp
+  - DOMAIN-SUFFIX,sankei-tours.com
+  - DOMAIN-SUFFIX,sankei.co.jp
+  - DOMAIN-SUFFIX,sankei.com
+  - DOMAIN-SUFFIX,sankei.jp
+  - DOMAIN-SUFFIX,sankeibiz.jp
+  - DOMAIN-SUFFIX,sankeishop.jp
+  - DOMAIN-SUFFIX,sanspo.com
+  - DOMAIN-SUFFIX,sarajevopodopsadom.com
+  - DOMAIN-SUFFIX,savvyshopper.net.au
   - DOMAIN-SUFFIX,sbnation.com
   - DOMAIN-SUFFIX,scdn.co
+  - DOMAIN-SUFFIX,scmp.com
   - DOMAIN-SUFFIX,screens-lab.jp
+  - DOMAIN-SUFFIX,seasidestory.tokyo
   - DOMAIN-SUFFIX,seattlespheres.com
+  - DOMAIN-SUFFIX,secretchina.com
+  - DOMAIN-SUFFIX,seiron-sankei.com
+  - DOMAIN-SUFFIX,sentry.io
+  - DOMAIN-SUFFIX,setn.com
+  - DOMAIN-SUFFIX,settv.com.tw
+  - DOMAIN-SUFFIX,severreal.org
   - DOMAIN-SUFFIX,sgpstatp.com
+  - DOMAIN-SUFFIX,sgr.com.br
+  - DOMAIN-SUFFIX,sharpdaily.tw
+  - DOMAIN-SUFFIX,shelfstuff.com
+  - DOMAIN-SUFFIX,shenyun.com
+  - DOMAIN-SUFFIX,shenyun.org
+  - DOMAIN-SUFFIX,shenyuncreations.com
+  - DOMAIN-SUFFIX,shenyunperformingarts.org
   - DOMAIN-SUFFIX,sho.com
+  - DOMAIN-SUFFIX,shop-rt.com
   - DOMAIN-SUFFIX,shopdisney.com
   - DOMAIN-SUFFIX,shops-disney.com
   - DOMAIN-SUFFIX,shopspeedtv.com
   - DOMAIN-SUFFIX,showtime.com
+  - DOMAIN-SUFFIX,shuziyimin.org
+  - DOMAIN-SUFFIX,sibreal.org
   - DOMAIN-SUFFIX,simg.jp
+  - DOMAIN-SUFFIX,sinchew.com.my
+  - DOMAIN-SUFFIX,sinchew.my
+  - DOMAIN-SUFFIX,sing68.com
+  - DOMAIN-SUFFIX,singpao.com.hk
+  - DOMAIN-SUFFIX,singtao.com
+  - DOMAIN-SUFFIX,singtaobooks.com
+  - DOMAIN-SUFFIX,singtaola.com
+  - DOMAIN-SUFFIX,singtaonewscorp.com
+  - DOMAIN-SUFFIX,singtaoopo.com
+  - DOMAIN-SUFFIX,singtaousa.com
+  - DOMAIN-SUFFIX,sinoinsider.com
+  - DOMAIN-SUFFIX,sky
   - DOMAIN-SUFFIX,sky.com
+  - DOMAIN-SUFFIX,skyassets.com
   - DOMAIN-SUFFIX,skygo.co.nz
   - DOMAIN-SUFFIX,skyking.com.tw
+  - DOMAIN-SUFFIX,skymansion.net
+  - DOMAIN-SUFFIX,skyoceanrescue.com
+  - DOMAIN-SUFFIX,skyoceanrescue.de
+  - DOMAIN-SUFFIX,skyoceanrescue.it
+  - DOMAIN-SUFFIX,skysports.com
+  - DOMAIN-SUFFIX,skysports.fr
+  - DOMAIN-SUFFIX,skysports.ie
+  - DOMAIN-SUFFIX,skysportsonline.com
+  - DOMAIN-SUFFIX,skysportsracing.com
+  - DOMAIN-SUFFIX,slashdot.org
+  - DOMAIN-SUFFIX,slavicstar.com
+  - DOMAIN-SUFFIX,slobodnaevropa.mk
+  - DOMAIN-SUFFIX,smartexpos.com
+  - DOMAIN-SUFFIX,smartline.com.au
   - DOMAIN-SUFFIX,smartmediarep.com
+  - DOMAIN-SUFFIX,sn-esp.site
   - DOMAIN-SUFFIX,sndcdn.com
   - DOMAIN-SUFFIX,snssdk.com
+  - DOMAIN-SUFFIX,soccerfanz.com.my
   - DOMAIN-SUFFIX,soccermatchpass.com
   - DOMAIN-SUFFIX,socdm.com
+  - DOMAIN-SUFFIX,socrec.org
+  - DOMAIN-SUFFIX,sohcradio.com
+  - DOMAIN-SUFFIX,sohfrance.org
   - DOMAIN-SUFFIX,sorcerersarena.com
   - DOMAIN-SUFFIX,soundcloud.app.goo.gl
+  - DOMAIN-SUFFIX,soundcloud.cloud
   - DOMAIN-SUFFIX,soundcloud.com
   - DOMAIN-SUFFIX,soundcloudmail.com
+  - DOMAIN-SUFFIX,soundofhope.eu
+  - DOMAIN-SUFFIX,soundofhope.kr
+  - DOMAIN-SUFFIX,soundofhope.org
+  - DOMAIN-SUFFIX,spaceexplored.com
+  - DOMAIN-SUFFIX,spacely.com.au
   - DOMAIN-SUFFIX,spaindisney.com
   - DOMAIN-SUFFIX,speeddreamride.com
   - DOMAIN-SUFFIX,speedfantasybid.com
   - DOMAIN-SUFFIX,speedracegear.com
   - DOMAIN-SUFFIX,speedxtra.com
+  - DOMAIN-SUFFIX,sponichi.co.jp
+  - DOMAIN-SUFFIX,sportswomanoftheyear.co.uk
+  - DOMAIN-SUFFIX,sportswomenoftheyear.co.uk
   - DOMAIN-SUFFIX,spoti.fi
   - DOMAIN-SUFFIX,spotify-everywhere.com
   - DOMAIN-SUFFIX,spotify.com
@@ -993,28 +2019,119 @@ payload:
   - DOMAIN-SUFFIX,spotifyjobs.com
   - DOMAIN-SUFFIX,spotifynewsroom.jp
   - DOMAIN-SUFFIX,spotilocal.com
+  - DOMAIN-SUFFIX,sputnikglobe.com
+  - DOMAIN-SUFFIX,sputnikimages.com
+  - DOMAIN-SUFFIX,sputnikmediabank.com
+  - DOMAIN-SUFFIX,sputniknews.com
+  - DOMAIN-SUFFIX,squarefoot.com.hk
+  - DOMAIN-SUFFIX,srebrenica360.com
   - DOMAIN-SUFFIX,star-brasil.com
   - DOMAIN-SUFFIX,star-latam.com
+  - DOMAIN-SUFFIX,starp2p.com
+  - DOMAIN-SUFFIX,startupjournal.com
+  - DOMAIN-SUFFIX,startupschool.org
   - DOMAIN-SUFFIX,starwars.com
   - DOMAIN-SUFFIX,starwarsgalacticstarcruiser.com
   - DOMAIN-SUFFIX,starwarskids.com
   - DOMAIN-SUFFIX,static-qobuz.com
+  - DOMAIN-SUFFIX,static9.net.au
+  - DOMAIN-SUFFIX,stheadline.com
+  - DOMAIN-SUFFIX,storm.mg
+  - DOMAIN-SUFFIX,storyful.com
   - DOMAIN-SUFFIX,streaks.jp
   - DOMAIN-SUFFIX,streamingdisney.net
+  - DOMAIN-SUFFIX,sunbingo.co.uk
+  - DOMAIN-SUFFIX,supercoach.com.au
+  - DOMAIN-SUFFIX,superstation.com.tw
+  - DOMAIN-SUFFIX,svaboda.org
+  - DOMAIN-SUFFIX,svoboda.org
+  - DOMAIN-SUFFIX,svobodnaevropa.bg
+  - DOMAIN-SUFFIX,sweetandmaxwell.co.uk
+  - DOMAIN-SUFFIX,swentr.site
   - DOMAIN-SUFFIX,syfy.com
+  - DOMAIN-SUFFIX,syhacked.com
+  - DOMAIN-SUFFIX,szabadeuropa.hu
+  - DOMAIN-SUFFIX,taipeitimes.com
+  - DOMAIN-SUFFIX,taiwannews.com.tw
+  - DOMAIN-SUFFIX,talksport.com
+  - DOMAIN-SUFFIX,taste.com.au
+  - DOMAIN-SUFFIX,techatbloomberg.com
+  - DOMAIN-SUFFIX,technews.tw
+  - DOMAIN-SUFFIX,techradar.com
+  - DOMAIN-SUFFIX,techspot.com
+  - DOMAIN-SUFFIX,techtudo.com
+  - DOMAIN-SUFFIX,techtudo.com.br
   - DOMAIN-SUFFIX,teenchoice.com
   - DOMAIN-SUFFIX,telemundo.com
   - DOMAIN-SUFFIX,testonfox.com
+  - DOMAIN-SUFFIX,the-japan-news.com
+  - DOMAIN-SUFFIX,the-tls.co.uk
+  - DOMAIN-SUFFIX,theaffairs.com
+  - DOMAIN-SUFFIX,theatlantic.com
+  - DOMAIN-SUFFIX,theaustralian.com.au
+  - DOMAIN-SUFFIX,thebanker.com
+  - DOMAIN-SUFFIX,thebankerdatabase.com
+  - DOMAIN-SUFFIX,thechronicle.com.au
   - DOMAIN-SUFFIX,theclasshroom.com
   - DOMAIN-SUFFIX,thecwvideo.com
+  - DOMAIN-SUFFIX,theepochtimes.com
+  - DOMAIN-SUFFIX,theepochtimessubscribe.com
   - DOMAIN-SUFFIX,thefoxnation.com
+  - DOMAIN-SUFFIX,thegatewaypundit.com
   - DOMAIN-SUFFIX,thegeorgiascene.com
+  - DOMAIN-SUFFIX,theguardian.com
+  - DOMAIN-SUFFIX,theguardiandns.com
+  - DOMAIN-SUFFIX,thehealthsite.com
   - DOMAIN-SUFFIX,thehulubraintrust.com
+  - DOMAIN-SUFFIX,theinitium.com
+  - DOMAIN-SUFFIX,theman.in
   - DOMAIN-SUFFIX,themarvelexperiencetour.com
+  - DOMAIN-SUFFIX,themercury.com.au
+  - DOMAIN-SUFFIX,themessengeradelaide.com.au
+  - DOMAIN-SUFFIX,thenationalpulse.com
+  - DOMAIN-SUFFIX,thenewslens.com
+  - DOMAIN-SUFFIX,thenextweb.com
   - DOMAIN-SUFFIX,theplatform.com
+  - DOMAIN-SUFFIX,thescottishsun.co.uk
+  - DOMAIN-SUFFIX,thestandard.com.hk
+  - DOMAIN-SUFFIX,thestandnews.com
   - DOMAIN-SUFFIX,thestationbymaker.com
+  - DOMAIN-SUFFIX,thesun.co.uk
+  - DOMAIN-SUFFIX,thesun.ie
+  - DOMAIN-SUFFIX,thesundaytimes.co.uk
+  - DOMAIN-SUFFIX,thetimes.co.uk
+  - DOMAIN-SUFFIX,thetimes.ie
+  - DOMAIN-SUFFIX,thetype.cloud
+  - DOMAIN-SUFFIX,thetype.com
   - DOMAIN-SUFFIX,theverge.com
+  - DOMAIN-SUFFIX,theweek.in
+  - DOMAIN-SUFFIX,thinkofliving.com
+  - DOMAIN-SUFFIX,thisismoney.co.uk
   - DOMAIN-SUFFIX,thisispolaris.com
+  - DOMAIN-SUFFIX,thismon.ee
+  - DOMAIN-SUFFIX,thomsonreuters.ca
+  - DOMAIN-SUFFIX,thomsonreuters.cn
+  - DOMAIN-SUFFIX,thomsonreuters.co.jp
+  - DOMAIN-SUFFIX,thomsonreuters.co.kr
+  - DOMAIN-SUFFIX,thomsonreuters.co.nz
+  - DOMAIN-SUFFIX,thomsonreuters.co.uk
+  - DOMAIN-SUFFIX,thomsonreuters.com
+  - DOMAIN-SUFFIX,thomsonreuters.com.ar
+  - DOMAIN-SUFFIX,thomsonreuters.com.au
+  - DOMAIN-SUFFIX,thomsonreuters.com.br
+  - DOMAIN-SUFFIX,thomsonreuters.com.hk
+  - DOMAIN-SUFFIX,thomsonreuters.com.my
+  - DOMAIN-SUFFIX,thomsonreuters.com.pe
+  - DOMAIN-SUFFIX,thomsonreuters.com.sg
+  - DOMAIN-SUFFIX,thomsonreuters.com.tr
+  - DOMAIN-SUFFIX,thomsonreuters.es
+  - DOMAIN-SUFFIX,thomsonreuters.in
+  - DOMAIN-SUFFIX,thomsonreuters.ru
+  - DOMAIN-SUFFIX,thomsonreutersmexico.com
+  - DOMAIN-SUFFIX,tiandixing.org
+  - DOMAIN-SUFFIX,tiantibooks.org
+  - DOMAIN-SUFFIX,tictoc.video
+  - DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com
   - DOMAIN-SUFFIX,tidal.com
   - DOMAIN-SUFFIX,tidalhifi.com
   - DOMAIN-SUFFIX,tik-tokapi.com
@@ -1022,32 +2139,94 @@ payload:
   - DOMAIN-SUFFIX,tiktok.us
   - DOMAIN-SUFFIX,tiktokcdn.com
   - DOMAIN-SUFFIX,tiktokv.com
+  - DOMAIN-SUFFIX,timesmembership.com
   - DOMAIN-SUFFIX,timestalks.com
+  - DOMAIN-SUFFIX,tmsnrt.rs
+  - DOMAIN-SUFFIX,tnntoday.com
+  - DOMAIN-SUFFIX,tok.media
+  - DOMAIN-SUFFIX,tokyo-sports.co.jp
+  - DOMAIN-SUFFIX,tomonews.net
+  - DOMAIN-SUFFIX,tomsguide.com
+  - DOMAIN-SUFFIX,tospo-keiba.jp
   - DOMAIN-SUFFIX,tospotify.com
+  - DOMAIN-SUFFIX,townsvillebulletin.com.au
+  - DOMAIN-SUFFIX,tr.com
+  - DOMAIN-SUFFIX,trithucvn.net
+  - DOMAIN-SUFFIX,trithucvn.org
   - DOMAIN-SUFFIX,ttvnw.net
+  - DOMAIN-SUFFIX,tubi.io
+  - DOMAIN-SUFFIX,tubi.tv
+  - DOMAIN-SUFFIX,tubi.video
+  - DOMAIN-SUFFIX,tubitv.com
+  - DOMAIN-SUFFIX,tuidang.org
   - DOMAIN-SUFFIX,tv.apple.com
   - DOMAIN-SUFFIX,tvb.com
   - DOMAIN-SUFFIX,tvb.com.au
   - DOMAIN-SUFFIX,tvbanywhere.com
   - DOMAIN-SUFFIX,tvbanywhere.com.sg
+  - DOMAIN-SUFFIX,tvbc.com.cn
   - DOMAIN-SUFFIX,tvbeventpower.com.hk
+  - DOMAIN-SUFFIX,tvbs.com.tw
   - DOMAIN-SUFFIX,tvbusa.com
   - DOMAIN-SUFFIX,tvbweekly.com
   - DOMAIN-SUFFIX,tver.co.jp
   - DOMAIN-SUFFIX,tver.jp
   - DOMAIN-SUFFIX,tvmedia.net.au
+  - DOMAIN-SUFFIX,tvmost.com.hk
+  - DOMAIN-SUFFIX,tvnaviweb.jp
   - DOMAIN-SUFFIX,twemoji.maxcdn.com
+  - DOMAIN-SUFFIX,twgreatnews.com
   - DOMAIN-SUFFIX,twitch-ext.rootonline.de
   - DOMAIN-SUFFIX,twitch.tv
   - DOMAIN-SUFFIX,twitchcdn.net
   - DOMAIN-SUFFIX,twitchsvc.net
+  - DOMAIN-SUFFIX,twnextdigital.com
+  - DOMAIN-SUFFIX,twreporter.org
   - DOMAIN-SUFFIX,tynt.com
+  - DOMAIN-SUFFIX,typeisbeautiful.com
+  - DOMAIN-SUFFIX,udn.com
+  - DOMAIN-SUFFIX,udn.com.tw
+  - DOMAIN-SUFFIX,udndata.com
+  - DOMAIN-SUFFIX,udnfunlife.com
+  - DOMAIN-SUFFIX,udxfpp.com
+  - DOMAIN-SUFFIX,ukraina.ru
+  - DOMAIN-SUFFIX,ulifestyle.com.hk
+  - DOMAIN-SUFFIX,umagazine.com.hk
+  - DOMAIN-SUFFIX,umsoplaneta.com
+  - DOMAIN-SUFFIX,umsoplaneta.com.br
+  - DOMAIN-SUFFIX,universalbeijingresort.com
+  - DOMAIN-SUFFIX,universalhorrorunleashed.com
   - DOMAIN-SUFFIX,universalkids.com
+  - DOMAIN-SUFFIX,universalkidsresort.com
+  - DOMAIN-SUFFIX,universalorlando.com
+  - DOMAIN-SUFFIX,universalpictures.co.uk
+  - DOMAIN-SUFFIX,universalpictures.com
+  - DOMAIN-SUFFIX,universalpicturesathome.com
+  - DOMAIN-SUFFIX,universalpicturesinternational.com
+  - DOMAIN-SUFFIX,universalproductsexperiences.com
+  - DOMAIN-SUFFIX,universalstudioshollywood.com
+  - DOMAIN-SUFFIX,universalukproject.co.uk
+  - DOMAIN-SUFFIX,unwire.hk
+  - DOMAIN-SUFFIX,uphe.com
+  - DOMAIN-SUFFIX,upholdjustice.org
   - DOMAIN-SUFFIX,uplynk.com
+  - DOMAIN-SUFFIX,upmedia.mg
   - DOMAIN-SUFFIX,urduvoa.com
   - DOMAIN-SUFFIX,usanetwork.com
+  - DOMAIN-SUFFIX,usatoday.com
+  - DOMAIN-SUFFIX,usatodaynetworkservice.com
+  - DOMAIN-SUFFIX,usj.co.jp
   - DOMAIN-SUFFIX,v.smtcdns.com
   - DOMAIN-SUFFIX,v.smtcdns.net
+  - DOMAIN-SUFFIX,valor.com.br
+  - DOMAIN-SUFFIX,valoreconomico.com.br
+  - DOMAIN-SUFFIX,valorinveste.com
+  - DOMAIN-SUFFIX,valorinveste.com.br
+  - DOMAIN-SUFFIX,vanitaonline.com
+  - DOMAIN-SUFFIX,vanitha.in
+  - DOMAIN-SUFFIX,vanithaveedu.com
+  - DOMAIN-SUFFIX,vct.news
+  - DOMAIN-SUFFIX,velkaepocha.cz
   - DOMAIN-SUFFIX,vhx.tv
   - DOMAIN-SUFFIX,vhxqa1.com
   - DOMAIN-SUFFIX,vhxqa2.com
@@ -1060,6 +2239,7 @@ payload:
   - DOMAIN-SUFFIX,viacomcbspressexpress.com
   - DOMAIN-SUFFIX,viblast.com
   - DOMAIN-SUFFIX,video.a2z.com
+  - DOMAIN-SUFFIX,video.google.com
   - DOMAIN-SUFFIX,videos-f.jwpsrv.com
   - DOMAIN-SUFFIX,vidol.tv
   - DOMAIN-SUFFIX,viki.com
@@ -1075,8 +2255,16 @@ payload:
   - DOMAIN-SUFFIX,vimeogoods.com
   - DOMAIN-SUFFIX,vimeoondemand.com
   - DOMAIN-SUFFIX,vimeostatus.com
+  - DOMAIN-SUFFIX,visiontimes.com
+  - DOMAIN-SUFFIX,visiontimes.de
+  - DOMAIN-SUFFIX,visiontimes.fr
+  - DOMAIN-SUFFIX,visiontimes.it
+  - DOMAIN-SUFFIX,visiontimes.net
+  - DOMAIN-SUFFIX,visiontimesjp.com
   - DOMAIN-SUFFIX,viu.com
+  - DOMAIN-SUFFIX,viu.now.com
   - DOMAIN-SUFFIX,viu.tv
+  - DOMAIN-SUFFIX,vjmedia.com.hk
   - DOMAIN-SUFFIX,voa-11.akacast.akamaistream.net
   - DOMAIN-SUFFIX,voa.gov
   - DOMAIN-SUFFIX,voa.mobi
@@ -1116,41 +2304,76 @@ payload:
   - DOMAIN-SUFFIX,voxfieldguide.com
   - DOMAIN-SUFFIX,voxmedia.com
   - DOMAIN-SUFFIX,voxops.net
+  - DOMAIN-SUFFIX,vtvan.com
+  - DOMAIN-SUFFIX,waa.tw
+  - DOMAIN-SUFFIX,wanokokorosoh.com
+  - DOMAIN-SUFFIX,want-media.com
+  - DOMAIN-SUFFIX,wantblogger.com
+  - DOMAIN-SUFFIX,warroom.org
+  - DOMAIN-SUFFIX,washingtonpost.com
+  - DOMAIN-SUFFIX,watch.impress.co.jp
   - DOMAIN-SUFFIX,watchdisneyfe.com
   - DOMAIN-SUFFIX,watchespn.com
+  - DOMAIN-SUFFIX,watchinese.com
+  - DOMAIN-SUFFIX,watchingthehawks.com
   - DOMAIN-SUFFIX,watchnebula.com
+  - DOMAIN-SUFFIX,watchout.tw
+  - DOMAIN-SUFFIX,wealth.com.tw
+  - DOMAIN-SUFFIX,weekly-economist.com
+  - DOMAIN-SUFFIX,weeklytimesnow.com.au
+  - DOMAIN-SUFFIX,weiyuksj.com
+  - DOMAIN-SUFFIX,wenzhao.ca
   - DOMAIN-SUFFIX,wetv.vip
   - DOMAIN-SUFFIX,wetvinfo.com
   - DOMAIN-SUFFIX,whatthefox.com
+  - DOMAIN-SUFFIX,whereilive.com.au
+  - DOMAIN-SUFFIX,whimn.com.au
   - DOMAIN-SUFFIX,whosthehost.com
+  - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,wimpmusic.com
   - DOMAIN-SUFFIX,winticket.jp
+  - DOMAIN-SUFFIX,wionews.com
+  - DOMAIN-SUFFIX,wired.com
+  - DOMAIN-SUFFIX,wireless.radio
+  - DOMAIN-SUFFIX,wirelessgroup.co.uk
+  - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,wofl.tv
   - DOMAIN-SUFFIX,woflthenewsstation.com
   - DOMAIN-SUFFIX,wogx.com
+  - DOMAIN-SUFFIX,worldcuprussia.com
+  - DOMAIN-SUFFIX,wsj.com
+  - DOMAIN-SUFFIX,wsj.jobs
+  - DOMAIN-SUFFIX,wsj.net
+  - DOMAIN-SUFFIX,wsjbarrons.com
+  - DOMAIN-SUFFIX,wsjmediakit.com
+  - DOMAIN-SUFFIX,wsjplus.com
+  - DOMAIN-SUFFIX,wsjshop.com
+  - DOMAIN-SUFFIX,wsjwine.com
+  - DOMAIN-SUFFIX,wujieliulan.com
   - DOMAIN-SUFFIX,wwwhuluplus.com
   - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,xinsheng.net
+  - DOMAIN-SUFFIX,xn--c1acbl2abdlkab1og.xn--p1ai
+  - DOMAIN-SUFFIX,xuxaverso.com.br
+  - DOMAIN-SUFFIX,xwbo.com
   - DOMAIN-SUFFIX,yb.uncn.jp
+  - DOMAIN-SUFFIX,ycombinator.com
+  - DOMAIN-SUFFIX,ydn.com.tw
+  - DOMAIN-SUFFIX,yes123.com.tw
+  - DOMAIN-SUFFIX,yibaochina.com
+  - DOMAIN-SUFFIX,yiqiedoushiganggangkaishi.org
+  - DOMAIN-SUFFIX,ync.ne.jp
+  - DOMAIN-SUFFIX,yo1health.com
+  - DOMAIN-SUFFIX,yomikyo.or.jp
+  - DOMAIN-SUFFIX,yomilogi.com
+  - DOMAIN-SUFFIX,yomiuri-johkai.co.jp
+  - DOMAIN-SUFFIX,yomiuri-ryokou.co.jp
+  - DOMAIN-SUFFIX,yomiuri-shimbun.pressreader.com
+  - DOMAIN-SUFFIX,yomiuri-systec.co.jp
+  - DOMAIN-SUFFIX,yomiuri.co.jp
   - DOMAIN-SUFFIX,youboranqs01.com
-  - DOMAIN-SUFFIX,z5.app
-  - DOMAIN-SUFFIX,z5.com
-  - DOMAIN-SUFFIX,zee5.com
-  - DOMAIN-SUFFIX,zee5.in
-  - DOMAIN-SUFFIX,zee5.tv
-  - DOMAIN-SUFFIX,zeebioskop.com
-  - DOMAIN-SUFFIX,zeetv.co.uk
-  - DOMAIN-SUFFIX,zeetv.com
-  - DOMAIN-SUFFIX,zeeuk.com
-  - DOMAIN-SUFFIX,zeriamerikes.com
-  - DOMAIN-SUFFIX,zype.com
-  - DOMAIN-SUFFIX,ggpht.cn
-  - DOMAIN-SUFFIX,ggpht.com
-  - DOMAIN-SUFFIX,googlevideo.com
-  - DOMAIN-SUFFIX,gvt1.com
-  - DOMAIN-SUFFIX,gvt2.com
-  - DOMAIN-SUFFIX,video.google.com
-  - DOMAIN-SUFFIX,wide-youtube.l.google.com
-  - DOMAIN-SUFFIX,withyoutube.com
+  - DOMAIN-SUFFIX,youlucky.com
+  - DOMAIN-SUFFIX,yourtv.com.au
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube
   - DOMAIN-SUFFIX,youtube-nocookie.com
@@ -1322,6 +2545,38 @@ payload:
   - DOMAIN-SUFFIX,youtubemobilesupport.com
   - DOMAIN-SUFFIX,yt.be
   - DOMAIN-SUFFIX,ytimg.com
+  - DOMAIN-SUFFIX,yuanming.net
+  - DOMAIN-SUFFIX,yuming.qxbbs.org
+  - DOMAIN-SUFFIX,yzzk.com
+  - DOMAIN-SUFFIX,z5.app
+  - DOMAIN-SUFFIX,z5.com
+  - DOMAIN-SUFFIX,zakzak.co.jp
+  - DOMAIN-SUFFIX,zaobao.com
+  - DOMAIN-SUFFIX,zaobao.com.sg
+  - DOMAIN-SUFFIX,zaobao.sg
+  - DOMAIN-SUFFIX,zdnet.com
+  - DOMAIN-SUFFIX,zdnet.redvideo.io
+  - DOMAIN-SUFFIX,zee.com
+  - DOMAIN-SUFFIX,zee5.com
+  - DOMAIN-SUFFIX,zee5.in
+  - DOMAIN-SUFFIX,zee5.tv
+  - DOMAIN-SUFFIX,zeebioskop.com
+  - DOMAIN-SUFFIX,zeebiz.com
+  - DOMAIN-SUFFIX,zeeentertainment.com
+  - DOMAIN-SUFFIX,zeenews.com
+  - DOMAIN-SUFFIX,zeetv.co.uk
+  - DOMAIN-SUFFIX,zeetv.com
+  - DOMAIN-SUFFIX,zeeuk.com
+  - DOMAIN-SUFFIX,zeriamerikes.com
+  - DOMAIN-SUFFIX,zerohedge.com
+  - DOMAIN-SUFFIX,zhengjian.org
+  - DOMAIN-SUFFIX,zhengwunet.org
+  - DOMAIN-SUFFIX,zhenxiang.biz
+  - DOMAIN-SUFFIX,zhuichaguoji.org
+  - DOMAIN-SUFFIX,zoomingin.tv
+  - DOMAIN-SUFFIX,zwtvusa.com
+  - DOMAIN-SUFFIX,zype.com
+  - DOMAIN-KEYWORD,-spotify-
   - DOMAIN-KEYWORD,abematv.akamaized.net
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
@@ -1342,12 +2597,16 @@ payload:
   - DOMAIN-KEYWORD,olevod
   - DOMAIN-KEYWORD,rthklive
   - DOMAIN-KEYWORD,spotify
+  - DOMAIN-KEYWORD,spotify.com
   - DOMAIN-KEYWORD,tiktokcdn
   - DOMAIN-KEYWORD,ttvnw
   - DOMAIN-KEYWORD,tvbanywhere
   - DOMAIN-KEYWORD,uk-live
   - DOMAIN-KEYWORD,voddazn
   - DOMAIN-KEYWORD,youtube
+  - PROCESS-NAME,com.viu.pad
+  - PROCESS-NAME,com.viu.phone
+  - PROCESS-NAME,com.vuclip.viu
   - IP-CIDR,1.201.0.0/24,no-resolve
   - IP-CIDR,1.37.35.6/32,no-resolve
   - IP-CIDR,101.100.179.242/32,no-resolve
@@ -2272,6 +3531,4 @@ payload:
   - IP-CIDR6,2620:120:e000::/40,no-resolve
   - IP-CIDR6,2a00:86c0::/32,no-resolve
   - IP-CIDR6,2a03:5640::/32,no-resolve
-  - PROCESS-NAME,com.viu.pad
-  - PROCESS-NAME,com.viu.phone
-  - PROCESS-NAME,com.vuclip.viu
+  - URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/

@@ -1,9 +1,12 @@
 # NAME: Faronics
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:24
-# DOMAIN-SUFFIX: 18
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/faronics
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 17
 # TOTAL: 18
+DOMAIN,faronics.kayako.com
 DOMAIN-SUFFIX,clickedu.co.uk
 DOMAIN-SUFFIX,deepfreeze.co.uk
 DOMAIN-SUFFIX,deepfreeze.com
@@ -17,7 +20,6 @@ DOMAIN-SUFFIX,faronics.com
 DOMAIN-SUFFIX,faronics.com.au
 DOMAIN-SUFFIX,faronics.com.sg
 DOMAIN-SUFFIX,faronics.eu
-DOMAIN-SUFFIX,faronics.kayako.com
 DOMAIN-SUFFIX,faronics.tech
 DOMAIN-SUFFIX,faronicslabs.com
 DOMAIN-SUFFIX,faronicswise.co.uk

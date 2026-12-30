@@ -1,12 +1,17 @@
 # NAME: EA
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST: 2
-# HOST-SUFFIX: 163
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/ea
+# UPDATED: 2026-12-30 08:49:09
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 159
 # TOTAL: 165
-HOST,eaasserts-a.akamaihd.net,EA
-HOST,originasserts.akamaized.net,EA
+HOST,cloudsync-prod.s3.amazonaws.com,EA
+HOST,ea.tt.omtrdc.net,EA
+HOST,eaassets-a.akamaihd.net,EA
+HOST,origin-a.akamaihd.net,EA
+HOST,rtm.tnt-ea.com,EA
+HOST,ssl-lvlt.cdn.ea.com,EA
 HOST-SUFFIX,anthemgame.com,EA
 HOST-SUFFIX,anthemthegame.com,EA
 HOST-SUFFIX,apexlegends.com,EA
@@ -32,7 +37,6 @@ HOST-SUFFIX,camelotherald.com,EA
 HOST-SUFFIX,camelotherald.net,EA
 HOST-SUFFIX,capitalgames.com,EA
 HOST-SUFFIX,chillingo.com,EA
-HOST-SUFFIX,cloudsync-prod.s3.amazonaws.com,EA
 HOST-SUFFIX,cncrivals.com,EA
 HOST-SUFFIX,commandandconquer.com,EA
 HOST-SUFFIX,conquerwithcharacter.com,EA
@@ -54,9 +58,7 @@ HOST-SUFFIX,dungeonkeeper.com,EA
 HOST-SUFFIX,dungeonkeeper.com.cn,EA
 HOST-SUFFIX,ea-anz-press.com,EA
 HOST-SUFFIX,ea.com,EA
-HOST-SUFFIX,ea.tt.omtrdc.net,EA
 HOST-SUFFIX,eaaccess.com,EA
-HOST-SUFFIX,eaassets-a.akamaihd.net,EA
 HOST-SUFFIX,eablackbox.com,EA
 HOST-SUFFIX,eacashcard.com,EA
 HOST-SUFFIX,eacodigos.com,EA
@@ -122,7 +124,6 @@ HOST-SUFFIX,needforspeedtherun.com,EA
 HOST-SUFFIX,needforspeedtimeattack.com,EA
 HOST-SUFFIX,needforspeedundergroundeast.com,EA
 HOST-SUFFIX,nfsworld.com,EA
-HOST-SUFFIX,origin-a.akamaihd.net,EA
 HOST-SUFFIX,origin.com,EA
 HOST-SUFFIX,origin.tv,EA
 HOST-SUFFIX,plantsvszombies2.com,EA

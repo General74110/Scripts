@@ -1,9 +1,8 @@
 # NAME: AirChina
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:58
-# DOMAIN-SUFFIX: 2
-# TOTAL: 2
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/airchina
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 40
+# TOTAL: 40
 payload:
-  - DOMAIN-SUFFIX,airchina.com.cn
-  - DOMAIN-SUFFIX,airchinacargo.com

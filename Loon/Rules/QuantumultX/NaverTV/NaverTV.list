@@ -1,10 +1,60 @@
 # NAME: NaverTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:50
-# HOST-SUFFIX: 2
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/naver
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 51
 # USER-AGENT: 1
-# TOTAL: 3
+# TOTAL: 52
+HOST-SUFFIX,band.us,NaverTV
+HOST-SUFFIX,clova.ai,NaverTV
+HOST-SUFFIX,gcld-line.com,NaverTV
+HOST-SUFFIX,grafolio.com,NaverTV
+HOST-SUFFIX,lin.ee,NaverTV
+HOST-SUFFIX,line-apps-beta.com,NaverTV
+HOST-SUFFIX,line-apps-rc.com,NaverTV
+HOST-SUFFIX,line-apps.com,NaverTV
+HOST-SUFFIX,line-beta.me,NaverTV
+HOST-SUFFIX,line-cdn.net,NaverTV
+HOST-SUFFIX,line-scdn.net,NaverTV
+HOST-SUFFIX,line.biz,NaverTV
+HOST-SUFFIX,line.me,NaverTV
+HOST-SUFFIX,line.naver.jp,NaverTV
+HOST-SUFFIX,linecorp.com,NaverTV
+HOST-SUFFIX,linefriends.com,NaverTV
+HOST-SUFFIX,linefriends.com.tw,NaverTV
+HOST-SUFFIX,linegame.jp,NaverTV
+HOST-SUFFIX,linemobile.com,NaverTV
+HOST-SUFFIX,linemyshop.com,NaverTV
+HOST-SUFFIX,lineshoppingseller.com,NaverTV
+HOST-SUFFIX,linetv.tw,NaverTV
+HOST-SUFFIX,modoo.at,NaverTV
 HOST-SUFFIX,naver.com,NaverTV
+HOST-SUFFIX,naver.com.akadns.net,NaverTV
+HOST-SUFFIX,naver.jp,NaverTV
+HOST-SUFFIX,naver.me,NaverTV
+HOST-SUFFIX,naver.net,NaverTV
+HOST-SUFFIX,naverads.com,NaverTV
+HOST-SUFFIX,naverads.com.akadns.net,NaverTV
+HOST-SUFFIX,navercloudcorp.com,NaverTV
+HOST-SUFFIX,navercorp.com,NaverTV
+HOST-SUFFIX,naverfincorp.com,NaverTV
+HOST-SUFFIX,naverlabs.com,NaverTV
+HOST-SUFFIX,naverncp.com,NaverTV
+HOST-SUFFIX,ncloud.com,NaverTV
+HOST-SUFFIX,nheos.com,NaverTV
+HOST-SUFFIX,nhncorp.jp,NaverTV
+HOST-SUFFIX,plug.game,NaverTV
+HOST-SUFFIX,prismlive.com,NaverTV
+HOST-SUFFIX,pstatic.net,NaverTV
 HOST-SUFFIX,smartmediarep.com,NaverTV
+HOST-SUFFIX,snow.me,NaverTV
+HOST-SUFFIX,snowcorp.com,NaverTV
+HOST-SUFFIX,studiolico.com,NaverTV
+HOST-SUFFIX,studioncorp.com,NaverTV
+HOST-SUFFIX,vday.io,NaverTV
+HOST-SUFFIX,wattpad.com,NaverTV
+HOST-SUFFIX,webtoons.com,NaverTV
+HOST-SUFFIX,webtoonscorp.com,NaverTV
+HOST-SUFFIX,worksmobile.com,NaverTV
 USER-AGENT,Naver%20TV*,NaverTV

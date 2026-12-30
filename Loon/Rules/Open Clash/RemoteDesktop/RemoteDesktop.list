@@ -1,9 +1,20 @@
 # NAME: RemoteDesktop
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:19:14
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/category-remote-control
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 6
 # PROCESS-NAME: 9
-# TOTAL: 9
+# TOTAL: 17
+DOMAIN,client-teamviewer-com.trafficmanager.net
+DOMAIN,teamviewer.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,anydesk.com
+DOMAIN-SUFFIX,nomachine.com
+DOMAIN-SUFFIX,rustdesk.com
+DOMAIN-SUFFIX,teamviewer.cn
+DOMAIN-SUFFIX,teamviewer.com
+DOMAIN-SUFFIX,teamviewer.us
 PROCESS-NAME,CrashReport.exe
 PROCESS-NAME,DriverInstaller.exe
 PROCESS-NAME,SunloginClient.exe

@@ -1,19 +1,19 @@
 # NAME: Eleme
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:33
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/eleme
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+HOST-SUFFIX,adashx.ut.ele.me,Eleme
+HOST-SUFFIX,doservice.com,Eleme
 HOST-SUFFIX,ele.me,Eleme
 HOST-SUFFIX,ele.to,Eleme
 HOST-SUFFIX,eleme.cn,Eleme
-HOST-SUFFIX,eleme.com.cn,Eleme
 HOST-SUFFIX,eleme.io,Eleme
 HOST-SUFFIX,elemecdn.cn,Eleme
 HOST-SUFFIX,elemecdn.com,Eleme
 HOST-SUFFIX,elenet.me,Eleme
-HOST-SUFFIX,fengniaopaotui.cn,Eleme
-HOST-SUFFIX,fengniaozhongbao.cn,Eleme
-HOST-SUFFIX,xingxuanwaimai.com,Eleme
-HOST-SUFFIX,xyzele.com,Eleme
-HOST-SUFFIX,youcaishop.cn,Eleme
+HOST-SUFFIX,fengniaojipei.net,Eleme
+HOST-SUFFIX,h-adashx.ut.ele.me,Eleme
+HOST-SUFFIX,v6-adashx.ut.ele.me,Eleme

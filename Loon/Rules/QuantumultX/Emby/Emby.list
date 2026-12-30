@@ -1,59 +1,96 @@
 # NAME: Emby
-# AUTHOR: justdoiting
-# REPO: https://github.com/justdoiting/emby-rules
-# UPDATED: 2025-06-06 09:18:49
-# HOST: 3
-# HOST-KEYWORD: 3
-# HOST-SUFFIX: 45
-# TOTAL: 51
-HOST,emby.enjoyit.eu.org,Emby
-HOST,emby.lcloud.wiki,Emby
-HOST,notnetflix.cos.cat,Emby
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/category-emby
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 52
+# DOMAIN-SUFFIX: 31
+# DOMAIN-KEYWORD: 3
+# PROCESS-NAME: 1
+# TOTAL: 87
+HOST,agahk.odysseyplus.site,Emby
+HOST,agahk1.jmsooo.com,Emby
+HOST,agajp1.jmsooo.com,Emby
+HOST,agasg.odysseyplus.site,Emby
+HOST,agasg1.jmsooo.com,Emby
+HOST,aws.jmsooo.com,Emby
+HOST,az-hk.embyclub.com,Emby
+HOST,azsgp.embyclub.com,Emby
+HOST,cc.ccemby.tk,Emby
+HOST,cf.jmsooo.com,Emby
+HOST,cf.odysseyplus.site,Emby
+HOST,cf1.jmsooo.com,Emby
+HOST,emby-cf.plusmedia.site,Emby
+HOST,emby-sg.plusmedia.site,Emby
+HOST,emby.aiyowei.ml,Emby
+HOST,emby.cjpc.cc,Emby
+HOST,emby.flowercloud.yt,Emby
+HOST,emby.immtel.com,Emby
+HOST,emby.maying.club,Emby
+HOST,emby.mdss.cloud,Emby
+HOST,emby.nexitally.com,Emby
+HOST,emby.nyancat.net,Emby
+HOST,emby.otakudrive.life,Emby
+HOST,emby.p-p.men,Emby
+HOST,emby.plusmedia.site,Emby
+HOST,emby.prprcloud.com,Emby
+HOST,emby.run,Emby
+HOST,emby.wtf,Emby
+HOST,emby.xeton.dev,Emby
+HOST,emby.ytoo.li,Emby
+HOST,emby2.otakudrive.life,Emby
+HOST,embyclub.com,Emby
+HOST,embyserver.ga,Emby
+HOST,hinet.jmsooo.com,Emby
+HOST,hk.jmsooo.com,Emby
+HOST,jellyfin.xeton.dev,Emby
+HOST,jmsooo.com,Emby
+HOST,line.emby.men,Emby
+HOST,movie.xeton.dev,Emby
+HOST,ntt1.jmsooo.com,Emby
+HOST,play.charontv.com,Emby
+HOST,plex.llon.net,Emby
+HOST,pornemby.club,Emby
+HOST,pub1.emby.wtf,Emby
+HOST,pub1back.emby.wtf,Emby
+HOST,pub2.emby.wtf,Emby
+HOST,pub2back.emby.wtf,Emby
+HOST,pub3.emby.wtf,Emby
+HOST,pub3back.emby.wtf,Emby
+HOST,ru.odysseyplus.site,Emby
+HOST,servers.xeton.dev,Emby
+HOST,sg.jmsooo.com,Emby
 HOST-SUFFIX,123456.al,Emby
-HOST-SUFFIX,285286.xyz,Emby
-HOST-SUFFIX,agahk1.jmsooo.com,Emby
-HOST-SUFFIX,agajp1.jmsooo.com,Emby
-HOST-SUFFIX,agasg1.jmsooo.com,Emby
-HOST-SUFFIX,aws.jmsooo.com,Emby
-HOST-SUFFIX,cf1.jmsooo.com,Emby
-HOST-SUFFIX,cristiamo.xyz,Emby
-HOST-SUFFIX,emby.cjpc.cc,Emby
-HOST-SUFFIX,emby.cjpc.tv,Emby
-HOST-SUFFIX,emby.cjpc.xyz,Emby
-HOST-SUFFIX,emby.cristiamo.top,Emby
-HOST-SUFFIX,emby.flowercloud.yt,Emby
-HOST-SUFFIX,emby.immtel.com,Emby
-HOST-SUFFIX,emby.maying.club,Emby
-HOST-SUFFIX,emby.mcwy.me,Emby
-HOST-SUFFIX,emby.mdss.cloud,Emby
-HOST-SUFFIX,emby.neko.edu.rs,Emby
-HOST-SUFFIX,emby.nexitally.com,Emby
-HOST-SUFFIX,emby.nyancat.net,Emby
-HOST-SUFFIX,emby.ok.edu.hk,Emby
-HOST-SUFFIX,emby.paoche.ooo,Emby
-HOST-SUFFIX,emby.prprcloud.com,Emby
-HOST-SUFFIX,emby.wtf,Emby
-HOST-SUFFIX,emby.xeton.dev,Emby
-HOST-SUFFIX,emby.ytoo.li,Emby
-HOST-SUFFIX,embymv.tk,Emby
-HOST-SUFFIX,embyplus.org,Emby
-HOST-SUFFIX,embyserver.ga,Emby
-HOST-SUFFIX,hinet.jmsooo.com,Emby
-HOST-SUFFIX,imetyou.top,Emby
-HOST-SUFFIX,jellyfin.asia,Emby
-HOST-SUFFIX,jellyfin.xeton.dev,Emby
-HOST-SUFFIX,line.emby.men,Emby
-HOST-SUFFIX,mickeycloud.com,Emby
-HOST-SUFFIX,movie.xeton.dev,Emby
-HOST-SUFFIX,ntt1.jmsooo.com,Emby
-HOST-SUFFIX,ohhhh.org,Emby
-HOST-SUFFIX,peachmv.me,Emby
-HOST-SUFFIX,pilipiliultra.com,Emby
-HOST-SUFFIX,plusmedia.site,Emby
+HOST-SUFFIX,404.sb,Emby
+HOST-SUFFIX,4545.cf,Emby
+HOST-SUFFIX,blueseacdn.com,Emby
+HOST-SUFFIX,cn-music.mefun.vip,Emby
+HOST-SUFFIX,emby.ml,Emby
+HOST-SUFFIX,emby1.69yun69.com,Emby
+HOST-SUFFIX,embyplus.club,Emby
+HOST-SUFFIX,feverss.cloud,Emby
+HOST-SUFFIX,gfwemby.org,Emby
+HOST-SUFFIX,hongxingyunmovie.vip,Emby
+HOST-SUFFIX,ju.dog,Emby
+HOST-SUFFIX,loseremby.org,Emby
+HOST-SUFFIX,media-1.co.uk,Emby
+HOST-SUFFIX,misakaf.org,Emby
+HOST-SUFFIX,mius.uk,Emby
+HOST-SUFFIX,nebula-emby.com,Emby
+HOST-SUFFIX,nvidia.rip,Emby
+HOST-SUFFIX,plex.direct,Emby
 HOST-SUFFIX,poloemby.xyz,Emby
-HOST-SUFFIX,pornemby.club,Emby
-HOST-SUFFIX,servers.xeton.dev,Emby
-HOST-SUFFIX,xmsl.org,Emby
+HOST-SUFFIX,pololine.ml,Emby
+HOST-SUFFIX,server2.cn2gias.uk,Emby
+HOST-SUFFIX,sfcj.org,Emby
+HOST-SUFFIX,sgtv.ii00.cc,Emby
+HOST-SUFFIX,singularity.deja-vu.beauty,Emby
+HOST-SUFFIX,sptv.ii00.cc,Emby
+HOST-SUFFIX,stream.ntrrr.top,Emby
+HOST-SUFFIX,stream.synn.cc,Emby
+HOST-SUFFIX,texon.fans,Emby
+HOST-SUFFIX,uhdnow.com,Emby
+HOST-SUFFIX,yunti.online,Emby
 HOST-KEYWORD,emby.wtf,Emby
 HOST-KEYWORD,jmsooo,Emby
 HOST-KEYWORD,odysseyplus,Emby

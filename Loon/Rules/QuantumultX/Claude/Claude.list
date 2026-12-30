@@ -1,10 +1,30 @@
 # NAME: Claude
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:01
-# HOST: 1
-# HOST-SUFFIX: 2
-# TOTAL: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/anthropic
+# UPDATED: 2026-12-30 08:49:08
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 18
+# TOTAL: 22
 HOST,cdn.usefathom.com,Claude
+HOST,http-intake.logs.us5.datadoghq.com,Claude
+HOST,o1158394.ingest.us.sentry.io,Claude
+HOST,servd-anthropic-website.b-cdn.net,Claude
+HOST-SUFFIX,ant.dev,Claude
 HOST-SUFFIX,anthropic.com,Claude
+HOST-SUFFIX,anthropic.team,Claude
+HOST-SUFFIX,antspace.dev,Claude
+HOST-SUFFIX,chatbotclaude.com,Claude
+HOST-SUFFIX,clau.de,Claude
 HOST-SUFFIX,claude.ai,Claude
+HOST-SUFFIX,claude.app,Claude
+HOST-SUFFIX,claude.com,Claude
+HOST-SUFFIX,claude.dev,Claude
+HOST-SUFFIX,claude.new,Claude
+HOST-SUFFIX,claude.site,Claude
+HOST-SUFFIX,claudeacademy.com,Claude
+HOST-SUFFIX,claudemcpclient.com,Claude
+HOST-SUFFIX,claudemcpcontent.com,Claude
+HOST-SUFFIX,claudepages.dev,Claude
+HOST-SUFFIX,claudestudio.com,Claude
+HOST-SUFFIX,claudeusercontent.com,Claude

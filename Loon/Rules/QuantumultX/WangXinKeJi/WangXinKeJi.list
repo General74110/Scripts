@@ -1,12 +1,19 @@
 # NAME: WangXinKeJi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:39
-# HOST-SUFFIX: 26
-# TOTAL: 26
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/xunlei
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 37
+# TOTAL: 37
+HOST-SUFFIX,00cdn.com,WangXinKeJi
 HOST-SUFFIX,0101cdn.com,WangXinKeJi
+HOST-SUFFIX,88cdn.com,WangXinKeJi
+HOST-SUFFIX,8uri.cn,WangXinKeJi
+HOST-SUFFIX,guangyacdn.com,WangXinKeJi
+HOST-SUFFIX,guangyapan.com,WangXinKeJi
 HOST-SUFFIX,hiveshared.com,WangXinKeJi
 HOST-SUFFIX,ionecloud.cn,WangXinKeJi
+HOST-SUFFIX,kanimg.com,WangXinKeJi
 HOST-SUFFIX,kuiniuca.com,WangXinKeJi
 HOST-SUFFIX,miuapp.com.cn,WangXinKeJi
 HOST-SUFFIX,onething.net,WangXinKeJi
@@ -18,14 +25,19 @@ HOST-SUFFIX,onethingn.com,WangXinKeJi
 HOST-SUFFIX,onethingpcs.com,WangXinKeJi
 HOST-SUFFIX,onethingtech.com.cn,WangXinKeJi
 HOST-SUFFIX,onethingtech.net,WangXinKeJi
+HOST-SUFFIX,p2cdn.com,WangXinKeJi
 HOST-SUFFIX,peiluyou.com,WangXinKeJi
+HOST-SUFFIX,sandai.net,WangXinKeJi
 HOST-SUFFIX,seekr.com.cn,WangXinKeJi
+HOST-SUFFIX,thundercdn.com,WangXinKeJi
+HOST-SUFFIX,thunderurl.com,WangXinKeJi
 HOST-SUFFIX,uhabo.com,WangXinKeJi
 HOST-SUFFIX,walk-live.com,WangXinKeJi
 HOST-SUFFIX,wezhibo.net,WangXinKeJi
 HOST-SUFFIX,wezhibo.tv,WangXinKeJi
 HOST-SUFFIX,wzhibo.net,WangXinKeJi
 HOST-SUFFIX,wzhibo.tv,WangXinKeJi
+HOST-SUFFIX,xunlei.com,WangXinKeJi
 HOST-SUFFIX,xunleioa.com,WangXinKeJi
 HOST-SUFFIX,xycdn.com,WangXinKeJi
 HOST-SUFFIX,xycloud.com,WangXinKeJi

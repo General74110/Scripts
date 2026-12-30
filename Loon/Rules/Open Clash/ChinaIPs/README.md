@@ -43,87 +43,87 @@ ChinaIPs规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_Classical.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP.txt
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.txt
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaIPs/ChinaIPs_Classical.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaIPs/ChinaIPs_IP.txt
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.txt
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_Classical.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP.txt
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.txt
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_Classical.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP.txt
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.txt
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaIPs/ChinaIPs_Classical.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaIPs/ChinaIPs_IP.txt
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.txt
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_Classical.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP.txt
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP.txt
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_IP_No_IPv6.txt
 
 ## 子规则/排除规则
 
@@ -159,3 +159,42 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt`
+- `https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt`
+- `https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt`
+
+当前规则统计：IP-CIDR 14963，IP-CIDR6 6639，共 21602 条。
+
+### OpenClash / Mihomo 引用示例
+
+```yaml
+rule-providers:
+  ChinaIPs:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Classical.yaml"
+    path: ./rule_provider/ChinaIPs_Classical.yaml
+    interval: 86400
+  ChinaIPs-Domain:
+    type: http
+    behavior: domain
+    format: yaml
+    url: "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/ChinaIPs/ChinaIPs_Domain.yaml"
+    path: ./rule_provider/ChinaIPs_Domain.yaml
+    interval: 86400
+rules:
+  - RULE-SET,ChinaIPs,PROXY
+  - RULE-SET,ChinaIPs-Domain,PROXY
+```
+
+说明：LuCI 界面添加规则集时只能用 yaml 变体；`.list`/`.txt` 需在覆写脚本里显式写 `format: text`。`_Domain.txt` 的 `.` 前缀只匹配子域名，推荐用 `+.` 的 `_Domain.yaml`。Mihomo 不支持 USER-AGENT，本目录已剔除。
+
+<!-- rules-upstream:end -->

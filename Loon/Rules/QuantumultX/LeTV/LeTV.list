@@ -1,19 +1,20 @@
 # NAME: LeTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:36
-# HOST-SUFFIX: 13
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/le
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 13
 # TOTAL: 13
+HOST-SUFFIX,apple.www.letv.com,LeTV
+HOST-SUFFIX,ark.letv.com,LeTV
+HOST-SUFFIX,dc.letv.com,LeTV
+HOST-SUFFIX,g3.letv.com,LeTV
 HOST-SUFFIX,le.com,LeTV
+HOST-SUFFIX,leautolink.com,LeTV
 HOST-SUFFIX,lecloud.com,LeTV
-HOST-SUFFIX,lelecdn.com,LeTV
+HOST-SUFFIX,lecloudapi.com,LeTV
 HOST-SUFFIX,lemall.com,LeTV
+HOST-SUFFIX,leso.cn,LeTV
 HOST-SUFFIX,letv.com,LeTV
-HOST-SUFFIX,letv8.com,LeTV
 HOST-SUFFIX,letvcdn.com,LeTV
-HOST-SUFFIX,letvcloud.com,LeTV
 HOST-SUFFIX,letvimg.com,LeTV
-HOST-SUFFIX,letvlive.com,LeTV
-HOST-SUFFIX,letvstore.com,LeTV
-HOST-SUFFIX,sanguowudi.com,LeTV
-HOST-SUFFIX,videougc.com,LeTV

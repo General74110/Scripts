@@ -34,27 +34,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml
 
 ## 子规则/排除规则
 

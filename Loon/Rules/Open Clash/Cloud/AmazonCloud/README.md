@@ -36,51 +36,51 @@ AmazonCloud规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_Classical.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Cloud/AmazonCloud/AmazonCloud_IP.txt
 
 ## 子规则/排除规则
 

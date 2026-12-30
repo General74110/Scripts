@@ -1,10 +1,37 @@
 # NAME: Classic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:49
-# HOST: 4
-# TOTAL: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/blizzard
+# UPDATED: 2026-12-30 08:49:08
+# DOMAIN: 13
+# DOMAIN-SUFFIX: 16
+# TOTAL: 29
 HOST,asia.battle.net,Classic
+HOST,blizzard.nefficient.co.kr,Classic
+HOST,blizzcon-a.akamaihd.net,Classic
+HOST,blzddist1-a.akamaihd.net,Classic
+HOST,blzddistkr1-a.akamaihd.net,Classic
+HOST,blzmedia-a.akamaihd.net,Classic
+HOST,blznav.akamaized.net,Classic
+HOST,bnetcmsus-a.akamaihd.net,Classic
+HOST,bnetproduct-a.akamaihd.net,Classic
+HOST,bnetshopus.akamaized.net,Classic
 HOST,europe.battle.net,Classic
 HOST,useast.battle.net,Classic
 HOST,uswest.battle.net,Classic
+HOST-SUFFIX,battle.net,Classic
+HOST-SUFFIX,blizzard.com,Classic
+HOST-SUFFIX,blizzardgearstore.com,Classic
+HOST-SUFFIX,blz-contentstack.com,Classic
+HOST-SUFFIX,diablo.com,Classic
+HOST-SUFFIX,diablo3.com,Classic
+HOST-SUFFIX,diablo4.com,Classic
+HOST-SUFFIX,diabloimmortal.com,Classic
+HOST-SUFFIX,firesidegatherings.com,Classic
+HOST-SUFFIX,heroesofthestorm.com,Classic
+HOST-SUFFIX,playhearthstone.com,Classic
+HOST-SUFFIX,playoverwatch.com,Classic
+HOST-SUFFIX,playwarcraft3.com,Classic
+HOST-SUFFIX,starcraft.com,Classic
+HOST-SUFFIX,starcraft2.com,Classic
+HOST-SUFFIX,worldofwarcraft.com,Classic

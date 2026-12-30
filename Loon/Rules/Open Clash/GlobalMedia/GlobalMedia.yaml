@@ -1,15 +1,19 @@
 # NAME: GlobalMedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:08:06
-# DOMAIN: 37
-# DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 1275
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+# UPSTREAM: v2fly/domain-list-community data/category-media
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 112
+# DOMAIN-SUFFIX: 2451
+# DOMAIN-KEYWORD: 28
+# PROCESS-NAME: 3
 # IP-CIDR: 918
 # IP-CIDR6: 6
-# PROCESS-NAME: 3
-# TOTAL: 2265
+# URL-REGEX: 1
+# TOTAL: 3519
 payload:
+  - DOMAIN-KEYWORD,-spotify-
   - DOMAIN-KEYWORD,abematv.akamaized.net
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
@@ -30,12 +34,16 @@ payload:
   - DOMAIN-KEYWORD,olevod
   - DOMAIN-KEYWORD,rthklive
   - DOMAIN-KEYWORD,spotify
+  - DOMAIN-KEYWORD,spotify.com
   - DOMAIN-KEYWORD,tiktokcdn
   - DOMAIN-KEYWORD,ttvnw
   - DOMAIN-KEYWORD,tvbanywhere
   - DOMAIN-KEYWORD,uk-live
   - DOMAIN-KEYWORD,voddazn
   - DOMAIN-KEYWORD,youtube
+  - PROCESS-NAME,com.viu.pad
+  - PROCESS-NAME,com.viu.phone
+  - PROCESS-NAME,com.vuclip.viu
   - IP-CIDR,1.201.0.0/24
   - IP-CIDR,1.37.35.6/32
   - IP-CIDR,101.100.179.242/32
@@ -960,6 +968,4 @@ payload:
   - IP-CIDR6,2620:120:e000::/40
   - IP-CIDR6,2a00:86c0::/32
   - IP-CIDR6,2a03:5640::/32
-  - PROCESS-NAME,com.viu.pad
-  - PROCESS-NAME,com.viu.phone
-  - PROCESS-NAME,com.vuclip.viu
+  - URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/

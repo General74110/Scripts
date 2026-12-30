@@ -1,13 +1,28 @@
 # NAME: Sectigo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 7
-# TOTAL: 7
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/sectigo
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+HOST-SUFFIX,aoc.cat,Sectigo
+HOST-SUFFIX,catcert.cat,Sectigo
+HOST-SUFFIX,comodoca.com,Sectigo
+HOST-SUFFIX,comodoca2.com,Sectigo
+HOST-SUFFIX,comodoca3.com,Sectigo
+HOST-SUFFIX,comodoca4.com,Sectigo
 HOST-SUFFIX,enterprisessl.com,Sectigo
 HOST-SUFFIX,hackerguardian.com,Sectigo
+HOST-SUFFIX,incommon-rsa.org,Sectigo
 HOST-SUFFIX,instantssl.com,Sectigo
+HOST-SUFFIX,netsolssl.com,Sectigo
+HOST-SUFFIX,oemssl.cn,Sectigo
+HOST-SUFFIX,oemssl.cn.cdn.cloudflare.net,Sectigo
 HOST-SUFFIX,optimumssl.com,Sectigo
 HOST-SUFFIX,positivessl.com,Sectigo
 HOST-SUFFIX,sectigo.com,Sectigo
+HOST-SUFFIX,sectigochina.com,Sectigo
+HOST-SUFFIX,sectigochina.com.cdn.cloudflare.net,Sectigo
+HOST-SUFFIX,trust-provider.cn,Sectigo
+HOST-SUFFIX,trust-provider.com,Sectigo
 HOST-SUFFIX,usertrust.com,Sectigo

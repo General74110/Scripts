@@ -1,9 +1,22 @@
 # NAME: XueErSi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:40
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/xueersi
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+DOMAIN-SUFFIX,100tal.com
+DOMAIN-SUFFIX,aoshu.com
+DOMAIN-SUFFIX,eduu.com
+DOMAIN-SUFFIX,eduuu.com
+DOMAIN-SUFFIX,gaokao.com
+DOMAIN-SUFFIX,kmf.com
+DOMAIN-SUFFIX,muchong.com
 DOMAIN-SUFFIX,speiyou.com
+DOMAIN-SUFFIX,tal.com
 DOMAIN-SUFFIX,xesimg.com
+DOMAIN-SUFFIX,xmcimg.com
 DOMAIN-SUFFIX,xueersi.com
+DOMAIN-SUFFIX,youjiao.com
+DOMAIN-SUFFIX,zhongkao.com
+DOMAIN-SUFFIX,zuowen.com

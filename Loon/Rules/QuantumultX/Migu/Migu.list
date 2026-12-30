@@ -1,12 +1,51 @@
 # NAME: Migu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:36
-# HOST-SUFFIX: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/chinamobile
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 41
 # USER-AGENT: 2
-# TOTAL: 5
+# TOTAL: 43
+HOST-SUFFIX,10086.cn,Migu
+HOST-SUFFIX,139.com,Migu
+HOST-SUFFIX,5gxcx.net,Migu
+HOST-SUFFIX,andfx.cn,Migu
+HOST-SUFFIX,andfx.net,Migu
+HOST-SUFFIX,chinamobile.com,Migu
+HOST-SUFFIX,chinamobiledevice.com,Migu
+HOST-SUFFIX,chinamobileltd.com,Migu
+HOST-SUFFIX,cmcc-cs.cn,Migu
+HOST-SUFFIX,cmdcxls.com,Migu
+HOST-SUFFIX,cmecloud.cn,Migu
+HOST-SUFFIX,cmft.com.cn,Migu
+HOST-SUFFIX,cmicapm.com,Migu
+HOST-SUFFIX,cmicrwx.cn,Migu
+HOST-SUFFIX,cmicvip.cn,Migu
+HOST-SUFFIX,cmpassport.com,Migu
+HOST-SUFFIX,cmpay.com,Migu
+HOST-SUFFIX,cmread.com,Migu
 HOST-SUFFIX,cmvideo.cn,Migu
+HOST-SUFFIX,cxzx10086.cn,Migu
+HOST-SUFFIX,cytxl.com.cn,Migu
+HOST-SUFFIX,ecpan.cn,Migu
+HOST-SUFFIX,fetion-portal.com,Migu
+HOST-SUFFIX,fetionpic.com,Migu
+HOST-SUFFIX,fxltsbl.com,Migu
+HOST-SUFFIX,hfx.net,Migu
+HOST-SUFFIX,komect.com,Migu
 HOST-SUFFIX,migu.cn,Migu
+HOST-SUFFIX,migucloud.com,Migu
+HOST-SUFFIX,migufun.com,Migu
 HOST-SUFFIX,miguvideo.com,Migu
+HOST-SUFFIX,mmarket.com,Migu
+HOST-SUFFIX,mmarket6.com,Migu
+HOST-SUFFIX,mnc000.mcc460.pub.3gppnetwork.org,Migu
+HOST-SUFFIX,mnc002.mcc460.pub.3gppnetwork.org,Migu
+HOST-SUFFIX,mnc004.mcc460.pub.3gppnetwork.org,Migu
+HOST-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org,Migu
+HOST-SUFFIX,online-cmcc.cn,Migu
+HOST-SUFFIX,speedtest.hk.chinamobile.com,Migu
+HOST-SUFFIX,speedtestbb.hk.chinamobile.com,Migu
+HOST-SUFFIX,zdsdp.com,Migu
 USER-AGENT,%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91,Migu
 USER-AGENT,MiguVideo*,Migu

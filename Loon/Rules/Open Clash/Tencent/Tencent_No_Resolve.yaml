@@ -1,10 +1,12 @@
 # NAME: Tencent
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-10-20 02:09:09
-# DOMAIN-SUFFIX: 2498
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/tencent
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2744
 # IP-CIDR: 20
-# TOTAL: 2518
+# TOTAL: 2765
 payload:
   - IP-CIDR,101.32.104.4/32,no-resolve
   - IP-CIDR,101.32.104.41/32,no-resolve

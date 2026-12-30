@@ -1,15 +1,19 @@
 # NAME: 115
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:12:34
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 9
-# TOTAL: 10
-DOMAIN,fhnfile.oss-cn-shenzhen.aliyuncs.com
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/115
+# UPDATED: 2026-12-30 08:48:47
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
 DOMAIN-SUFFIX,115.com
 DOMAIN-SUFFIX,115cdn.com
 DOMAIN-SUFFIX,115cdn.net
+DOMAIN-SUFFIX,115cloud.cn
+DOMAIN-SUFFIX,115cloud.com
+DOMAIN-SUFFIX,115cloud.net
 DOMAIN-SUFFIX,115img.com
+DOMAIN-SUFFIX,115meta.com
+DOMAIN-SUFFIX,115vod.com
 DOMAIN-SUFFIX,116cd.cn
 DOMAIN-SUFFIX,116cd.com
 DOMAIN-SUFFIX,116cd.net

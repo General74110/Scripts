@@ -1,13 +1,15 @@
 # NAME: ChinaNoMedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-22 02:37:35
-# DOMAIN: 17
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/cn
+# UPDATED: 2026-12-30 08:49:17
+# DOMAIN: 94
+# DOMAIN-SUFFIX: 9057
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3583
+# DOMAIN-REGEX: 3
 # IP-CIDR: 11
 # IP-CIDR6: 4
-# TOTAL: 3624
+# TOTAL: 9178
 payload:
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn
@@ -18,6 +20,9 @@ payload:
   - DOMAIN-KEYWORD,microsoft
   - DOMAIN-KEYWORD,officecdn
   - DOMAIN-KEYWORD,taobao
+  - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
+  - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
+  - DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
   - IP-CIDR,1.255.62.0/24,no-resolve
   - IP-CIDR,101.32.118.0/23,no-resolve
   - IP-CIDR,101.32.96.0/20,no-resolve

@@ -1,14 +1,21 @@
 # NAME: AbemaTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:57
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/abema
+# UPDATED: 2026-12-30 08:48:48
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 16
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 22
-# TOTAL: 23
+# TOTAL: 22
+DOMAIN,abematv.akamaized.net
+DOMAIN,ds-linear-abematv.akamaized.net
+DOMAIN,ds-vod-abematv.akamaized.net
+DOMAIN,linear-abematv.akamaized.net
+DOMAIN,vod-abematv.akamaized.net
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv
-DOMAIN-SUFFIX,abematv.akamaized.net
+DOMAIN-SUFFIX,abematv.co.jp
 DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,ameba.jp
 DOMAIN-SUFFIX,amebame.com
@@ -16,15 +23,9 @@ DOMAIN-SUFFIX,amebaownd.com
 DOMAIN-SUFFIX,amebaowndme.com
 DOMAIN-SUFFIX,ameblo.jp
 DOMAIN-SUFFIX,bucketeer.jp
-DOMAIN-SUFFIX,d1otoma47x30pg.cloudfront.net
-DOMAIN-SUFFIX,d2wy8f7a9ursnm.cloudfront.net
 DOMAIN-SUFFIX,dokusho-ojikan.jp
-DOMAIN-SUFFIX,ds-linear-abematv.akamaized.net
-DOMAIN-SUFFIX,ds-vod-abematv.akamaized.net
 DOMAIN-SUFFIX,hayabusa.dev
 DOMAIN-SUFFIX,hayabusa.io
 DOMAIN-SUFFIX,hayabusa.media
-DOMAIN-SUFFIX,linear-abematv.akamaized.net
-DOMAIN-SUFFIX,vod-abematv.akamaized.net
 DOMAIN-SUFFIX,winticket.jp
 DOMAIN-KEYWORD,abematv.akamaized.net

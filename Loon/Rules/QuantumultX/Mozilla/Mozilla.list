@@ -1,27 +1,85 @@
 # NAME: Mozilla
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:45
-# HOST-SUFFIX: 21
-# TOTAL: 21
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/mozilla
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 7
+# DOMAIN-SUFFIX: 70
+# TOTAL: 77
+HOST,ads-img.mozilla.org,Mozilla
+HOST,ads.mozilla.org,Mozilla
+HOST,incoming-telemetry.thunderbird.net,Mozilla
+HOST,incoming.telemetry.mozilla.org,Mozilla
+HOST,mdn.mozillademos.org,Mozilla
+HOST,mozilla-ohttp.fastly-edge.com,Mozilla
+HOST,mozilla.map.fastly.net,Mozilla
+HOST-SUFFIX,allizom.net,Mozilla
+HOST-SUFFIX,allizom.org,Mozilla
 HOST-SUFFIX,bugzilla.org,Mozilla
-HOST-SUFFIX,crates.io,Mozilla
-HOST-SUFFIX,docs.rs,Mozilla
+HOST-SUFFIX,detodosparatodos.org,Mozilla
+HOST-SUFFIX,developer.allizom.org,Mozilla
+HOST-SUFFIX,developer.mozilla.org,Mozilla
+HOST-SUFFIX,discovershiretoko.org,Mozilla
+HOST-SUFFIX,ecmascript.org,Mozilla
+HOST-SUFFIX,extendfirefox.com,Mozilla
 HOST-SUFFIX,extensionworkshop.com,Mozilla
+HOST-SUFFIX,firefox-portal-detection.com,Mozilla
 HOST-SUFFIX,firefox.com,Mozilla
-HOST-SUFFIX,firefox.com.cn,Mozilla
+HOST-SUFFIX,firefox.hu,Mozilla
+HOST-SUFFIX,firefoxtweetmachine.com,Mozilla
 HOST-SUFFIX,firefoxusercontent.com,Mozilla
+HOST-SUFFIX,foxkeh.com,Mozilla
+HOST-SUFFIX,foxkeh.jp,Mozilla
+HOST-SUFFIX,getfirebug.com,Mozilla
+HOST-SUFFIX,getpersonas.com,Mozilla
 HOST-SUFFIX,getpocket.com,Mozilla
-HOST-SUFFIX,mdn.mozillademos.org,Mozilla
-HOST-SUFFIX,media.prod.mdn.mozit.cloud,Mozilla
-HOST-SUFFIX,mofoprod.net,Mozilla
+HOST-SUFFIX,hackasaurus.org,Mozilla
+HOST-SUFFIX,interforest.org,Mozilla
+HOST-SUFFIX,itisatrap.org,Mozilla
+HOST-SUFFIX,learningfreedomandtheweb.org,Mozilla
+HOST-SUFFIX,lizardwrangler.com,Mozilla
+HOST-SUFFIX,mdn.allizom.net,Mozilla
+HOST-SUFFIX,mdn.dev,Mozilla
+HOST-SUFFIX,mdn.mozilla.net,Mozilla
+HOST-SUFFIX,mdn.mozit.cloud,Mozilla
+HOST-SUFFIX,mdnplay.dev,Mozilla
+HOST-SUFFIX,mdnyalp.dev,Mozilla
+HOST-SUFFIX,mecha-mozilla.org,Mozilla
+HOST-SUFFIX,mozaws.net,Mozilla
+HOST-SUFFIX,mozgcp.net,Mozilla
+HOST-SUFFIX,mozilla-europe.org,Mozilla
+HOST-SUFFIX,mozilla-hispano.org,Mozilla
+HOST-SUFFIX,mozilla-mexico.org,Mozilla
+HOST-SUFFIX,mozilla.ai,Mozilla
 HOST-SUFFIX,mozilla.com,Mozilla
 HOST-SUFFIX,mozilla.community,Mozilla
+HOST-SUFFIX,mozilla.cz,Mozilla
+HOST-SUFFIX,mozilla.de,Mozilla
+HOST-SUFFIX,mozilla.jp,Mozilla
+HOST-SUFFIX,mozilla.lt,Mozilla
 HOST-SUFFIX,mozilla.net,Mozilla
 HOST-SUFFIX,mozilla.org,Mozilla
-HOST-SUFFIX,pocket-image-cache.com,Mozilla
-HOST-SUFFIX,rust-lang.org,Mozilla
-HOST-SUFFIX,rustup.rs,Mozilla
+HOST-SUFFIX,mozilla.org.uk,Mozilla
+HOST-SUFFIX,mozilla.pe,Mozilla
+HOST-SUFFIX,mozilla.pt,Mozilla
+HOST-SUFFIX,mozilla.ro,Mozilla
+HOST-SUFFIX,mozillabd.org,Mozilla
+HOST-SUFFIX,mozillademos.org,Mozilla
+HOST-SUFFIX,mozillafactory.org,Mozilla
+HOST-SUFFIX,mozillafoundation.org,Mozilla
+HOST-SUFFIX,mozillaignite.org,Mozilla
+HOST-SUFFIX,mozillalabs.com,Mozilla
+HOST-SUFFIX,mozillaquebec.org,Mozilla
+HOST-SUFFIX,mozillazine.jp,Mozilla
+HOST-SUFFIX,mozillians.org,Mozilla
+HOST-SUFFIX,mozit.cloud,Mozilla
+HOST-SUFFIX,mzl.la,Mozilla
+HOST-SUFFIX,onemozilla.org,Mozilla
+HOST-SUFFIX,opentimetable.jp,Mozilla
+HOST-SUFFIX,popcornjs.org,Mozilla
+HOST-SUFFIX,publicsuffix.org,Mozilla
 HOST-SUFFIX,seamonkey-project.org,Mozilla
-HOST-SUFFIX,sentry.prod.mozaws.net,Mozilla
+HOST-SUFFIX,tb.pro,Mozilla
 HOST-SUFFIX,thunderbird.net,Mozilla
+HOST-SUFFIX,thundermail.com,Mozilla
+HOST-SUFFIX,webmademovies.org,Mozilla

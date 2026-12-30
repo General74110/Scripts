@@ -1,8 +1,9 @@
 # NAME: YouTubeMusic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:10
-# DOMAIN: 1
-# TOTAL: 1
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/youtube
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 187
+# TOTAL: 195
 payload:
-  - DOMAIN,music.youtube.com

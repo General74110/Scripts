@@ -1,11 +1,16 @@
 # NAME: Zhihu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:49
-# HOST-SUFFIX: 2
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/zhihu
+# UPDATED: 2026-12-30 08:49:16
+# DOMAIN-SUFFIX: 6
 # IP-CIDR: 4
-# IP6-CIDR: 1
-# TOTAL: 7
+# IP-CIDR6: 1
+# TOTAL: 11
+HOST-SUFFIX,crash2.zhihu.com,Zhihu
+HOST-SUFFIX,laiyagushi.com,Zhihu
+HOST-SUFFIX,vzuu.com,Zhihu
+HOST-SUFFIX,zhihu-web-analytics.zhihu.com,Zhihu
 HOST-SUFFIX,zhihu.com,Zhihu
 HOST-SUFFIX,zhimg.com,Zhihu
 IP-CIDR,103.41.167.226/32,Zhihu

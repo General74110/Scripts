@@ -1,59 +1,41 @@
 # NAME: Sohu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:38
-# DOMAIN-SUFFIX: 53
-# TOTAL: 53
-DOMAIN-SUFFIX,acoloo.com
-DOMAIN-SUFFIX,baokang.com
-DOMAIN-SUFFIX,didipai.com
-DOMAIN-SUFFIX,dm518.cn
-DOMAIN-SUFFIX,domeos.cn
-DOMAIN-SUFFIX,domeos.com.cn
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/sohu
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 34
+# TOTAL: 34
+DOMAIN-SUFFIX,17173.com
+DOMAIN-SUFFIX,17173cdn.com
+DOMAIN-SUFFIX,1y.com
+DOMAIN-SUFFIX,1ycdn.com
+DOMAIN-SUFFIX,56.com
+DOMAIN-SUFFIX,56img.com
+DOMAIN-SUFFIX,adnet.sohu.com
+DOMAIN-SUFFIX,ads.sohu.com
+DOMAIN-SUFFIX,adv-sv-show.focus.cn
+DOMAIN-SUFFIX,adv-sv-stat.focus.cn
+DOMAIN-SUFFIX,assp.sohu.com
+DOMAIN-SUFFIX,bdu.focus.cn
+DOMAIN-SUFFIX,changyou.com
+DOMAIN-SUFFIX,cy.com
+DOMAIN-SUFFIX,focus-img.cn
 DOMAIN-SUFFIX,focus.cn
-DOMAIN-SUFFIX,gfeel.com.cn
-DOMAIN-SUFFIX,ggoplay.com
-DOMAIN-SUFFIX,ggowan.com
-DOMAIN-SUFFIX,go2map.com
-DOMAIN-SUFFIX,goodfeel.cn
-DOMAIN-SUFFIX,hixiaoe.com
-DOMAIN-SUFFIX,imancheng.cn
+DOMAIN-SUFFIX,fpb.sohu.com
+DOMAIN-SUFFIX,imp.go.sohu.com
 DOMAIN-SUFFIX,itc.cn
-DOMAIN-SUFFIX,itc.com.cn
-DOMAIN-SUFFIX,k.sohu
-DOMAIN-SUFFIX,m.sohu
-DOMAIN-SUFFIX,pinyin.cn
-DOMAIN-SUFFIX,qd.ink
-DOMAIN-SUFFIX,sg.cn
-DOMAIN-SUFFIX,sgyeyou.com
-DOMAIN-SUFFIX,sgyouxi.com
-DOMAIN-SUFFIX,sogo.com
-DOMAIN-SUFFIX,sogou-inc.com
-DOMAIN-SUFFIX,sogou-op.org
-DOMAIN-SUFFIX,sogou.cn
-DOMAIN-SUFFIX,sogou.com
-DOMAIN-SUFFIX,sogou.com.cn
-DOMAIN-SUFFIX,sogou.net
-DOMAIN-SUFFIX,sogoucdn.com
-DOMAIN-SUFFIX,sohu-inc.com
-DOMAIN-SUFFIX,sohu.cn
+DOMAIN-SUFFIX,kuaizhan.com
+DOMAIN-SUFFIX,m.aty.sohu.com
+DOMAIN-SUFFIX,p.aty.sohu.com
+DOMAIN-SUFFIX,playcool.com
+DOMAIN-SUFFIX,pv.hd.sohu.com
+DOMAIN-SUFFIX,pv.sohu.com
+DOMAIN-SUFFIX,qpb.sohu.com
+DOMAIN-SUFFIX,qpb1.sohu.com
+DOMAIN-SUFFIX,reke.at.sohu.com
+DOMAIN-SUFFIX,sohu
 DOMAIN-SUFFIX,sohu.com
-DOMAIN-SUFFIX,sohu.com.cn
-DOMAIN-SUFFIX,sohuapps.com
 DOMAIN-SUFFIX,sohucs.com
-DOMAIN-SUFFIX,sohumail.com
-DOMAIN-SUFFIX,sohuora.com
-DOMAIN-SUFFIX,sohurdc.com
-DOMAIN-SUFFIX,sohusce.com
-DOMAIN-SUFFIX,soso.com
-DOMAIN-SUFFIX,soso.com.cn
-DOMAIN-SUFFIX,sososnap.com
-DOMAIN-SUFFIX,t.sohu
-DOMAIN-SUFFIX,teemo.cn
-DOMAIN-SUFFIX,tv.sohu
-DOMAIN-SUFFIX,v.sohu
-DOMAIN-SUFFIX,wowenwen.com
-DOMAIN-SUFFIX,xinyan.cn
-DOMAIN-SUFFIX,yeyousg.com
-DOMAIN-SUFFIX,yidianliulan.cn
-DOMAIN-SUFFIX,yidianliulan.com
+DOMAIN-SUFFIX,track.sohu.com
+DOMAIN-SUFFIX,yeyou.com
+DOMAIN-SUFFIX,yeyoucdn.com

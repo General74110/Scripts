@@ -1,12 +1,15 @@
 # NAME: Lan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-20 05:59:47
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
+# UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt
+# UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt
+# UPDATED: 2026-12-30 08:49:11
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 115
-# IP-CIDR: 14
-# IP-CIDR6: 4
-# TOTAL: 142
+# DOMAIN-SUFFIX: 137
+# IP-CIDR: 18
+# IP-CIDR6: 14
+# TOTAL: 178
 DOMAIN,asusrouter.com
 DOMAIN,instant.arubanetworks.com
 DOMAIN,local.adguard.org
@@ -110,42 +113,78 @@ DOMAIN-SUFFIX,98.100.in-addr.arpa
 DOMAIN-SUFFIX,99.100.in-addr.arpa
 DOMAIN-SUFFIX,a.e.f.ip6.arpa
 DOMAIN-SUFFIX,acl4.ssr
+DOMAIN-SUFFIX,asusrouter.com
 DOMAIN-SUFFIX,b.e.f.ip6.arpa
 DOMAIN-SUFFIX,d.f.ip6.arpa
+DOMAIN-SUFFIX,example
 DOMAIN-SUFFIX,hiwifi.com
 DOMAIN-SUFFIX,home.arpa
+DOMAIN-SUFFIX,instant.arubanetworks.com
+DOMAIN-SUFFIX,internal
+DOMAIN-SUFFIX,invalid
+DOMAIN-SUFFIX,ip6-localhost
+DOMAIN-SUFFIX,ip6-loopback
 DOMAIN-SUFFIX,kis.v2.scr.kaspersky-labs.com
+DOMAIN-SUFFIX,lan
 DOMAIN-SUFFIX,leike.cc
+DOMAIN-SUFFIX,local
+DOMAIN-SUFFIX,local.adguard.org
+DOMAIN-SUFFIX,localdomain
+DOMAIN-SUFFIX,localhost
 DOMAIN-SUFFIX,localhost.ptlogin2.qq.com
 DOMAIN-SUFFIX,localhost.sec.qq.com
+DOMAIN-SUFFIX,localhost.weixin.qq.com
+DOMAIN-SUFFIX,localhost.work.weixin.qq.com
+DOMAIN-SUFFIX,miwifi.com
 DOMAIN-SUFFIX,my.router
+DOMAIN-SUFFIX,oasisauth.h3c.com
 DOMAIN-SUFFIX,p.to
 DOMAIN-SUFFIX,peiluyou.com
 DOMAIN-SUFFIX,phicomm.me
 DOMAIN-SUFFIX,plex.direct
+DOMAIN-SUFFIX,router.asus.com
 DOMAIN-SUFFIX,router.ctc
 DOMAIN-SUFFIX,routerlogin.com
+DOMAIN-SUFFIX,setmeup.arubanetworks.com
 DOMAIN-SUFFIX,tendawifi.com
+DOMAIN-SUFFIX,test
 DOMAIN-SUFFIX,tplinkwifi.net
 DOMAIN-SUFFIX,tplogin.cn
 DOMAIN-SUFFIX,ts.net
 DOMAIN-SUFFIX,wifi.cmcc
+DOMAIN-SUFFIX,www.asusrouter.com
+DOMAIN-SUFFIX,www.miwifi.com
+DOMAIN-SUFFIX,www.routerlogin.com
 DOMAIN-SUFFIX,zte.home
-IP-CIDR,0.0.0.0/8,no-resolve
-IP-CIDR,10.0.0.0/8,no-resolve
-IP-CIDR,100.64.0.0/10,no-resolve
-IP-CIDR,127.0.0.0/8,no-resolve
-IP-CIDR,169.254.0.0/16,no-resolve
-IP-CIDR,172.16.0.0/12,no-resolve
-IP-CIDR,192.0.0.0/24,no-resolve
-IP-CIDR,192.0.2.0/24,no-resolve
-IP-CIDR,192.168.0.0/16,no-resolve
-IP-CIDR,192.88.99.0/24,no-resolve
-IP-CIDR,198.18.0.0/15,no-resolve
-IP-CIDR,198.51.100.0/24,no-resolve
-IP-CIDR,203.0.113.0/24,no-resolve
-IP-CIDR,224.0.0.0/3,no-resolve
-IP-CIDR6,::/127,no-resolve
-IP-CIDR6,fc00::/7,no-resolve
-IP-CIDR6,fe80::/10,no-resolve
-IP-CIDR6,ff00::/8,no-resolve
+IP-CIDR,0.0.0.0/8
+IP-CIDR,10.0.0.0/8
+IP-CIDR,100.64.0.0/10
+IP-CIDR,127.0.0.0/8
+IP-CIDR,169.254.0.0/16
+IP-CIDR,172.16.0.0/12
+IP-CIDR,192.0.0.0/24
+IP-CIDR,192.0.2.0/24
+IP-CIDR,192.168.0.0/16
+IP-CIDR,192.31.196.0/24
+IP-CIDR,192.52.193.0/24
+IP-CIDR,192.88.99.0/24
+IP-CIDR,198.18.0.0/15
+IP-CIDR,198.18.0.0/16
+IP-CIDR,198.51.100.0/24
+IP-CIDR,203.0.113.0/24
+IP-CIDR,224.0.0.0/3
+IP-CIDR,224.0.0.0/4
+IP-CIDR6,100::/64
+IP-CIDR6,2001::/23
+IP-CIDR6,2001:db8::/32
+IP-CIDR6,2620:4f:8000::/48
+IP-CIDR6,3fff::/20
+IP-CIDR6,5f00::/16
+IP-CIDR6,64:ff9b:1::/48
+IP-CIDR6,64:ff9b::/96
+IP-CIDR6,::/127
+IP-CIDR6,::1/128
+IP-CIDR6,fc00::/7
+IP-CIDR6,fd00::/8
+IP-CIDR6,fe80::/10
+IP-CIDR6,ff00::/8

@@ -1,59 +1,41 @@
 # NAME: Sohu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:38
-# HOST-SUFFIX: 53
-# TOTAL: 53
-HOST-SUFFIX,acoloo.com,Sohu
-HOST-SUFFIX,baokang.com,Sohu
-HOST-SUFFIX,didipai.com,Sohu
-HOST-SUFFIX,dm518.cn,Sohu
-HOST-SUFFIX,domeos.cn,Sohu
-HOST-SUFFIX,domeos.com.cn,Sohu
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/sohu
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 34
+# TOTAL: 34
+HOST-SUFFIX,17173.com,Sohu
+HOST-SUFFIX,17173cdn.com,Sohu
+HOST-SUFFIX,1y.com,Sohu
+HOST-SUFFIX,1ycdn.com,Sohu
+HOST-SUFFIX,56.com,Sohu
+HOST-SUFFIX,56img.com,Sohu
+HOST-SUFFIX,adnet.sohu.com,Sohu
+HOST-SUFFIX,ads.sohu.com,Sohu
+HOST-SUFFIX,adv-sv-show.focus.cn,Sohu
+HOST-SUFFIX,adv-sv-stat.focus.cn,Sohu
+HOST-SUFFIX,assp.sohu.com,Sohu
+HOST-SUFFIX,bdu.focus.cn,Sohu
+HOST-SUFFIX,changyou.com,Sohu
+HOST-SUFFIX,cy.com,Sohu
+HOST-SUFFIX,focus-img.cn,Sohu
 HOST-SUFFIX,focus.cn,Sohu
-HOST-SUFFIX,gfeel.com.cn,Sohu
-HOST-SUFFIX,ggoplay.com,Sohu
-HOST-SUFFIX,ggowan.com,Sohu
-HOST-SUFFIX,go2map.com,Sohu
-HOST-SUFFIX,goodfeel.cn,Sohu
-HOST-SUFFIX,hixiaoe.com,Sohu
-HOST-SUFFIX,imancheng.cn,Sohu
+HOST-SUFFIX,fpb.sohu.com,Sohu
+HOST-SUFFIX,imp.go.sohu.com,Sohu
 HOST-SUFFIX,itc.cn,Sohu
-HOST-SUFFIX,itc.com.cn,Sohu
-HOST-SUFFIX,k.sohu,Sohu
-HOST-SUFFIX,m.sohu,Sohu
-HOST-SUFFIX,pinyin.cn,Sohu
-HOST-SUFFIX,qd.ink,Sohu
-HOST-SUFFIX,sg.cn,Sohu
-HOST-SUFFIX,sgyeyou.com,Sohu
-HOST-SUFFIX,sgyouxi.com,Sohu
-HOST-SUFFIX,sogo.com,Sohu
-HOST-SUFFIX,sogou-inc.com,Sohu
-HOST-SUFFIX,sogou-op.org,Sohu
-HOST-SUFFIX,sogou.cn,Sohu
-HOST-SUFFIX,sogou.com,Sohu
-HOST-SUFFIX,sogou.com.cn,Sohu
-HOST-SUFFIX,sogou.net,Sohu
-HOST-SUFFIX,sogoucdn.com,Sohu
-HOST-SUFFIX,sohu-inc.com,Sohu
-HOST-SUFFIX,sohu.cn,Sohu
+HOST-SUFFIX,kuaizhan.com,Sohu
+HOST-SUFFIX,m.aty.sohu.com,Sohu
+HOST-SUFFIX,p.aty.sohu.com,Sohu
+HOST-SUFFIX,playcool.com,Sohu
+HOST-SUFFIX,pv.hd.sohu.com,Sohu
+HOST-SUFFIX,pv.sohu.com,Sohu
+HOST-SUFFIX,qpb.sohu.com,Sohu
+HOST-SUFFIX,qpb1.sohu.com,Sohu
+HOST-SUFFIX,reke.at.sohu.com,Sohu
+HOST-SUFFIX,sohu,Sohu
 HOST-SUFFIX,sohu.com,Sohu
-HOST-SUFFIX,sohu.com.cn,Sohu
-HOST-SUFFIX,sohuapps.com,Sohu
 HOST-SUFFIX,sohucs.com,Sohu
-HOST-SUFFIX,sohumail.com,Sohu
-HOST-SUFFIX,sohuora.com,Sohu
-HOST-SUFFIX,sohurdc.com,Sohu
-HOST-SUFFIX,sohusce.com,Sohu
-HOST-SUFFIX,soso.com,Sohu
-HOST-SUFFIX,soso.com.cn,Sohu
-HOST-SUFFIX,sososnap.com,Sohu
-HOST-SUFFIX,t.sohu,Sohu
-HOST-SUFFIX,teemo.cn,Sohu
-HOST-SUFFIX,tv.sohu,Sohu
-HOST-SUFFIX,v.sohu,Sohu
-HOST-SUFFIX,wowenwen.com,Sohu
-HOST-SUFFIX,xinyan.cn,Sohu
-HOST-SUFFIX,yeyousg.com,Sohu
-HOST-SUFFIX,yidianliulan.cn,Sohu
-HOST-SUFFIX,yidianliulan.com,Sohu
+HOST-SUFFIX,track.sohu.com,Sohu
+HOST-SUFFIX,yeyou.com,Sohu
+HOST-SUFFIX,yeyoucdn.com,Sohu

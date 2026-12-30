@@ -1,15 +1,9 @@
 # NAME: Bahamut
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:56
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 6
-# TOTAL: 7
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/bahamut
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# TOTAL: 5
 payload:
-  - DOMAIN,bahamut.akamaized.net
-  - DOMAIN-SUFFIX,bahamut.com.tw
-  - DOMAIN-SUFFIX,digicert.com
-  - DOMAIN-SUFFIX,gamer.com.tw
-  - DOMAIN-SUFFIX,gvt1.com
-  - DOMAIN-SUFFIX,hinet.net
-  - DOMAIN-SUFFIX,viblast.com

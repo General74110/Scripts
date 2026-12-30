@@ -1,15 +1,23 @@
 # NAME: LG
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:45
-# HOST-SUFFIX: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/lg
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 9
 # IP-CIDR: 25
-# IP6-CIDR: 4
-# TOTAL: 33
-HOST-SUFFIX,dacom.co.kr,LG
-HOST-SUFFIX,kidc.net,LG
+# IP-CIDR6: 4
+# TOTAL: 39
+HOST,lgelectronics.122.2o7.net,LG
 HOST-SUFFIX,lg.com,LG
-HOST-SUFFIX,uplus.co.kr,LG
+HOST-SUFFIX,lgappstv.com,LG
+HOST-SUFFIX,lge.co.kr,LG
+HOST-SUFFIX,lge.com,LG
+HOST-SUFFIX,lgecareers.com,LG
+HOST-SUFFIX,lghvac.com,LG
+HOST-SUFFIX,lghvacstory.com,LG
+HOST-SUFFIX,lgrecyclingprogram.com,LG
+HOST-SUFFIX,lgsalesportal.com,LG
 IP-CIDR,103.226.96.0/22,LG
 IP-CIDR,106.103.189.0/24,LG
 IP-CIDR,106.103.191.0/24,LG

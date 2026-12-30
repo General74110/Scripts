@@ -1,13 +1,60 @@
 # NAME: VK
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:48
-# HOST-SUFFIX: 7
-# TOTAL: 7
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/vk
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 43
+# TOTAL: 52
+HOST,adblogger.vk.com,VK
+HOST,adblogger.vk.ru,VK
+HOST,ads.vk.com,VK
+HOST,ads.vk.ru,VK
+HOST,adv.vk.ru,VK
+HOST,advk.vk.ru,VK
+HOST,analytics.vk.ru,VK
+HOST,stats.vk-portal.net,VK
+HOST,target.vk.com,VK
+HOST-SUFFIX,adv.vk.com,VK
+HOST-SUFFIX,analytics.vk.com,VK
+HOST-SUFFIX,cdn-vk.net,VK
+HOST-SUFFIX,cdn-vk.ru,VK
+HOST-SUFFIX,ms.vk.com,VK
+HOST-SUFFIX,ms.vk.ru,VK
 HOST-SUFFIX,mvk.com,VK
+HOST-SUFFIX,target.vk.ru,VK
 HOST-SUFFIX,userapi.com,VK
+HOST-SUFFIX,userapi.ru,VK
+HOST-SUFFIX,vk-analytics.ru,VK
 HOST-SUFFIX,vk-cdn.me,VK
 HOST-SUFFIX,vk-cdn.net,VK
 HOST-SUFFIX,vk-portal.net,VK
 HOST-SUFFIX,vk.cc,VK
 HOST-SUFFIX,vk.com,VK
+HOST-SUFFIX,vk.design,VK
+HOST-SUFFIX,vk.link,VK
+HOST-SUFFIX,vk.me,VK
+HOST-SUFFIX,vk.ru,VK
+HOST-SUFFIX,vkcache.com,VK
+HOST-SUFFIX,vkcdnservice.com,VK
+HOST-SUFFIX,vkcloud-static.ru,VK
+HOST-SUFFIX,vkmessenger.app,VK
+HOST-SUFFIX,vkmessenger.com,VK
+HOST-SUFFIX,vkontakte.com,VK
+HOST-SUFFIX,vkontakte.ru,VK
+HOST-SUFFIX,vkpay.app,VK
+HOST-SUFFIX,vkpay.com,VK
+HOST-SUFFIX,vkpay.io,VK
+HOST-SUFFIX,vkpay.ru,VK
+HOST-SUFFIX,vktech-static.ru,VK
+HOST-SUFFIX,vkuser.net,VK
+HOST-SUFFIX,vkuseraudio.com,VK
+HOST-SUFFIX,vkuseraudio.net,VK
+HOST-SUFFIX,vkuseraudio.ru,VK
+HOST-SUFFIX,vkusercdn.ru,VK
+HOST-SUFFIX,vkuserlive.com,VK
+HOST-SUFFIX,vkuserlive.net,VK
+HOST-SUFFIX,vkuserphoto.ru,VK
+HOST-SUFFIX,vkuservideo.com,VK
+HOST-SUFFIX,vkuservideo.net,VK
+HOST-SUFFIX,vkuservideo.ru,VK

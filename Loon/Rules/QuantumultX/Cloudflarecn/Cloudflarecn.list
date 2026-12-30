@@ -1,9 +1,11 @@
 # NAME: Cloudflarecn
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:53
-# HOST-SUFFIX: 14
-# TOTAL: 14
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/cloudflare-cn
+# UPDATED: 2026-12-30 08:49:08
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+HOST-SUFFIX,cf-china.info,Cloudflarecn
 HOST-SUFFIX,cf-ns.com,Cloudflarecn
 HOST-SUFFIX,cf-ns.net,Cloudflarecn
 HOST-SUFFIX,cf-ns.site,Cloudflarecn
@@ -13,8 +15,12 @@ HOST-SUFFIX,cftest6.cn,Cloudflarecn
 HOST-SUFFIX,cftest7.com,Cloudflarecn
 HOST-SUFFIX,cftest8.com,Cloudflarecn
 HOST-SUFFIX,cloudflare-cn.com,Cloudflarecn
+HOST-SUFFIX,cloudflareanycast.net,Cloudflarecn
+HOST-SUFFIX,cloudflarechina.cn,Cloudflarecn
 HOST-SUFFIX,cloudflarecn.net,Cloudflarecn
+HOST-SUFFIX,cloudflareglobal.net,Cloudflarecn
 HOST-SUFFIX,cloudflareinsights-cn.com,Cloudflarecn
+HOST-SUFFIX,cloudflareperf.com,Cloudflarecn
 HOST-SUFFIX,cloudflareprod.com,Cloudflarecn
 HOST-SUFFIX,cloudflarestaging.com,Cloudflarecn
 HOST-SUFFIX,cloudflarestoragegw.com,Cloudflarecn

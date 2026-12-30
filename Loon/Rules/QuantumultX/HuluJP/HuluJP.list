@@ -1,11 +1,60 @@
 # NAME: HuluJP
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:41
-# HOST-SUFFIX: 5
-# TOTAL: 5
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/hulu
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 51
+# TOTAL: 52
+HOST,hulu.playback.edge.bamgrid.com,HuluJP
+HOST-SUFFIX,112263.com,HuluJP
+HOST-SUFFIX,callhulu.com,HuluJP
+HOST-SUFFIX,findyourlimits.com,HuluJP
+HOST-SUFFIX,freehulu.com,HuluJP
 HOST-SUFFIX,happyon.jp,HuluJP
 HOST-SUFFIX,hjholdings.jp,HuluJP
+HOST-SUFFIX,hooloo.tv,HuluJP
+HOST-SUFFIX,hoolu.com,HuluJP
+HOST-SUFFIX,hoolu.tv,HuluJP
+HOST-SUFFIX,hu1u.com,HuluJP
+HOST-SUFFIX,huloo.cc,HuluJP
+HOST-SUFFIX,huloo.tv,HuluJP
+HOST-SUFFIX,hulu.com,HuluJP
 HOST-SUFFIX,hulu.jp,HuluJP
+HOST-SUFFIX,hulu.tv,HuluJP
+HOST-SUFFIX,hulu.us,HuluJP
+HOST-SUFFIX,huluaction.com,HuluJP
+HOST-SUFFIX,huluad.com,HuluJP
+HOST-SUFFIX,huluapp.com,HuluJP
+HOST-SUFFIX,huluasks.com,HuluJP
+HOST-SUFFIX,hulucall.com,HuluJP
+HOST-SUFFIX,hulufree.com,HuluJP
+HOST-SUFFIX,hulugans.com,HuluJP
+HOST-SUFFIX,hulugermany.com,HuluJP
+HOST-SUFFIX,hulugo.com,HuluJP
+HOST-SUFFIX,huluim.com,HuluJP
+HOST-SUFFIX,huluinstantmessenger.com,HuluJP
+HOST-SUFFIX,huluitaly.com,HuluJP
+HOST-SUFFIX,hulunet.com,HuluJP
+HOST-SUFFIX,hulunetwork.com,HuluJP
+HOST-SUFFIX,huluplus.com,HuluJP
+HOST-SUFFIX,hulupremium.com,HuluJP
+HOST-SUFFIX,hulupurchase.com,HuluJP
+HOST-SUFFIX,huluqa.com,HuluJP
+HOST-SUFFIX,hulurussia.com,HuluJP
+HOST-SUFFIX,huluspain.com,HuluJP
+HOST-SUFFIX,hulusports.com,HuluJP
+HOST-SUFFIX,hulustream.com,HuluJP
+HOST-SUFFIX,huluteam.com,HuluJP
+HOST-SUFFIX,hulutv.com,HuluJP
+HOST-SUFFIX,huluusa.com,HuluJP
+HOST-SUFFIX,joinmaidez.com,HuluJP
+HOST-SUFFIX,mushymush.tv,HuluJP
+HOST-SUFFIX,myhulu.com,HuluJP
+HOST-SUFFIX,originalhulu.com,HuluJP
+HOST-SUFFIX,payhulu.com,HuluJP
+HOST-SUFFIX,registerhulu.com,HuluJP
 HOST-SUFFIX,streaks.jp,HuluJP
+HOST-SUFFIX,thehulubraintrust.com,HuluJP
+HOST-SUFFIX,wwwhuluplus.com,HuluJP
 HOST-SUFFIX,yb.uncn.jp,HuluJP

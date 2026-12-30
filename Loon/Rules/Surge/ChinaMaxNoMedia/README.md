@@ -50,27 +50,27 @@ ChinaMaxNoMedia规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list
 
 ## 子规则/排除规则
 
@@ -454,3 +454,19 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/geolocation-cn`
+
+同步方式为与移植版取并集（上游为更宽的母类/补充源），覆盖面只增不减。
+
+ChinaMaxNoIP 减 ChinaMedia 派生。
+
+当前规则统计：DOMAIN 341，DOMAIN-KEYWORD 11，DOMAIN-REGEX 3，DOMAIN-SUFFIX 112657，IP-ASN 1，IP-CIDR 8244，IP-CIDR6 4312，PROCESS-NAME 12，USER-AGENT 65，共 125646 条。
+
+<!-- rules-upstream:end -->

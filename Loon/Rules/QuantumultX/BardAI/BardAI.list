@@ -1,17 +1,72 @@
 # NAME: BardAI
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:02
-# HOST: 4
-# HOST-SUFFIX: 6
-# TOTAL: 10
-HOST,ai.google.dev,BardAI
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/google-gemini
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 32
+# DOMAIN-SUFFIX: 32
+# TOTAL: 64
+HOST,aicode.clients.google.com,BardAI
+HOST,aicode.clients6.google.com,BardAI
+HOST,aicode.googleapis.com,BardAI
+HOST,aida.googleapis.com,BardAI
+HOST,aisandbox-pa.googleapis.com,BardAI
+HOST,alkalicore-pa.clients.google.com,BardAI
+HOST,alkalicore-pa.clients6.google.com,BardAI
+HOST,alkalimakersuite-pa.clients.google.com,BardAI
 HOST,alkalimakersuite-pa.clients6.google.com,BardAI
+HOST,alkalimakersuiteapplets.pa.clients.google.com,BardAI
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,BardAI
+HOST,antigravity-pa.googleapis.com,BardAI
+HOST,antigravity.googleapis.com,BardAI
+HOST,antigravity.static.usercontent.goog,BardAI
+HOST,appsgenaiserver-pa.clients.google.com,BardAI
+HOST,appsgenaiserver-pa.clients6.google.com,BardAI
+HOST,appsgenaiserver-pa.googleapis.com,BardAI
+HOST,cloudaicompanion.googleapis.com,BardAI
+HOST,cloudcode-pa.googleapis.com,BardAI
+HOST,daily-cloudcode-pa.googleapis.com,BardAI
+HOST,geller-pa.googleapis.com,BardAI
+HOST,geminiweb-pa.clients.google.com,BardAI
+HOST,geminiweb-pa.clients6.google.com,BardAI
 HOST,generativelanguage.googleapis.com,BardAI
-HOST,makersuite.google.com,BardAI
+HOST,labstailwind.pa.googleapis.com,BardAI
+HOST,notebooklm-pa.googleapis.com,BardAI
+HOST,notebooklm.googleapis.com,BardAI
+HOST,proactivebackend-pa.googleapis.com,BardAI
+HOST,robinfrontend-pa.googleapis.com,BardAI
+HOST,stitch.googleapis.com,BardAI
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,BardAI
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,BardAI
+HOST-SUFFIX,ai.dev,BardAI
+HOST-SUFFIX,ai.google.dev,BardAI
+HOST-SUFFIX,ai.studio,BardAI
+HOST-SUFFIX,aistudio.google.com,BardAI
+HOST-SUFFIX,antigravity-unleash.goog,BardAI
+HOST-SUFFIX,antigravity.google,BardAI
+HOST-SUFFIX,antigravity.google.com,BardAI
 HOST-SUFFIX,bard.google.com,BardAI
 HOST-SUFFIX,deepmind.com,BardAI
 HOST-SUFFIX,deepmind.google,BardAI
+HOST-SUFFIX,flow.google,BardAI
+HOST-SUFFIX,flow.google.com,BardAI
+HOST-SUFFIX,g.ai,BardAI
+HOST-SUFFIX,gemini.google,BardAI
 HOST-SUFFIX,gemini.google.com,BardAI
+HOST-SUFFIX,gemini.gstatic.com,BardAI
+HOST-SUFFIX,gemma.ai,BardAI
 HOST-SUFFIX,generativeai.google,BardAI
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,BardAI
+HOST-SUFFIX,google.ai,BardAI
+HOST-SUFFIX,jules.google,BardAI
+HOST-SUFFIX,jules.google.com,BardAI
+HOST-SUFFIX,labs.google,BardAI
+HOST-SUFFIX,labs.google.com,BardAI
+HOST-SUFFIX,makersuite.google.com,BardAI
+HOST-SUFFIX,notebook.google,BardAI
+HOST-SUFFIX,notebook.google.com,BardAI
+HOST-SUFFIX,notebooklm.google,BardAI
+HOST-SUFFIX,notebooklm.google.com,BardAI
+HOST-SUFFIX,opal.google,BardAI
+HOST-SUFFIX,opal.google.com,BardAI
+HOST-SUFFIX,stitch.google.com,BardAI
+HOST-SUFFIX,stitch.withgoogle.com,BardAI

@@ -1,11 +1,17 @@
 # NAME: DynDNS
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# DOMAIN-SUFFIX: 8
-# TOTAL: 8
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/dyna
+# UPDATED: 2026-12-30 08:49:09
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 DOMAIN-SUFFIX,blogdns.org
 DOMAIN-SUFFIX,dyn.com
+DOMAIN-SUFFIX,dynacw.co.jp
+DOMAIN-SUFFIX,dynacw.com
+DOMAIN-SUFFIX,dynacw.com.cn
+DOMAIN-SUFFIX,dynacw.com.hk
+DOMAIN-SUFFIX,dynacw.com.tw
 DOMAIN-SUFFIX,dyndns-ip.com
 DOMAIN-SUFFIX,dyndns-pics.com
 DOMAIN-SUFFIX,dyndns.org

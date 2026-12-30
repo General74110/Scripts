@@ -1,13 +1,16 @@
 # NAME: Alibaba
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-08-12 02:08:43
-# DOMAIN-SUFFIX: 1266
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/alibaba
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 466
+# PROCESS-NAME: 1
 # IP-CIDR: 53
 # IP-CIDR6: 1
-# PROCESS-NAME: 1
-# TOTAL: 1321
+# TOTAL: 526
 payload:
+  - PROCESS-NAME,com.taobao.taobao
   - IP-CIDR,103.206.40.0/22,no-resolve
   - IP-CIDR,103.38.56.0/22,no-resolve
   - IP-CIDR,103.52.196.0/22,no-resolve
@@ -62,4 +65,3 @@ payload:
   - IP-CIDR,8.128.0.0/10,no-resolve
   - IP-CIDR,8.208.0.0/12,no-resolve
   - IP-CIDR6,2400:b200::/32,no-resolve
-  - PROCESS-NAME,com.taobao.taobao

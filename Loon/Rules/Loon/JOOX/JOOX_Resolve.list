@@ -1,17 +1,18 @@
 # NAME: JOOX
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:58
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/tencent
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 710
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 3
-# IP-CIDR: 2
 # USER-AGENT: 2
-# TOTAL: 8
-DOMAIN-SUFFIX,i-joox.com
-DOMAIN-SUFFIX,joox.com
-DOMAIN-SUFFIX,sanook.com
+# PROCESS-NAME: 1
+# IP-CIDR: 2
+# TOTAL: 717
 DOMAIN-KEYWORD,jooxweb-api
 USER-AGENT,JOOX*
 USER-AGENT,WeMusic*
+PROCESS-NAME,com.tencent.ibg.joox
 IP-CIDR,119.28.182.0/23
 IP-CIDR,203.205.234.0/23

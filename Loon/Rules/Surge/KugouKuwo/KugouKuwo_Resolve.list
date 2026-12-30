@@ -1,29 +1,12 @@
 # NAME: KugouKuwo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:36
-# DOMAIN-SUFFIX: 19
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/kugou
+# UPSTREAM: v2fly/domain-list-community data/kuwo
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 22
 # IP-CIDR: 90
-# TOTAL: 109
-DOMAIN-SUFFIX,2496.cn
-DOMAIN-SUFFIX,gouwo.com
-DOMAIN-SUFFIX,kgimg.com
-DOMAIN-SUFFIX,kglink.cn
-DOMAIN-SUFFIX,kkzhan.com
-DOMAIN-SUFFIX,koowo.cn
-DOMAIN-SUFFIX,koowo.com
-DOMAIN-SUFFIX,ktv.com
-DOMAIN-SUFFIX,kufm.cn
-DOMAIN-SUFFIX,kugoo.com
-DOMAIN-SUFFIX,kugou.com
-DOMAIN-SUFFIX,kugou.net
-DOMAIN-SUFFIX,kugouipv6.com
-DOMAIN-SUFFIX,kumi.com
-DOMAIN-SUFFIX,kuwo.cn
-DOMAIN-SUFFIX,shuoba.com
-DOMAIN-SUFFIX,shuoba.me
-DOMAIN-SUFFIX,shuoba.org
-DOMAIN-SUFFIX,tingkanbao.com
+# TOTAL: 112
 IP-CIDR,1.82.220.0/24
 IP-CIDR,101.71.122.0/24
 IP-CIDR,103.215.143.0/24

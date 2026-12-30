@@ -1,16 +1,19 @@
 # NAME: ShiJiChaoXing
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:25
-# HOST-SUFFIX: 33
-# TOTAL: 33
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/chaoxing
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 36
+# TOTAL: 36
 HOST-SUFFIX,16q.cn,ShiJiChaoXing
 HOST-SUFFIX,5read.com,ShiJiChaoXing
 HOST-SUFFIX,aichaoxing.com,ShiJiChaoXing
 HOST-SUFFIX,chaoxing.cc,ShiJiChaoXing
 HOST-SUFFIX,chaoxing.com,ShiJiChaoXing
 HOST-SUFFIX,chaoxingv.com,ShiJiChaoXing
+HOST-SUFFIX,cldisk.com,ShiJiChaoXing
 HOST-SUFFIX,cxbiji.com,ShiJiChaoXing
+HOST-SUFFIX,dayainfo.com,ShiJiChaoXing
 HOST-SUFFIX,hongbo100.com,ShiJiChaoXing
 HOST-SUFFIX,jikeiot.cloud,ShiJiChaoXing
 HOST-SUFFIX,lnlib.net,ShiJiChaoXing
@@ -32,6 +35,7 @@ HOST-SUFFIX,uonline-sh.net,ShiJiChaoXing
 HOST-SUFFIX,xuexi365.com,ShiJiChaoXing
 HOST-SUFFIX,xuexi365.com.cn,ShiJiChaoXing
 HOST-SUFFIX,xuexi365.net,ShiJiChaoXing
+HOST-SUFFIX,xuexitong.com,ShiJiChaoXing
 HOST-SUFFIX,xxtmail.com,ShiJiChaoXing
 HOST-SUFFIX,ylike.net,ShiJiChaoXing
 HOST-SUFFIX,zaifan.com,ShiJiChaoXing

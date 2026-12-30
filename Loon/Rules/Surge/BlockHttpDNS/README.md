@@ -40,27 +40,27 @@ BlockHttpDNS规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/BlockHttpDNS/BlockHttpDNS.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/BlockHttpDNS/BlockHttpDNS.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/BlockHttpDNS/BlockHttpDNS.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Surge/BlockHttpDNS/BlockHttpDNS.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/BlockHttpDNS/BlockHttpDNS.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/BlockHttpDNS/BlockHttpDNS.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Surge/BlockHttpDNS/BlockHttpDNS.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/BlockHttpDNS/BlockHttpDNS.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Surge/BlockHttpDNS/BlockHttpDNS.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Surge/BlockHttpDNS/BlockHttpDNS.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Surge/BlockHttpDNS/BlockHttpDNS.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/BlockHttpDNS/BlockHttpDNS.list
 
 ## 子规则/排除规则
 
@@ -87,3 +87,18 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/HTTPDNS.Block.list`
+- `v2fly/domain-list-community data/category-httpdns-cn`
+
+同步方式为与移植版取并集（上游为更宽的母类/补充源），覆盖面只增不减。
+
+当前规则统计：DOMAIN 35，DOMAIN-SUFFIX 49，IP-CIDR 41，IP-CIDR6 4，共 129 条。
+
+<!-- rules-upstream:end -->

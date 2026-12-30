@@ -1,14 +1,14 @@
 # NAME: Docker
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# HOST: 3
-# HOST-SUFFIX: 4
-# TOTAL: 7
-HOST,d1q6f0aelx0por.cloudfront.net,Docker
-HOST,d2wy8f7a9ursnm.cloudfront.net,Docker
-HOST,d36jcksde1wxzq.cloudfront.net,Docker
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/docker
+# UPDATED: 2026-12-30 08:49:09
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 4
+# TOTAL: 6
+HOST,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com,Docker
+HOST,docker-pinata-support.s3.amazonaws.com,Docker
 HOST-SUFFIX,compose-spec.io,Docker
 HOST-SUFFIX,docker.com,Docker
 HOST-SUFFIX,docker.io,Docker
-HOST-SUFFIX,dockerhub.com,Docker
+HOST-SUFFIX,dockerstatic.com,Docker

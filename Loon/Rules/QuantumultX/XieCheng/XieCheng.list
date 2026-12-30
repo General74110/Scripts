@@ -1,9 +1,17 @@
 # NAME: XieCheng
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:40
-# HOST-SUFFIX: 29
-# TOTAL: 29
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/ctrip
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 46
+# TOTAL: 46
+HOST-SUFFIX,ak-p.tripcdn.com,XieCheng
+HOST-SUFFIX,ak-s-cw.tripcdn.com,XieCheng
+HOST-SUFFIX,ak-s.tripcdn.com,XieCheng
+HOST-SUFFIX,akatest.tripcdn.com,XieCheng
+HOST-SUFFIX,aw-d.tripcdn.com,XieCheng
+HOST-SUFFIX,aw-p.tripcdn.com,XieCheng
+HOST-SUFFIX,aw-s.tripcdn.com,XieCheng
 HOST-SUFFIX,c-ctrip.com,XieCheng
 HOST-SUFFIX,colinker.com,XieCheng
 HOST-SUFFIX,ctrip.cn,XieCheng
@@ -16,6 +24,10 @@ HOST-SUFFIX,ctrip.my,XieCheng
 HOST-SUFFIX,ctrip.sg,XieCheng
 HOST-SUFFIX,ctripbiz.com,XieCheng
 HOST-SUFFIX,ctripbuy.hk,XieCheng
+HOST-SUFFIX,ctripgslb.cn,XieCheng
+HOST-SUFFIX,ctripgslb.com,XieCheng
+HOST-SUFFIX,ctripgslb.com.cn,XieCheng
+HOST-SUFFIX,ctripgslb.net,XieCheng
 HOST-SUFFIX,ctripteam.com,XieCheng
 HOST-SUFFIX,doticloud.com,XieCheng
 HOST-SUFFIX,easytrip.com,XieCheng
@@ -23,6 +35,11 @@ HOST-SUFFIX,hhtravel.com,XieCheng
 HOST-SUFFIX,hhtravel.com.tw,XieCheng
 HOST-SUFFIX,izuchebao.com,XieCheng
 HOST-SUFFIX,lvtds.com,XieCheng
+HOST-SUFFIX,opsai.cn,XieCheng
+HOST-SUFFIX,qunaer.com,XieCheng
+HOST-SUFFIX,qunar.com,XieCheng
+HOST-SUFFIX,qunarcdn.com,XieCheng
+HOST-SUFFIX,qunarzz.com,XieCheng
 HOST-SUFFIX,shuntu.cn,XieCheng
 HOST-SUFFIX,skysea.com,XieCheng
 HOST-SUFFIX,suanya.cn,XieCheng
@@ -31,5 +48,6 @@ HOST-SUFFIX,tieyou.com,XieCheng
 HOST-SUFFIX,toptown.cn,XieCheng
 HOST-SUFFIX,toursbms.com,XieCheng
 HOST-SUFFIX,trip.com,XieCheng
+HOST-SUFFIX,tripcdn.cn,XieCheng
 HOST-SUFFIX,tripcdn.com,XieCheng
 HOST-SUFFIX,vipdlt.com,XieCheng

@@ -1,7 +1,39 @@
 # NAME: Ubisoft
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:54
-# HOST: 1
-# TOTAL: 1
-HOST,uplaypc-s-ubisoft.cdn.ubi.com,Ubisoft
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/ubisoft
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 31
+HOST,ubisoft-orbit-savegames.s3.amazonaws.com,Ubisoft
+HOST,ubisoft-uplay-savegames.s3.amazonaws.com,Ubisoft
+HOST,ubisoft.siteintercept.qualtrics.com,Ubisoft
+HOST,ubistatic1-a.akamaihd.net,Ubisoft
+HOST,ubistatic10-a.akamaihd.net,Ubisoft
+HOST,ubistatic11-a.akamaihd.net,Ubisoft
+HOST,ubistatic12-a.akamaihd.net,Ubisoft
+HOST,ubistatic13-a.akamaihd.net,Ubisoft
+HOST,ubistatic14-a.akamaihd.net,Ubisoft
+HOST,ubistatic15-a.akamaihd.net,Ubisoft
+HOST,ubistatic16-a.akamaihd.net,Ubisoft
+HOST,ubistatic17-a.akamaihd.net,Ubisoft
+HOST,ubistatic18-a.akamaihd.net,Ubisoft
+HOST,ubistatic19-a.akamaihd.net,Ubisoft
+HOST,ubistatic2-a.akamaihd.net,Ubisoft
+HOST,ubistatic20-a.akamaihd.net,Ubisoft
+HOST,ubistatic21-a.akamaihd.net,Ubisoft
+HOST,ubistatic22-a.akamaihd.net,Ubisoft
+HOST,ubistatic23-a.akamaihd.net,Ubisoft
+HOST,ubistatic24-a.akamaihd.net,Ubisoft
+HOST,ubistatic3-a.akamaihd.net,Ubisoft
+HOST,ubistatic4-a.akamaihd.net,Ubisoft
+HOST,ubistatic5-a.akamaihd.net,Ubisoft
+HOST,ubistatic6-a.akamaihd.net,Ubisoft
+HOST,ubistatic7-a.akamaihd.net,Ubisoft
+HOST,ubistatic8-a.akamaihd.net,Ubisoft
+HOST,ubistatic9-a.akamaihd.net,Ubisoft
+HOST-SUFFIX,ubi.com,Ubisoft
+HOST-SUFFIX,ubisoft.com,Ubisoft
+HOST-SUFFIX,ubisoftconnect.com,Ubisoft
+HOST-SUFFIX,uplay.com,Ubisoft

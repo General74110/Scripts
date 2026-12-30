@@ -1,23 +1,31 @@
 # NAME: Vercel
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:48
-# HOST-SUFFIX: 27
-# TOTAL: 27
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/vercel
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 34
+# TOTAL: 34
+HOST-SUFFIX,ai-sdk.dev,Vercel
 HOST-SUFFIX,err.sh,Vercel
 HOST-SUFFIX,hyper.is,Vercel
 HOST-SUFFIX,nextjs.org,Vercel
 HOST-SUFFIX,now.sh,Vercel
+HOST-SUFFIX,skills.sh,Vercel
 HOST-SUFFIX,static.fun,Vercel
 HOST-SUFFIX,title.sh,Vercel
+HOST-SUFFIX,turborepo.dev,Vercel
 HOST-SUFFIX,turborepo.org,Vercel
+HOST-SUFFIX,v0.app,Vercel
+HOST-SUFFIX,v0.com,Vercel
 HOST-SUFFIX,vercel-analytics.com,Vercel
 HOST-SUFFIX,vercel-dns.com,Vercel
 HOST-SUFFIX,vercel-insights.com,Vercel
 HOST-SUFFIX,vercel-status.com,Vercel
+HOST-SUFFIX,vercel-storage.com,Vercel
 HOST-SUFFIX,vercel.app,Vercel
 HOST-SUFFIX,vercel.blog,Vercel
 HOST-SUFFIX,vercel.com,Vercel
+HOST-SUFFIX,vercel.dev,Vercel
 HOST-SUFFIX,vercel.events,Vercel
 HOST-SUFFIX,vercel.link,Vercel
 HOST-SUFFIX,vercel.live,Vercel

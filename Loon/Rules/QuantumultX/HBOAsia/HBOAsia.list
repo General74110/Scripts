@@ -1,12 +1,13 @@
 # NAME: HBOAsia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:52
-# HOST: 16
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 2
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/hbo
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 16
+# DOMAIN-SUFFIX: 65
+# DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
-# TOTAL: 20
+# TOTAL: 83
 HOST,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,HBOAsia
 HOST,bcbolthboa-a.akamaihd.net,HBOAsia
 HOST,cf-images.ap-southeast-1.prod.boltdns.net,HBOAsia
@@ -23,7 +24,70 @@ HOST,hbounify-prod.evergent.com,HBOAsia
 HOST,players.brightcove.net,HBOAsia
 HOST,s3-ap-southeast-1.amazonaws.com,HBOAsia
 HOST,wmff.warnermediacdn.com,HBOAsia
+HOST-SUFFIX,beforeigners.com,HBOAsia
+HOST-SUFFIX,brightline.tv,HBOAsia
+HOST-SUFFIX,cinemax.com,HBOAsia
+HOST-SUFFIX,discomax.com,HBOAsia
+HOST-SUFFIX,elpionero.es,HBOAsia
+HOST-SUFFIX,forthethrone.com,HBOAsia
+HOST-SUFFIX,h264.io,HBOAsia
+HOST-SUFFIX,hbo,HBOAsia
+HOST-SUFFIX,hbo-europe.com,HBOAsia
+HOST-SUFFIX,hbo.ba,HBOAsia
+HOST-SUFFIX,hbo.bg,HBOAsia
+HOST-SUFFIX,hbo.com,HBOAsia
+HOST-SUFFIX,hbo.com.c.footprint.net,HBOAsia
+HOST-SUFFIX,hbo.com.edgesuite.net,HBOAsia
+HOST-SUFFIX,hbo.cz,HBOAsia
+HOST-SUFFIX,hbo.eu,HBOAsia
+HOST-SUFFIX,hbo.hr,HBOAsia
+HOST-SUFFIX,hbo.hu,HBOAsia
+HOST-SUFFIX,hbo.map.fastly.net,HBOAsia
+HOST-SUFFIX,hbo.me,HBOAsia
+HOST-SUFFIX,hbo.mk,HBOAsia
+HOST-SUFFIX,hbo.pl,HBOAsia
+HOST-SUFFIX,hbo.ro,HBOAsia
+HOST-SUFFIX,hbo.rs,HBOAsia
+HOST-SUFFIX,hbo.sk,HBOAsia
+HOST-SUFFIX,hboaccess.com,HBOAsia
+HOST-SUFFIX,hboarchives.com,HBOAsia
+HOST-SUFFIX,hboasia.com,HBOAsia
+HOST-SUFFIX,hboenterprises.com,HBOAsia
+HOST-SUFFIX,hboespana.com,HBOAsia
+HOST-SUFFIX,hbogo.co.th,HBOAsia
+HOST-SUFFIX,hbogo.com,HBOAsia
+HOST-SUFFIX,hbogo.cz,HBOAsia
+HOST-SUFFIX,hbogo.eu,HBOAsia
+HOST-SUFFIX,hbogo.hu,HBOAsia
+HOST-SUFFIX,hbogo.sk,HBOAsia
 HOST-SUFFIX,hbogoasia.com,HBOAsia
 HOST-SUFFIX,hbogoasia.hk,HBOAsia
+HOST-SUFFIX,hbogoasia.id,HBOAsia
+HOST-SUFFIX,hbogoasia.my,HBOAsia
+HOST-SUFFIX,hbogoasia.ph,HBOAsia
+HOST-SUFFIX,hbogoasia.sg,HBOAsia
+HOST-SUFFIX,hbogoasia.tw,HBOAsia
+HOST-SUFFIX,hboinflight.com,HBOAsia
+HOST-SUFFIX,hbolacontent.net,HBOAsia
+HOST-SUFFIX,hbolaunchpad.com,HBOAsia
+HOST-SUFFIX,hbomailman.com,HBOAsia
+HOST-SUFFIX,hbomax-images.warnermediacdn.com,HBOAsia
+HOST-SUFFIX,hbomax.com,HBOAsia
+HOST-SUFFIX,hbomax.eu,HBOAsia
+HOST-SUFFIX,hbomaxcdn.com,HBOAsia
+HOST-SUFFIX,hbomaxdash.s.llnwi.net,HBOAsia
+HOST-SUFFIX,hbomediarelations.com,HBOAsia
+HOST-SUFFIX,hbonordic.com,HBOAsia
+HOST-SUFFIX,hbonordic.tv,HBOAsia
+HOST-SUFFIX,hbonow.com,HBOAsia
+HOST-SUFFIX,hboportugal.com,HBOAsia
+HOST-SUFFIX,hboprod.com,HBOAsia
+HOST-SUFFIX,hbospain.com,HBOAsia
+HOST-SUFFIX,hbotvsales.com,HBOAsia
+HOST-SUFFIX,homebox.com,HBOAsia
+HOST-SUFFIX,homeboxoffice.com,HBOAsia
+HOST-SUFFIX,max.com,HBOAsia
+HOST-SUFFIX,maxgo.com,HBOAsia
+HOST-SUFFIX,redbyhbo.com,HBOAsia
 HOST-KEYWORD,.hbogoasia.,HBOAsia
 USER-AGENT,HBO%20GO%20PROD*,HBOAsia

@@ -34,27 +34,27 @@ Vimeo规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vimeo/Vimeo.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Vimeo/Vimeo.yaml
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Vimeo/Vimeo.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Vimeo/Vimeo.yaml
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vimeo/Vimeo.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Vimeo/Vimeo.yaml
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Vimeo/Vimeo.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Vimeo/Vimeo.yaml
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Vimeo/Vimeo.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Vimeo/Vimeo.yaml
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Vimeo/Vimeo.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Vimeo/Vimeo.yaml
 
 ## 子规则/排除规则
 
@@ -81,3 +81,40 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/vimeo`
+
+当前规则统计：DOMAIN-REGEX 1，DOMAIN-SUFFIX 16，共 17 条。
+
+### OpenClash / Mihomo 引用示例
+
+```yaml
+rule-providers:
+  Vimeo:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Vimeo/Vimeo_Classical.yaml"
+    path: ./rule_provider/Vimeo_Classical.yaml
+    interval: 86400
+  Vimeo-Domain:
+    type: http
+    behavior: domain
+    format: yaml
+    url: "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Vimeo/Vimeo_Domain.yaml"
+    path: ./rule_provider/Vimeo_Domain.yaml
+    interval: 86400
+rules:
+  - RULE-SET,Vimeo,PROXY
+  - RULE-SET,Vimeo-Domain,PROXY
+```
+
+说明：LuCI 界面添加规则集时只能用 yaml 变体；`.list`/`.txt` 需在覆写脚本里显式写 `format: text`。`_Domain.txt` 的 `.` 前缀只匹配子域名，推荐用 `+.` 的 `_Domain.yaml`。Mihomo 不支持 USER-AGENT，本目录已剔除。
+
+<!-- rules-upstream:end -->

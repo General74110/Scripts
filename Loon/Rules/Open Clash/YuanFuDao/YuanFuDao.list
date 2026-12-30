@@ -1,9 +1,10 @@
 # NAME: YuanFuDao
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:40
-# DOMAIN-SUFFIX: 86
-# TOTAL: 86
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/yuanfudao
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 92
+# TOTAL: 92
 DOMAIN-SUFFIX,52ml.net
 DOMAIN-SUFFIX,banmaaike.com
 DOMAIN-SUFFIX,banmadayuwen.com
@@ -28,7 +29,13 @@ DOMAIN-SUFFIX,bmm-mp.com
 DOMAIN-SUFFIX,bmm-wx.com
 DOMAIN-SUFFIX,checkmath.net
 DOMAIN-SUFFIX,fbcontent.cn
+DOMAIN-SUFFIX,fbstatic.cn
 DOMAIN-SUFFIX,fdzzjs.com
+DOMAIN-SUFFIX,fenbi.com
+DOMAIN-SUFFIX,fenbike.cn
+DOMAIN-SUFFIX,fenbike.com
+DOMAIN-SUFFIX,fenbilantian.cn
+DOMAIN-SUFFIX,fenbilantian.com
 DOMAIN-SUFFIX,haitunzixi.com
 DOMAIN-SUFFIX,nanguakexue.biz
 DOMAIN-SUFFIX,nanguakexue.com

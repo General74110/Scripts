@@ -1,9 +1,84 @@
 # NAME: WildRift
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST-SUFFIX: 3
-# TOTAL: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/riot
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 74
+# TOTAL: 76
+HOST,lolstatic-a.akamaihd.net,WildRift
+HOST,riotgamespatcher-a.akamaihd.net,WildRift
+HOST-SUFFIX,arcane.com,WildRift
+HOST-SUFFIX,bandletale.com,WildRift
+HOST-SUFFIX,championshipseriesleague.com,WildRift
+HOST-SUFFIX,competetft.com,WildRift
+HOST-SUFFIX,convrgencegame.com,WildRift
+HOST-SUFFIX,emea-competitiveops.com,WildRift
+HOST-SUFFIX,hextechmayhem.com,WildRift
+HOST-SUFFIX,historyofdota.com,WildRift
+HOST-SUFFIX,historyofdota.net,WildRift
+HOST-SUFFIX,historyofdota.org,WildRift
+HOST-SUFFIX,instituteofwar.org,WildRift
+HOST-SUFFIX,lcsmerch.com,WildRift
+HOST-SUFFIX,leaguehighschool.com,WildRift
+HOST-SUFFIX,leagueoflegends.ca,WildRift
+HOST-SUFFIX,leagueoflegends.cn,WildRift
+HOST-SUFFIX,leagueoflegends.co.kr,WildRift
+HOST-SUFFIX,leagueoflegends.com,WildRift
+HOST-SUFFIX,leagueoflegends.info,WildRift
+HOST-SUFFIX,leagueoflegends.kr,WildRift
+HOST-SUFFIX,leagueoflegends.net,WildRift
+HOST-SUFFIX,leagueoflegends.org,WildRift
+HOST-SUFFIX,leagueoflegendsscripts.com,WildRift
+HOST-SUFFIX,leaguesharp.info,WildRift
+HOST-SUFFIX,leaguoflegends.com,WildRift
+HOST-SUFFIX,learnwithleague.com,WildRift
+HOST-SUFFIX,lol-europe.com,WildRift
+HOST-SUFFIX,lolclub.org,WildRift
+HOST-SUFFIX,lolespor.com,WildRift
+HOST-SUFFIX,lolesports.com,WildRift
+HOST-SUFFIX,lolfanart.net,WildRift
+HOST-SUFFIX,lolpcs.com,WildRift
+HOST-SUFFIX,lolshop.co.kr,WildRift
+HOST-SUFFIX,lolstatic.com,WildRift
+HOST-SUFFIX,lolusercontent.com,WildRift
+HOST-SUFFIX,lpl.com.cn,WildRift
+HOST-SUFFIX,molesports.com,WildRift
+HOST-SUFFIX,playriftbound.com,WildRift
+HOST-SUFFIX,playruneterra.com,WildRift
+HOST-SUFFIX,playvalorant.com,WildRift
 HOST-SUFFIX,pvp.net,WildRift
+HOST-SUFFIX,pvp.tv,WildRift
+HOST-SUFFIX,rdatasrv.net,WildRift
+HOST-SUFFIX,rgmerch.io,WildRift
+HOST-SUFFIX,rgpub.io,WildRift
+HOST-SUFFIX,riot-games.com,WildRift
+HOST-SUFFIX,riot-store.co.kr,WildRift
+HOST-SUFFIX,riot.com,WildRift
+HOST-SUFFIX,riot.net,WildRift
+HOST-SUFFIX,riotcdn.com,WildRift
 HOST-SUFFIX,riotcdn.net,WildRift
+HOST-SUFFIX,riotesports.com,WildRift
+HOST-SUFFIX,riotesportsdata.com,WildRift
+HOST-SUFFIX,riotforgegames.com,WildRift
+HOST-SUFFIX,riotgames.co.kr,WildRift
 HOST-SUFFIX,riotgames.com,WildRift
+HOST-SUFFIX,riotgames.info,WildRift
+HOST-SUFFIX,riotgames.io,WildRift
+HOST-SUFFIX,riotgames.jp,WildRift
+HOST-SUFFIX,riotgames.net,WildRift
+HOST-SUFFIX,riotgames.tv,WildRift
+HOST-SUFFIX,riotpin.com,WildRift
+HOST-SUFFIX,riotpoints.com,WildRift
+HOST-SUFFIX,riotsports.com,WildRift
+HOST-SUFFIX,rstatic.net,WildRift
+HOST-SUFFIX,ruinedking.com,WildRift
+HOST-SUFFIX,songofnunu.com,WildRift
+HOST-SUFFIX,supremacy.com,WildRift
+HOST-SUFFIX,supremacy.net,WildRift
+HOST-SUFFIX,teamfighttactics.com,WildRift
+HOST-SUFFIX,tellstones.com,WildRift
+HOST-SUFFIX,themageseeker.com,WildRift
+HOST-SUFFIX,ulol.com,WildRift
+HOST-SUFFIX,valorantesports.com,WildRift
+HOST-SUFFIX,wildriftesports.com,WildRift

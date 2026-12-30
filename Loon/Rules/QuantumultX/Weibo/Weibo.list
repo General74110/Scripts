@@ -1,11 +1,67 @@
 # NAME: Weibo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:02
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 3
-# TOTAL: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/sina
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 58
+# DOMAIN-KEYWORD: 1
+# TOTAL: 59
+HOST-SUFFIX,97973.com,Weibo
+HOST-SUFFIX,ad.sina.com.cn,Weibo
+HOST-SUFFIX,ad.us.sinaimg.cn,Weibo
+HOST-SUFFIX,adbox.sina.com.cn,Weibo
+HOST-SUFFIX,adimg.mobile.sina.cn,Weibo
+HOST-SUFFIX,adimg.uve.weibo.com,Weibo
+HOST-SUFFIX,ads.sina.com,Weibo
+HOST-SUFFIX,alitui.weibo.com,Weibo
+HOST-SUFFIX,beacon.sina.com.cn,Weibo
+HOST-SUFFIX,biz.weibo.com,Weibo
+HOST-SUFFIX,click.uve.mobile.sina.cn,Weibo
+HOST-SUFFIX,click.uve.weibo.com,Weibo
+HOST-SUFFIX,hk.weibo.com,Weibo
+HOST-SUFFIX,krcom.cn,Weibo
+HOST-SUFFIX,log.mix.sina.com.cn,Weibo
+HOST-SUFFIX,log.sina.cn,Weibo
+HOST-SUFFIX,log2.sina.cn,Weibo
+HOST-SUFFIX,mixer.sina.cn,Weibo
+HOST-SUFFIX,my.weibo.com,Weibo
+HOST-SUFFIX,overseas.weibo.com,Weibo
+HOST-SUFFIX,p4p.sina.com.cn,Weibo
+HOST-SUFFIX,picself.cn,Weibo
+HOST-SUFFIX,rs.sinajs.cn,Weibo
+HOST-SUFFIX,sa.sina.cn,Weibo
+HOST-SUFFIX,sbeacon.sina.com.cn,Weibo
+HOST-SUFFIX,sdkclick.mobile.sina.cn,Weibo
+HOST-SUFFIX,sg.weibo.com,Weibo
+HOST-SUFFIX,sina,Weibo
+HOST-SUFFIX,sina.cn,Weibo
+HOST-SUFFIX,sina.com,Weibo
+HOST-SUFFIX,sina.com.cn,Weibo
+HOST-SUFFIX,sina.net,Weibo
+HOST-SUFFIX,sinaapp.com,Weibo
+HOST-SUFFIX,sinaedge.com,Weibo
+HOST-SUFFIX,sinaimg.cn,Weibo
+HOST-SUFFIX,sinaimg.com,Weibo
+HOST-SUFFIX,sinajs.cn,Weibo
+HOST-SUFFIX,sinajs.com,Weibo
+HOST-SUFFIX,slog.sina.cn,Weibo
+HOST-SUFFIX,slog.sina.com.cn,Weibo
+HOST-SUFFIX,t.cn,Weibo
+HOST-SUFFIX,th.weibo.com,Weibo
+HOST-SUFFIX,tw.weibo.com,Weibo
+HOST-SUFFIX,us.weibo.com,Weibo
+HOST-SUFFIX,videoself.cn,Weibo
+HOST-SUFFIX,wapwbclick.mobile.sina.cn,Weibo
+HOST-SUFFIX,wbclick.mobile.sina.cn,Weibo
+HOST-SUFFIX,wbimg.cn,Weibo
+HOST-SUFFIX,wbimg.com,Weibo
+HOST-SUFFIX,wcdn.cn,Weibo
+HOST-SUFFIX,weibo,Weibo
 HOST-SUFFIX,weibo.cn,Weibo
 HOST-SUFFIX,weibo.com,Weibo
+HOST-SUFFIX,weibo.com.cn,Weibo
 HOST-SUFFIX,weibocdn.com,Weibo
+HOST-SUFFIX,weibopay.com,Weibo
+HOST-SUFFIX,xhaiwai.com,Weibo
+HOST-SUFFIX,xn--9krt00a,Weibo
 HOST-KEYWORD,weibo,Weibo

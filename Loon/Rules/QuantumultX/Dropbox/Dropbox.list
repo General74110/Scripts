@@ -1,23 +1,33 @@
 # NAME: Dropbox
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# HOST-SUFFIX: 17
-# TOTAL: 17
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/dropbox
+# UPDATED: 2026-12-30 08:49:09
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 23
+# TOTAL: 25
+HOST,dropbox.zendesk.com,Dropbox
+HOST,paper-attachments.s3.amazonaws.com,Dropbox
+HOST-SUFFIX,addtodropbox.com,Dropbox
+HOST-SUFFIX,dash.ai,Dropbox
 HOST-SUFFIX,db.tt,Dropbox
+HOST-SUFFIX,docsend.com,Dropbox
 HOST-SUFFIX,dropbox-dns.com,Dropbox
 HOST-SUFFIX,dropbox.com,Dropbox
 HOST-SUFFIX,dropbox.tech,Dropbox
-HOST-SUFFIX,dropbox.zendesk.com,Dropbox
 HOST-SUFFIX,dropboxapi.com,Dropbox
 HOST-SUFFIX,dropboxbusiness.com,Dropbox
 HOST-SUFFIX,dropboxcaptcha.com,Dropbox
+HOST-SUFFIX,dropboxexperiment.com,Dropbox
 HOST-SUFFIX,dropboxforum.com,Dropbox
 HOST-SUFFIX,dropboxforums.com,Dropbox
 HOST-SUFFIX,dropboxinsiders.com,Dropbox
+HOST-SUFFIX,dropboxlegal.com,Dropbox
 HOST-SUFFIX,dropboxmail.com,Dropbox
 HOST-SUFFIX,dropboxpartners.com,Dropbox
 HOST-SUFFIX,dropboxstatic.com,Dropbox
+HOST-SUFFIX,dropboxteam.com,Dropbox
 HOST-SUFFIX,dropboxusercontent.com,Dropbox
 HOST-SUFFIX,getdropbox.com,Dropbox
-HOST-SUFFIX,paper-attachments.s3.amazonaws.com,Dropbox
+HOST-SUFFIX,hellofax.com,Dropbox
+HOST-SUFFIX,hellosign.com,Dropbox

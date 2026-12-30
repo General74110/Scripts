@@ -34,27 +34,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/KugouKuwo/KugouKuwo.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/KugouKuwo/KugouKuwo.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/KugouKuwo/KugouKuwo.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Loon/KugouKuwo/KugouKuwo.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/KugouKuwo/KugouKuwo.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/KugouKuwo/KugouKuwo.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/KugouKuwo/KugouKuwo.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/KugouKuwo/KugouKuwo.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Loon/KugouKuwo/KugouKuwo.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Loon/KugouKuwo/KugouKuwo.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/KugouKuwo/KugouKuwo.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/KugouKuwo/KugouKuwo.list
 
 ## 子规则/排除规则
 
@@ -81,3 +81,18 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/kugou`
+- `v2fly/domain-list-community data/kuwo`
+
+酷狗+酷我两文件合并重建。
+
+当前规则统计：DOMAIN-SUFFIX 22，IP-CIDR 90，共 112 条。
+
+<!-- rules-upstream:end -->

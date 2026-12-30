@@ -1,18 +1,18 @@
 # NAME: Fox
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:58
-# HOST-SUFFIX: 256
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/fox
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 244
 # USER-AGENT: 1
-# TOTAL: 257
+# TOTAL: 246
+HOST,foxnewsplayer-a.akamaihd.net,Fox
 HOST-SUFFIX,afewmomentswith.com,Fox
 HOST-SUFFIX,anidom.com,Fox
 HOST-SUFFIX,bentobox.tv,Fox
 HOST-SUFFIX,casoneexchange.com,Fox
-HOST-SUFFIX,cdn-fox-networks-group-green.akamaized.net,Fox
 HOST-SUFFIX,coronavirusnow.com,Fox
-HOST-SUFFIX,d3cv4a9a9wh0bt.cloudfront.net,Fox
-HOST-SUFFIX,dashasiafox.akamaized.net,Fox
 HOST-SUFFIX,fox,Fox
 HOST-SUFFIX,fox-corporation.com,Fox
 HOST-SUFFIX,fox-news.com,Fox
@@ -57,7 +57,6 @@ HOST-SUFFIX,foxacrossamerica.com,Fox
 HOST-SUFFIX,foxaffiliateportal.com,Fox
 HOST-SUFFIX,foxandfriends.com,Fox
 HOST-SUFFIX,foxbet.com,Fox
-HOST-SUFFIX,foxbroadcasting.zendesk.com,Fox
 HOST-SUFFIX,foxbusiness.com,Fox
 HOST-SUFFIX,foxbusiness.tv,Fox
 HOST-SUFFIX,foxbusinessgo.com,Fox
@@ -113,16 +112,13 @@ HOST-SUFFIX,foxnewslatino.com,Fox
 HOST-SUFFIX,foxnewsmagazine.com,Fox
 HOST-SUFFIX,foxnewsnetwork.com,Fox
 HOST-SUFFIX,foxnewsopinion.com,Fox
-HOST-SUFFIX,foxnewsplayer-a.akamaihd.net,Fox
 HOST-SUFFIX,foxnewspodcasts.com,Fox
 HOST-SUFFIX,foxnewspolitics.com,Fox
 HOST-SUFFIX,foxnewsradio.com,Fox
 HOST-SUFFIX,foxnewsrundown.com,Fox
 HOST-SUFFIX,foxnewssunday.com,Fox
-HOST-SUFFIX,foxnow.com,Fox
 HOST-SUFFIX,foxon.com,Fox
 HOST-SUFFIX,foxphiladelphia.com,Fox
-HOST-SUFFIX,foxplay.com,Fox
 HOST-SUFFIX,foxplus.com,Fox
 HOST-SUFFIX,foxpoker.com,Fox
 HOST-SUFFIX,foxrad.io,Fox
@@ -165,9 +161,6 @@ HOST-SUFFIX,foxsports.net.br,Fox
 HOST-SUFFIX,foxsports.pe,Fox
 HOST-SUFFIX,foxsports.sv,Fox
 HOST-SUFFIX,foxsports.uy,Fox
-HOST-SUFFIX,foxsports01-i.akamaihd.net,Fox
-HOST-SUFFIX,foxsports02-i.akamaihd.net,Fox
-HOST-SUFFIX,foxsports03-i.akamaihd.net,Fox
 HOST-SUFFIX,foxsports2.com,Fox
 HOST-SUFFIX,foxsportsflorida.com,Fox
 HOST-SUFFIX,foxsportsgo.com,Fox
@@ -190,8 +183,6 @@ HOST-SUFFIX,foxweatherwatch.com,Fox
 HOST-SUFFIX,fse.tv,Fox
 HOST-SUFFIX,fssta.com,Fox
 HOST-SUFFIX,fxn.ws,Fox
-HOST-SUFFIX,fxnetwork.com,Fox
-HOST-SUFFIX,fxnetworks.com,Fox
 HOST-SUFFIX,geraldoatlarge.com,Fox
 HOST-SUFFIX,gooddaychicago.com,Fox
 HOST-SUFFIX,joeswall.com,Fox
@@ -230,7 +221,6 @@ HOST-SUFFIX,myfoxtwincities.com,Fox
 HOST-SUFFIX,myfoxzone.com,Fox
 HOST-SUFFIX,myq2.com,Fox
 HOST-SUFFIX,newsnowfox.com,Fox
-HOST-SUFFIX,now.com,Fox
 HOST-SUFFIX,orlandohurricane.com,Fox
 HOST-SUFFIX,paradisehotelquizfox.com,Fox
 HOST-SUFFIX,q13.com,Fox
@@ -248,14 +238,15 @@ HOST-SUFFIX,speeddreamride.com,Fox
 HOST-SUFFIX,speedfantasybid.com,Fox
 HOST-SUFFIX,speedracegear.com,Fox
 HOST-SUFFIX,speedxtra.com,Fox
-HOST-SUFFIX,staticasiafox.akamaized.net,Fox
 HOST-SUFFIX,teenchoice.com,Fox
 HOST-SUFFIX,testonfox.com,Fox
 HOST-SUFFIX,theclasshroom.com,Fox
 HOST-SUFFIX,thefoxnation.com,Fox
 HOST-SUFFIX,thegeorgiascene.com,Fox
-HOST-SUFFIX,theplatform.com,Fox
-HOST-SUFFIX,uplynk.com,Fox
+HOST-SUFFIX,tubi.io,Fox
+HOST-SUFFIX,tubi.tv,Fox
+HOST-SUFFIX,tubi.video,Fox
+HOST-SUFFIX,tubitv.com,Fox
 HOST-SUFFIX,whatthefox.com,Fox
 HOST-SUFFIX,whosthehost.com,Fox
 HOST-SUFFIX,wofl.tv,Fox

@@ -33,27 +33,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TaiheMusic/TaiheMusic.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/TaiheMusic/TaiheMusic.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/TaiheMusic/TaiheMusic.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Surge/TaiheMusic/TaiheMusic.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TaiheMusic/TaiheMusic.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/TaiheMusic/TaiheMusic.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Surge/TaiheMusic/TaiheMusic.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/TaiheMusic/TaiheMusic.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Surge/TaiheMusic/TaiheMusic.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Surge/TaiheMusic/TaiheMusic.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Surge/TaiheMusic/TaiheMusic.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Surge/TaiheMusic/TaiheMusic.list
 
 ## 子规则/排除规则
 
@@ -80,3 +80,11 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类暂未找到仍在维护的等价上游，规则冻结在移植时的版本（2026-10-28），仅链接改指本仓库。找到上游后在 `.github/rules-sources.json` 里补上即可自动同步。
+
+<!-- rules-upstream:end -->

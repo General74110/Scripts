@@ -1,17 +1,38 @@
 # NAME: iQIYIIntl
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:24
-# HOST: 1
-# HOST-SUFFIX: 5
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/iqiyi
+# UPDATED: 2026-12-30 08:49:16
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 24
+# PROCESS-NAME: 2
 # IP-CIDR: 13
-# TOTAL: 19
+# TOTAL: 40
 HOST,cache.video.iqiyi.com,iQIYIIntl
+HOST-SUFFIX,71.am,iQIYIIntl
+HOST-SUFFIX,71edge.com,iQIYIIntl
+HOST-SUFFIX,ad.m.iqiyi.com,iQIYIIntl
+HOST-SUFFIX,afp.iqiyi.com,iQIYIIntl
+HOST-SUFFIX,c.uaa.iqiyi.com,iQIYIIntl
+HOST-SUFFIX,cloudpush.iqiyi.com,iQIYIIntl
+HOST-SUFFIX,cupid.iqiyi.com,iQIYIIntl
+HOST-SUFFIX,ifacelog.iqiyi.com,iQIYIIntl
 HOST-SUFFIX,inter.iqiyi.com,iQIYIIntl
 HOST-SUFFIX,intl-rcd.iqiyi.com,iQIYIIntl
 HOST-SUFFIX,intl-subscription.iqiyi.com,iQIYIIntl
 HOST-SUFFIX,intl.iqiyi.com,iQIYIIntl
 HOST-SUFFIX,iq.com,iQIYIIntl
+HOST-SUFFIX,iqiyi.com,iQIYIIntl
+HOST-SUFFIX,iqiyipic.com,iQIYIIntl
+HOST-SUFFIX,mbdlog.iqiyi.com,iQIYIIntl
+HOST-SUFFIX,msg.video.qiyi.com,iQIYIIntl
+HOST-SUFFIX,msg2.video.qiyi.com,iQIYIIntl
+HOST-SUFFIX,policy.video.iqiyi.com,iQIYIIntl
+HOST-SUFFIX,pps.tv,iQIYIIntl
+HOST-SUFFIX,ppsimg.com,iQIYIIntl
+HOST-SUFFIX,qiyi.com,iQIYIIntl
+HOST-SUFFIX,qiyipic.com,iQIYIIntl
+HOST-SUFFIX,qy.net,iQIYIIntl
 IP-CIDR,104.85.165.17/32,iQIYIIntl
 IP-CIDR,110.238.107.47/32,iQIYIIntl
 IP-CIDR,118.26.32.162/32,iQIYIIntl

@@ -1,9 +1,11 @@
 # NAME: AppleFirmware
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:50
-# HOST-SUFFIX: 174
-# TOTAL: 174
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/apple-update
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 195
+# PROCESS-NAME: 1
+# TOTAL: 196
 HOST-SUFFIX,12diasdepresentesdeitunes.com,AppleFirmware
 HOST-SUFFIX,12diasderegalosdeitunes.cl,AppleFirmware
 HOST-SUFFIX,12diasderegalosdeitunes.co,AppleFirmware
@@ -23,6 +25,7 @@ HOST-SUFFIX,12joursdecadeauxdeitunes.com,AppleFirmware
 HOST-SUFFIX,aaplimg.com,AppleFirmware
 HOST-SUFFIX,app-store.wang,AppleFirmware
 HOST-SUFFIX,appe-store.com,AppleFirmware
+HOST-SUFFIX,appldnld.apple.com,AppleFirmware
 HOST-SUFFIX,apple-appstore.cn,AppleFirmware
 HOST-SUFFIX,apple-icloud.cn,AppleFirmware
 HOST-SUFFIX,apple-itunes.cn,AppleFirmware
@@ -88,10 +91,17 @@ HOST-SUFFIX,appstore.my,AppleFirmware
 HOST-SUFFIX,appstore.ph,AppleFirmware
 HOST-SUFFIX,appstoreapple.cn,AppleFirmware
 HOST-SUFFIX,asto.re,AppleFirmware
+HOST-SUFFIX,configuration.apple.com,AppleFirmware
 HOST-SUFFIX,crashlytics.com,AppleFirmware
 HOST-SUFFIX,darwinsource.com,AppleFirmware
 HOST-SUFFIX,darwinsource.org,AppleFirmware
 HOST-SUFFIX,darwinsourcecode.com,AppleFirmware
+HOST-SUFFIX,fcs-keys-pub-prod.cdn-apple.com,AppleFirmware
+HOST-SUFFIX,gdmf-ados.apple.com,AppleFirmware
+HOST-SUFFIX,gdmf.apple.com,AppleFirmware
+HOST-SUFFIX,gg.apple.com,AppleFirmware
+HOST-SUFFIX,gs.apple.com,AppleFirmware
+HOST-SUFFIX,gsra.apple.com,AppleFirmware
 HOST-SUFFIX,icloud-apple.cn,AppleFirmware
 HOST-SUFFIX,icloud-content.com,AppleFirmware
 HOST-SUFFIX,icloud-isupport.com,AppleFirmware
@@ -136,6 +146,7 @@ HOST-SUFFIX,icloudpay.net,AppleFirmware
 HOST-SUFFIX,icloudsecure.net,AppleFirmware
 HOST-SUFFIX,icloudsetup.com,AppleFirmware
 HOST-SUFFIX,ids-apple.com,AppleFirmware
+HOST-SUFFIX,ig.apple.com,AppleFirmware
 HOST-SUFFIX,ios-icloud.com,AppleFirmware
 HOST-SUFFIX,itun.es,AppleFirmware
 HOST-SUFFIX,itunbes.com,AppleFirmware
@@ -172,9 +183,21 @@ HOST-SUFFIX,itunesu.com,AppleFirmware
 HOST-SUFFIX,itunesu.net,AppleFirmware
 HOST-SUFFIX,iutunes.com,AppleFirmware
 HOST-SUFFIX,me.com,AppleFirmware
+HOST-SUFFIX,mesu.apple.com,AppleFirmware
 HOST-SUFFIX,myappleid.com,AppleFirmware
 HOST-SUFFIX,myicloud.net,AppleFirmware
 HOST-SUFFIX,mylcloud.net,AppleFirmware
+HOST-SUFFIX,oscdn.apple.com,AppleFirmware
+HOST-SUFFIX,osrecovery.apple.com,AppleFirmware
+HOST-SUFFIX,skl.apple.com,AppleFirmware
+HOST-SUFFIX,swcdn.apple.com,AppleFirmware
+HOST-SUFFIX,swdist.apple.com,AppleFirmware
+HOST-SUFFIX,swdownload.apple.com,AppleFirmware
+HOST-SUFFIX,swscan.apple.com,AppleFirmware
 HOST-SUFFIX,tvappstore.net,AppleFirmware
+HOST-SUFFIX,updates-http.cdn-apple.com,AppleFirmware
+HOST-SUFFIX,updates.cdn-apple.com,AppleFirmware
+HOST-SUFFIX,wkms-public.apple.com,AppleFirmware
 HOST-SUFFIX,wwwicloud.com,AppleFirmware
 HOST-SUFFIX,wwwitunes.com,AppleFirmware
+HOST-SUFFIX,xp.apple.com,AppleFirmware

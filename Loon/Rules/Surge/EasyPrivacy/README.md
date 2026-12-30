@@ -67,3 +67,19 @@ AdBlock Plus EasyPrivacy，仅抽取DOMAIN-SUFFIX类型。
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `https://easylist.to/easylist/easyprivacy.txt`
+
+同步方式为与移植版取并集（上游为更宽的母类/补充源），覆盖面只增不减。
+
+EasyPrivacy 官方表，仅提取域名规则。
+
+当前规则统计：DOMAIN 8，DOMAIN-SUFFIX 48379，共 48387 条。
+
+<!-- rules-upstream:end -->

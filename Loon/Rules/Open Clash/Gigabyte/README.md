@@ -34,27 +34,27 @@ Gigabyte规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gigabyte/Gigabyte.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Gigabyte/Gigabyte.yaml
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Gigabyte/Gigabyte.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Gigabyte/Gigabyte.yaml
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gigabyte/Gigabyte.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Gigabyte/Gigabyte.yaml
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Gigabyte/Gigabyte.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Gigabyte/Gigabyte.yaml
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Gigabyte/Gigabyte.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/Gigabyte/Gigabyte.yaml
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Gigabyte/Gigabyte.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Gigabyte/Gigabyte.yaml
 
 ## 子规则/排除规则
 
@@ -82,3 +82,40 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/gigabyte`
+
+当前规则统计：DOMAIN 3，DOMAIN-SUFFIX 4，共 7 条。
+
+### OpenClash / Mihomo 引用示例
+
+```yaml
+rule-providers:
+  Gigabyte:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Gigabyte/Gigabyte_Classical.yaml"
+    path: ./rule_provider/Gigabyte_Classical.yaml
+    interval: 86400
+  Gigabyte-Domain:
+    type: http
+    behavior: domain
+    format: yaml
+    url: "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/Gigabyte/Gigabyte_Domain.yaml"
+    path: ./rule_provider/Gigabyte_Domain.yaml
+    interval: 86400
+rules:
+  - RULE-SET,Gigabyte,PROXY
+  - RULE-SET,Gigabyte-Domain,PROXY
+```
+
+说明：LuCI 界面添加规则集时只能用 yaml 变体；`.list`/`.txt` 需在覆写脚本里显式写 `format: text`。`_Domain.txt` 的 `.` 前缀只匹配子域名，推荐用 `+.` 的 `_Domain.yaml`。Mihomo 不支持 USER-AGENT，本目录已剔除。
+
+<!-- rules-upstream:end -->

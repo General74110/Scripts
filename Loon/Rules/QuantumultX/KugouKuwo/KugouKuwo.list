@@ -1,29 +1,34 @@
 # NAME: KugouKuwo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:36
-# HOST-SUFFIX: 19
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/kugou
+# UPSTREAM: v2fly/domain-list-community data/kuwo
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 22
 # IP-CIDR: 90
-# TOTAL: 109
-HOST-SUFFIX,2496.cn,KugouKuwo
-HOST-SUFFIX,gouwo.com,KugouKuwo
+# TOTAL: 112
+HOST-SUFFIX,ads.service.kugou.com,KugouKuwo
+HOST-SUFFIX,adserviceretry.kglink.cn,KugouKuwo
+HOST-SUFFIX,adserviceretry.kugou.com,KugouKuwo
+HOST-SUFFIX,fanxingliveshow.com,KugouKuwo
 HOST-SUFFIX,kgimg.com,KugouKuwo
 HOST-SUFFIX,kglink.cn,KugouKuwo
-HOST-SUFFIX,kkzhan.com,KugouKuwo
 HOST-SUFFIX,koowo.cn,KugouKuwo
 HOST-SUFFIX,koowo.com,KugouKuwo
 HOST-SUFFIX,ktv.com,KugouKuwo
-HOST-SUFFIX,kufm.cn,KugouKuwo
 HOST-SUFFIX,kugoo.com,KugouKuwo
 HOST-SUFFIX,kugou.com,KugouKuwo
 HOST-SUFFIX,kugou.net,KugouKuwo
+HOST-SUFFIX,kugouaudio.com,KugouKuwo
 HOST-SUFFIX,kugouipv6.com,KugouKuwo
-HOST-SUFFIX,kumi.com,KugouKuwo
+HOST-SUFFIX,kugoukid.com,KugouKuwo
+HOST-SUFFIX,kugouliveshow.com,KugouKuwo
+HOST-SUFFIX,kugouringtone.com,KugouKuwo
+HOST-SUFFIX,kugousenior.com,KugouKuwo
+HOST-SUFFIX,kugoustore.com,KugouKuwo
+HOST-SUFFIX,kugouvoice.com,KugouKuwo
+HOST-SUFFIX,kugouyouth.com,KugouKuwo
 HOST-SUFFIX,kuwo.cn,KugouKuwo
-HOST-SUFFIX,shuoba.com,KugouKuwo
-HOST-SUFFIX,shuoba.me,KugouKuwo
-HOST-SUFFIX,shuoba.org,KugouKuwo
-HOST-SUFFIX,tingkanbao.com,KugouKuwo
 IP-CIDR,1.82.220.0/24,KugouKuwo
 IP-CIDR,101.71.122.0/24,KugouKuwo
 IP-CIDR,103.215.143.0/24,KugouKuwo

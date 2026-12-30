@@ -1,39 +1,64 @@
 # NAME: Naver
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:45
-# HOST: 2
-# HOST-SUFFIX: 24
-# IP-CIDR: 32
-# IP6-CIDR: 1
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/naver
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 50
 # USER-AGENT: 1
-# TOTAL: 60
-HOST,d17lx9ucc6k9fc.cloudfront.net,Naver
-HOST,d3c7rimkq79yfu.cloudfront.net,Naver
-HOST-SUFFIX,chocotv.com.tw,Naver
+# PROCESS-NAME: 1
+# IP-CIDR: 32
+# IP-CIDR6: 1
+# TOTAL: 85
+HOST-SUFFIX,band.us,Naver
+HOST-SUFFIX,clova.ai,Naver
+HOST-SUFFIX,gcld-line.com,Naver
 HOST-SUFFIX,grafolio.com,Naver
 HOST-SUFFIX,lin.ee,Naver
 HOST-SUFFIX,line-apps-beta.com,Naver
+HOST-SUFFIX,line-apps-rc.com,Naver
 HOST-SUFFIX,line-apps.com,Naver
 HOST-SUFFIX,line-beta.me,Naver
 HOST-SUFFIX,line-cdn.net,Naver
 HOST-SUFFIX,line-scdn.net,Naver
+HOST-SUFFIX,line.biz,Naver
 HOST-SUFFIX,line.me,Naver
+HOST-SUFFIX,line.naver.jp,Naver
 HOST-SUFFIX,linecorp.com,Naver
 HOST-SUFFIX,linefriends.com,Naver
 HOST-SUFFIX,linefriends.com.tw,Naver
 HOST-SUFFIX,linegame.jp,Naver
 HOST-SUFFIX,linemobile.com,Naver
+HOST-SUFFIX,linemyshop.com,Naver
+HOST-SUFFIX,lineshoppingseller.com,Naver
 HOST-SUFFIX,linetv.tw,Naver
+HOST-SUFFIX,modoo.at,Naver
 HOST-SUFFIX,naver.com,Naver
+HOST-SUFFIX,naver.com.akadns.net,Naver
 HOST-SUFFIX,naver.jp,Naver
+HOST-SUFFIX,naver.me,Naver
 HOST-SUFFIX,naver.net,Naver
+HOST-SUFFIX,naverads.com,Naver
+HOST-SUFFIX,naverads.com.akadns.net,Naver
+HOST-SUFFIX,navercloudcorp.com,Naver
 HOST-SUFFIX,navercorp.com,Naver
+HOST-SUFFIX,naverfincorp.com,Naver
+HOST-SUFFIX,naverlabs.com,Naver
+HOST-SUFFIX,naverncp.com,Naver
+HOST-SUFFIX,ncloud.com,Naver
+HOST-SUFFIX,nheos.com,Naver
 HOST-SUFFIX,nhncorp.jp,Naver
 HOST-SUFFIX,plug.game,Naver
+HOST-SUFFIX,prismlive.com,Naver
 HOST-SUFFIX,pstatic.net,Naver
-HOST-SUFFIX,smartmediarep.com,Naver
+HOST-SUFFIX,snow.me,Naver
+HOST-SUFFIX,snowcorp.com,Naver
+HOST-SUFFIX,studiolico.com,Naver
+HOST-SUFFIX,studioncorp.com,Naver
+HOST-SUFFIX,vday.io,Naver
+HOST-SUFFIX,wattpad.com,Naver
 HOST-SUFFIX,webtoons.com,Naver
+HOST-SUFFIX,webtoonscorp.com,Naver
+HOST-SUFFIX,worksmobile.com,Naver
 USER-AGENT,LINE%20TV*,Naver
 IP-CIDR,101.101.160.0/20,Naver
 IP-CIDR,103.2.28.0/24,Naver

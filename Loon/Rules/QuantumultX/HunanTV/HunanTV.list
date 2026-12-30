@@ -1,15 +1,22 @@
 # NAME: HunanTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:34
-# HOST-SUFFIX: 7
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/hunantv
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN-SUFFIX: 13
 # USER-AGENT: 1
-# TOTAL: 8
+# TOTAL: 14
+HOST-SUFFIX,click.hunantv.com,HunanTV
+HOST-SUFFIX,da.hunantv.com,HunanTV
+HOST-SUFFIX,da.mgtv.com,HunanTV
 HOST-SUFFIX,hifuntv.com,HunanTV
 HOST-SUFFIX,hitv.com,HunanTV
+HOST-SUFFIX,hnbntv.com,HunanTV
 HOST-SUFFIX,hunaniptv.com,HunanTV
 HOST-SUFFIX,hunantv.com,HunanTV
 HOST-SUFFIX,imgo.tv,HunanTV
+HOST-SUFFIX,log.hunantv.com,HunanTV
+HOST-SUFFIX,log.v2.hunantv.com,HunanTV
 HOST-SUFFIX,mgtv.com,HunanTV
-HOST-SUFFIX,tazai.com,HunanTV
+HOST-SUFFIX,res.hunantv.com,HunanTV
 USER-AGENT,MGTV*,HunanTV

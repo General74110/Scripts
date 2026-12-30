@@ -1,22 +1,77 @@
 # NAME: NetEaseMusic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:29
-# HOST: 1
-# HOST-SUFFIX: 9
-# IP-CIDR: 18
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/netease
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 63
 # USER-AGENT: 2
-# TOTAL: 30
+# IP-CIDR: 18
+# TOTAL: 84
 HOST,netease.ugcvideoss.ourdvs.com,NetEaseMusic
+HOST-SUFFIX,126.com,NetEaseMusic
+HOST-SUFFIX,126.link,NetEaseMusic
+HOST-SUFFIX,126.net,NetEaseMusic
+HOST-SUFFIX,127.com,NetEaseMusic
+HOST-SUFFIX,127.net,NetEaseMusic
+HOST-SUFFIX,163.com,NetEaseMusic
+HOST-SUFFIX,163cn.tv,NetEaseMusic
+HOST-SUFFIX,163industry.com,NetEaseMusic
+HOST-SUFFIX,163jiasu.com,NetEaseMusic
+HOST-SUFFIX,163mail.com,NetEaseMusic
+HOST-SUFFIX,163qiyukf.com,NetEaseMusic
 HOST-SUFFIX,163yun.com,NetEaseMusic
+HOST-SUFFIX,166.com,NetEaseMusic
+HOST-SUFFIX,166.net,NetEaseMusic
+HOST-SUFFIX,188.com,NetEaseMusic
+HOST-SUFFIX,321fenx.com,NetEaseMusic
+HOST-SUFFIX,a.youdao.com,NetEaseMusic
+HOST-SUFFIX,admusicpic.music.126.net,NetEaseMusic
+HOST-SUFFIX,ads.music.126.net,NetEaseMusic
+HOST-SUFFIX,analytics.163.com,NetEaseMusic
 HOST-SUFFIX,api.iplay.163.com,NetEaseMusic
+HOST-SUFFIX,crash.163.com,NetEaseMusic
+HOST-SUFFIX,crashlytics.163.com,NetEaseMusic
+HOST-SUFFIX,easebar.com,NetEaseMusic
+HOST-SUFFIX,g.163.com,NetEaseMusic
+HOST-SUFFIX,haowu.link,NetEaseMusic
 HOST-SUFFIX,hz.netease.com,NetEaseMusic
+HOST-SUFFIX,iadmat.nosdn.127.net,NetEaseMusic
+HOST-SUFFIX,iadmatapk.nosdn.127.net,NetEaseMusic
+HOST-SUFFIX,iadmusicmat.music.126.net,NetEaseMusic
+HOST-SUFFIX,iadmusicmatvideo.music.126.net,NetEaseMusic
+HOST-SUFFIX,icourse163.org,NetEaseMusic
+HOST-SUFFIX,kada.com,NetEaseMusic
+HOST-SUFFIX,lf126.net,NetEaseMusic
+HOST-SUFFIX,lf127.net,NetEaseMusic
+HOST-SUFFIX,lofter.com,NetEaseMusic
 HOST-SUFFIX,mam.netease.com,NetEaseMusic
 HOST-SUFFIX,music.126.com,NetEaseMusic
 HOST-SUFFIX,music.126.net,NetEaseMusic
 HOST-SUFFIX,music.163.com,NetEaseMusic
 HOST-SUFFIX,music.163.com.163jiasu.com,NetEaseMusic
+HOST-SUFFIX,nease.net,NetEaseMusic
+HOST-SUFFIX,netease-inc.com,NetEaseMusic
+HOST-SUFFIX,netease.com,NetEaseMusic
+HOST-SUFFIX,netease.im,NetEaseMusic
+HOST-SUFFIX,netstatic.net,NetEaseMusic
+HOST-SUFFIX,qiyukf.com,NetEaseMusic
+HOST-SUFFIX,qiyukf.net,NetEaseMusic
+HOST-SUFFIX,qiyukf.net.cn,NetEaseMusic
+HOST-SUFFIX,sentry.music.163.com,NetEaseMusic
+HOST-SUFFIX,static163.net,NetEaseMusic
+HOST-SUFFIX,weiyang.cn,NetEaseMusic
+HOST-SUFFIX,ydshengxue.com,NetEaseMusic
+HOST-SUFFIX,ydstatic.com,NetEaseMusic
+HOST-SUFFIX,yeah.net,NetEaseMusic
+HOST-SUFFIX,yjwujian.cn,NetEaseMusic
+HOST-SUFFIX,youdao.com,NetEaseMusic
+HOST-SUFFIX,youdaoads.com,NetEaseMusic
 HOST-SUFFIX,yun-app.net,NetEaseMusic
+HOST-SUFFIX,yunxindns.com,NetEaseMusic
+HOST-SUFFIX,yunxinfw.com,NetEaseMusic
+HOST-SUFFIX,yysls.cn,NetEaseMusic
+HOST-SUFFIX,zhuanzfx.com,NetEaseMusic
 USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*,NetEaseMusic
 USER-AGENT,NeteaseMusic*,NetEaseMusic
 IP-CIDR,101.71.154.241/32,NetEaseMusic

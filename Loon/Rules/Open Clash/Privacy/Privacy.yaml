@@ -1,12 +1,13 @@
 # NAME: Privacy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:06:17
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyPrivacy.list
+# UPDATED: 2026-12-30 08:49:14
 # DOMAIN: 19
+# DOMAIN-SUFFIX: 40771
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 39897
 # IP-CIDR: 11
-# TOTAL: 39936
+# TOTAL: 40810
 payload:
   - DOMAIN-KEYWORD,analytics.
   - DOMAIN-KEYWORD,app-analytics

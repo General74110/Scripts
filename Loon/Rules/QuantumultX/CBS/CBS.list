@@ -1,16 +1,22 @@
 # NAME: CBS
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:57
-# HOST-SUFFIX: 34
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/cbs
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 25
 # USER-AGENT: 1
-# TOTAL: 35
+# PROCESS-NAME: 2
+# TOTAL: 32
+HOST,cbsi.live.ott.irdeto.com,CBS
+HOST,cbsplaylistserver.aws.syncbak.com,CBS
+HOST,cbsservice.aws.syncbak.com,CBS
+HOST,link.theplatform.com,CBS
 HOST-SUFFIX,amlg.io,CBS
 HOST-SUFFIX,cbs.com,CBS
 HOST-SUFFIX,cbsaavideo.com,CBS
 HOST-SUFFIX,cbscorporation.com,CBS
 HOST-SUFFIX,cbsi.com,CBS
-HOST-SUFFIX,cbsi.live.ott.irdeto.com,CBS
 HOST-SUFFIX,cbsi.video,CBS
 HOST-SUFFIX,cbsiam.com,CBS
 HOST-SUFFIX,cbsig.net,CBS
@@ -19,22 +25,14 @@ HOST-SUFFIX,cbsinteractive.com,CBS
 HOST-SUFFIX,cbsistatic.com,CBS
 HOST-SUFFIX,cbsivideo.com,CBS
 HOST-SUFFIX,cbsnews.com,CBS
-HOST-SUFFIX,cbsplaylistserver.aws.syncbak.com,CBS
 HOST-SUFFIX,cbspressexpress.com,CBS
-HOST-SUFFIX,cbsradio.com,CBS
-HOST-SUFFIX,cbsservice.aws.syncbak.com,CBS
 HOST-SUFFIX,cbssports.com,CBS
 HOST-SUFFIX,cbsstatic.com,CBS
-HOST-SUFFIX,cbsstore.com,CBS
 HOST-SUFFIX,cbssvideo.com,CBS
-HOST-SUFFIX,cbstelevisioncity.com,CBS
 HOST-SUFFIX,mtvnservices.com,CBS
 HOST-SUFFIX,paramount.com,CBS
 HOST-SUFFIX,paramountplus.com,CBS
-HOST-SUFFIX,pluto.tv,CBS
-HOST-SUFFIX,plutotv.net,CBS
 HOST-SUFFIX,pplusstatic.com,CBS
-HOST-SUFFIX,showtime.com,CBS
 HOST-SUFFIX,viacbs.com,CBS
 HOST-SUFFIX,viacom.com,CBS
 HOST-SUFFIX,viacomcbs.com,CBS

@@ -1,9 +1,10 @@
 # NAME: CCB
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:31
-# DOMAIN-SUFFIX: 18
-# TOTAL: 18
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/ccb
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
 DOMAIN-SUFFIX,ccb-life.com.cn
 DOMAIN-SUFFIX,ccb.cn
 DOMAIN-SUFFIX,ccb.com
@@ -14,8 +15,6 @@ DOMAIN-SUFFIX,ccbfund.com
 DOMAIN-SUFFIX,ccbfund.com.cn
 DOMAIN-SUFFIX,ccbfutures.cn
 DOMAIN-SUFFIX,ccbfutures.com
-DOMAIN-SUFFIX,ccbhome.cn
-DOMAIN-SUFFIX,ccbhome.net
 DOMAIN-SUFFIX,ccbintl.com.hk
 DOMAIN-SUFFIX,ccbleasing.com
 DOMAIN-SUFFIX,ccblife-test.com.cn

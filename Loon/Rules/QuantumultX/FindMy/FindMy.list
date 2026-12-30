@@ -1,9 +1,67 @@
 # NAME: FindMy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:11
-# HOST: 3
-# TOTAL: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/icloud
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 56
+# TOTAL: 59
 HOST,fmfmobile.icloud.com,FindMy
 HOST,fmipmobile.icloud.com,FindMy
 HOST,statici.icloud.com,FindMy
+HOST-SUFFIX,apple-icloud.cn,FindMy
+HOST-SUFFIX,appleicloud.cn,FindMy
+HOST-SUFFIX,applemx-icloud.com,FindMy
+HOST-SUFFIX,icloud-apple.cn,FindMy
+HOST-SUFFIX,icloud-content.com,FindMy
+HOST-SUFFIX,icloud-content.com.cn,FindMy
+HOST-SUFFIX,icloud-isupport.com,FindMy
+HOST-SUFFIX,icloud-sandbox.com,FindMy
+HOST-SUFFIX,icloud.ch,FindMy
+HOST-SUFFIX,icloud.com,FindMy
+HOST-SUFFIX,icloud.com.akadns.net,FindMy
+HOST-SUFFIX,icloud.com.cn,FindMy
+HOST-SUFFIX,icloud.com.edgekey.net,FindMy
+HOST-SUFFIX,icloud.de,FindMy
+HOST-SUFFIX,icloud.ee,FindMy
+HOST-SUFFIX,icloud.fi,FindMy
+HOST-SUFFIX,icloud.fr,FindMy
+HOST-SUFFIX,icloud.hu,FindMy
+HOST-SUFFIX,icloud.ie,FindMy
+HOST-SUFFIX,icloud.is,FindMy
+HOST-SUFFIX,icloud.jp,FindMy
+HOST-SUFFIX,icloud.lv,FindMy
+HOST-SUFFIX,icloud.net.cn,FindMy
+HOST-SUFFIX,icloud.om,FindMy
+HOST-SUFFIX,icloud.org,FindMy
+HOST-SUFFIX,icloud.pt,FindMy
+HOST-SUFFIX,icloud.ro,FindMy
+HOST-SUFFIX,icloud.se,FindMy
+HOST-SUFFIX,icloud.si,FindMy
+HOST-SUFFIX,icloud.sk,FindMy
+HOST-SUFFIX,icloud.vn,FindMy
+HOST-SUFFIX,icloudads.net,FindMy
+HOST-SUFFIX,icloudapple.cn,FindMy
+HOST-SUFFIX,icloudbox.net,FindMy
+HOST-SUFFIX,icloudbrowser.net,FindMy
+HOST-SUFFIX,icloude.com,FindMy
+HOST-SUFFIX,icloudhome.com,FindMy
+HOST-SUFFIX,icloudmail.net,FindMy
+HOST-SUFFIX,icloudmusic.net,FindMy
+HOST-SUFFIX,icloudnet.net,FindMy
+HOST-SUFFIX,icloudo.com,FindMy
+HOST-SUFFIX,icloudo.de,FindMy
+HOST-SUFFIX,icloudo.net,FindMy
+HOST-SUFFIX,icloudos.de,FindMy
+HOST-SUFFIX,icloudos.net,FindMy
+HOST-SUFFIX,icloudpay.net,FindMy
+HOST-SUFFIX,icloudsecure.net,FindMy
+HOST-SUFFIX,icloudsetup.com,FindMy
+HOST-SUFFIX,ios-icloud.com,FindMy
+HOST-SUFFIX,mask-api.icloud.com,FindMy
+HOST-SUFFIX,mask-h2.icloud.com,FindMy
+HOST-SUFFIX,mask.icloud.com,FindMy
+HOST-SUFFIX,me.com,FindMy
+HOST-SUFFIX,myicloud.net,FindMy
+HOST-SUFFIX,mylcloud.net,FindMy
+HOST-SUFFIX,wwwicloud.com,FindMy

@@ -1,11 +1,101 @@
 # NAME: JianGuoYun
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:35
-# HOST-SUFFIX: 5
-# TOTAL: 5
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/category-netdisk-cn
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 94
+# TOTAL: 94
+HOST-SUFFIX,115.com,JianGuoYun
+HOST-SUFFIX,115cdn.com,JianGuoYun
+HOST-SUFFIX,115cdn.net,JianGuoYun
+HOST-SUFFIX,115cloud.cn,JianGuoYun
+HOST-SUFFIX,115cloud.com,JianGuoYun
+HOST-SUFFIX,115cloud.net,JianGuoYun
+HOST-SUFFIX,115img.com,JianGuoYun
+HOST-SUFFIX,115meta.com,JianGuoYun
+HOST-SUFFIX,115vod.com,JianGuoYun
+HOST-SUFFIX,116cd.cn,JianGuoYun
+HOST-SUFFIX,116cd.com,JianGuoYun
+HOST-SUFFIX,116cd.net,JianGuoYun
+HOST-SUFFIX,123245.com,JianGuoYun
+HOST-SUFFIX,123254.com,JianGuoYun
+HOST-SUFFIX,123278.com,JianGuoYun
+HOST-SUFFIX,123294.com,JianGuoYun
+HOST-SUFFIX,123624.com,JianGuoYun
+HOST-SUFFIX,123641.com,JianGuoYun
+HOST-SUFFIX,123842.com,JianGuoYun
+HOST-SUFFIX,123860.com,JianGuoYun
+HOST-SUFFIX,123912.com,JianGuoYun
+HOST-SUFFIX,123952.com,JianGuoYun
+HOST-SUFFIX,123957.com,JianGuoYun
+HOST-SUFFIX,123pan.cn,JianGuoYun
+HOST-SUFFIX,123pan.com,JianGuoYun
+HOST-SUFFIX,123panpay.com,JianGuoYun
+HOST-SUFFIX,alipan.com,JianGuoYun
+HOST-SUFFIX,aliyundrive.cloud,JianGuoYun
+HOST-SUFFIX,aliyundrive.com,JianGuoYun
+HOST-SUFFIX,aliyundrive.net,JianGuoYun
+HOST-SUFFIX,anxia.com,JianGuoYun
+HOST-SUFFIX,baidupan.com,JianGuoYun
+HOST-SUFFIX,c-t.work,JianGuoYun
+HOST-SUFFIX,cloud.189.cn,JianGuoYun
+HOST-SUFFIX,cowcs.com,JianGuoYun
+HOST-SUFFIX,cowtransfer.com,JianGuoYun
+HOST-SUFFIX,ctfile.com,JianGuoYun
+HOST-SUFFIX,feimaoyun.com,JianGuoYun
+HOST-SUFFIX,filez.com,JianGuoYun
 HOST-SUFFIX,gdfgq.club,JianGuoYun
+HOST-SUFFIX,guangyacdn.com,JianGuoYun
+HOST-SUFFIX,guangyapan.com,JianGuoYun
+HOST-SUFFIX,ilanzou.com,JianGuoYun
 HOST-SUFFIX,jianguopuzi.com,JianGuoYun
 HOST-SUFFIX,jianguoyun.com,JianGuoYun
+HOST-SUFFIX,lanosso.com,JianGuoYun
+HOST-SUFFIX,lanrar.com,JianGuoYun
+HOST-SUFFIX,lanzou.com,JianGuoYun
+HOST-SUFFIX,lanzoub.com,JianGuoYun
+HOST-SUFFIX,lanzouc.com,JianGuoYun
+HOST-SUFFIX,lanzoue.com,JianGuoYun
+HOST-SUFFIX,lanzouf.com,JianGuoYun
+HOST-SUFFIX,lanzoug.com,JianGuoYun
+HOST-SUFFIX,lanzouh.com,JianGuoYun
+HOST-SUFFIX,lanzoui.com,JianGuoYun
+HOST-SUFFIX,lanzouj.com,JianGuoYun
+HOST-SUFFIX,lanzouk.com,JianGuoYun
+HOST-SUFFIX,lanzoul.com,JianGuoYun
+HOST-SUFFIX,lanzoum.com,JianGuoYun
+HOST-SUFFIX,lanzouo.com,JianGuoYun
+HOST-SUFFIX,lanzoup.com,JianGuoYun
+HOST-SUFFIX,lanzouq.com,JianGuoYun
+HOST-SUFFIX,lanzous.com,JianGuoYun
+HOST-SUFFIX,lanzout.com,JianGuoYun
+HOST-SUFFIX,lanzouu.com,JianGuoYun
+HOST-SUFFIX,lanzouv.com,JianGuoYun
+HOST-SUFFIX,lanzouw.com,JianGuoYun
+HOST-SUFFIX,lanzoux.com,JianGuoYun
+HOST-SUFFIX,lanzouy.com,JianGuoYun
+HOST-SUFFIX,lanzov.com,JianGuoYun
 HOST-SUFFIX,nutstore.net,JianGuoYun
 HOST-SUFFIX,nutstorehq.com,JianGuoYun
+HOST-SUFFIX,pan.baidu.com,JianGuoYun
+HOST-SUFFIX,pan.quark.cn,JianGuoYun
+HOST-SUFFIX,pan.xunlei.com,JianGuoYun
+HOST-SUFFIX,share123.top,JianGuoYun
+HOST-SUFFIX,sq.cc,JianGuoYun
+HOST-SUFFIX,weiyun.com,JianGuoYun
+HOST-SUFFIX,wenshushu.cn,JianGuoYun
+HOST-SUFFIX,wenshushu.com,JianGuoYun
+HOST-SUFFIX,wenxiaozhan.cn,JianGuoYun
+HOST-SUFFIX,wenxiaozhan.com,JianGuoYun
+HOST-SUFFIX,wenxiaozhan.net,JianGuoYun
+HOST-SUFFIX,woozooo.com,JianGuoYun
+HOST-SUFFIX,wss.cc,JianGuoYun
+HOST-SUFFIX,wss.email,JianGuoYun
+HOST-SUFFIX,wss.ink,JianGuoYun
+HOST-SUFFIX,wss.pet,JianGuoYun
+HOST-SUFFIX,wss.show,JianGuoYun
+HOST-SUFFIX,wss.zone,JianGuoYun
+HOST-SUFFIX,wss1.cn,JianGuoYun
+HOST-SUFFIX,yun.139.com,JianGuoYun
+HOST-SUFFIX,yunpan.aliyun.com,JianGuoYun
+HOST-SUFFIX,yunpan.com,JianGuoYun

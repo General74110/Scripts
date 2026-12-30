@@ -1,12 +1,146 @@
 # NAME: Adobe
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:57
-# HOST: 1
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 135
-# TOTAL: 137
-HOST,cc-ext-prod-pkgs.s3.amazonaws.com,Adobe
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/adobe
+# UPDATED: 2026-12-30 08:48:51
+# DOMAIN: 134
+# DOMAIN-SUFFIX: 126
+# DOMAIN-KEYWORD: 1
+# TOTAL: 261
+HOST,3dns-1.adobe.com,Adobe
+HOST,3dns-2.adobe.com,Adobe
+HOST,3dns-3.adobe.com,Adobe
+HOST,3dns-4.adobe.com,Adobe
+HOST,3dns-5.adobe.com,Adobe
+HOST,3dns.adobe.com,Adobe
+HOST,activate-sea.adobe.com,Adobe
+HOST,activate-sjc0.adobe.com,Adobe
+HOST,activate.adobe.com,Adobe
+HOST,activate.wip1.adobe.com,Adobe
+HOST,activate.wip2.adobe.com,Adobe
+HOST,activate.wip3.adobe.com,Adobe
+HOST,activate.wip4.adobe.com,Adobe
+HOST,adobe-dns-1.adobe.com,Adobe
+HOST,adobe-dns-2.adobe.com,Adobe
+HOST,adobe-dns-3.adobe.com,Adobe
+HOST,adobe-dns-4.adobe.com,Adobe
+HOST,adobe-dns.adobe.com,Adobe
+HOST,adobeereg.com,Adobe
+HOST,crl.versign.net,Adobe
+HOST,ereg.adobe.com,Adobe
+HOST,ereg.wip.adobe.com,Adobe
+HOST,ereg.wip1.adobe.com,Adobe
+HOST,ereg.wip2.adobe.com,Adobe
+HOST,ereg.wip3.adobe.com,Adobe
+HOST,ereg.wip4.adobe.com,Adobe
+HOST,hl2rcv.adobe.com,Adobe
+HOST,hlrcv.stage.adobe.com,Adobe
+HOST,lm.licenses.adobe.com,Adobe
+HOST,lmlicenses.wip4.adobe.com,Adobe
+HOST,na1r.services.adobe.com,Adobe
+HOST,ood.opsource.net,Adobe
+HOST,practivate.adobe.com,Adobe
+HOST,wip.adobe.com,Adobe
+HOST,wip1.adobe.com,Adobe
+HOST,wip2.adobe.com,Adobe
+HOST,wip3.adobe.com,Adobe
+HOST,wip4.adobe.com,Adobe
+HOST,wwis-dubc1-vip100.adobe.com,Adobe
+HOST,wwis-dubc1-vip101.adobe.com,Adobe
+HOST,wwis-dubc1-vip102.adobe.com,Adobe
+HOST,wwis-dubc1-vip103.adobe.com,Adobe
+HOST,wwis-dubc1-vip104.adobe.com,Adobe
+HOST,wwis-dubc1-vip105.adobe.com,Adobe
+HOST,wwis-dubc1-vip106.adobe.com,Adobe
+HOST,wwis-dubc1-vip107.adobe.com,Adobe
+HOST,wwis-dubc1-vip108.adobe.com,Adobe
+HOST,wwis-dubc1-vip109.adobe.com,Adobe
+HOST,wwis-dubc1-vip110.adobe.com,Adobe
+HOST,wwis-dubc1-vip111.adobe.com,Adobe
+HOST,wwis-dubc1-vip112.adobe.com,Adobe
+HOST,wwis-dubc1-vip113.adobe.com,Adobe
+HOST,wwis-dubc1-vip114.adobe.com,Adobe
+HOST,wwis-dubc1-vip115.adobe.com,Adobe
+HOST,wwis-dubc1-vip116.adobe.com,Adobe
+HOST,wwis-dubc1-vip117.adobe.com,Adobe
+HOST,wwis-dubc1-vip118.adobe.com,Adobe
+HOST,wwis-dubc1-vip119.adobe.com,Adobe
+HOST,wwis-dubc1-vip120.adobe.com,Adobe
+HOST,wwis-dubc1-vip121.adobe.com,Adobe
+HOST,wwis-dubc1-vip122.adobe.com,Adobe
+HOST,wwis-dubc1-vip123.adobe.com,Adobe
+HOST,wwis-dubc1-vip124.adobe.com,Adobe
+HOST,wwis-dubc1-vip125.adobe.com,Adobe
+HOST,wwis-dubc1-vip30.adobe.com,Adobe
+HOST,wwis-dubc1-vip31.adobe.com,Adobe
+HOST,wwis-dubc1-vip32.adobe.com,Adobe
+HOST,wwis-dubc1-vip33.adobe.com,Adobe
+HOST,wwis-dubc1-vip34.adobe.com,Adobe
+HOST,wwis-dubc1-vip35.adobe.com,Adobe
+HOST,wwis-dubc1-vip36.adobe.com,Adobe
+HOST,wwis-dubc1-vip37.adobe.com,Adobe
+HOST,wwis-dubc1-vip38.adobe.com,Adobe
+HOST,wwis-dubc1-vip39.adobe.com,Adobe
+HOST,wwis-dubc1-vip40.adobe.com,Adobe
+HOST,wwis-dubc1-vip41.adobe.com,Adobe
+HOST,wwis-dubc1-vip42.adobe.com,Adobe
+HOST,wwis-dubc1-vip43.adobe.com,Adobe
+HOST,wwis-dubc1-vip44.adobe.com,Adobe
+HOST,wwis-dubc1-vip45.adobe.com,Adobe
+HOST,wwis-dubc1-vip46.adobe.com,Adobe
+HOST,wwis-dubc1-vip47.adobe.com,Adobe
+HOST,wwis-dubc1-vip48.adobe.com,Adobe
+HOST,wwis-dubc1-vip49.adobe.com,Adobe
+HOST,wwis-dubc1-vip50.adobe.com,Adobe
+HOST,wwis-dubc1-vip51.adobe.com,Adobe
+HOST,wwis-dubc1-vip52.adobe.com,Adobe
+HOST,wwis-dubc1-vip53.adobe.com,Adobe
+HOST,wwis-dubc1-vip54.adobe.com,Adobe
+HOST,wwis-dubc1-vip55.adobe.com,Adobe
+HOST,wwis-dubc1-vip56.adobe.com,Adobe
+HOST,wwis-dubc1-vip57.adobe.com,Adobe
+HOST,wwis-dubc1-vip58.adobe.com,Adobe
+HOST,wwis-dubc1-vip59.adobe.com,Adobe
+HOST,wwis-dubc1-vip60.adobe.com,Adobe
+HOST,wwis-dubc1-vip61.adobe.com,Adobe
+HOST,wwis-dubc1-vip62.adobe.com,Adobe
+HOST,wwis-dubc1-vip63.adobe.com,Adobe
+HOST,wwis-dubc1-vip64.adobe.com,Adobe
+HOST,wwis-dubc1-vip65.adobe.com,Adobe
+HOST,wwis-dubc1-vip66.adobe.com,Adobe
+HOST,wwis-dubc1-vip67.adobe.com,Adobe
+HOST,wwis-dubc1-vip68.adobe.com,Adobe
+HOST,wwis-dubc1-vip69.adobe.com,Adobe
+HOST,wwis-dubc1-vip70.adobe.com,Adobe
+HOST,wwis-dubc1-vip71.adobe.com,Adobe
+HOST,wwis-dubc1-vip72.adobe.com,Adobe
+HOST,wwis-dubc1-vip73.adobe.com,Adobe
+HOST,wwis-dubc1-vip74.adobe.com,Adobe
+HOST,wwis-dubc1-vip75.adobe.com,Adobe
+HOST,wwis-dubc1-vip76.adobe.com,Adobe
+HOST,wwis-dubc1-vip77.adobe.com,Adobe
+HOST,wwis-dubc1-vip78.adobe.com,Adobe
+HOST,wwis-dubc1-vip79.adobe.com,Adobe
+HOST,wwis-dubc1-vip80.adobe.com,Adobe
+HOST,wwis-dubc1-vip81.adobe.com,Adobe
+HOST,wwis-dubc1-vip82.adobe.com,Adobe
+HOST,wwis-dubc1-vip83.adobe.com,Adobe
+HOST,wwis-dubc1-vip84.adobe.com,Adobe
+HOST,wwis-dubc1-vip85.adobe.com,Adobe
+HOST,wwis-dubc1-vip86.adobe.com,Adobe
+HOST,wwis-dubc1-vip87.adobe.com,Adobe
+HOST,wwis-dubc1-vip88.adobe.com,Adobe
+HOST,wwis-dubc1-vip89.adobe.com,Adobe
+HOST,wwis-dubc1-vip90.adobe.com,Adobe
+HOST,wwis-dubc1-vip91.adobe.com,Adobe
+HOST,wwis-dubc1-vip92.adobe.com,Adobe
+HOST,wwis-dubc1-vip93.adobe.com,Adobe
+HOST,wwis-dubc1-vip94.adobe.com,Adobe
+HOST,wwis-dubc1-vip95.adobe.com,Adobe
+HOST,wwis-dubc1-vip96.adobe.com,Adobe
+HOST,wwis-dubc1-vip97.adobe.com,Adobe
+HOST,wwis-dubc1-vip98.adobe.com,Adobe
+HOST,wwis-dubc1-vip99.adobe.com,Adobe
 HOST-SUFFIX,10xfotolia.com,Adobe
 HOST-SUFFIX,2o7.net,Adobe
 HOST-SUFFIX,acrobat.com,Adobe
@@ -45,6 +179,7 @@ HOST-SUFFIX,adobesign.com,Adobe
 HOST-SUFFIX,adobesigncdn.com,Adobe
 HOST-SUFFIX,adobespark.com,Adobe
 HOST-SUFFIX,adobess.com,Adobe
+HOST-SUFFIX,adobestats.io,Adobe
 HOST-SUFFIX,adobestock.com,Adobe
 HOST-SUFFIX,adobetag.com,Adobe
 HOST-SUFFIX,adobetarget.com,Adobe
@@ -53,9 +188,9 @@ HOST-SUFFIX,adobetechcomm.com,Adobe
 HOST-SUFFIX,adobetechcommcallback.com,Adobe
 HOST-SUFFIX,adobetechcommdemo.com,Adobe
 HOST-SUFFIX,adobexdplatform.com,Adobe
+HOST-SUFFIX,advertising.adobe.com,Adobe
 HOST-SUFFIX,assetsadobe.com,Adobe
 HOST-SUFFIX,authorxml.com,Adobe
-HOST-SUFFIX,bam.nr-data.net,Adobe
 HOST-SUFFIX,behance.net,Adobe
 HOST-SUFFIX,bluefootcms.com,Adobe
 HOST-SUFFIX,businesscatalyst.com,Adobe
@@ -65,7 +200,6 @@ HOST-SUFFIX,compresspdf.new,Adobe
 HOST-SUFFIX,cotolia.com,Adobe
 HOST-SUFFIX,creativecloud.com,Adobe
 HOST-SUFFIX,creativesdk.com,Adobe
-HOST-SUFFIX,demandbase.com,Adobe
 HOST-SUFFIX,demdex.net,Adobe
 HOST-SUFFIX,developria.com,Adobe
 HOST-SUFFIX,dollarfotoclub.com,Adobe
@@ -89,10 +223,7 @@ HOST-SUFFIX,fotolia.tv,Adobe
 HOST-SUFFIX,fotolja.com,Adobe
 HOST-SUFFIX,fptolia.com,Adobe
 HOST-SUFFIX,ftcdn.net,Adobe
-HOST-SUFFIX,geotrust.com,Adobe
 HOST-SUFFIX,gfotolia.com,Adobe
-HOST-SUFFIX,globalsign.com,Adobe
-HOST-SUFFIX,godaddy.com,Adobe
 HOST-SUFFIX,gostorego.com,Adobe
 HOST-SUFFIX,imagineecommerce.com,Adobe
 HOST-SUFFIX,macromedia.com,Adobe
@@ -117,8 +248,6 @@ HOST-SUFFIX,mktorest.com,Adobe
 HOST-SUFFIX,mktroute.com,Adobe
 HOST-SUFFIX,mobilemarketo.com,Adobe
 HOST-SUFFIX,motolia.com,Adobe
-HOST-SUFFIX,newrelic.com,Adobe
-HOST-SUFFIX,omniroot.com,Adobe
 HOST-SUFFIX,omniture.com,Adobe
 HOST-SUFFIX,omtrdc.net,Adobe
 HOST-SUFFIX,pdf.new,Adobe
@@ -130,15 +259,11 @@ HOST-SUFFIX,s2stagehance.com,Adobe
 HOST-SUFFIX,scene7.com,Adobe
 HOST-SUFFIX,sign.new,Adobe
 HOST-SUFFIX,sundanceignite2016.com,Adobe
-HOST-SUFFIX,symantec.com,Adobe
-HOST-SUFFIX,symcb.com,Adobe
-HOST-SUFFIX,symcd.com,Adobe
 HOST-SUFFIX,tenbyfotolia.com,Adobe
-HOST-SUFFIX,thawte.com,Adobe
 HOST-SUFFIX,toutapp.com,Adobe
+HOST-SUFFIX,tubemogul.com,Adobe
 HOST-SUFFIX,typekit.com,Adobe
 HOST-SUFFIX,typekit.net,Adobe
-HOST-SUFFIX,verisign.com,Adobe
 HOST-SUFFIX,votolia.com,Adobe
 HOST-SUFFIX,worldsecureemail.com,Adobe
 HOST-SUFFIX,worldsecuresystems.com,Adobe

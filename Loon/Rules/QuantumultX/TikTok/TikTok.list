@@ -1,44 +1,58 @@
 # NAME: TikTok
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-16 04:51:01
-# HOST: 4
-# HOST-KEYWORD: 2
-# HOST-SUFFIX: 28
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/tiktok
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 38
+# DOMAIN-KEYWORD: 2
 # USER-AGENT: 1
-# TOTAL: 35
-HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
-HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
+# PROCESS-NAME: 1
+# TOTAL: 48
+HOST,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com,TikTok
 HOST,p16-tiktokcdn-com.akamaized.net,TikTok
-HOST,trae-api-sg.mchost.guru,TikTok
+HOST,roovza-launches.appsflyersdk.com,TikTok
+HOST,roovza.inapps.appsflyersdk.com,TikTok
+HOST,roovza.launches.appsflyersdk.com,TikTok
+HOST,roovza.skadsdk.appsflyersdk.com,TikTok
+HOST-SUFFIX,ads-api.tiktok.com,TikTok
+HOST-SUFFIX,ads-sg.tiktok.com,TikTok
+HOST-SUFFIX,ads.tiktok.com,TikTok
+HOST-SUFFIX,analytics-sg.tiktok.com,TikTok
+HOST-SUFFIX,analytics.tiktok.com,TikTok
 HOST-SUFFIX,bytedapm.com,TikTok
-HOST-SUFFIX,bytegecko-i18n.com,TikTok
-HOST-SUFFIX,byteintlapi.com,TikTok
-HOST-SUFFIX,byteoversea.com,TikTok
-HOST-SUFFIX,capcut.com,TikTok
-HOST-SUFFIX,capcutapi.com,TikTok
-HOST-SUFFIX,capcutapi.us,TikTok
-HOST-SUFFIX,capcutstatic.com,TikTok
-HOST-SUFFIX,ibytedtos.com,TikTok
-HOST-SUFFIX,ibyteimg.com,TikTok
-HOST-SUFFIX,ipstatp.com,TikTok
-HOST-SUFFIX,isnssdk.com,TikTok
-HOST-SUFFIX,marscode.com,TikTok
 HOST-SUFFIX,muscdn.com,TikTok
 HOST-SUFFIX,musical.ly,TikTok
-HOST-SUFFIX,sgpstatp.com,TikTok
-HOST-SUFFIX,snssdk.com,TikTok
 HOST-SUFFIX,tik-tokapi.com,TikTok
+HOST-SUFFIX,tiktok-minis.com,TikTok
+HOST-SUFFIX,tiktok-row.net,TikTok
 HOST-SUFFIX,tiktok.com,TikTok
+HOST-SUFFIX,tiktokcdn-eu.com,TikTok
 HOST-SUFFIX,tiktokcdn-us.com,TikTok
+HOST-SUFFIX,tiktokcdn-us.com.edgesuite.net,TikTok
 HOST-SUFFIX,tiktokcdn.com,TikTok
+HOST-SUFFIX,tiktokcdn.com.akamaized.net,TikTok
+HOST-SUFFIX,tiktokcdn.com.edgesuite.net,TikTok
 HOST-SUFFIX,tiktokd.net,TikTok
 HOST-SUFFIX,tiktokd.org,TikTok
-HOST-SUFFIX,tiktokmusic.app,TikTok
+HOST-SUFFIX,tiktokeu-cdn.com,TikTok
+HOST-SUFFIX,tiktokglobalshopv.com,TikTok
+HOST-SUFFIX,tiktokminis.us,TikTok
+HOST-SUFFIX,tiktokrow-cdn.com,TikTok
+HOST-SUFFIX,tiktokshop.com,TikTok
+HOST-SUFFIX,tiktokstaticb.com,TikTok
 HOST-SUFFIX,tiktokv.com,TikTok
+HOST-SUFFIX,tiktokv.com.edgekey.net,TikTok
+HOST-SUFFIX,tiktokv.com.edgesuite.net,TikTok
+HOST-SUFFIX,tiktokv.eu,TikTok
 HOST-SUFFIX,tiktokv.us,TikTok
-HOST-SUFFIX,trae.ai,TikTok
-HOST-SUFFIX,ttwebview.com,TikTok
+HOST-SUFFIX,tiktokvapp.com,TikTok
+HOST-SUFFIX,tiktokw.eu,TikTok
+HOST-SUFFIX,tiktokw.us,TikTok
+HOST-SUFFIX,ttcdn-us.com,TikTok
+HOST-SUFFIX,ttlivecdn.com,TikTok
+HOST-SUFFIX,ttoverseaus.net,TikTok
+HOST-SUFFIX,ttwstatic.com,TikTok
 HOST-KEYWORD,musical.ly,TikTok
 HOST-KEYWORD,tiktok,TikTok
 USER-AGENT,TikTok*,TikTok

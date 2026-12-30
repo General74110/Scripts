@@ -1,25 +1,97 @@
 # NAME: Adidas
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:42
-# HOST-SUFFIX: 19
-# TOTAL: 19
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/adidas
+# UPDATED: 2026-12-30 08:48:51
+# DOMAIN-SUFFIX: 90
+# TOTAL: 90
+HOST-SUFFIX,adidas-archive.org,Adidas
+HOST-SUFFIX,adidas-group.ca,Adidas
+HOST-SUFFIX,adidas-group.com,Adidas
+HOST-SUFFIX,adidas.ae,Adidas
 HOST-SUFFIX,adidas.at,Adidas
 HOST-SUFFIX,adidas.be,Adidas
+HOST-SUFFIX,adidas.bh,Adidas
+HOST-SUFFIX,adidas.ca,Adidas
 HOST-SUFFIX,adidas.ch,Adidas
+HOST-SUFFIX,adidas.cl,Adidas
+HOST-SUFFIX,adidas.cn,Adidas
+HOST-SUFFIX,adidas.co,Adidas
+HOST-SUFFIX,adidas.co.id,Adidas
 HOST-SUFFIX,adidas.co.in,Adidas
+HOST-SUFFIX,adidas.co.kr,Adidas
+HOST-SUFFIX,adidas.co.nz,Adidas
+HOST-SUFFIX,adidas.co.th,Adidas
 HOST-SUFFIX,adidas.co.uk,Adidas
+HOST-SUFFIX,adidas.co.za,Adidas
 HOST-SUFFIX,adidas.com,Adidas
+HOST-SUFFIX,adidas.com.ar,Adidas
+HOST-SUFFIX,adidas.com.au,Adidas
+HOST-SUFFIX,adidas.com.br,Adidas
 HOST-SUFFIX,adidas.com.cn,Adidas
+HOST-SUFFIX,adidas.com.co,Adidas
+HOST-SUFFIX,adidas.com.eg,Adidas
+HOST-SUFFIX,adidas.com.hk,Adidas
+HOST-SUFFIX,adidas.com.my,Adidas
+HOST-SUFFIX,adidas.com.pe,Adidas
+HOST-SUFFIX,adidas.com.ph,Adidas
+HOST-SUFFIX,adidas.com.qa,Adidas
 HOST-SUFFIX,adidas.com.sa,Adidas
+HOST-SUFFIX,adidas.com.sg,Adidas
+HOST-SUFFIX,adidas.com.tr,Adidas
 HOST-SUFFIX,adidas.com.tw,Adidas
+HOST-SUFFIX,adidas.com.vn,Adidas
 HOST-SUFFIX,adidas.cz,Adidas
 HOST-SUFFIX,adidas.de,Adidas
 HOST-SUFFIX,adidas.dk,Adidas
+HOST-SUFFIX,adidas.es,Adidas
+HOST-SUFFIX,adidas.fi,Adidas
+HOST-SUFFIX,adidas.fr,Adidas
+HOST-SUFFIX,adidas.gr,Adidas
 HOST-SUFFIX,adidas.hu,Adidas
 HOST-SUFFIX,adidas.ie,Adidas
+HOST-SUFFIX,adidas.in,Adidas
 HOST-SUFFIX,adidas.it,Adidas
+HOST-SUFFIX,adidas.jp,Adidas
+HOST-SUFFIX,adidas.mx,Adidas
 HOST-SUFFIX,adidas.nl,Adidas
+HOST-SUFFIX,adidas.no,Adidas
+HOST-SUFFIX,adidas.pe,Adidas
 HOST-SUFFIX,adidas.pl,Adidas
+HOST-SUFFIX,adidas.pt,Adidas
 HOST-SUFFIX,adidas.ru,Adidas
 HOST-SUFFIX,adidas.se,Adidas
+HOST-SUFFIX,adidas.sk,Adidas
+HOST-SUFFIX,adidasadmin.com,Adidas
+HOST-SUFFIX,adidasarchive.org,Adidas
+HOST-SUFFIX,adidasbadminton.com,Adidas
+HOST-SUFFIX,adidasboxing.com,Adidas
+HOST-SUFFIX,adidascdn.com,Adidas
+HOST-SUFFIX,adidasgymnastics.com,Adidas
+HOST-SUFFIX,adidashockey.com,Adidas
+HOST-SUFFIX,adidasmotorsport.com,Adidas
+HOST-SUFFIX,adidassailing.com,Adidas
+HOST-SUFFIX,adidasspecialtysports.at,Adidas
+HOST-SUFFIX,adidasspecialtysports.be,Adidas
+HOST-SUFFIX,adidasspecialtysports.cn,Adidas
+HOST-SUFFIX,adidasspecialtysports.co.uk,Adidas
+HOST-SUFFIX,adidasspecialtysports.cz,Adidas
+HOST-SUFFIX,adidasspecialtysports.de,Adidas
+HOST-SUFFIX,adidasspecialtysports.dk,Adidas
+HOST-SUFFIX,adidasspecialtysports.es,Adidas
+HOST-SUFFIX,adidasspecialtysports.fi,Adidas
+HOST-SUFFIX,adidasspecialtysports.fr,Adidas
+HOST-SUFFIX,adidasspecialtysports.ie,Adidas
+HOST-SUFFIX,adidasspecialtysports.it,Adidas
+HOST-SUFFIX,adidasspecialtysports.nl,Adidas
+HOST-SUFFIX,adidasspecialtysports.pl,Adidas
+HOST-SUFFIX,adidasspecialtysports.ru,Adidas
+HOST-SUFFIX,adidasspecialtysports.se,Adidas
+HOST-SUFFIX,adidasspecialtysports.sk,Adidas
+HOST-SUFFIX,adidastabletennis.com,Adidas
+HOST-SUFFIX,adidasusnews.com,Adidas
+HOST-SUFFIX,miadidas.com,Adidas
+HOST-SUFFIX,micoach.com,Adidas
+HOST-SUFFIX,miteam.com,Adidas
+HOST-SUFFIX,shopadidas.ca,Adidas
+HOST-SUFFIX,shopadidas.com,Adidas

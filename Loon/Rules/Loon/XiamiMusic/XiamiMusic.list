@@ -1,12 +1,11 @@
 # NAME: XiamiMusic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:39
-# DOMAIN-SUFFIX: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/alibaba
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 466
 # USER-AGENT: 2
-# TOTAL: 5
-DOMAIN-SUFFIX,xiami.com
-DOMAIN-SUFFIX,xiami.fm
-DOMAIN-SUFFIX,xiami.net
+# TOTAL: 473
 USER-AGENT,walkman*
 USER-AGENT,xiami*

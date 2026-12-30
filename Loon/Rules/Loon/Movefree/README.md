@@ -29,27 +29,27 @@ Movefree规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Movefree/Movefree.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/Movefree/Movefree.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Movefree/Movefree.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Loon/Movefree/Movefree.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Movefree/Movefree.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/Movefree/Movefree.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/Movefree/Movefree.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/Movefree/Movefree.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Loon/Movefree/Movefree.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Loon/Movefree/Movefree.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/Movefree/Movefree.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/Movefree/Movefree.list
 
 ## 子规则/排除规则
 
@@ -76,3 +76,15 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/movefree`
+
+当前规则统计：DOMAIN-SUFFIX 7，共 7 条。
+
+<!-- rules-upstream:end -->

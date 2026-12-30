@@ -1,9 +1,37 @@
 # NAME: WorldofWarcraft
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:49
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/blizzard
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 16
 # IP-CIDR: 8
-# TOTAL: 8
+# TOTAL: 33
+HOST,blizzard.nefficient.co.kr,WorldofWarcraft
+HOST,blizzcon-a.akamaihd.net,WorldofWarcraft
+HOST,blzddist1-a.akamaihd.net,WorldofWarcraft
+HOST,blzddistkr1-a.akamaihd.net,WorldofWarcraft
+HOST,blzmedia-a.akamaihd.net,WorldofWarcraft
+HOST,blznav.akamaized.net,WorldofWarcraft
+HOST,bnetcmsus-a.akamaihd.net,WorldofWarcraft
+HOST,bnetproduct-a.akamaihd.net,WorldofWarcraft
+HOST,bnetshopus.akamaized.net,WorldofWarcraft
+HOST-SUFFIX,battle.net,WorldofWarcraft
+HOST-SUFFIX,blizzard.com,WorldofWarcraft
+HOST-SUFFIX,blizzardgearstore.com,WorldofWarcraft
+HOST-SUFFIX,blz-contentstack.com,WorldofWarcraft
+HOST-SUFFIX,diablo.com,WorldofWarcraft
+HOST-SUFFIX,diablo3.com,WorldofWarcraft
+HOST-SUFFIX,diablo4.com,WorldofWarcraft
+HOST-SUFFIX,diabloimmortal.com,WorldofWarcraft
+HOST-SUFFIX,firesidegatherings.com,WorldofWarcraft
+HOST-SUFFIX,heroesofthestorm.com,WorldofWarcraft
+HOST-SUFFIX,playhearthstone.com,WorldofWarcraft
+HOST-SUFFIX,playoverwatch.com,WorldofWarcraft
+HOST-SUFFIX,playwarcraft3.com,WorldofWarcraft
+HOST-SUFFIX,starcraft.com,WorldofWarcraft
+HOST-SUFFIX,starcraft2.com,WorldofWarcraft
+HOST-SUFFIX,worldofwarcraft.com,WorldofWarcraft
 IP-CIDR,103.4.115.248/32,WorldofWarcraft
 IP-CIDR,137.221.105.2/32,WorldofWarcraft
 IP-CIDR,185.60.112.157/32,WorldofWarcraft

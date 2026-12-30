@@ -36,27 +36,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/QuantumultX/Advertising/Advertising.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/QuantumultX/Advertising/Advertising.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/QuantumultX/Advertising/Advertising.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/QuantumultX/Advertising/Advertising.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/Advertising/Advertising.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/QuantumultX/Advertising/Advertising.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/QuantumultX/Advertising/Advertising.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/QuantumultX/Advertising/Advertising.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/Advertising/Advertising.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/QuantumultX/Advertising/Advertising.list
 
 ## 子规则/排除规则
 
@@ -110,3 +110,20 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/category-ads-all`
+- `https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt`
+
+同步方式为与移植版取并集（上游为更宽的母类/补充源），覆盖面只增不减。
+
+上游为 v2fly category-ads-all + anti-AD，与移植版取并集，避免广告规则大幅缩水。
+
+当前规则统计：AND 1，DOMAIN 17417，DOMAIN-KEYWORD 278，DOMAIN-REGEX 10，DOMAIN-SUFFIX 315686，IP-CIDR 486，IP-CIDR6 3，URL-REGEX 14，共 333895 条。
+
+<!-- rules-upstream:end -->

@@ -1,8 +1,9 @@
 # NAME: Dailymail
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# HOST-SUFFIX: 17
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/dailymail
+# UPDATED: 2026-12-30 08:49:08
+# DOMAIN-SUFFIX: 17
 # TOTAL: 17
 HOST-SUFFIX,anm.co.uk,Dailymail
 HOST-SUFFIX,dailym.ai,Dailymail

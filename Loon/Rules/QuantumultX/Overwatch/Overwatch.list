@@ -1,9 +1,37 @@
 # NAME: Overwatch
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:49
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/blizzard
+# UPDATED: 2026-12-30 08:49:14
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 16
 # IP-CIDR: 7
-# TOTAL: 7
+# TOTAL: 32
+HOST,blizzard.nefficient.co.kr,Overwatch
+HOST,blizzcon-a.akamaihd.net,Overwatch
+HOST,blzddist1-a.akamaihd.net,Overwatch
+HOST,blzddistkr1-a.akamaihd.net,Overwatch
+HOST,blzmedia-a.akamaihd.net,Overwatch
+HOST,blznav.akamaized.net,Overwatch
+HOST,bnetcmsus-a.akamaihd.net,Overwatch
+HOST,bnetproduct-a.akamaihd.net,Overwatch
+HOST,bnetshopus.akamaized.net,Overwatch
+HOST-SUFFIX,battle.net,Overwatch
+HOST-SUFFIX,blizzard.com,Overwatch
+HOST-SUFFIX,blizzardgearstore.com,Overwatch
+HOST-SUFFIX,blz-contentstack.com,Overwatch
+HOST-SUFFIX,diablo.com,Overwatch
+HOST-SUFFIX,diablo3.com,Overwatch
+HOST-SUFFIX,diablo4.com,Overwatch
+HOST-SUFFIX,diabloimmortal.com,Overwatch
+HOST-SUFFIX,firesidegatherings.com,Overwatch
+HOST-SUFFIX,heroesofthestorm.com,Overwatch
+HOST-SUFFIX,playhearthstone.com,Overwatch
+HOST-SUFFIX,playoverwatch.com,Overwatch
+HOST-SUFFIX,playwarcraft3.com,Overwatch
+HOST-SUFFIX,starcraft.com,Overwatch
+HOST-SUFFIX,starcraft2.com,Overwatch
+HOST-SUFFIX,worldofwarcraft.com,Overwatch
 IP-CIDR,185.60.112.157/32,Overwatch
 IP-CIDR,185.60.114.159/32,Overwatch
 IP-CIDR,203.66.81.98/32,Overwatch

@@ -1,12 +1,21 @@
 # NAME: ShenMa
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:38
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/uc
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+HOST-SUFFIX,ads.uc.cn,ShenMa
+HOST-SUFFIX,adslot.uc.cn,ShenMa
+HOST-SUFFIX,open-uc.cn,ShenMa
 HOST-SUFFIX,shenma-inc.com,ShenMa
 HOST-SUFFIX,sm.cn,ShenMa
 HOST-SUFFIX,smapi.cn,ShenMa
+HOST-SUFFIX,uc-engine.cn,ShenMa
+HOST-SUFFIX,uc.cn,ShenMa
+HOST-SUFFIX,uc123.com,ShenMa
+HOST-SUFFIX,ucfly.com,ShenMa
+HOST-SUFFIX,ucweb.com,ShenMa
 HOST-SUFFIX,uczzd.cn,ShenMa
 HOST-SUFFIX,uczzd.com,ShenMa
 HOST-SUFFIX,uczzd.com.cn,ShenMa

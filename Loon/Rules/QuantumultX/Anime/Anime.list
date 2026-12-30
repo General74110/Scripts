@@ -1,19 +1,28 @@
 # NAME: Anime
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:59
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/anime
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
 HOST-SUFFIX,9anime.cz,Anime
 HOST-SUFFIX,9anime.id,Anime
 HOST-SUFFIX,9anime.to,Anime
 HOST-SUFFIX,9anime.ws,Anime
+HOST-SUFFIX,age.tv,Anime
+HOST-SUFFIX,agedm.app,Anime
+HOST-SUFFIX,agedm.org,Anime
+HOST-SUFFIX,agedm.tv,Anime
+HOST-SUFFIX,agefans.com,Anime
+HOST-SUFFIX,agemys.org,Anime
 HOST-SUFFIX,animedao-tv.com,Anime
 HOST-SUFFIX,crunchyroll.com,Anime
 HOST-SUFFIX,funimation.com,Anime
 HOST-SUFFIX,gogo-load.com,Anime
 HOST-SUFFIX,gogoanime.vc,Anime
 HOST-SUFFIX,gogoanime.wiki,Anime
+HOST-SUFFIX,gogoanime3.co,Anime
 HOST-SUFFIX,gogocdn.net,Anime
+HOST-SUFFIX,gogotaku.info,Anime
 HOST-SUFFIX,hidive.com,Anime
 HOST-SUFFIX,vrv.co,Anime

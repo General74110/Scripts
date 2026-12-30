@@ -59,3 +59,19 @@ AdGuard DNS Filter 规则！！
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt`
+
+同步方式为与移植版取并集（上游为更宽的母类/补充源），覆盖面只增不减。
+
+AdGuard DNS filter 官方表。
+
+当前规则统计：DOMAIN 62，DOMAIN-SUFFIX 247742，共 247804 条。
+
+<!-- rules-upstream:end -->

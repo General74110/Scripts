@@ -31,27 +31,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Youku/Youku.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/QuantumultX/Youku/Youku.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/QuantumultX/Youku/Youku.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/QuantumultX/Youku/Youku.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Youku/Youku.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/QuantumultX/Youku/Youku.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/Youku/Youku.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/QuantumultX/Youku/Youku.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/QuantumultX/Youku/Youku.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/QuantumultX/Youku/Youku.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/Youku/Youku.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/QuantumultX/Youku/Youku.list
 
 ## 子规则/排除规则
 
@@ -80,3 +80,15 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/youku`
+
+当前规则统计：DOMAIN 1，DOMAIN-SUFFIX 30，IP-CIDR 1，USER-AGENT 2，共 34 条。
+
+<!-- rules-upstream:end -->

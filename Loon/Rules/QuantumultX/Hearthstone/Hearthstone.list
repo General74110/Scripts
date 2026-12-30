@@ -1,9 +1,37 @@
 # NAME: Hearthstone
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:49
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/blizzard
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 16
 # IP-CIDR: 4
-# TOTAL: 4
+# TOTAL: 29
+HOST,blizzard.nefficient.co.kr,Hearthstone
+HOST,blizzcon-a.akamaihd.net,Hearthstone
+HOST,blzddist1-a.akamaihd.net,Hearthstone
+HOST,blzddistkr1-a.akamaihd.net,Hearthstone
+HOST,blzmedia-a.akamaihd.net,Hearthstone
+HOST,blznav.akamaized.net,Hearthstone
+HOST,bnetcmsus-a.akamaihd.net,Hearthstone
+HOST,bnetproduct-a.akamaihd.net,Hearthstone
+HOST,bnetshopus.akamaized.net,Hearthstone
+HOST-SUFFIX,battle.net,Hearthstone
+HOST-SUFFIX,blizzard.com,Hearthstone
+HOST-SUFFIX,blizzardgearstore.com,Hearthstone
+HOST-SUFFIX,blz-contentstack.com,Hearthstone
+HOST-SUFFIX,diablo.com,Hearthstone
+HOST-SUFFIX,diablo3.com,Hearthstone
+HOST-SUFFIX,diablo4.com,Hearthstone
+HOST-SUFFIX,diabloimmortal.com,Hearthstone
+HOST-SUFFIX,firesidegatherings.com,Hearthstone
+HOST-SUFFIX,heroesofthestorm.com,Hearthstone
+HOST-SUFFIX,playhearthstone.com,Hearthstone
+HOST-SUFFIX,playoverwatch.com,Hearthstone
+HOST-SUFFIX,playwarcraft3.com,Hearthstone
+HOST-SUFFIX,starcraft.com,Hearthstone
+HOST-SUFFIX,starcraft2.com,Hearthstone
+HOST-SUFFIX,worldofwarcraft.com,Hearthstone
 IP-CIDR,182.162.132.1/32,Hearthstone
 IP-CIDR,185.60.112.157/32,Hearthstone
 IP-CIDR,185.60.112.158/32,Hearthstone

@@ -1,13 +1,14 @@
 # NAME: Download
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
+# UPDATED: 2026-12-30 08:49:09
+# DOMAIN-SUFFIX: 2
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 1
-# PROCESS-NAME: 28
-# TOTAL: 34
+# PROCESS-NAME: 29
+# URL-REGEX: 7
+# TOTAL: 43
 payload:
-  - DOMAIN-SUFFIX,qbittorrent.org
   - DOMAIN-KEYWORD,aria2
   - DOMAIN-KEYWORD,thunder
   - DOMAIN-KEYWORD,xlliveud
@@ -27,6 +28,7 @@ payload:
   - PROCESS-NAME,Transmission
   - PROCESS-NAME,Transmission.exe
   - PROCESS-NAME,WebTorrent
+  - PROCESS-NAME,WebTorrent Helper.exe
   - PROCESS-NAME,WebTorrent.exe
   - PROCESS-NAME,WebTorrentHelper
   - PROCESS-NAME,WebTorrentHelper.exe
@@ -41,3 +43,10 @@ payload:
   - PROCESS-NAME,qbittorrent.exe
   - PROCESS-NAME,uTorrent
   - PROCESS-NAME,uTorrent.exe
+  - URL-REGEX,(.+.)?(torrent|announce.php?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=|xunlei)(..+)?
+  - URL-REGEX,(.+.|^)(360|so|qihoo|360safe|qhimg|360totalsecurity|yunpan).(cn|com)
+  - URL-REGEX,(.+\.|^)(360|so)\.(cn|com)
+  - URL-REGEX,(.?)(xunlei|sandai|Thunder|XLLiveUD)(.)
+  - URL-REGEX,(Subject|HELO|SMTP)
+  - URL-REGEX,(api|ps|sv|offnavi|newvector|ulog.imap|newloc)(.map|).(baidu|n.shifen).com
+  - URL-REGEX,assets\d+\.xboxlive\.(com|cn)

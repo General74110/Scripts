@@ -1,9 +1,10 @@
 # NAME: Kingsoft
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:35
-# HOST-SUFFIX: 256
-# TOTAL: 256
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/kingsoft
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 264
+# TOTAL: 264
 HOST-SUFFIX,35go.cn,Kingsoft
 HOST-SUFFIX,35go.net,Kingsoft
 HOST-SUFFIX,3ny8.com,Kingsoft
@@ -24,6 +25,8 @@ HOST-SUFFIX,beike.cn,Kingsoft
 HOST-SUFFIX,bestcloudcdn.com,Kingsoft
 HOST-SUFFIX,bestclouddns.com,Kingsoft
 HOST-SUFFIX,bk3r.com,Kingsoft
+HOST-SUFFIX,cbjq.com,Kingsoft
+HOST-SUFFIX,cheetahfun.com,Kingsoft
 HOST-SUFFIX,cheetahgames.com,Kingsoft
 HOST-SUFFIX,cheetahgo.net,Kingsoft
 HOST-SUFFIX,cheetahmobile.com,Kingsoft
@@ -100,7 +103,9 @@ HOST-SUFFIX,jxsj2sy.com,Kingsoft
 HOST-SUFFIX,kcdnvip.com,Kingsoft
 HOST-SUFFIX,kdocs.cn,Kingsoft
 HOST-SUFFIX,keniu.cn,Kingsoft
+HOST-SUFFIX,keniu.com,Kingsoft
 HOST-SUFFIX,kimg.cn,Kingsoft
+HOST-SUFFIX,kimxz.com,Kingsoft
 HOST-SUFFIX,kingcloud.com,Kingsoft
 HOST-SUFFIX,kingcloudad.com,Kingsoft
 HOST-SUFFIX,kingmb.cn,Kingsoft
@@ -178,7 +183,9 @@ HOST-SUFFIX,safeapp.cn,Kingsoft
 HOST-SUFFIX,sdg53.com,Kingsoft
 HOST-SUFFIX,sdhgu.com,Kingsoft
 HOST-SUFFIX,seasungame.com,Kingsoft
+HOST-SUFFIX,seasungames.cn,Kingsoft
 HOST-SUFFIX,seasungames.com,Kingsoft
+HOST-SUFFIX,seasunwbl.com,Kingsoft
 HOST-SUFFIX,shangyouxuan.com,Kingsoft
 HOST-SUFFIX,shkdfua.com,Kingsoft
 HOST-SUFFIX,shoujikong.cn,Kingsoft
@@ -253,8 +260,10 @@ HOST-SUFFIX,y78r.com,Kingsoft
 HOST-SUFFIX,yingyongso.com,Kingsoft
 HOST-SUFFIX,yk72e.com,Kingsoft
 HOST-SUFFIX,yt98w.com,Kingsoft
+HOST-SUFFIX,yuanqidesk.com,Kingsoft
 HOST-SUFFIX,z211.top,Kingsoft
 HOST-SUFFIX,z211.vip,Kingsoft
+HOST-SUFFIX,zhhainiao.com,Kingsoft
 HOST-SUFFIX,zhishifanli.cn,Kingsoft
 HOST-SUFFIX,zhishifanli.com,Kingsoft
 HOST-SUFFIX,zhishifanli.com.cn,Kingsoft

@@ -1,10 +1,11 @@
 # NAME: Abema
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:56
-# HOST: 5
-# HOST-SUFFIX: 15
-# TOTAL: 20
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/abema
+# UPDATED: 2026-12-30 08:48:48
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 16
+# TOTAL: 21
 HOST,abematv.akamaized.net,Abema
 HOST,ds-linear-abematv.akamaized.net,Abema
 HOST,ds-vod-abematv.akamaized.net,Abema
@@ -13,6 +14,7 @@ HOST,vod-abematv.akamaized.net,Abema
 HOST-SUFFIX,abema-tv.com,Abema
 HOST-SUFFIX,abema.io,Abema
 HOST-SUFFIX,abema.tv,Abema
+HOST-SUFFIX,abematv.co.jp,Abema
 HOST-SUFFIX,adx.promo,Abema
 HOST-SUFFIX,ameba.jp,Abema
 HOST-SUFFIX,amebame.com,Abema

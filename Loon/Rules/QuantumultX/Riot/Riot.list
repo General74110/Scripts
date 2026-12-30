@@ -1,11 +1,20 @@
 # NAME: Riot
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST-SUFFIX: 55
-# TOTAL: 55
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/riot
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 74
+# TOTAL: 76
+HOST,lolstatic-a.akamaihd.net,Riot
+HOST,riotgamespatcher-a.akamaihd.net,Riot
+HOST-SUFFIX,arcane.com,Riot
+HOST-SUFFIX,bandletale.com,Riot
 HOST-SUFFIX,championshipseriesleague.com,Riot
+HOST-SUFFIX,competetft.com,Riot
 HOST-SUFFIX,convrgencegame.com,Riot
+HOST-SUFFIX,emea-competitiveops.com,Riot
+HOST-SUFFIX,hextechmayhem.com,Riot
 HOST-SUFFIX,historyofdota.com,Riot
 HOST-SUFFIX,historyofdota.net,Riot
 HOST-SUFFIX,historyofdota.org,Riot
@@ -31,31 +40,45 @@ HOST-SUFFIX,lolesports.com,Riot
 HOST-SUFFIX,lolfanart.net,Riot
 HOST-SUFFIX,lolpcs.com,Riot
 HOST-SUFFIX,lolshop.co.kr,Riot
-HOST-SUFFIX,lolstatic-a.akamaihd.net,Riot
 HOST-SUFFIX,lolstatic.com,Riot
 HOST-SUFFIX,lolusercontent.com,Riot
 HOST-SUFFIX,lpl.com.cn,Riot
 HOST-SUFFIX,molesports.com,Riot
+HOST-SUFFIX,playriftbound.com,Riot
+HOST-SUFFIX,playruneterra.com,Riot
 HOST-SUFFIX,playvalorant.com,Riot
 HOST-SUFFIX,pvp.net,Riot
 HOST-SUFFIX,pvp.tv,Riot
+HOST-SUFFIX,rdatasrv.net,Riot
+HOST-SUFFIX,rgmerch.io,Riot
 HOST-SUFFIX,rgpub.io,Riot
 HOST-SUFFIX,riot-games.com,Riot
+HOST-SUFFIX,riot-store.co.kr,Riot
 HOST-SUFFIX,riot.com,Riot
 HOST-SUFFIX,riot.net,Riot
+HOST-SUFFIX,riotcdn.com,Riot
 HOST-SUFFIX,riotcdn.net,Riot
+HOST-SUFFIX,riotesports.com,Riot
+HOST-SUFFIX,riotesportsdata.com,Riot
 HOST-SUFFIX,riotforgegames.com,Riot
 HOST-SUFFIX,riotgames.co.kr,Riot
 HOST-SUFFIX,riotgames.com,Riot
 HOST-SUFFIX,riotgames.info,Riot
+HOST-SUFFIX,riotgames.io,Riot
 HOST-SUFFIX,riotgames.jp,Riot
 HOST-SUFFIX,riotgames.net,Riot
 HOST-SUFFIX,riotgames.tv,Riot
-HOST-SUFFIX,riotgames.zendesk.com,Riot
 HOST-SUFFIX,riotpin.com,Riot
 HOST-SUFFIX,riotpoints.com,Riot
+HOST-SUFFIX,riotsports.com,Riot
 HOST-SUFFIX,rstatic.net,Riot
 HOST-SUFFIX,ruinedking.com,Riot
+HOST-SUFFIX,songofnunu.com,Riot
 HOST-SUFFIX,supremacy.com,Riot
 HOST-SUFFIX,supremacy.net,Riot
+HOST-SUFFIX,teamfighttactics.com,Riot
+HOST-SUFFIX,tellstones.com,Riot
+HOST-SUFFIX,themageseeker.com,Riot
 HOST-SUFFIX,ulol.com,Riot
+HOST-SUFFIX,valorantesports.com,Riot
+HOST-SUFFIX,wildriftesports.com,Riot

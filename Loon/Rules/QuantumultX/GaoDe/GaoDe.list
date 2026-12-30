@@ -1,15 +1,23 @@
 # NAME: GaoDe
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:34
-# HOST-SUFFIX: 9
-# TOTAL: 9
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/amap
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
 HOST-SUFFIX,a-map.cn,GaoDe
 HOST-SUFFIX,a-map.co,GaoDe
 HOST-SUFFIX,a-map.link,GaoDe
 HOST-SUFFIX,a-map.vip,GaoDe
+HOST-SUFFIX,acloudrender.com,GaoDe
+HOST-SUFFIX,adashx.ut.amap.com,GaoDe
 HOST-SUFFIX,amap.com,GaoDe
+HOST-SUFFIX,amap.net,GaoDe
 HOST-SUFFIX,amapauto.com,GaoDe
 HOST-SUFFIX,anav.com,GaoDe
 HOST-SUFFIX,autonavi.com,GaoDe
+HOST-SUFFIX,dualstack-logs.amap.com,GaoDe
 HOST-SUFFIX,gaode.com,GaoDe
+HOST-SUFFIX,logs.amap.com,GaoDe
+HOST-SUFFIX,optimus-ads.amap.com,GaoDe
+HOST-SUFFIX,v6-adashx.ut.amap.com,GaoDe

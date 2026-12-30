@@ -1,11 +1,39 @@
 # NAME: HBOHK
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:41
-# HOST: 1
-# HOST-SUFFIX: 23
-# TOTAL: 24
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/hbo
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 77
+# TOTAL: 78
 HOST,wmff.warnermediacdn.com,HBOHK
+HOST-SUFFIX,beforeigners.com,HBOHK
+HOST-SUFFIX,brightline.tv,HBOHK
+HOST-SUFFIX,cinemax.com,HBOHK
+HOST-SUFFIX,discomax.com,HBOHK
+HOST-SUFFIX,elpionero.es,HBOHK
+HOST-SUFFIX,forthethrone.com,HBOHK
+HOST-SUFFIX,h264.io,HBOHK
+HOST-SUFFIX,hbo,HBOHK
+HOST-SUFFIX,hbo-europe.com,HBOHK
+HOST-SUFFIX,hbo.ba,HBOHK
+HOST-SUFFIX,hbo.bg,HBOHK
+HOST-SUFFIX,hbo.com,HBOHK
+HOST-SUFFIX,hbo.com.c.footprint.net,HBOHK
+HOST-SUFFIX,hbo.com.edgesuite.net,HBOHK
+HOST-SUFFIX,hbo.cz,HBOHK
+HOST-SUFFIX,hbo.eu,HBOHK
+HOST-SUFFIX,hbo.hr,HBOHK
+HOST-SUFFIX,hbo.hu,HBOHK
+HOST-SUFFIX,hbo.map.fastly.net,HBOHK
+HOST-SUFFIX,hbo.me,HBOHK
+HOST-SUFFIX,hbo.mk,HBOHK
+HOST-SUFFIX,hbo.pl,HBOHK
+HOST-SUFFIX,hbo.ro,HBOHK
+HOST-SUFFIX,hbo.rs,HBOHK
+HOST-SUFFIX,hbo.sk,HBOHK
+HOST-SUFFIX,hboaccess.com,HBOHK
+HOST-SUFFIX,hboarchives.com,HBOHK
 HOST-SUFFIX,hboasia.com,HBOHK
 HOST-SUFFIX,hboasia1-i.akamaihd.net,HBOHK
 HOST-SUFFIX,hboasia2-i.akamaihd.net,HBOHK
@@ -13,19 +41,46 @@ HOST-SUFFIX,hboasia3-i.akamaihd.net,HBOHK
 HOST-SUFFIX,hboasia4-i.akamaihd.net,HBOHK
 HOST-SUFFIX,hboasia5-i.akamaihd.net,HBOHK
 HOST-SUFFIX,hboasialive.akamaized.net,HBOHK
+HOST-SUFFIX,hboenterprises.com,HBOHK
+HOST-SUFFIX,hboespana.com,HBOHK
 HOST-SUFFIX,hbogo.co.th,HBOHK
 HOST-SUFFIX,hbogo.com,HBOHK
+HOST-SUFFIX,hbogo.cz,HBOHK
 HOST-SUFFIX,hbogo.eu,HBOHK
+HOST-SUFFIX,hbogo.hu,HBOHK
+HOST-SUFFIX,hbogo.sk,HBOHK
 HOST-SUFFIX,hbogoasia.com,HBOHK
 HOST-SUFFIX,hbogoasia.hk,HBOHK
 HOST-SUFFIX,hbogoasia.id,HBOHK
+HOST-SUFFIX,hbogoasia.my,HBOHK
 HOST-SUFFIX,hbogoasia.ph,HBOHK
 HOST-SUFFIX,hbogoasia.sg,HBOHK
 HOST-SUFFIX,hbogoasia.tw,HBOHK
 HOST-SUFFIX,hbogoprod-vod.akamaized.net,HBOHK
+HOST-SUFFIX,hboinflight.com,HBOHK
+HOST-SUFFIX,hbolacontent.net,HBOHK
+HOST-SUFFIX,hbolaunchpad.com,HBOHK
+HOST-SUFFIX,hbomailman.com,HBOHK
+HOST-SUFFIX,hbomax-images.warnermediacdn.com,HBOHK
+HOST-SUFFIX,hbomax.com,HBOHK
+HOST-SUFFIX,hbomax.eu,HBOHK
 HOST-SUFFIX,hbomaxcdn.com,HBOHK
+HOST-SUFFIX,hbomaxdash.s.llnwi.net,HBOHK
+HOST-SUFFIX,hbomediarelations.com,HBOHK
+HOST-SUFFIX,hbonordic.com,HBOHK
+HOST-SUFFIX,hbonordic.tv,HBOHK
+HOST-SUFFIX,hbonow.com,HBOHK
+HOST-SUFFIX,hboportugal.com,HBOHK
+HOST-SUFFIX,hboprod.com,HBOHK
+HOST-SUFFIX,hbospain.com,HBOHK
+HOST-SUFFIX,hbotvsales.com,HBOHK
+HOST-SUFFIX,homebox.com,HBOHK
+HOST-SUFFIX,homeboxoffice.com,HBOHK
+HOST-SUFFIX,max.com,HBOHK
+HOST-SUFFIX,maxgo.com,HBOHK
 HOST-SUFFIX,now-ashare.com,HBOHK
 HOST-SUFFIX,now-tv.com,HBOHK
 HOST-SUFFIX,now.com.hk,HBOHK
 HOST-SUFFIX,nowe.com,HBOHK
 HOST-SUFFIX,nowe.hk,HBOHK
+HOST-SUFFIX,redbyhbo.com,HBOHK

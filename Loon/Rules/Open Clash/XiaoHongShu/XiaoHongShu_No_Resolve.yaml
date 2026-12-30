@@ -1,11 +1,8 @@
 # NAME: XiaoHongShu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:50
-# DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/xiaohongshu
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
 payload:
-  - DOMAIN-SUFFIX,fengkongcloud.com
-  - DOMAIN-SUFFIX,xhscdn.com
-  - DOMAIN-SUFFIX,xhscdn.net
-  - DOMAIN-SUFFIX,xiaohongshu.com

@@ -1,9 +1,14 @@
 # NAME: Nvidia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:46
-# DOMAIN-SUFFIX: 62
-# TOTAL: 62
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/nvidia
+# UPDATED: 2026-12-30 08:49:13
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 63
+# TOTAL: 66
+DOMAIN,cn.download.nvidia.com
+DOMAIN,nvidia.custhelp.com
+DOMAIN,nvidia.tt.omtrdc.net
 DOMAIN-SUFFIX,geforce.cn
 DOMAIN-SUFFIX,geforce.co.kr
 DOMAIN-SUFFIX,geforce.co.uk
@@ -17,7 +22,9 @@ DOMAIN-SUFFIX,gputechconf.com.tw
 DOMAIN-SUFFIX,gputechconf.eu
 DOMAIN-SUFFIX,gputechconf.in
 DOMAIN-SUFFIX,gputechconf.jp
-DOMAIN-SUFFIX,nvda.d2.sc.omtrdc.net
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,nvidia.asia
 DOMAIN-SUFFIX,nvidia.at
 DOMAIN-SUFFIX,nvidia.be
@@ -56,7 +63,6 @@ DOMAIN-SUFFIX,nvidia.pl
 DOMAIN-SUFFIX,nvidia.ro
 DOMAIN-SUFFIX,nvidia.ru
 DOMAIN-SUFFIX,nvidia.se
-DOMAIN-SUFFIX,nvidia.tt.omtrdc.net
 DOMAIN-SUFFIX,nvidia.tw
 DOMAIN-SUFFIX,nvidiaforhp.com
 DOMAIN-SUFFIX,nvidiagrid.net

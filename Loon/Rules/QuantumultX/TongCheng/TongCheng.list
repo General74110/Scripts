@@ -1,8 +1,9 @@
 # NAME: TongCheng
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:39
-# HOST-SUFFIX: 8
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/tongcheng
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 8
 # TOTAL: 8
 HOST-SUFFIX,17u.cn,TongCheng
 HOST-SUFFIX,17u.net,TongCheng

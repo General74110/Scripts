@@ -1,12 +1,35 @@
 # NAME: Supercell
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST-SUFFIX: 2
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/supercell
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 21
 # IP-CIDR: 22
-# TOTAL: 24
+# TOTAL: 45
+HOST,supercell.helpshift.com,Supercell
+HOST,supercell.zendesk.com,Supercell
+HOST-SUFFIX,boombeach.com,Supercell
 HOST-SUFFIX,brawlstars.com,Supercell
 HOST-SUFFIX,brawlstarsgame.com,Supercell
+HOST-SUFFIX,clash.com,Supercell
+HOST-SUFFIX,clashmini.com,Supercell
+HOST-SUFFIX,clashofclans.com,Supercell
+HOST-SUFFIX,clashroyale.com,Supercell
+HOST-SUFFIX,clashroyaleapp.com,Supercell
+HOST-SUFFIX,gamesfirsthelsinki.com,Supercell
+HOST-SUFFIX,hayday.com,Supercell
+HOST-SUFFIX,haydaygame.com,Supercell
+HOST-SUFFIX,mo.co,Supercell
+HOST-SUFFIX,seeurlpcl.com,Supercell
+HOST-SUFFIX,squadbusters.com,Supercell
+HOST-SUFFIX,supercell.com,Supercell
+HOST-SUFFIX,supercell.net,Supercell
+HOST-SUFFIX,supercellcreators.com,Supercell
+HOST-SUFFIX,supercellgames.com,Supercell
+HOST-SUFFIX,supercellid.com,Supercell
+HOST-SUFFIX,supercellstore.com,Supercell
+HOST-SUFFIX,supr.cl,Supercell
 IP-CIDR,13.210.25.233/32,Supercell
 IP-CIDR,13.212.170.102/32,Supercell
 IP-CIDR,13.212.171.212/32,Supercell

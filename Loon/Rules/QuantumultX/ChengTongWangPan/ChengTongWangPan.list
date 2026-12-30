@@ -1,10 +1,100 @@
 # NAME: ChengTongWangPan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:53
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/category-netdisk-cn
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 93
+# TOTAL: 93
+HOST-SUFFIX,115.com,ChengTongWangPan
+HOST-SUFFIX,115cdn.com,ChengTongWangPan
+HOST-SUFFIX,115cdn.net,ChengTongWangPan
+HOST-SUFFIX,115cloud.cn,ChengTongWangPan
+HOST-SUFFIX,115cloud.com,ChengTongWangPan
+HOST-SUFFIX,115cloud.net,ChengTongWangPan
+HOST-SUFFIX,115img.com,ChengTongWangPan
+HOST-SUFFIX,115meta.com,ChengTongWangPan
+HOST-SUFFIX,115vod.com,ChengTongWangPan
+HOST-SUFFIX,116cd.cn,ChengTongWangPan
+HOST-SUFFIX,116cd.com,ChengTongWangPan
+HOST-SUFFIX,116cd.net,ChengTongWangPan
+HOST-SUFFIX,123245.com,ChengTongWangPan
+HOST-SUFFIX,123254.com,ChengTongWangPan
+HOST-SUFFIX,123278.com,ChengTongWangPan
+HOST-SUFFIX,123294.com,ChengTongWangPan
+HOST-SUFFIX,123624.com,ChengTongWangPan
+HOST-SUFFIX,123641.com,ChengTongWangPan
+HOST-SUFFIX,123842.com,ChengTongWangPan
+HOST-SUFFIX,123860.com,ChengTongWangPan
+HOST-SUFFIX,123912.com,ChengTongWangPan
+HOST-SUFFIX,123952.com,ChengTongWangPan
+HOST-SUFFIX,123957.com,ChengTongWangPan
+HOST-SUFFIX,123pan.cn,ChengTongWangPan
+HOST-SUFFIX,123pan.com,ChengTongWangPan
+HOST-SUFFIX,123panpay.com,ChengTongWangPan
+HOST-SUFFIX,alipan.com,ChengTongWangPan
+HOST-SUFFIX,aliyundrive.cloud,ChengTongWangPan
+HOST-SUFFIX,aliyundrive.com,ChengTongWangPan
+HOST-SUFFIX,aliyundrive.net,ChengTongWangPan
+HOST-SUFFIX,anxia.com,ChengTongWangPan
+HOST-SUFFIX,baidupan.com,ChengTongWangPan
+HOST-SUFFIX,c-t.work,ChengTongWangPan
+HOST-SUFFIX,cloud.189.cn,ChengTongWangPan
+HOST-SUFFIX,cowcs.com,ChengTongWangPan
+HOST-SUFFIX,cowtransfer.com,ChengTongWangPan
 HOST-SUFFIX,ctfile.com,ChengTongWangPan
 HOST-SUFFIX,ctfile.net,ChengTongWangPan
+HOST-SUFFIX,feimaoyun.com,ChengTongWangPan
+HOST-SUFFIX,filez.com,ChengTongWangPan
+HOST-SUFFIX,guangyacdn.com,ChengTongWangPan
+HOST-SUFFIX,guangyapan.com,ChengTongWangPan
+HOST-SUFFIX,ilanzou.com,ChengTongWangPan
+HOST-SUFFIX,jianguoyun.com,ChengTongWangPan
+HOST-SUFFIX,lanosso.com,ChengTongWangPan
+HOST-SUFFIX,lanrar.com,ChengTongWangPan
+HOST-SUFFIX,lanzou.com,ChengTongWangPan
+HOST-SUFFIX,lanzoub.com,ChengTongWangPan
+HOST-SUFFIX,lanzouc.com,ChengTongWangPan
+HOST-SUFFIX,lanzoue.com,ChengTongWangPan
+HOST-SUFFIX,lanzouf.com,ChengTongWangPan
+HOST-SUFFIX,lanzoug.com,ChengTongWangPan
+HOST-SUFFIX,lanzouh.com,ChengTongWangPan
+HOST-SUFFIX,lanzoui.com,ChengTongWangPan
+HOST-SUFFIX,lanzouj.com,ChengTongWangPan
+HOST-SUFFIX,lanzouk.com,ChengTongWangPan
+HOST-SUFFIX,lanzoul.com,ChengTongWangPan
+HOST-SUFFIX,lanzoum.com,ChengTongWangPan
+HOST-SUFFIX,lanzouo.com,ChengTongWangPan
+HOST-SUFFIX,lanzoup.com,ChengTongWangPan
+HOST-SUFFIX,lanzouq.com,ChengTongWangPan
+HOST-SUFFIX,lanzous.com,ChengTongWangPan
+HOST-SUFFIX,lanzout.com,ChengTongWangPan
+HOST-SUFFIX,lanzouu.com,ChengTongWangPan
+HOST-SUFFIX,lanzouv.com,ChengTongWangPan
+HOST-SUFFIX,lanzouw.com,ChengTongWangPan
+HOST-SUFFIX,lanzoux.com,ChengTongWangPan
+HOST-SUFFIX,lanzouy.com,ChengTongWangPan
+HOST-SUFFIX,lanzov.com,ChengTongWangPan
 HOST-SUFFIX,n802.com,ChengTongWangPan
+HOST-SUFFIX,pan.baidu.com,ChengTongWangPan
+HOST-SUFFIX,pan.quark.cn,ChengTongWangPan
+HOST-SUFFIX,pan.xunlei.com,ChengTongWangPan
+HOST-SUFFIX,share123.top,ChengTongWangPan
+HOST-SUFFIX,sq.cc,ChengTongWangPan
 HOST-SUFFIX,tv002.com,ChengTongWangPan
+HOST-SUFFIX,weiyun.com,ChengTongWangPan
+HOST-SUFFIX,wenshushu.cn,ChengTongWangPan
+HOST-SUFFIX,wenshushu.com,ChengTongWangPan
+HOST-SUFFIX,wenxiaozhan.cn,ChengTongWangPan
+HOST-SUFFIX,wenxiaozhan.com,ChengTongWangPan
+HOST-SUFFIX,wenxiaozhan.net,ChengTongWangPan
+HOST-SUFFIX,woozooo.com,ChengTongWangPan
+HOST-SUFFIX,wss.cc,ChengTongWangPan
+HOST-SUFFIX,wss.email,ChengTongWangPan
+HOST-SUFFIX,wss.ink,ChengTongWangPan
+HOST-SUFFIX,wss.pet,ChengTongWangPan
+HOST-SUFFIX,wss.show,ChengTongWangPan
+HOST-SUFFIX,wss.zone,ChengTongWangPan
+HOST-SUFFIX,wss1.cn,ChengTongWangPan
+HOST-SUFFIX,yun.139.com,ChengTongWangPan
+HOST-SUFFIX,yunpan.aliyun.com,ChengTongWangPan
+HOST-SUFFIX,yunpan.com,ChengTongWangPan

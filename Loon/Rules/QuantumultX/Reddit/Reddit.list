@@ -1,14 +1,20 @@
 # NAME: Reddit
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/reddit
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 HOST-SUFFIX,redd.it,Reddit
+HOST-SUFFIX,reddit.app.link,Reddit
 HOST-SUFFIX,reddit.com,Reddit
+HOST-SUFFIX,reddit.map.fastly.net,Reddit
+HOST-SUFFIX,redditblog.com,Reddit
+HOST-SUFFIX,reddithelp.com,Reddit
+HOST-SUFFIX,redditinc.com,Reddit
 HOST-SUFFIX,redditmail.com,Reddit
 HOST-SUFFIX,redditmedia.com,Reddit
+HOST-SUFFIX,redditspace.com,Reddit
 HOST-SUFFIX,redditstatic.com,Reddit
+HOST-SUFFIX,redditstatus.com,Reddit
 HOST-SUFFIX,reddituploads.com,Reddit
-HOST-SUFFIX,reddituploads.com.cdn-cf.behance.net,Reddit
-HOST-SUFFIX,reddituploads.com.cdn-cf.dropbox.com,Reddit

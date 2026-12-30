@@ -1,29 +1,53 @@
 # NAME: NBC
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:53
-# HOST: 1
-# HOST-SUFFIX: 21
-# TOTAL: 22
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/nbcuniversal
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 44
+# TOTAL: 45
 HOST,nbcstreaming.sc.omtrdc.net,NBC
 HOST-SUFFIX,bravotv.com,NBC
 HOST-SUFFIX,cnbc.com,NBC
 HOST-SUFFIX,cnbcfm.com,NBC
+HOST-SUFFIX,dreamworks.com,NBC
 HOST-SUFFIX,eluniverso.com,NBC
 HOST-SUFFIX,eonline.com,NBC
+HOST-SUFFIX,focusfeatures.com,NBC
+HOST-SUFFIX,hayu.com,NBC
+HOST-SUFFIX,illumination.com,NBC
 HOST-SUFFIX,msnbc.com,NBC
 HOST-SUFFIX,nbc-sports.go-vip.net,NBC
 HOST-SUFFIX,nbc.co,NBC
 HOST-SUFFIX,nbc.com,NBC
 HOST-SUFFIX,nbcnews.com,NBC
+HOST-SUFFIX,nbcolympics.com,NBC
 HOST-SUFFIX,nbcsports.com,NBC
 HOST-SUFFIX,nbcsports.h-cdn.com,NBC
 HOST-SUFFIX,nbcudigitaladops.com,NBC
+HOST-SUFFIX,nbcumv.com,NBC
 HOST-SUFFIX,nbcuni.com,NBC
+HOST-SUFFIX,nbcunicareers.com,NBC
+HOST-SUFFIX,nbcuniversal.com,NBC
+HOST-SUFFIX,nbcuniversalprivacy.com,NBC
 HOST-SUFFIX,oxygen.com,NBC
 HOST-SUFFIX,peacocktv.com,NBC
 HOST-SUFFIX,s-nbcnews.com,NBC
 HOST-SUFFIX,syfy.com,NBC
 HOST-SUFFIX,telemundo.com,NBC
+HOST-SUFFIX,udxfpp.com,NBC
+HOST-SUFFIX,universalbeijingresort.com,NBC
+HOST-SUFFIX,universalhorrorunleashed.com,NBC
 HOST-SUFFIX,universalkids.com,NBC
+HOST-SUFFIX,universalkidsresort.com,NBC
+HOST-SUFFIX,universalorlando.com,NBC
+HOST-SUFFIX,universalpictures.co.uk,NBC
+HOST-SUFFIX,universalpictures.com,NBC
+HOST-SUFFIX,universalpicturesathome.com,NBC
+HOST-SUFFIX,universalpicturesinternational.com,NBC
+HOST-SUFFIX,universalproductsexperiences.com,NBC
+HOST-SUFFIX,universalstudioshollywood.com,NBC
+HOST-SUFFIX,universalukproject.co.uk,NBC
+HOST-SUFFIX,uphe.com,NBC
 HOST-SUFFIX,usanetwork.com,NBC
+HOST-SUFFIX,usj.co.jp,NBC

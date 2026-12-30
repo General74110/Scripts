@@ -1,14 +1,15 @@
 # NAME: Proxy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-26 04:16:32
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
+# UPDATED: 2026-12-30 08:49:15
 # DOMAIN: 9
+# DOMAIN-SUFFIX: 29757
 # DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 6850
+# USER-AGENT: 8
 # IP-CIDR: 96
 # IP-CIDR6: 4
-# USER-AGENT: 8
-# TOTAL: 6993
+# TOTAL: 29900
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,abema
@@ -35,6 +36,14 @@ DOMAIN-KEYWORD,twitter
 DOMAIN-KEYWORD,uk-live
 DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,youtube
+USER-AGENT,Duolingo*
+USER-AGENT,OneDrive*
+USER-AGENT,PayPal*
+USER-AGENT,Roam*
+USER-AGENT,WhatsApp*
+USER-AGENT,battleroyale*
+USER-AGENT,com.apple.trustd*
+USER-AGENT,hearthstone*
 IP-CIDR,1.201.0.0/24
 IP-CIDR,103.2.28.0/22
 IP-CIDR,103.246.56.0/22
@@ -135,11 +144,3 @@ IP-CIDR6,2001:67c:4e8::/48
 IP-CIDR6,2001:b28:f23d::/48
 IP-CIDR6,2001:b28:f23f::/48
 IP-CIDR6,2a0a:f280::/32
-USER-AGENT,Duolingo*
-USER-AGENT,OneDrive*
-USER-AGENT,PayPal*
-USER-AGENT,Roam*
-USER-AGENT,WhatsApp*
-USER-AGENT,battleroyale*
-USER-AGENT,com.apple.trustd*
-USER-AGENT,hearthstone*

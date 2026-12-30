@@ -1,9 +1,37 @@
 # NAME: DiabloIII
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:49
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/blizzard
+# UPDATED: 2026-12-30 08:49:08
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 16
 # IP-CIDR: 7
-# TOTAL: 7
+# TOTAL: 32
+HOST,blizzard.nefficient.co.kr,DiabloIII
+HOST,blizzcon-a.akamaihd.net,DiabloIII
+HOST,blzddist1-a.akamaihd.net,DiabloIII
+HOST,blzddistkr1-a.akamaihd.net,DiabloIII
+HOST,blzmedia-a.akamaihd.net,DiabloIII
+HOST,blznav.akamaized.net,DiabloIII
+HOST,bnetcmsus-a.akamaihd.net,DiabloIII
+HOST,bnetproduct-a.akamaihd.net,DiabloIII
+HOST,bnetshopus.akamaized.net,DiabloIII
+HOST-SUFFIX,battle.net,DiabloIII
+HOST-SUFFIX,blizzard.com,DiabloIII
+HOST-SUFFIX,blizzardgearstore.com,DiabloIII
+HOST-SUFFIX,blz-contentstack.com,DiabloIII
+HOST-SUFFIX,diablo.com,DiabloIII
+HOST-SUFFIX,diablo3.com,DiabloIII
+HOST-SUFFIX,diablo4.com,DiabloIII
+HOST-SUFFIX,diabloimmortal.com,DiabloIII
+HOST-SUFFIX,firesidegatherings.com,DiabloIII
+HOST-SUFFIX,heroesofthestorm.com,DiabloIII
+HOST-SUFFIX,playhearthstone.com,DiabloIII
+HOST-SUFFIX,playoverwatch.com,DiabloIII
+HOST-SUFFIX,playwarcraft3.com,DiabloIII
+HOST-SUFFIX,starcraft.com,DiabloIII
+HOST-SUFFIX,starcraft2.com,DiabloIII
+HOST-SUFFIX,worldofwarcraft.com,DiabloIII
 IP-CIDR,103.4.115.248/32,DiabloIII
 IP-CIDR,182.162.135.1/32,DiabloIII
 IP-CIDR,185.60.112.157/32,DiabloIII

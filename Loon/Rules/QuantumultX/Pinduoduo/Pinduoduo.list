@@ -1,9 +1,14 @@
 # NAME: Pinduoduo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
-# HOST-SUFFIX: 3
-# TOTAL: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/pinduoduo
+# UPDATED: 2026-12-30 08:49:14
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+HOST-SUFFIX,pddcdn.com,Pinduoduo
+HOST-SUFFIX,pddim.com,Pinduoduo
 HOST-SUFFIX,pddpic.com,Pinduoduo
+HOST-SUFFIX,pddugc.com,Pinduoduo
 HOST-SUFFIX,pinduoduo.com,Pinduoduo
+HOST-SUFFIX,pinduoduo.net,Pinduoduo
 HOST-SUFFIX,yangkeduo.com,Pinduoduo

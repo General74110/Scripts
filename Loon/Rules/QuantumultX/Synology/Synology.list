@@ -1,27 +1,29 @@
 # NAME: Synology
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:51
-# HOST: 1
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 17
-# TOTAL: 19
-HOST,d2f0395ykn6hxb.cloudfront.net,Synology
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/synology
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 20
+# DOMAIN-KEYWORD: 1
+# TOTAL: 21
 HOST-SUFFIX,diskstation.me,Synology
 HOST-SUFFIX,dscloud.biz,Synology
 HOST-SUFFIX,dscloud.me,Synology
 HOST-SUFFIX,dscloud.mobi,Synology
-HOST-SUFFIX,dsmunas.com,Synology
-HOST-SUFFIX,dsmunas.net,Synology
-HOST-SUFFIX,dsmunas.org,Synology
+HOST-SUFFIX,dsmynas.com,Synology
+HOST-SUFFIX,dsmynas.net,Synology
+HOST-SUFFIX,dsmynas.org,Synology
 HOST-SUFFIX,familyds.com,Synology
 HOST-SUFFIX,familyds.net,Synology
 HOST-SUFFIX,familyds.org,Synology
+HOST-SUFFIX,gofile.me,Synology
 HOST-SUFFIX,i234.me,Synology
-HOST-SUFFIX,myds.com,Synology
+HOST-SUFFIX,myds.me,Synology
+HOST-SUFFIX,quickconnect.cn,Synology
 HOST-SUFFIX,quickconnect.to,Synology
-HOST-SUFFIX,synodns.com,Synology
 HOST-SUFFIX,synology.cn,Synology
 HOST-SUFFIX,synology.com,Synology
 HOST-SUFFIX,synology.me,Synology
+HOST-SUFFIX,synologydownload.com,Synology
+HOST-SUFFIX,synologyupdate.com,Synology
 HOST-KEYWORD,synology,Synology

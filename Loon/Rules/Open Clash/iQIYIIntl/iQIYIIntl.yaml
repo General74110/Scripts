@@ -1,19 +1,16 @@
 # NAME: iQIYIIntl
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:24
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/iqiyi
+# UPDATED: 2026-12-30 08:49:16
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 5
-# IP-CIDR: 13
+# DOMAIN-SUFFIX: 24
 # PROCESS-NAME: 2
-# TOTAL: 21
+# IP-CIDR: 13
+# TOTAL: 40
 payload:
-  - DOMAIN,cache.video.iqiyi.com
-  - DOMAIN-SUFFIX,inter.iqiyi.com
-  - DOMAIN-SUFFIX,intl-rcd.iqiyi.com
-  - DOMAIN-SUFFIX,intl-subscription.iqiyi.com
-  - DOMAIN-SUFFIX,intl.iqiyi.com
-  - DOMAIN-SUFFIX,iq.com
+  - PROCESS-NAME,com.iqiyi.i18n
+  - PROCESS-NAME,com.iqiyi.i18n.tv
   - IP-CIDR,104.85.165.17/32
   - IP-CIDR,110.238.107.47/32
   - IP-CIDR,118.26.32.162/32
@@ -27,5 +24,3 @@ payload:
   - IP-CIDR,23.219.172.0/24
   - IP-CIDR,23.40.242.10/32
   - IP-CIDR,23.59.252.0/24
-  - PROCESS-NAME,com.iqiyi.i18n
-  - PROCESS-NAME,com.iqiyi.i18n.tv

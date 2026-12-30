@@ -1,11 +1,14 @@
 # NAME: AppleTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:11
-# HOST: 6
-# HOST-SUFFIX: 1
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/apple-tvplus
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 7
+# DOMAIN-SUFFIX: 1
 # USER-AGENT: 2
-# TOTAL: 9
+# PROCESS-NAME: 1
+# TOTAL: 11
+HOST,apple-tv-plus-press.apple.com,AppleTV
 HOST,hls-amt.itunes.apple.com,AppleTV
 HOST,hls.itunes.apple.com,AppleTV
 HOST,np-edge.itunes.apple.com,AppleTV

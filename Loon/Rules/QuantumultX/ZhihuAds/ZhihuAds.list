@@ -1,15 +1,23 @@
 # NAME: ZhihuAds
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:00:43
-# HOST: 3
-# IP-CIDR: 1
-# IP6-CIDR: 1
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/zhihu
+# UPDATED: 2026-12-30 08:49:16
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 6
 # USER-AGENT: 1
-# TOTAL: 6
+# IP-CIDR: 1
+# IP-CIDR6: 1
+# TOTAL: 12
 HOST,appcloud2.in.zhihu.com,ZhihuAds
 HOST,mqtt.zhihu.com,ZhihuAds
 HOST,sugar.zhihu.com,ZhihuAds
+HOST-SUFFIX,crash2.zhihu.com,ZhihuAds
+HOST-SUFFIX,laiyagushi.com,ZhihuAds
+HOST-SUFFIX,vzuu.com,ZhihuAds
+HOST-SUFFIX,zhihu-web-analytics.zhihu.com,ZhihuAds
+HOST-SUFFIX,zhihu.com,ZhihuAds
+HOST-SUFFIX,zhimg.com,ZhihuAds
 USER-AGENT,AVOS*,ZhihuAds
 IP-CIDR,118.89.204.198/32,ZhihuAds
 IP6-CIDR,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,ZhihuAds

@@ -1,9 +1,10 @@
 # NAME: BOC
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:31
-# HOST-SUFFIX: 22
-# TOTAL: 22
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/boc
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 20
+# TOTAL: 20
 HOST-SUFFIX,bank-of-china.com,BOC
 HOST-SUFFIX,bankofchina.com,BOC
 HOST-SUFFIX,boc.cn,BOC
@@ -15,7 +16,6 @@ HOST-SUFFIX,bocfullertonbank.com,BOC
 HOST-SUFFIX,bocgi.com,BOC
 HOST-SUFFIX,bocgins.com,BOC
 HOST-SUFFIX,bochk.com,BOC
-HOST-SUFFIX,bochkonline.com,BOC
 HOST-SUFFIX,bocichina.cn,BOC
 HOST-SUFFIX,bocichina.com,BOC
 HOST-SUFFIX,bocichina.com.cn,BOC
@@ -25,4 +25,3 @@ HOST-SUFFIX,bocifunds.com.cn,BOC
 HOST-SUFFIX,bocigroup.com,BOC
 HOST-SUFFIX,bocim.com,BOC
 HOST-SUFFIX,bocservices.com.cn,BOC
-HOST-SUFFIX,ftcwifi.com,BOC

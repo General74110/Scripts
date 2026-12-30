@@ -1,11 +1,21 @@
 # NAME: PChomeTW
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:51
-# HOST-SUFFIX: 5
-# TOTAL: 5
-HOST-SUFFIX,ecapi-pchome.cdn.hinet.net,PChomeTW
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/pchome
+# UPDATED: 2026-12-30 08:49:14
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 11
+# TOTAL: 13
+HOST,ecapi-pchome.cdn.hinet.net,PChomeTW
+HOST,pchomeonline.com.tw,PChomeTW
 HOST-SUFFIX,ecimg.tw,PChomeTW
 HOST-SUFFIX,pchome.com.tw,PChomeTW
+HOST-SUFFIX,pchomeec.tw,PChomeTW
+HOST-SUFFIX,pchomeonline.com.tw,PChomeTW
 HOST-SUFFIX,pchomepay.com.tw,PChomeTW
 HOST-SUFFIX,pcloud.tw,PChomeTW
+HOST-SUFFIX,pcstore.com.tw,PChomeTW
+HOST-SUFFIX,piapp.com.tw,PChomeTW
+HOST-SUFFIX,rakuya.com.tw,PChomeTW
+HOST-SUFFIX,tagapie.com.tw,PChomeTW
+HOST-SUFFIX,toget.com.tw,PChomeTW

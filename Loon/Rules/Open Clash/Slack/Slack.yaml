@@ -1,18 +1,8 @@
 # NAME: Slack
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/slack
+# UPDATED: 2026-12-30 08:49:15
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 payload:
-  - DOMAIN-SUFFIX,slack-core.com
-  - DOMAIN-SUFFIX,slack-edge.com
-  - DOMAIN-SUFFIX,slack-files.com
-  - DOMAIN-SUFFIX,slack-imgs.com
-  - DOMAIN-SUFFIX,slack-msgs.com
-  - DOMAIN-SUFFIX,slack-redir.net
-  - DOMAIN-SUFFIX,slack.com
-  - DOMAIN-SUFFIX,slackb.com
-  - DOMAIN-SUFFIX,slackcertified.com
-  - DOMAIN-SUFFIX,slackdemo.com
-  - DOMAIN-SUFFIX,slackhq.com

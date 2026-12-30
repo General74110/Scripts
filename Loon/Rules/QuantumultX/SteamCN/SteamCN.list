@@ -1,24 +1,81 @@
 # NAME: SteamCN
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST: 12
-# HOST-SUFFIX: 5
-# TOTAL: 17
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/steam
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 30
+# DOMAIN-SUFFIX: 43
+# TOTAL: 73
+HOST,a4e8s8k3.map2.ssl.hwcdn.net,SteamCN
+HOST,alibaba.cdn.steampipe.steamcontent.com,SteamCN
 HOST,csgo.wmsj.cn,SteamCN
 HOST,dl.steam.clngaa.com,SteamCN
 HOST,dl.steam.ksyna.com,SteamCN
 HOST,dota2.wmsj.cn,SteamCN
+HOST,f3b7q2p3.ssl.hwcdn.net,SteamCN
+HOST,lv.queniujq.cn,SteamCN
 HOST,st.dl.bscstorage.net,SteamCN
 HOST,st.dl.eccdnx.com,SteamCN
 HOST,st.dl.pinyuncloud.com,SteamCN
+HOST,steambroadcast.akamaized.net,SteamCN
+HOST,steamcdn-a.akamaihd.net,SteamCN
+HOST,steamcloudsweden.blob.core.windows.net,SteamCN
+HOST,steamcommunity-a.akamaihd.net,SteamCN
+HOST,steamcommunity-a.akamaihd.net.edgesuite.net,SteamCN
+HOST,steammobile.akamaized.net,SteamCN
+HOST,steampipe-kr.akamaized.net,SteamCN
+HOST,steampipe-partner.akamaized.net,SteamCN
+HOST,steampipe.akamaized.net,SteamCN
 HOST,steampipe.steamcontent.tnkjmec.com,SteamCN
 HOST,steampowered.com.8686c.com,SteamCN
 HOST,steamstatic.com.8686c.com,SteamCN
+HOST,steamstore-a.akamaihd.net,SteamCN
+HOST,steamugcquincy.blob.core.windows.net,SteamCN
+HOST,steamusercontent-a.akamaihd.net,SteamCN
+HOST,steamuserimages-a.akamaihd.net,SteamCN
+HOST,steamvideo-a.akamaihd.net,SteamCN
 HOST,wmsjsteam.com,SteamCN
 HOST,xz.pphimalayanrt.com,SteamCN
+HOST-SUFFIX,client-update.queniuqe.com,SteamCN
 HOST-SUFFIX,cm.steampowered.com,SteamCN
+HOST-SUFFIX,csgo.com.cn,SteamCN
+HOST-SUFFIX,csgo.wmsj.cn,SteamCN
+HOST-SUFFIX,dl.steam.clngaa.com,SteamCN
+HOST-SUFFIX,dota2.com,SteamCN
+HOST-SUFFIX,dota2.com.cn,SteamCN
+HOST-SUFFIX,dota2.wmsj.cn,SteamCN
+HOST-SUFFIX,edge.steam-dns.top.comcast.net,SteamCN
+HOST-SUFFIX,gstore.val.manlaxy.com,SteamCN
+HOST-SUFFIX,playartifact.com,SteamCN
+HOST-SUFFIX,s.team,SteamCN
+HOST-SUFFIX,st.dl.bscstorage.net,SteamCN
+HOST-SUFFIX,st.dl.eccdnx.com,SteamCN
+HOST-SUFFIX,st.dl.pinyuncloud.com,SteamCN
+HOST-SUFFIX,steam-api.com,SteamCN
+HOST-SUFFIX,steam-chat.com,SteamCN
+HOST-SUFFIX,steam.apac.qtlglb.com,SteamCN
+HOST-SUFFIX,steam.cdn.on.net,SteamCN
+HOST-SUFFIX,steam.cdn.orcon.net.nz,SteamCN
+HOST-SUFFIX,steam.cdn.slingshot.co.nz,SteamCN
+HOST-SUFFIX,steam.cdn.webra.ru,SteamCN
+HOST-SUFFIX,steam.eca.qtlglb.com,SteamCN
+HOST-SUFFIX,steam.naeu.qtlglb.com,SteamCN
+HOST-SUFFIX,steam.ru.qtlglb.com,SteamCN
+HOST-SUFFIX,steam.tv,SteamCN
 HOST-SUFFIX,steamchina.com,SteamCN
+HOST-SUFFIX,steamcommunity.com,SteamCN
+HOST-SUFFIX,steamconnecttest.com,SteamCN
 HOST-SUFFIX,steamcontent.com,SteamCN
+HOST-SUFFIX,steamdeck.com,SteamCN
+HOST-SUFFIX,steamgames.com,SteamCN
+HOST-SUFFIX,steamos.cloud,SteamCN
+HOST-SUFFIX,steampowered.com,SteamCN
+HOST-SUFFIX,steampowered.com.8686c.com,SteamCN
 HOST-SUFFIX,steamserver.net,SteamCN
+HOST-SUFFIX,steamstatic.com,SteamCN
+HOST-SUFFIX,steamstatic.com.8686c.com,SteamCN
 HOST-SUFFIX,steamusercontent.com,SteamCN
+HOST-SUFFIX,underlords.com,SteamCN
+HOST-SUFFIX,valve.net,SteamCN
+HOST-SUFFIX,valvesoftware.com,SteamCN
+HOST-SUFFIX,wmsjsteam.com,SteamCN

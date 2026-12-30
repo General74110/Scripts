@@ -32,27 +32,27 @@ HKOpenTV规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HKOpenTV/HKOpenTV.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/HKOpenTV/HKOpenTV.yaml
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/HKOpenTV/HKOpenTV.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/HKOpenTV/HKOpenTV.yaml
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HKOpenTV/HKOpenTV.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/HKOpenTV/HKOpenTV.yaml
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/HKOpenTV/HKOpenTV.yaml
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/HKOpenTV/HKOpenTV.yaml
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/HKOpenTV/HKOpenTV.yaml
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Open%20Clash/HKOpenTV/HKOpenTV.yaml
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/HKOpenTV/HKOpenTV.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/HKOpenTV/HKOpenTV.yaml
 
 ## 子规则/排除规则
 
@@ -74,3 +74,36 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类暂未找到仍在维护的等价上游，规则冻结在移植时的版本（2026-10-28），仅链接改指本仓库。找到上游后在 `.github/rules-sources.json` 里补上即可自动同步。
+
+### OpenClash / Mihomo 引用示例
+
+```yaml
+rule-providers:
+  HKOpenTV:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/HKOpenTV/HKOpenTV_Classical.yaml"
+    path: ./rule_provider/HKOpenTV_Classical.yaml
+    interval: 86400
+  HKOpenTV-Domain:
+    type: http
+    behavior: domain
+    format: yaml
+    url: "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Open%20Clash/HKOpenTV/HKOpenTV_Domain.yaml"
+    path: ./rule_provider/HKOpenTV_Domain.yaml
+    interval: 86400
+rules:
+  - RULE-SET,HKOpenTV,PROXY
+  - RULE-SET,HKOpenTV-Domain,PROXY
+```
+
+说明：LuCI 界面添加规则集时只能用 yaml 变体；`.list`/`.txt` 需在覆写脚本里显式写 `format: text`。`_Domain.txt` 的 `.` 前缀只匹配子域名，推荐用 `+.` 的 `_Domain.yaml`。Mihomo 不支持 USER-AGENT，本目录已剔除。
+
+<!-- rules-upstream:end -->

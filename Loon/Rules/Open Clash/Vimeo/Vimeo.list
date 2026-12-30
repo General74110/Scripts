@@ -1,9 +1,11 @@
 # NAME: Vimeo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:00
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/vimeo
+# UPDATED: 2026-12-30 08:49:15
 # DOMAIN-SUFFIX: 16
-# TOTAL: 16
+# DOMAIN-REGEX: 1
+# TOTAL: 17
 DOMAIN-SUFFIX,livestream.com
 DOMAIN-SUFFIX,vhx.tv
 DOMAIN-SUFFIX,vhxqa1.com
@@ -20,3 +22,4 @@ DOMAIN-SUFFIX,vimeocdn.com
 DOMAIN-SUFFIX,vimeogoods.com
 DOMAIN-SUFFIX,vimeoondemand.com
 DOMAIN-SUFFIX,vimeostatus.com
+DOMAIN-REGEX,^[0-9]+vod-adaptive\.akamaized\.net$

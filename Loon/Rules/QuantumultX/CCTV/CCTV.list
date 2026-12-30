@@ -1,11 +1,15 @@
 # NAME: CCTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:29
-# HOST-SUFFIX: 37
-# TOTAL: 37
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/cctv
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 47
+# TOTAL: 47
+HOST-SUFFIX,ad.cctv.com,CCTV
 HOST-SUFFIX,cctv.cn,CCTV
 HOST-SUFFIX,cctv.com,CCTV
+HOST-SUFFIX,cctv.com.cn,CCTV
+HOST-SUFFIX,cctv4g.com,CCTV
 HOST-SUFFIX,cctvlib.cn,CCTV
 HOST-SUFFIX,cctvlib.com.cn,CCTV
 HOST-SUFFIX,cctvlibrary.cn,CCTV
@@ -15,14 +19,18 @@ HOST-SUFFIX,cctvpro.cn,CCTV
 HOST-SUFFIX,cctvpro.com.cn,CCTV
 HOST-SUFFIX,chinaepg.cn,CCTV
 HOST-SUFFIX,chinalive.com,CCTV
+HOST-SUFFIX,chinaott.com,CCTV
 HOST-SUFFIX,citv.net.cn,CCTV
+HOST-SUFFIX,cmgadx.com,CCTV
 HOST-SUFFIX,cnms.net.cn,CCTV
 HOST-SUFFIX,cntv.cn,CCTV
 HOST-SUFFIX,cntv.com.cn,CCTV
 HOST-SUFFIX,cntvwb.cn,CCTV
+HOST-SUFFIX,cri.cn,CCTV
 HOST-SUFFIX,gjgbdszt.cn,CCTV
 HOST-SUFFIX,gjgbdszt.com.cn,CCTV
 HOST-SUFFIX,gjgbdszt.net.cn,CCTV
+HOST-SUFFIX,icntvcdn.com,CCTV
 HOST-SUFFIX,ipanda.cn,CCTV
 HOST-SUFFIX,ipanda.com,CCTV
 HOST-SUFFIX,ipanda.com.cn,CCTV
@@ -30,6 +38,7 @@ HOST-SUFFIX,ipanda.net,CCTV
 HOST-SUFFIX,livechina.cn,CCTV
 HOST-SUFFIX,livechina.com,CCTV
 HOST-SUFFIX,olympicchannelchina.cn,CCTV
+HOST-SUFFIX,ottcn.com,CCTV
 HOST-SUFFIX,tvcc.cn,CCTV
 HOST-SUFFIX,tvcc.com.cn,CCTV
 HOST-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.cn,CCTV
@@ -37,6 +46,8 @@ HOST-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s,CCTV
 HOST-SUFFIX,xn--fiq53l90et9fpncc7joo6apn8a.cn,CCTV
 HOST-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.cn,CCTV
 HOST-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s,CCTV
+HOST-SUFFIX,yangshipin.cn,CCTV
+HOST-SUFFIX,yspapp.cn,CCTV
 HOST-SUFFIX,zggbdszt.cn,CCTV
 HOST-SUFFIX,zggbdszt.com.cn,CCTV
 HOST-SUFFIX,zggbdszt.net.cn,CCTV

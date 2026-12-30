@@ -1,20 +1,77 @@
 # NAME: HBOUSA
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:41
-# HOST: 2
-# HOST-SUFFIX: 9
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/hbo
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 65
 # USER-AGENT: 1
-# TOTAL: 12
-HOST,telegraph.prd.api.discomax.com,HBOUSA
+# PROCESS-NAME: 1
+# TOTAL: 68
 HOST,wmff.warnermediacdn.com,HBOUSA
+HOST-SUFFIX,beforeigners.com,HBOUSA
+HOST-SUFFIX,brightline.tv,HBOUSA
 HOST-SUFFIX,cinemax.com,HBOUSA
 HOST-SUFFIX,discomax.com,HBOUSA
+HOST-SUFFIX,elpionero.es,HBOUSA
+HOST-SUFFIX,forthethrone.com,HBOUSA
 HOST-SUFFIX,h264.io,HBOUSA
+HOST-SUFFIX,hbo,HBOUSA
+HOST-SUFFIX,hbo-europe.com,HBOUSA
+HOST-SUFFIX,hbo.ba,HBOUSA
+HOST-SUFFIX,hbo.bg,HBOUSA
+HOST-SUFFIX,hbo.com,HBOUSA
+HOST-SUFFIX,hbo.com.c.footprint.net,HBOUSA
+HOST-SUFFIX,hbo.com.edgesuite.net,HBOUSA
+HOST-SUFFIX,hbo.cz,HBOUSA
+HOST-SUFFIX,hbo.eu,HBOUSA
+HOST-SUFFIX,hbo.hr,HBOUSA
+HOST-SUFFIX,hbo.hu,HBOUSA
+HOST-SUFFIX,hbo.map.fastly.net,HBOUSA
+HOST-SUFFIX,hbo.me,HBOUSA
+HOST-SUFFIX,hbo.mk,HBOUSA
+HOST-SUFFIX,hbo.pl,HBOUSA
+HOST-SUFFIX,hbo.ro,HBOUSA
+HOST-SUFFIX,hbo.rs,HBOUSA
+HOST-SUFFIX,hbo.sk,HBOUSA
+HOST-SUFFIX,hboaccess.com,HBOUSA
+HOST-SUFFIX,hboarchives.com,HBOUSA
+HOST-SUFFIX,hboasia.com,HBOUSA
+HOST-SUFFIX,hboenterprises.com,HBOUSA
+HOST-SUFFIX,hboespana.com,HBOUSA
+HOST-SUFFIX,hbogo.co.th,HBOUSA
+HOST-SUFFIX,hbogo.com,HBOUSA
+HOST-SUFFIX,hbogo.cz,HBOUSA
+HOST-SUFFIX,hbogo.eu,HBOUSA
+HOST-SUFFIX,hbogo.hu,HBOUSA
+HOST-SUFFIX,hbogo.sk,HBOUSA
+HOST-SUFFIX,hbogoasia.com,HBOUSA
+HOST-SUFFIX,hbogoasia.hk,HBOUSA
+HOST-SUFFIX,hbogoasia.id,HBOUSA
+HOST-SUFFIX,hbogoasia.my,HBOUSA
+HOST-SUFFIX,hbogoasia.ph,HBOUSA
+HOST-SUFFIX,hbogoasia.sg,HBOUSA
+HOST-SUFFIX,hbogoasia.tw,HBOUSA
+HOST-SUFFIX,hboinflight.com,HBOUSA
+HOST-SUFFIX,hbolacontent.net,HBOUSA
+HOST-SUFFIX,hbolaunchpad.com,HBOUSA
+HOST-SUFFIX,hbomailman.com,HBOUSA
+HOST-SUFFIX,hbomax-images.warnermediacdn.com,HBOUSA
 HOST-SUFFIX,hbomax.com,HBOUSA
+HOST-SUFFIX,hbomax.eu,HBOUSA
 HOST-SUFFIX,hbomaxcdn.com,HBOUSA
 HOST-SUFFIX,hbomaxdash.s.llnwi.net,HBOUSA
+HOST-SUFFIX,hbomediarelations.com,HBOUSA
+HOST-SUFFIX,hbonordic.com,HBOUSA
+HOST-SUFFIX,hbonordic.tv,HBOUSA
 HOST-SUFFIX,hbonow.com,HBOUSA
+HOST-SUFFIX,hboportugal.com,HBOUSA
+HOST-SUFFIX,hboprod.com,HBOUSA
+HOST-SUFFIX,hbospain.com,HBOUSA
+HOST-SUFFIX,hbotvsales.com,HBOUSA
+HOST-SUFFIX,homebox.com,HBOUSA
+HOST-SUFFIX,homeboxoffice.com,HBOUSA
 HOST-SUFFIX,max.com,HBOUSA
 HOST-SUFFIX,maxgo.com,HBOUSA
+HOST-SUFFIX,redbyhbo.com,HBOUSA
 USER-AGENT,HBOMAX*,HBOUSA

@@ -1,26 +1,36 @@
 # NAME: PrimeVideo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:50
-# HOST: 9
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 6
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/primevideo
+# UPDATED: 2026-12-30 08:49:14
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 14
+# DOMAIN-KEYWORD: 1
 # USER-AGENT: 2
-# TOTAL: 18
-HOST,atv-ps.amazon.com,PrimeVideo
-HOST,avodmp4s3ww-a.akamaihd.net,PrimeVideo
+# TOTAL: 27
 HOST,d1v5ir2lpwr8os.cloudfront.net,PrimeVideo
 HOST,d22qjgkvxw22r6.cloudfront.net,PrimeVideo
 HOST,d25xi40x97liuc.cloudfront.net,PrimeVideo
 HOST,d27xxe7juh1us6.cloudfront.net,PrimeVideo
 HOST,dmqdd6hw24ucf.cloudfront.net,PrimeVideo
-HOST,fls-na.amazon.com,PrimeVideo
-HOST,www.amazon.com,PrimeVideo
+HOST,images-eu.ssl-images-amazon.com,PrimeVideo
+HOST,images-fe.ssl-images-amazon.com,PrimeVideo
+HOST,images-na.ssl-images-amazon.com,PrimeVideo
+HOST,msh.amazon.co.uk,PrimeVideo
+HOST,static.siege-amazon.com,PrimeVideo
 HOST-SUFFIX,aiv-cdn.net,PrimeVideo
-HOST-SUFFIX,aiv-delivery.net,PrimeVideo
+HOST-SUFFIX,amazonprimevideo.cn,PrimeVideo
+HOST-SUFFIX,amazonprimevideo.com.cn,PrimeVideo
+HOST-SUFFIX,amazonprimevideos.com,PrimeVideo
+HOST-SUFFIX,amazonvideo.cc,PrimeVideo
 HOST-SUFFIX,amazonvideo.com,PrimeVideo
-HOST-SUFFIX,media-amazon.com,PrimeVideo
+HOST-SUFFIX,prime-video.com,PrimeVideo
+HOST-SUFFIX,primevideo.cc,PrimeVideo
 HOST-SUFFIX,primevideo.com,PrimeVideo
+HOST-SUFFIX,primevideo.info,PrimeVideo
+HOST-SUFFIX,primevideo.org,PrimeVideo
+HOST-SUFFIX,primevideo.tv,PrimeVideo
+HOST-SUFFIX,prod.service.minerva.devices.a2z.com,PrimeVideo
 HOST-SUFFIX,pv-cdn.net,PrimeVideo
 HOST-KEYWORD,avoddashs,PrimeVideo
 USER-AGENT,InstantVideo.US*,PrimeVideo

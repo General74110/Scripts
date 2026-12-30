@@ -1,9 +1,10 @@
 # NAME: 58TongCheng
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:30
-# HOST-SUFFIX: 61
-# TOTAL: 61
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/58tongcheng
+# UPDATED: 2026-12-30 08:48:48
+# DOMAIN-SUFFIX: 47
+# TOTAL: 47
 HOST-SUFFIX,58.com,58TongCheng
 HOST-SUFFIX,58.com.cn,58TongCheng
 HOST-SUFFIX,5858.com,58TongCheng
@@ -16,52 +17,38 @@ HOST-SUFFIX,58corp.com,58TongCheng
 HOST-SUFFIX,58dns.org,58TongCheng
 HOST-SUFFIX,58ganji-corp.com,58TongCheng
 HOST-SUFFIX,58ganji.com,58TongCheng
-HOST-SUFFIX,58img.com.cn,58TongCheng
 HOST-SUFFIX,58lovepet.com,58TongCheng
-HOST-SUFFIX,58peilian.com,58TongCheng
-HOST-SUFFIX,58shangban.com,58TongCheng
-HOST-SUFFIX,58supin.com,58TongCheng
 HOST-SUFFIX,58uxd.com,58TongCheng
 HOST-SUFFIX,58v5.cn,58TongCheng
+HOST-SUFFIX,58wos.com.cn,58TongCheng
 HOST-SUFFIX,58xinghuo.cn,58TongCheng
 HOST-SUFFIX,58xinghuo.com,58TongCheng
 HOST-SUFFIX,58xueche.com,58TongCheng
+HOST-SUFFIX,ajkimg.com,58TongCheng
 HOST-SUFFIX,anjuke.com,58TongCheng
 HOST-SUFFIX,anjukestatic.com,58TongCheng
-HOST-SUFFIX,bangbang.com,58TongCheng
-HOST-SUFFIX,boxiaole.com,58TongCheng
-HOST-SUFFIX,caihongjia.com,58TongCheng
-HOST-SUFFIX,canbaojin.com,58TongCheng
 HOST-SUFFIX,chinahr.com,58TongCheng
 HOST-SUFFIX,chrstatic.com,58TongCheng
-HOST-SUFFIX,cnmo-img.com.cn,58TongCheng
-HOST-SUFFIX,cnmo.com,58TongCheng
-HOST-SUFFIX,daojia-inc.com,58TongCheng
 HOST-SUFFIX,daojia.com,58TongCheng
-HOST-SUFFIX,daojialianmeng.com,58TongCheng
-HOST-SUFFIX,ddimg.net,58TongCheng
 HOST-SUFFIX,diandao.org,58TongCheng
-HOST-SUFFIX,dj.tc,58TongCheng
-HOST-SUFFIX,djcdn.com.cn,58TongCheng
-HOST-SUFFIX,djtest.cn,58TongCheng
-HOST-SUFFIX,fang.com,58TongCheng
 HOST-SUFFIX,ganji.com,58TongCheng
 HOST-SUFFIX,ganjistatic1.com,58TongCheng
-HOST-SUFFIX,jiaoyibao.com,58TongCheng
 HOST-SUFFIX,jxedt.com,58TongCheng
 HOST-SUFFIX,jxksw.net,58TongCheng
-HOST-SUFFIX,kuche.com,58TongCheng
-HOST-SUFFIX,m91.com.cn,58TongCheng
-HOST-SUFFIX,nidiandaojia.com,58TongCheng
-HOST-SUFFIX,rescdn.cn,58TongCheng
+HOST-SUFFIX,kaoshibao.com,58TongCheng
+HOST-SUFFIX,kgdc.cn,58TongCheng
+HOST-SUFFIX,kgtest.cn,58TongCheng
+HOST-SUFFIX,qpmcn.com,58TongCheng
 HOST-SUFFIX,roomeet.cn,58TongCheng
-HOST-SUFFIX,sofun.com,58TongCheng
-HOST-SUFFIX,soufunimg.com,58TongCheng
-HOST-SUFFIX,wubashangban.com,58TongCheng
-HOST-SUFFIX,xgo.com.cn,58TongCheng
+HOST-SUFFIX,xgo-img.com.cn,58TongCheng
 HOST-SUFFIX,xinchong.com,58TongCheng
-HOST-SUFFIX,yirenjiankang.cn,58TongCheng
-HOST-SUFFIX,zhuan-zhuan.cn,58TongCheng
+HOST-SUFFIX,xueche.com,58TongCheng
+HOST-SUFFIX,zaixiankaoshi.com,58TongCheng
+HOST-SUFFIX,zhaoliangji.com,58TongCheng
+HOST-SUFFIX,zhaoliangjipc.com,58TongCheng
 HOST-SUFFIX,zhuancorp.com,58TongCheng
+HOST-SUFFIX,zhuaninc.com,58TongCheng
+HOST-SUFFIX,zhuanspirit.cn,58TongCheng
 HOST-SUFFIX,zhuanspirit.com,58TongCheng
+HOST-SUFFIX,zhuanstatic.com,58TongCheng
 HOST-SUFFIX,zhuanzhuan.com,58TongCheng

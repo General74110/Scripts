@@ -1,17 +1,16 @@
 # NAME: GoogleDrive
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:10
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 4
-# PROCESS-NAME: 1
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/google
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 262
+# DOMAIN-SUFFIX: 896
+# DOMAIN-REGEX: 2
 # USER-AGENT: 3
-# TOTAL: 9
-DOMAIN,www.googleapis.com
-DOMAIN-SUFFIX,docs.google.com
-DOMAIN-SUFFIX,drive.google.com
-DOMAIN-SUFFIX,googledrive.com
-DOMAIN-SUFFIX,googleusercontent.com
+# PROCESS-NAME: 1
+# TOTAL: 1164
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
 USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*
 USER-AGENT,*com.google.Drive*
 USER-AGENT,Google.Drive*

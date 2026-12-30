@@ -1,19 +1,14 @@
 # NAME: Douyu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:30
-# HOST-SUFFIX: 13
-# TOTAL: 13
-HOST-SUFFIX,bytefcdnrd.com,Douyu
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/douyu
+# UPDATED: 2026-12-30 08:49:09
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
 HOST-SUFFIX,douyu.com,Douyu
 HOST-SUFFIX,douyu.tv,Douyu
-HOST-SUFFIX,douyuba.cn,Douyu
 HOST-SUFFIX,douyucdn.cn,Douyu
 HOST-SUFFIX,douyucdn2.cn,Douyu
-HOST-SUFFIX,douyupcdn.cn,Douyu
 HOST-SUFFIX,douyuscdn.com,Douyu
 HOST-SUFFIX,douyutv.com,Douyu
-HOST-SUFFIX,doyonoc.com,Douyu
 HOST-SUFFIX,edgesrv.com,Douyu
-HOST-SUFFIX,guguyuyin.com,Douyu
-HOST-SUFFIX,oywtv.com,Douyu

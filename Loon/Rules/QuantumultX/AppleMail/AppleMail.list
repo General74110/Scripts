@@ -1,8 +1,65 @@
 # NAME: AppleMail
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:11
-# HOST-SUFFIX: 2
-# TOTAL: 2
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/icloud
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 58
+# TOTAL: 58
+HOST-SUFFIX,apple-icloud.cn,AppleMail
+HOST-SUFFIX,appleicloud.cn,AppleMail
+HOST-SUFFIX,applemx-icloud.com,AppleMail
+HOST-SUFFIX,icloud-apple.cn,AppleMail
+HOST-SUFFIX,icloud-content.com,AppleMail
+HOST-SUFFIX,icloud-content.com.cn,AppleMail
+HOST-SUFFIX,icloud-isupport.com,AppleMail
+HOST-SUFFIX,icloud-sandbox.com,AppleMail
+HOST-SUFFIX,icloud.ch,AppleMail
+HOST-SUFFIX,icloud.com,AppleMail
+HOST-SUFFIX,icloud.com.akadns.net,AppleMail
+HOST-SUFFIX,icloud.com.cn,AppleMail
+HOST-SUFFIX,icloud.com.edgekey.net,AppleMail
+HOST-SUFFIX,icloud.de,AppleMail
+HOST-SUFFIX,icloud.ee,AppleMail
+HOST-SUFFIX,icloud.fi,AppleMail
+HOST-SUFFIX,icloud.fr,AppleMail
+HOST-SUFFIX,icloud.hu,AppleMail
+HOST-SUFFIX,icloud.ie,AppleMail
+HOST-SUFFIX,icloud.is,AppleMail
+HOST-SUFFIX,icloud.jp,AppleMail
+HOST-SUFFIX,icloud.lv,AppleMail
+HOST-SUFFIX,icloud.net.cn,AppleMail
+HOST-SUFFIX,icloud.om,AppleMail
+HOST-SUFFIX,icloud.org,AppleMail
+HOST-SUFFIX,icloud.pt,AppleMail
+HOST-SUFFIX,icloud.ro,AppleMail
+HOST-SUFFIX,icloud.se,AppleMail
+HOST-SUFFIX,icloud.si,AppleMail
+HOST-SUFFIX,icloud.sk,AppleMail
+HOST-SUFFIX,icloud.vn,AppleMail
+HOST-SUFFIX,icloudads.net,AppleMail
+HOST-SUFFIX,icloudapple.cn,AppleMail
+HOST-SUFFIX,icloudbox.net,AppleMail
+HOST-SUFFIX,icloudbrowser.net,AppleMail
+HOST-SUFFIX,icloude.com,AppleMail
+HOST-SUFFIX,icloudhome.com,AppleMail
+HOST-SUFFIX,icloudmail.net,AppleMail
+HOST-SUFFIX,icloudmusic.net,AppleMail
+HOST-SUFFIX,icloudnet.net,AppleMail
+HOST-SUFFIX,icloudo.com,AppleMail
+HOST-SUFFIX,icloudo.de,AppleMail
+HOST-SUFFIX,icloudo.net,AppleMail
+HOST-SUFFIX,icloudos.de,AppleMail
+HOST-SUFFIX,icloudos.net,AppleMail
+HOST-SUFFIX,icloudpay.net,AppleMail
+HOST-SUFFIX,icloudsecure.net,AppleMail
+HOST-SUFFIX,icloudsetup.com,AppleMail
+HOST-SUFFIX,ios-icloud.com,AppleMail
 HOST-SUFFIX,mail.icloud.com.cn,AppleMail
 HOST-SUFFIX,mail.me.com,AppleMail
+HOST-SUFFIX,mask-api.icloud.com,AppleMail
+HOST-SUFFIX,mask-h2.icloud.com,AppleMail
+HOST-SUFFIX,mask.icloud.com,AppleMail
+HOST-SUFFIX,me.com,AppleMail
+HOST-SUFFIX,myicloud.net,AppleMail
+HOST-SUFFIX,mylcloud.net,AppleMail
+HOST-SUFFIX,wwwicloud.com,AppleMail

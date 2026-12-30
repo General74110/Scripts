@@ -1,14 +1,17 @@
 # NAME: PikPak
-# AUTHOR: tugepaopao
-# REPO: https://github.com/tugepaopao/Image-Storage
-# UPDATED: 2025-06-06 09:18:50
-# DOMAIN-KEYWORD: 1
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/pikpak
+# UPDATED: 2026-12-30 08:49:14
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 6
-# TOTAL: 7
-DOMAIN-SUFFIX,dlandroid.rcv.sandai.net
-DOMAIN-SUFFIX,hub5idx.v6.shub.sandai.net
-DOMAIN-SUFFIX,hub5pn.wap.sandai.net
-DOMAIN-SUFFIX,hub5pnc.sandai.net
-DOMAIN-SUFFIX,hub5pr.v6.phub.sandai.net
-DOMAIN-SUFFIX,hubciddata.sandai.net
+# DOMAIN-KEYWORD: 1
+# TOTAL: 8
+DOMAIN,o4504926511693824.ingest.sentry.io
+DOMAIN-SUFFIX,mypikpak.com
+DOMAIN-SUFFIX,mypikpak.net
+DOMAIN-SUFFIX,pickpackapp.com
+DOMAIN-SUFFIX,pikpak.io
+DOMAIN-SUFFIX,pikpak.me
+DOMAIN-SUFFIX,pikpakdrive.com
 DOMAIN-KEYWORD,mypikpak

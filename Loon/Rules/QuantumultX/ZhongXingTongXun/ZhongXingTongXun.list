@@ -1,26 +1,14 @@
 # NAME: ZhongXingTongXun
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:54
-# HOST-SUFFIX: 20
-# TOTAL: 20
-HOST-SUFFIX,3gcare.cn,ZhongXingTongXun
-HOST-SUFFIX,nubia.cc,ZhongXingTongXun
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/zte
+# UPDATED: 2026-12-30 08:49:16
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
 HOST-SUFFIX,nubia.cn,ZhongXingTongXun
 HOST-SUFFIX,nubia.com,ZhongXingTongXun
-HOST-SUFFIX,nubia.com.cn,ZhongXingTongXun
-HOST-SUFFIX,nubia.mobi,ZhongXingTongXun
-HOST-SUFFIX,nubia.net.cn,ZhongXingTongXun
 HOST-SUFFIX,redmagic.com,ZhongXingTongXun
-HOST-SUFFIX,shouhubao.com.cn,ZhongXingTongXun
 HOST-SUFFIX,zte.com.cn,ZhongXingTongXun
-HOST-SUFFIX,zte.net,ZhongXingTongXun
-HOST-SUFFIX,ztedevice.com,ZhongXingTongXun
-HOST-SUFFIX,ztedevice.com.cn,ZhongXingTongXun
 HOST-SUFFIX,ztedevices.com,ZhongXingTongXun
-HOST-SUFFIX,ztehotel.com,ZhongXingTongXun
-HOST-SUFFIX,ztehotel.com.cn,ZhongXingTongXun
-HOST-SUFFIX,ztehotel.net,ZhongXingTongXun
 HOST-SUFFIX,ztemall.com,ZhongXingTongXun
 HOST-SUFFIX,ztems.com,ZhongXingTongXun
-HOST-SUFFIX,zxingyun.com,ZhongXingTongXun

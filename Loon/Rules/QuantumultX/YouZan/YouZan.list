@@ -1,9 +1,14 @@
 # NAME: YouZan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:40
-# HOST-SUFFIX: 3
-# TOTAL: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/youzan
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+HOST-SUFFIX,daogou.ai,YouZan
+HOST-SUFFIX,koudaitong.com,YouZan
+HOST-SUFFIX,quntuantuan.cn,YouZan
+HOST-SUFFIX,xinlingshou.com,YouZan
 HOST-SUFFIX,youzan.com,YouZan
 HOST-SUFFIX,youzanyun.com,YouZan
 HOST-SUFFIX,yzcdn.cn,YouZan

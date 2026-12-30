@@ -1,12 +1,11 @@
 # NAME: ABC
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:31
-# HOST-SUFFIX: 6
-# TOTAL: 6
-HOST-SUFFIX,95599.cn,ABC
-HOST-SUFFIX,abchina.com,ABC
-HOST-SUFFIX,bscabank.com,ABC
-HOST-SUFFIX,openaboc.cn,ABC
-HOST-SUFFIX,openaboc.com,ABC
-HOST-SUFFIX,openaboc.com.cn,ABC
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/abc
+# UPDATED: 2026-12-30 08:48:48
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+HOST-SUFFIX,abc-studios.com,ABC
+HOST-SUFFIX,abc.com,ABC
+HOST-SUFFIX,abcnews.com,ABC
+HOST-SUFFIX,edgedatg.com,ABC

@@ -1,19 +1,49 @@
 # NAME: Twitch
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:48
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 8
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/twitch
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 27
+# DOMAIN-SUFFIX: 8
+# DOMAIN-KEYWORD: 1
+# PROCESS-NAME: 1
 # IP-CIDR: 11
-# IP6-CIDR: 1
-# TOTAL: 21
+# IP-CIDR6: 1
+# TOTAL: 49
+HOST,d1g1f25tn8m2e6.cloudfront.net,Twitch
+HOST,d1m7jfoe9zdc1j.cloudfront.net,Twitch
+HOST,d1mhjrowxxagfy.cloudfront.net,Twitch
+HOST,d1ndex63qxojbr.cloudfront.net,Twitch
+HOST,d1oca24q5dwo6d.cloudfront.net,Twitch
+HOST,d1w2poirtb3as9.cloudfront.net,Twitch
+HOST,d1xhnb4ptk05mw.cloudfront.net,Twitch
+HOST,d1ymi26ma8va5x.cloudfront.net,Twitch
+HOST,d2aba1wr3818hz.cloudfront.net,Twitch
+HOST,d2dylwb3shzel1.cloudfront.net,Twitch
+HOST,d2e2de1etea730.cloudfront.net,Twitch
+HOST,d2nvs31859zcd8.cloudfront.net,Twitch
+HOST,d2um2qdswy1tb0.cloudfront.net,Twitch
+HOST,d2vjef5jvl6bfs.cloudfront.net,Twitch
+HOST,d2xmjdvx03ij56.cloudfront.net,Twitch
+HOST,d36nr0u3xmc4mm.cloudfront.net,Twitch
+HOST,d3aqoihi2n8ty8.cloudfront.net,Twitch
+HOST,d3c27h4odz752x.cloudfront.net,Twitch
+HOST,d3stzm2eumvgb4.cloudfront.net,Twitch
+HOST,d3vd9lfkzbru3h.cloudfront.net,Twitch
+HOST,d6d4ismr40iw.cloudfront.net,Twitch
+HOST,d6tizftlrpuof.cloudfront.net,Twitch
+HOST,ddacn6pr5v0tl.cloudfront.net,Twitch
+HOST,dgeft87wbj63p.cloudfront.net,Twitch
+HOST,dqrpb9wgowsf5.cloudfront.net,Twitch
+HOST,ds0h3roq6wcgc.cloudfront.net,Twitch
+HOST,dykkng5hnh52u.cloudfront.net,Twitch
 HOST-SUFFIX,ext-twitch.tv,Twitch
 HOST-SUFFIX,jtvnw.net,Twitch
 HOST-SUFFIX,live-video.net,Twitch
 HOST-SUFFIX,ttvnw.net,Twitch
-HOST-SUFFIX,twitch-ext.rootonline.de,Twitch
 HOST-SUFFIX,twitch.tv,Twitch
 HOST-SUFFIX,twitchcdn.net,Twitch
+HOST-SUFFIX,twitchcon.com,Twitch
 HOST-SUFFIX,twitchsvc.net,Twitch
 HOST-KEYWORD,ttvnw,Twitch
 IP-CIDR,103.53.48.0/23,Twitch

@@ -1,19 +1,15 @@
 # NAME: Intel
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:44
-# HOST-SUFFIX: 261
-# TOTAL: 261
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/intel
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 287
+# TOTAL: 287
 HOST-SUFFIX,01.org,Intel
 HOST-SUFFIX,acpica.com,Intel
+HOST-SUFFIX,altera.co.jp,Intel
 HOST-SUFFIX,altera.com,Intel
 HOST-SUFFIX,alteraforum.com,Intel
-HOST-SUFFIX,alteraforums.com,Intel
-HOST-SUFFIX,alteraforums.net,Intel
-HOST-SUFFIX,alterauserforum.com,Intel
-HOST-SUFFIX,alterauserforum.net,Intel
-HOST-SUFFIX,alterauserforums.com,Intel
-HOST-SUFFIX,alterauserforums.net,Intel
 HOST-SUFFIX,barefootnetworks.com,Intel
 HOST-SUFFIX,buyaltera.com,Intel
 HOST-SUFFIX,celeron.com,Intel
@@ -23,22 +19,26 @@ HOST-SUFFIX,centrino.net,Intel
 HOST-SUFFIX,chips.com,Intel
 HOST-SUFFIX,cilk.com,Intel
 HOST-SUFFIX,cilk.net,Intel
-HOST-SUFFIX,clearlinux.cn,Intel
 HOST-SUFFIX,clearlinux.org,Intel
 HOST-SUFFIX,cloudinsights.com,Intel
 HOST-SUFFIX,clusterconnection.com,Intel
+HOST-SUFFIX,comm-verse.com,Intel
 HOST-SUFFIX,coreduo.com,Intel
 HOST-SUFFIX,coreextreme.com,Intel
 HOST-SUFFIX,crosswalk-project.com,Intel
 HOST-SUFFIX,crosswalk-project.net,Intel
+HOST-SUFFIX,dml-lang.org,Intel
 HOST-SUFFIX,doceapower.com,Intel
 HOST-SUFFIX,easic.com,Intel
 HOST-SUFFIX,enpirion.com,Intel
 HOST-SUFFIX,exascale-tech.com,Intel
 HOST-SUFFIX,exploreintel.com,Intel
 HOST-SUFFIX,gordonmoore.com,Intel
+HOST-SUFFIX,granulate.io,Intel
+HOST-SUFFIX,hackharassment.com,Intel
 HOST-SUFFIX,hyperscan.io,Intel
 HOST-SUFFIX,insidefilms.com,Intel
+HOST-SUFFIX,insight.tech,Intel
 HOST-SUFFIX,intc.com,Intel
 HOST-SUFFIX,intel-research.net,Intel
 HOST-SUFFIX,intel-university-collaboration.net,Intel
@@ -64,6 +64,7 @@ HOST-SUFFIX,intel.ch,Intel
 HOST-SUFFIX,intel.cl,Intel
 HOST-SUFFIX,intel.cm,Intel
 HOST-SUFFIX,intel.cn,Intel
+HOST-SUFFIX,intel.co,Intel
 HOST-SUFFIX,intel.co.ae,Intel
 HOST-SUFFIX,intel.co.cr,Intel
 HOST-SUFFIX,intel.co.id,Intel
@@ -96,6 +97,7 @@ HOST-SUFFIX,intel.cr,Intel
 HOST-SUFFIX,intel.cu,Intel
 HOST-SUFFIX,intel.cz,Intel
 HOST-SUFFIX,intel.de,Intel
+HOST-SUFFIX,intel.dev,Intel
 HOST-SUFFIX,intel.dk,Intel
 HOST-SUFFIX,intel.dz,Intel
 HOST-SUFFIX,intel.ec,Intel
@@ -108,6 +110,7 @@ HOST-SUFFIX,intel.fr,Intel
 HOST-SUFFIX,intel.ga,Intel
 HOST-SUFFIX,intel.gd,Intel
 HOST-SUFFIX,intel.ge,Intel
+HOST-SUFFIX,intel.gg,Intel
 HOST-SUFFIX,intel.gl,Intel
 HOST-SUFFIX,intel.gm,Intel
 HOST-SUFFIX,intel.gr,Intel
@@ -118,6 +121,7 @@ HOST-SUFFIX,intel.hk,Intel
 HOST-SUFFIX,intel.hn,Intel
 HOST-SUFFIX,intel.ht,Intel
 HOST-SUFFIX,intel.hu,Intel
+HOST-SUFFIX,intel.id,Intel
 HOST-SUFFIX,intel.ie,Intel
 HOST-SUFFIX,intel.in,Intel
 HOST-SUFFIX,intel.io,Intel
@@ -207,11 +211,12 @@ HOST-SUFFIX,intellinuxgraphics.com,Intel
 HOST-SUFFIX,intellinuxgraphics.net,Intel
 HOST-SUFFIX,intellinuxwireless.net,Intel
 HOST-SUFFIX,intelnervana.com,Intel
-HOST-SUFFIX,intelnet.component,Intel
 HOST-SUFFIX,intelplay.com,Intel
 HOST-SUFFIX,intelquark.com,Intel
 HOST-SUFFIX,intelrealsense.cn,Intel
 HOST-SUFFIX,intelrealsense.com,Intel
+HOST-SUFFIX,intelrealsense.net,Intel
+HOST-SUFFIX,intelreimbursement.com,Intel
 HOST-SUFFIX,intelrxt.com,Intel
 HOST-SUFFIX,intelsalestraining.com,Intel
 HOST-SUFFIX,intelsecurity.com,Intel
@@ -225,8 +230,10 @@ HOST-SUFFIX,latencytop.com,Intel
 HOST-SUFFIX,lookinside.com,Intel
 HOST-SUFFIX,makebettercode.com,Intel
 HOST-SUFFIX,makesenseofdata.com,Intel
+HOST-SUFFIX,meccontroller.com,Intel
 HOST-SUFFIX,movidius.com,Intel
 HOST-SUFFIX,movidius.net,Intel
+HOST-SUFFIX,movidius.org,Intel
 HOST-SUFFIX,nervanasys.com,Intel
 HOST-SUFFIX,nevex.com,Intel
 HOST-SUFFIX,nextgenerationcenter.com,Intel
@@ -235,30 +242,50 @@ HOST-SUFFIX,niosii.net,Intel
 HOST-SUFFIX,omekinteractive.com,Intel
 HOST-SUFFIX,omnitek.tv,Intel
 HOST-SUFFIX,oneapi.com,Intel
+HOST-SUFFIX,oneapi.io,Intel
 HOST-SUFFIX,openamt.com,Intel
+HOST-SUFFIX,opencas.io,Intel
 HOST-SUFFIX,opendroneid.org,Intel
+HOST-SUFFIX,openvino.ai,Intel
 HOST-SUFFIX,openvinotoolkit.org,Intel
 HOST-SUFFIX,optanedifference.com,Intel
 HOST-SUFFIX,ospray.net,Intel
 HOST-SUFFIX,ospray.org,Intel
+HOST-SUFFIX,passwordday.org,Intel
 HOST-SUFFIX,pc.com,Intel
 HOST-SUFFIX,pentium.com,Intel
 HOST-SUFFIX,pentium.net,Intel
 HOST-SUFFIX,pintool.com,Intel
+HOST-SUFFIX,pmem.org,Intel
+HOST-SUFFIX,pmem.us,Intel
 HOST-SUFFIX,poweredbyintel.com,Intel
-HOST-SUFFIX,qualtrics.com,Intel
+HOST-SUFFIX,projectcircuitbreaker.com,Intel
 HOST-SUFFIX,reconinstruments.com,Intel
 HOST-SUFFIX,reconjet.com,Intel
+HOST-SUFFIX,renderingtoolkit.org,Intel
 HOST-SUFFIX,researchintel.com,Intel
 HOST-SUFFIX,saffrontech.com,Intel
 HOST-SUFFIX,sensorynetworks.com,Intel
+HOST-SUFFIX,sigopt.com,Intel
+HOST-SUFFIX,silicon-mobility.com,Intel
+HOST-SUFFIX,siliconmobility.com,Intel
 HOST-SUFFIX,siport.com,Intel
 HOST-SUFFIX,smart-edge.com,Intel
+HOST-SUFFIX,smart-edge.info,Intel
+HOST-SUFFIX,smart-edge.io,Intel
+HOST-SUFFIX,smart-edge.net,Intel
+HOST-SUFFIX,smart-edge.org,Intel
+HOST-SUFFIX,smart-edge.systems,Intel
+HOST-SUFFIX,smartedge.info,Intel
 HOST-SUFFIX,snap-telemetry.io,Intel
+HOST-SUFFIX,storageclassmemory.io,Intel
+HOST-SUFFIX,storageclassmemory.org,Intel
 HOST-SUFFIX,theintelstore.com,Intel
+HOST-SUFFIX,threadingbuildingblocks.org,Intel
 HOST-SUFFIX,thunderbolttechnology.net,Intel
 HOST-SUFFIX,trustedanalytics.com,Intel
 HOST-SUFFIX,trustedanalytics.net,Intel
+HOST-SUFFIX,universalscalablefirmware.org,Intel
 HOST-SUFFIX,vokevr.com,Intel
 HOST-SUFFIX,vpro.com,Intel
 HOST-SUFFIX,vpro.net,Intel

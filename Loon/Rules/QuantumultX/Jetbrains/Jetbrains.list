@@ -1,20 +1,32 @@
 # NAME: Jetbrains
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:44
-# HOST-SUFFIX: 14
-# TOTAL: 14
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/jetbrains
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 25
+# TOTAL: 25
+HOST-SUFFIX,cdn.jetbrains.com,Jetbrains
 HOST-SUFFIX,datalore.io,Jetbrains
 HOST-SUFFIX,grazie.ai,Jetbrains
+HOST-SUFFIX,grazie.aws.intellij.net,Jetbrains
 HOST-SUFFIX,intellij.com,Jetbrains
 HOST-SUFFIX,intellij.net,Jetbrains
 HOST-SUFFIX,intellij.org,Jetbrains
+HOST-SUFFIX,jb.gg,Jetbrains
 HOST-SUFFIX,jetbrains.ai,Jetbrains
+HOST-SUFFIX,jetbrains.cloud,Jetbrains
 HOST-SUFFIX,jetbrains.com,Jetbrains
-HOST-SUFFIX,jetbrains.io,Jetbrains
+HOST-SUFFIX,jetbrains.com.cn,Jetbrains
+HOST-SUFFIX,jetbrains.dev,Jetbrains
 HOST-SUFFIX,jetbrains.net,Jetbrains
 HOST-SUFFIX,jetbrains.org,Jetbrains
+HOST-SUFFIX,jetbrains.ru,Jetbrains
 HOST-SUFFIX,jetbrains.space,Jetbrains
 HOST-SUFFIX,jetbrains.team,Jetbrains
+HOST-SUFFIX,kotl.in,Jetbrains
 HOST-SUFFIX,kotlinconf.com,Jetbrains
 HOST-SUFFIX,kotlinlang.org,Jetbrains
+HOST-SUFFIX,ktor.io,Jetbrains
+HOST-SUFFIX,myjetbrains.com,Jetbrains
+HOST-SUFFIX,talkingkotlin.com,Jetbrains
+HOST-SUFFIX,youtrack.cloud,Jetbrains

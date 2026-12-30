@@ -1,9 +1,19 @@
 # NAME: LiTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:58
-# HOST: 1
-# HOST-SUFFIX: 1
-# TOTAL: 2
-HOST,litvfreemobile-hichannel.cdn.hinet.net,LiTV
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/litv
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 3
+# TOTAL: 11
+HOST,ntdfreemobile-tgc.cdn.hinet.net,LiTV
+HOST,ntdfreepc-tgc.cdn.hinet.net,LiTV
+HOST,ntdfreetv-tgc.cdn.hinet.net,LiTV
+HOST,ntdfreevcpc-tgc.cdn.hinet.net,LiTV
+HOST,ntdofifreemobile-tgc.cdn.hinet.net,LiTV
+HOST,ntdofifreepc-tgc.cdn.hinet.net,LiTV
+HOST,ntdofifreetv-tgc.cdn.hinet.net,LiTV
+HOST,ntdofifreevcpc-tgc.cdn.hinet.net,LiTV
 HOST-SUFFIX,litv.tv,LiTV
+HOST-SUFFIX,litvfreepc.akamaized.net,LiTV
+HOST-SUFFIX,ofiii.com,LiTV

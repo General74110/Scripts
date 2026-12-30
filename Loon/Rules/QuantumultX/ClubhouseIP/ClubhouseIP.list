@@ -1,14 +1,19 @@
 # NAME: ClubhouseIP
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:41
-# HOST: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/clubhouse
+# UPDATED: 2026-12-30 08:49:08
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 3
 # IP-CIDR: 84
-# TOTAL: 88
+# TOTAL: 91
 HOST,ap-oversea-tls.agora.io,ClubhouseIP
 HOST,ap-oversea.agora.io,ClubhouseIP
 HOST,ap-oversea2.agora.io,ClubhouseIP
 HOST,report-oversea.agora.io,ClubhouseIP
+HOST-SUFFIX,clubhouse.com,ClubhouseIP
+HOST-SUFFIX,clubhouseapi.com,ClubhouseIP
+HOST-SUFFIX,joinclubhouse.com,ClubhouseIP
 IP-CIDR,103.59.49.10/32,ClubhouseIP
 IP-CIDR,103.65.41.166/32,ClubhouseIP
 IP-CIDR,103.65.41.169/32,ClubhouseIP

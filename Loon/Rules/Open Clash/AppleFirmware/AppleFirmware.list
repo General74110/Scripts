@@ -1,10 +1,11 @@
 # NAME: AppleFirmware
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:50
-# DOMAIN-SUFFIX: 174
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/apple-update
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN-SUFFIX: 195
 # PROCESS-NAME: 1
-# TOTAL: 175
+# TOTAL: 196
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
 DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
 DOMAIN-SUFFIX,12diasderegalosdeitunes.co
@@ -24,6 +25,7 @@ DOMAIN-SUFFIX,12joursdecadeauxdeitunes.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,app-store.wang
 DOMAIN-SUFFIX,appe-store.com
+DOMAIN-SUFFIX,appldnld.apple.com
 DOMAIN-SUFFIX,apple-appstore.cn
 DOMAIN-SUFFIX,apple-icloud.cn
 DOMAIN-SUFFIX,apple-itunes.cn
@@ -89,10 +91,17 @@ DOMAIN-SUFFIX,appstore.my
 DOMAIN-SUFFIX,appstore.ph
 DOMAIN-SUFFIX,appstoreapple.cn
 DOMAIN-SUFFIX,asto.re
+DOMAIN-SUFFIX,configuration.apple.com
 DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,darwinsource.com
 DOMAIN-SUFFIX,darwinsource.org
 DOMAIN-SUFFIX,darwinsourcecode.com
+DOMAIN-SUFFIX,fcs-keys-pub-prod.cdn-apple.com
+DOMAIN-SUFFIX,gdmf-ados.apple.com
+DOMAIN-SUFFIX,gdmf.apple.com
+DOMAIN-SUFFIX,gg.apple.com
+DOMAIN-SUFFIX,gs.apple.com
+DOMAIN-SUFFIX,gsra.apple.com
 DOMAIN-SUFFIX,icloud-apple.cn
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,icloud-isupport.com
@@ -137,6 +146,7 @@ DOMAIN-SUFFIX,icloudpay.net
 DOMAIN-SUFFIX,icloudsecure.net
 DOMAIN-SUFFIX,icloudsetup.com
 DOMAIN-SUFFIX,ids-apple.com
+DOMAIN-SUFFIX,ig.apple.com
 DOMAIN-SUFFIX,ios-icloud.com
 DOMAIN-SUFFIX,itun.es
 DOMAIN-SUFFIX,itunbes.com
@@ -173,10 +183,22 @@ DOMAIN-SUFFIX,itunesu.com
 DOMAIN-SUFFIX,itunesu.net
 DOMAIN-SUFFIX,iutunes.com
 DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mesu.apple.com
 DOMAIN-SUFFIX,myappleid.com
 DOMAIN-SUFFIX,myicloud.net
 DOMAIN-SUFFIX,mylcloud.net
+DOMAIN-SUFFIX,oscdn.apple.com
+DOMAIN-SUFFIX,osrecovery.apple.com
+DOMAIN-SUFFIX,skl.apple.com
+DOMAIN-SUFFIX,swcdn.apple.com
+DOMAIN-SUFFIX,swdist.apple.com
+DOMAIN-SUFFIX,swdownload.apple.com
+DOMAIN-SUFFIX,swscan.apple.com
 DOMAIN-SUFFIX,tvappstore.net
+DOMAIN-SUFFIX,updates-http.cdn-apple.com
+DOMAIN-SUFFIX,updates.cdn-apple.com
+DOMAIN-SUFFIX,wkms-public.apple.com
 DOMAIN-SUFFIX,wwwicloud.com
 DOMAIN-SUFFIX,wwwitunes.com
+DOMAIN-SUFFIX,xp.apple.com
 PROCESS-NAME,com.apple.geod

@@ -1,11 +1,16 @@
 # NAME: Protonmail
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:46
-# HOST-SUFFIX: 5
-# TOTAL: 5
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/protonmail
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
 HOST-SUFFIX,pm.me,Protonmail
 HOST-SUFFIX,proton.me,Protonmail
 HOST-SUFFIX,protonmail.ch,Protonmail
 HOST-SUFFIX,protonmail.com,Protonmail
 HOST-SUFFIX,protonstatus.com,Protonmail
+HOST-SUFFIX,protontech.ch,Protonmail
+HOST-SUFFIX,protonvpn.ch,Protonmail
+HOST-SUFFIX,protonvpn.com,Protonmail
+HOST-SUFFIX,protonweb.com,Protonmail

@@ -1,18 +1,31 @@
 # NAME: AppleDev
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:50
-# HOST-SUFFIX: 40
-# TOTAL: 40
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/apple-dev
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 15
+# DOMAIN-SUFFIX: 32
+# TOTAL: 47
+HOST,appleworldwidedeveloper.hb-api.omtrdc.net,AppleDev
+HOST,appleworldwidedeveloper.sc.omtrdc.net,AppleDev
+HOST,cdn-cn.apple-mapkit.com,AppleDev
+HOST,cdn-cn1.apple-mapkit.com,AppleDev
+HOST,cdn-cn2.apple-mapkit.com,AppleDev
+HOST,cdn-cn3.apple-mapkit.com,AppleDev
+HOST,cdn-cn4.apple-mapkit.com,AppleDev
+HOST,cdn.apple-mapkit.com,AppleDev
+HOST,cdn1.apple-mapkit.com,AppleDev
+HOST,cdn2.apple-mapkit.com,AppleDev
+HOST,cdn3.apple-mapkit.com,AppleDev
+HOST,cdn4.apple-mapkit.com,AppleDev
+HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,AppleDev
+HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,AppleDev
+HOST,p-events-delivery.akamaized.net,AppleDev
 HOST-SUFFIX,apple-cloudkit.com,AppleDev
 HOST-SUFFIX,apple-mapkit.com,AppleDev
-HOST-SUFFIX,apple.com.akadns.net,AppleDev
 HOST-SUFFIX,appleswift.com,AppleDev
-HOST-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net,AppleDev
-HOST-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net,AppleDev
 HOST-SUFFIX,calendarserver.org,AppleDev
 HOST-SUFFIX,carekit.org,AppleDev
-HOST-SUFFIX,courier-push-apple.com.akadns.net,AppleDev
 HOST-SUFFIX,cups.org,AppleDev
 HOST-SUFFIX,developer.apple.com,AppleDev
 HOST-SUFFIX,developerservices2.apple.com,AppleDev
@@ -23,11 +36,7 @@ HOST-SUFFIX,macosforge.org,AppleDev
 HOST-SUFFIX,macruby.com,AppleDev
 HOST-SUFFIX,macruby.net,AppleDev
 HOST-SUFFIX,macruby.org,AppleDev
-HOST-SUFFIX,notary-submissions-prod.s3-accelerate.amazonaws.com,AppleDev
-HOST-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com,AppleDev
-HOST-SUFFIX,p-events-delivery.akamaized.net,AppleDev
 HOST-SUFFIX,playgrounds-cdn.apple.com,AppleDev
-HOST-SUFFIX,push-apple.com.akadns.net,AppleDev
 HOST-SUFFIX,researchandcare.org,AppleDev
 HOST-SUFFIX,researchkit.cn,AppleDev
 HOST-SUFFIX,researchkit.com.cn,AppleDev

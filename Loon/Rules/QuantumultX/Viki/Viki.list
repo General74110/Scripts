@@ -1,12 +1,43 @@
 # NAME: Viki
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:00
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/rakuten
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 38
+# TOTAL: 38
+HOST-SUFFIX,bfads.net,Viki
+HOST-SUFFIX,buyservices.com,Viki
+HOST-SUFFIX,ebates.ca,Viki
+HOST-SUFFIX,ebates.kr,Viki
+HOST-SUFFIX,ebates.sg,Viki
+HOST-SUFFIX,ebatescanada.com,Viki
+HOST-SUFFIX,ecbsn.com,Viki
+HOST-SUFFIX,fatwallet.com,Viki
 HOST-SUFFIX,kalhlspd-a.akamaihd.net,Viki
+HOST-SUFFIX,kobo.com,Viki
 HOST-SUFFIX,m-content-viki.s.llnwi.net,Viki
+HOST-SUFFIX,r10s.com,Viki
+HOST-SUFFIX,r10s.jp,Viki
+HOST-SUFFIX,rakuten-static.com,Viki
+HOST-SUFFIX,rakuten.ca,Viki
+HOST-SUFFIX,rakuten.co.jp,Viki
+HOST-SUFFIX,rakuten.com,Viki
+HOST-SUFFIX,rakuten.com.tw,Viki
+HOST-SUFFIX,rakuten.ne.jp,Viki
+HOST-SUFFIX,rakuten.tv,Viki
+HOST-SUFFIX,rakuten.tw,Viki
+HOST-SUFFIX,rakutenadvertising.com,Viki
+HOST-SUFFIX,rakutengiftcards.ca,Viki
+HOST-SUFFIX,rclon.com,Viki
+HOST-SUFFIX,rebates.jp,Viki
+HOST-SUFFIX,rrcbsn.com,Viki
+HOST-SUFFIX,s-bid.rmp.rakuten.com,Viki
 HOST-SUFFIX,twemoji.maxcdn.com,Viki
+HOST-SUFFIX,vbcdn.com,Viki
+HOST-SUFFIX,vbcdn.net,Viki
+HOST-SUFFIX,viber.co,Viki
+HOST-SUFFIX,viber.com,Viki
+HOST-SUFFIX,viber.me,Viki
 HOST-SUFFIX,viki.com,Viki
 HOST-SUFFIX,viki.io,Viki
 HOST-SUFFIX,viki.net,Viki

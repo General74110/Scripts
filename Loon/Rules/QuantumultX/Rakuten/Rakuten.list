@@ -1,13 +1,19 @@
 # NAME: Rakuten
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 18
-# TOTAL: 18
-HOST-SUFFIX,ebates.com,Rakuten
-HOST-SUFFIX,infoseek.co.jp,Rakuten
-HOST-SUFFIX,o50.jp,Rakuten
-HOST-SUFFIX,r10.to,Rakuten
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/rakuten
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 31
+# TOTAL: 31
+HOST-SUFFIX,bfads.net,Rakuten
+HOST-SUFFIX,buyservices.com,Rakuten
+HOST-SUFFIX,ebates.ca,Rakuten
+HOST-SUFFIX,ebates.kr,Rakuten
+HOST-SUFFIX,ebates.sg,Rakuten
+HOST-SUFFIX,ebatescanada.com,Rakuten
+HOST-SUFFIX,ecbsn.com,Rakuten
+HOST-SUFFIX,fatwallet.com,Rakuten
+HOST-SUFFIX,kobo.com,Rakuten
 HOST-SUFFIX,r10s.com,Rakuten
 HOST-SUFFIX,r10s.jp,Rakuten
 HOST-SUFFIX,rakuten-static.com,Rakuten
@@ -16,9 +22,17 @@ HOST-SUFFIX,rakuten.co.jp,Rakuten
 HOST-SUFFIX,rakuten.com,Rakuten
 HOST-SUFFIX,rakuten.com.tw,Rakuten
 HOST-SUFFIX,rakuten.ne.jp,Rakuten
+HOST-SUFFIX,rakuten.tv,Rakuten
 HOST-SUFFIX,rakuten.tw,Rakuten
+HOST-SUFFIX,rakutenadvertising.com,Rakuten
+HOST-SUFFIX,rakutengiftcards.ca,Rakuten
 HOST-SUFFIX,rclon.com,Rakuten
 HOST-SUFFIX,rebates.jp,Rakuten
-HOST-SUFFIX,showtime.co.jp,Rakuten
-HOST-SUFFIX,viber.co.jp,Rakuten
+HOST-SUFFIX,rrcbsn.com,Rakuten
+HOST-SUFFIX,s-bid.rmp.rakuten.com,Rakuten
+HOST-SUFFIX,vbcdn.com,Rakuten
+HOST-SUFFIX,vbcdn.net,Rakuten
+HOST-SUFFIX,viber.co,Rakuten
 HOST-SUFFIX,viber.com,Rakuten
+HOST-SUFFIX,viber.me,Rakuten
+HOST-SUFFIX,viki.com,Rakuten

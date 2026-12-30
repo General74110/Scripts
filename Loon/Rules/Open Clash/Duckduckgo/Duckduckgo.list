@@ -1,9 +1,10 @@
 # NAME: Duckduckgo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# DOMAIN-SUFFIX: 43
-# TOTAL: 43
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/duckduckgo
+# UPDATED: 2026-12-30 08:49:09
+# DOMAIN-SUFFIX: 44
+# TOTAL: 44
 DOMAIN-SUFFIX,cispaletter.com
 DOMAIN-SUFFIX,cispaletter.org
 DOMAIN-SUFFIX,cometotheduckside.com
@@ -13,6 +14,7 @@ DOMAIN-SUFFIX,ddh.gg
 DOMAIN-SUFFIX,dgg.gg
 DOMAIN-SUFFIX,dontbubble.us
 DOMAIN-SUFFIX,donttrack.us
+DOMAIN-SUFFIX,duck.ai
 DOMAIN-SUFFIX,duck.co
 DOMAIN-SUFFIX,duck.com
 DOMAIN-SUFFIX,duckduckco.com

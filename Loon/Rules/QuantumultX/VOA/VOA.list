@@ -1,9 +1,10 @@
 # NAME: VOA
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:00
-# HOST-SUFFIX: 51
-# TOTAL: 51
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/voanews
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 48
+# TOTAL: 48
 HOST-SUFFIX,amerikaninsesi.com,VOA
 HOST-SUFFIX,amerikaninsesi.org,VOA
 HOST-SUFFIX,amerikaovozi.com,VOA
@@ -22,9 +23,7 @@ HOST-SUFFIX,pashtovoa.com,VOA
 HOST-SUFFIX,persagg.com,VOA
 HOST-SUFFIX,radiyoyacuvoa.com,VOA
 HOST-SUFFIX,urduvoa.com,VOA
-HOST-SUFFIX,voa-11.akacast.akamaistream.net,VOA
 HOST-SUFFIX,voa.gov,VOA
-HOST-SUFFIX,voa.mobi,VOA
 HOST-SUFFIX,voaafaanoromoo.com,VOA
 HOST-SUFFIX,voaafrique.com,VOA
 HOST-SUFFIX,voabambara.com,VOA
@@ -32,7 +31,6 @@ HOST-SUFFIX,voabangla.com,VOA
 HOST-SUFFIX,voacambodia.com,VOA
 HOST-SUFFIX,voacantonese.com,VOA
 HOST-SUFFIX,voachinese.com,VOA
-HOST-SUFFIX,voachineseblog.com,VOA
 HOST-SUFFIX,voadeewanews.com,VOA
 HOST-SUFFIX,voadeewaradio.com,VOA
 HOST-SUFFIX,voahausa.com,VOA

@@ -1,18 +1,20 @@
 # NAME: JueJin
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:35
-# DOMAIN-SUFFIX: 12
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/juejin
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 3
 # TOTAL: 12
-DOMAIN-SUFFIX,b-gold-cdn.xitu.io
+DOMAIN,p1-juejin.byteimg.com
+DOMAIN,p2-juejin.byteimg.com
+DOMAIN,p3-juejin.byteimg.com
+DOMAIN,p4-juejin.byteimg.com
+DOMAIN,p5-juejin.byteimg.com
+DOMAIN,p6-juejin.byteimg.com
+DOMAIN,p7-juejin.byteimg.com
+DOMAIN,p8-juejin.byteimg.com
+DOMAIN,p9-juejin.byteimg.com
+DOMAIN-SUFFIX,juejin.cn
 DOMAIN-SUFFIX,juejin.im
-DOMAIN-SUFFIX,mirror-gold-cdn.xitu.io
-DOMAIN-SUFFIX,p1-juejin.byteimg.com
-DOMAIN-SUFFIX,p2-juejin.byteimg.com
-DOMAIN-SUFFIX,p3-juejin.byteimg.com
-DOMAIN-SUFFIX,p4-juejin.byteimg.com
-DOMAIN-SUFFIX,p5-juejin.byteimg.com
-DOMAIN-SUFFIX,p6-juejin.byteimg.com
-DOMAIN-SUFFIX,p7-juejin.byteimg.com
-DOMAIN-SUFFIX,p8-juejin.byteimg.com
-DOMAIN-SUFFIX,p9-juejin.byteimg.com
+DOMAIN-SUFFIX,xitu.io

@@ -1,12 +1,18 @@
 # NAME: TeamViewer
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:56
-# HOST-SUFFIX: 1
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/teamviewer
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
 # IP-CIDR: 3
-# IP6-CIDR: 4
-# TOTAL: 8
+# IP-CIDR6: 4
+# TOTAL: 12
+HOST,client-teamviewer-com.trafficmanager.net,TeamViewer
+HOST,teamviewer.com.cdn.cloudflare.net,TeamViewer
+HOST-SUFFIX,teamviewer.cn,TeamViewer
 HOST-SUFFIX,teamviewer.com,TeamViewer
+HOST-SUFFIX,teamviewer.us,TeamViewer
 IP-CIDR,139.220.243.27/32,TeamViewer
 IP-CIDR,172.16.102.56/32,TeamViewer
 IP-CIDR,221.226.128.146/32,TeamViewer

@@ -1,12 +1,28 @@
 # NAME: HamiVideo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:49
-# HOST: 1
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 2
-# TOTAL: 4
-HOST,hls-hichannel.cdn.hinet.net,HamiVideo
-HOST-SUFFIX,hamivideo.hinet.net,HamiVideo
-HOST-SUFFIX,ott.hinet.net,HamiVideo
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/hamivideo
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 19
+# DOMAIN-KEYWORD: 1
+# TOTAL: 20
+HOST,apl-hamivideo.cdn.hinet.net,HamiVideo
+HOST,chatscc-hamivideo2.cdn.hinet.net,HamiVideo
+HOST,efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net,HamiVideo
+HOST,favoritescc-hamivideo2.cdn.hinet.net,HamiVideo
+HOST,hamivideo.hinet.net,HamiVideo
+HOST,hls-hamivideo.cdn.hinet.net,HamiVideo
+HOST,lgcscc-hamivideo2.cdn.hinet.net,HamiVideo
+HOST,mobilelive-hamivideo.cdn.hinet.net,HamiVideo
+HOST,pvr-hamivideo.cdn.hinet.net,HamiVideo
+HOST,scc-hamivideo.cdn.hinet.net,HamiVideo
+HOST,scc.ott.hinet.net,HamiVideo
+HOST,static-hamivideo.cdn.hinet.net,HamiVideo
+HOST,t.ssp.hinet.net,HamiVideo
+HOST,thumbnail-hamivideo.cdn.hinet.net,HamiVideo
+HOST,tlmr-hamivideo2.cdn.hinet.net,HamiVideo
+HOST,tvcastlive-hamivideo.cdn.hinet.net,HamiVideo
+HOST,weblive-hamivideo.cdn.hinet.net,HamiVideo
+HOST,weblivea-hamivideo.cdn.hinet.net,HamiVideo
+HOST,webvodad-hamivideo.cdn.hinet.net,HamiVideo
 HOST-KEYWORD,hamivideo.cdn.hinet.net,HamiVideo

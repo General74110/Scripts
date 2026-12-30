@@ -1,10 +1,55 @@
 # NAME: ZhuanZhuan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:41
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/58tongcheng
+# UPDATED: 2026-12-30 08:49:16
+# DOMAIN-SUFFIX: 48
+# TOTAL: 48
+HOST-SUFFIX,58.com,ZhuanZhuan
+HOST-SUFFIX,58.com.cn,ZhuanZhuan
+HOST-SUFFIX,5858.com,ZhuanZhuan
+HOST-SUFFIX,58antenna.cn,ZhuanZhuan
+HOST-SUFFIX,58antenna.com,ZhuanZhuan
+HOST-SUFFIX,58cdn.com.cn,ZhuanZhuan
+HOST-SUFFIX,58che.com,ZhuanZhuan
+HOST-SUFFIX,58control.cn,ZhuanZhuan
+HOST-SUFFIX,58corp.com,ZhuanZhuan
+HOST-SUFFIX,58dns.org,ZhuanZhuan
+HOST-SUFFIX,58ganji-corp.com,ZhuanZhuan
+HOST-SUFFIX,58ganji.com,ZhuanZhuan
+HOST-SUFFIX,58lovepet.com,ZhuanZhuan
+HOST-SUFFIX,58uxd.com,ZhuanZhuan
+HOST-SUFFIX,58v5.cn,ZhuanZhuan
+HOST-SUFFIX,58wos.com.cn,ZhuanZhuan
+HOST-SUFFIX,58xinghuo.cn,ZhuanZhuan
+HOST-SUFFIX,58xinghuo.com,ZhuanZhuan
+HOST-SUFFIX,58xueche.com,ZhuanZhuan
+HOST-SUFFIX,ajkimg.com,ZhuanZhuan
+HOST-SUFFIX,anjuke.com,ZhuanZhuan
+HOST-SUFFIX,anjukestatic.com,ZhuanZhuan
+HOST-SUFFIX,chinahr.com,ZhuanZhuan
+HOST-SUFFIX,chrstatic.com,ZhuanZhuan
+HOST-SUFFIX,daojia.com,ZhuanZhuan
+HOST-SUFFIX,diandao.org,ZhuanZhuan
+HOST-SUFFIX,ganji.com,ZhuanZhuan
+HOST-SUFFIX,ganjistatic1.com,ZhuanZhuan
+HOST-SUFFIX,jxedt.com,ZhuanZhuan
+HOST-SUFFIX,jxksw.net,ZhuanZhuan
+HOST-SUFFIX,kaoshibao.com,ZhuanZhuan
+HOST-SUFFIX,kgdc.cn,ZhuanZhuan
+HOST-SUFFIX,kgtest.cn,ZhuanZhuan
+HOST-SUFFIX,qpmcn.com,ZhuanZhuan
+HOST-SUFFIX,roomeet.cn,ZhuanZhuan
+HOST-SUFFIX,xgo-img.com.cn,ZhuanZhuan
+HOST-SUFFIX,xinchong.com,ZhuanZhuan
+HOST-SUFFIX,xueche.com,ZhuanZhuan
+HOST-SUFFIX,zaixiankaoshi.com,ZhuanZhuan
+HOST-SUFFIX,zhaoliangji.com,ZhuanZhuan
+HOST-SUFFIX,zhaoliangjipc.com,ZhuanZhuan
 HOST-SUFFIX,zhuan-zhuan.cn,ZhuanZhuan
 HOST-SUFFIX,zhuancorp.com,ZhuanZhuan
+HOST-SUFFIX,zhuaninc.com,ZhuanZhuan
+HOST-SUFFIX,zhuanspirit.cn,ZhuanZhuan
 HOST-SUFFIX,zhuanspirit.com,ZhuanZhuan
+HOST-SUFFIX,zhuanstatic.com,ZhuanZhuan
 HOST-SUFFIX,zhuanzhuan.com,ZhuanZhuan

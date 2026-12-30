@@ -1,24 +1,19 @@
 # NAME: Netflix
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:54
-# DOMAIN: 3
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/netflix
+# UPDATED: 2026-12-30 08:49:12
+# DOMAIN-SUFFIX: 24
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 30
+# DOMAIN-REGEX: 4
+# PROCESS-NAME: 1
 # IP-CIDR: 1115
 # IP-CIDR6: 4
-# PROCESS-NAME: 1
-# TOTAL: 1157
+# TOTAL: 1152
 payload:
-  - DOMAIN,e13252.dscg.akamaiedge.net
-  - DOMAIN,h-netflix.online-metrix.net
-  - DOMAIN,netflix.com.edgesuite.net
-  - DOMAIN-SUFFIX,cookielaw.org
   - DOMAIN-SUFFIX,fast.com
-  - DOMAIN-SUFFIX,flxvpn.net
   - DOMAIN-SUFFIX,netflix.ca
   - DOMAIN-SUFFIX,netflix.com
-  - DOMAIN-SUFFIX,netflix.com.au
   - DOMAIN-SUFFIX,netflix.com.edgesuite.net
   - DOMAIN-SUFFIX,netflix.net
   - DOMAIN-SUFFIX,netflixdnstest0.com
@@ -33,7 +28,6 @@ payload:
   - DOMAIN-SUFFIX,netflixdnstest8.com
   - DOMAIN-SUFFIX,netflixdnstest9.com
   - DOMAIN-SUFFIX,netflixinvestor.com
-  - DOMAIN-SUFFIX,netflixstudios.com
   - DOMAIN-SUFFIX,netflixtechblog.com
   - DOMAIN-SUFFIX,nflxext.com
   - DOMAIN-SUFFIX,nflximg.com
@@ -41,12 +35,15 @@ payload:
   - DOMAIN-SUFFIX,nflxsearch.net
   - DOMAIN-SUFFIX,nflxso.net
   - DOMAIN-SUFFIX,nflxvideo.net
-  - DOMAIN-SUFFIX,onetrust.com
-  - DOMAIN-SUFFIX,us-west-2.amazonaws.com
   - DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
   - DOMAIN-KEYWORD,dualstack.apiproxy-
   - DOMAIN-KEYWORD,dualstack.ichnaea-web-
   - DOMAIN-KEYWORD,netflixdnstest
+  - DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
+  - DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
+  - DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
+  - DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
+  - PROCESS-NAME,com.netflix.mediaclient
   - IP-CIDR,103.87.204.0/22,no-resolve
   - IP-CIDR,107.23.255.0/26,no-resolve
   - IP-CIDR,108.128.160.0/23,no-resolve
@@ -1166,4 +1163,3 @@ payload:
   - IP-CIDR6,2620:10c:7000::/44,no-resolve
   - IP-CIDR6,2a00:86c0::/32,no-resolve
   - IP-CIDR6,2a03:5640::/32,no-resolve
-  - PROCESS-NAME,com.netflix.mediaclient

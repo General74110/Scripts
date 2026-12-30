@@ -1,9 +1,11 @@
 # NAME: MIUIPrivacy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:01
-# HOST: 29
-# TOTAL: 29
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/xiaomi
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 29
+# DOMAIN-SUFFIX: 77
+# TOTAL: 106
 HOST,a0.app.xiaomi.com,MIUIPrivacy
 HOST,api.installer.xiaomi.com,MIUIPrivacy
 HOST,api.jr.mi.com,MIUIPrivacy
@@ -33,3 +35,80 @@ HOST,ssl-cdn.static.browser.mi-img.com,MIUIPrivacy
 HOST,tmfsdk.m.qq.com,MIUIPrivacy
 HOST,tracking.miui.com,MIUIPrivacy
 HOST,update.avlyun.sec.miui.com,MIUIPrivacy
+HOST-SUFFIX,a.market.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,account.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,ad.intl.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,ad.mi.com,MIUIPrivacy
+HOST-SUFFIX,ad.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,ad1.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,admob.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,adv.sec.intl.miui.com,MIUIPrivacy
+HOST-SUFFIX,adv.sec.miui.com,MIUIPrivacy
+HOST-SUFFIX,airstarfinance.net,MIUIPrivacy
+HOST-SUFFIX,c.mi.com,MIUIPrivacy
+HOST-SUFFIX,cn-ha.mqtt.io.mi.com,MIUIPrivacy
+HOST-SUFFIX,data.mistat.india.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,data.mistat.intl.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,data.mistat.rus.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,data.mistat.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,duokan.com,MIUIPrivacy
+HOST-SUFFIX,duokanbox.com,MIUIPrivacy
+HOST-SUFFIX,global.market.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,ha.api.io.mi.com,MIUIPrivacy
+HOST-SUFFIX,logupdate.avlyun.sec.miui.com,MIUIPrivacy
+HOST-SUFFIX,mgslb.com,MIUIPrivacy
+HOST-SUFFIX,mi-dun.com,MIUIPrivacy
+HOST-SUFFIX,mi-fds.com,MIUIPrivacy
+HOST-SUFFIX,mi-idc.com,MIUIPrivacy
+HOST-SUFFIX,mi-img.com,MIUIPrivacy
+HOST-SUFFIX,mi.com,MIUIPrivacy
+HOST-SUFFIX,miaibox.com,MIUIPrivacy
+HOST-SUFFIX,mieco.net,MIUIPrivacy
+HOST-SUFFIX,mifile.cn,MIUIPrivacy
+HOST-SUFFIX,migames.com,MIUIPrivacy
+HOST-SUFFIX,mijia.tech,MIUIPrivacy
+HOST-SUFFIX,mimo.mi.com,MIUIPrivacy
+HOST-SUFFIX,mimo.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,mioffice.cn,MIUIPrivacy
+HOST-SUFFIX,miot-spec.org,MIUIPrivacy
+HOST-SUFFIX,mipay.com,MIUIPrivacy
+HOST-SUFFIX,misc.in.duokanbox.com,MIUIPrivacy
+HOST-SUFFIX,mitvos.com,MIUIPrivacy
+HOST-SUFFIX,miui.com,MIUIPrivacy
+HOST-SUFFIX,miwifi.com,MIUIPrivacy
+HOST-SUFFIX,sentry.d.mi.com,MIUIPrivacy
+HOST-SUFFIX,sentry.d.xiaomi.net,MIUIPrivacy
+HOST-SUFFIX,stats.music.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,tjqonline.cn,MIUIPrivacy
+HOST-SUFFIX,tracker.ai.xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,tracker.xiaomixiaoai.com,MIUIPrivacy
+HOST-SUFFIX,tracking.miui.com,MIUIPrivacy
+HOST-SUFFIX,wali.com,MIUIPrivacy
+HOST-SUFFIX,xiaoaiassist.com,MIUIPrivacy
+HOST-SUFFIX,xiaomi.cn,MIUIPrivacy
+HOST-SUFFIX,xiaomi.com,MIUIPrivacy
+HOST-SUFFIX,xiaomi.net,MIUIPrivacy
+HOST-SUFFIX,xiaomicp.com,MIUIPrivacy
+HOST-SUFFIX,xiaomidns.cn,MIUIPrivacy
+HOST-SUFFIX,xiaomidns.com,MIUIPrivacy
+HOST-SUFFIX,xiaomidns.com.cn,MIUIPrivacy
+HOST-SUFFIX,xiaomidns.net,MIUIPrivacy
+HOST-SUFFIX,xiaomiev.com,MIUIPrivacy
+HOST-SUFFIX,xiaomiinc.cn,MIUIPrivacy
+HOST-SUFFIX,xiaomiinc.com,MIUIPrivacy
+HOST-SUFFIX,xiaomiinc.com.cn,MIUIPrivacy
+HOST-SUFFIX,xiaomiinc.net,MIUIPrivacy
+HOST-SUFFIX,xiaomimimo.com,MIUIPrivacy
+HOST-SUFFIX,xiaomimobile.com,MIUIPrivacy
+HOST-SUFFIX,xiaominr.com,MIUIPrivacy
+HOST-SUFFIX,xiaomiprint.com,MIUIPrivacy
+HOST-SUFFIX,xiaomisa.cn,MIUIPrivacy
+HOST-SUFFIX,xiaomisa.com,MIUIPrivacy
+HOST-SUFFIX,xiaomisa.net,MIUIPrivacy
+HOST-SUFFIX,xiaomisa.org,MIUIPrivacy
+HOST-SUFFIX,xiaomiwear.com,MIUIPrivacy
+HOST-SUFFIX,xiaomixiaoai.com,MIUIPrivacy
+HOST-SUFFIX,xiaomiyoupin.com,MIUIPrivacy
+HOST-SUFFIX,youpin.cn,MIUIPrivacy
+HOST-SUFFIX,youpin.com.cn,MIUIPrivacy
+HOST-SUFFIX,zmifi.com,MIUIPrivacy

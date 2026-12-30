@@ -1,10 +1,13 @@
 # NAME: DigitalOcean
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:54
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/digitalocean
+# UPDATED: 2026-12-30 08:49:08
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+HOST-SUFFIX,digitalocean-ui.com,DigitalOcean
 HOST-SUFFIX,digitalocean.com,DigitalOcean
 HOST-SUFFIX,digitaloceanspaces.com,DigitalOcean
 HOST-SUFFIX,do.co,DigitalOcean
 HOST-SUFFIX,nginxconfig.io,DigitalOcean
+HOST-SUFFIX,ondigitalocean.com,DigitalOcean

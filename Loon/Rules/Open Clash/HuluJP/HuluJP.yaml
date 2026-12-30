@@ -1,12 +1,9 @@
 # NAME: HuluJP
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:41
-# DOMAIN-SUFFIX: 5
-# TOTAL: 5
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/hulu
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 51
+# TOTAL: 52
 payload:
-  - DOMAIN-SUFFIX,happyon.jp
-  - DOMAIN-SUFFIX,hjholdings.jp
-  - DOMAIN-SUFFIX,hulu.jp
-  - DOMAIN-SUFFIX,streaks.jp
-  - DOMAIN-SUFFIX,yb.uncn.jp

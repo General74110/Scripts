@@ -1,19 +1,70 @@
 # NAME: KakaoTalk
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:54
-# HOST-SUFFIX: 9
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/kakao
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN-SUFFIX: 59
 # IP-CIDR: 6
-# TOTAL: 15
+# TOTAL: 65
+HOST-SUFFIX,1thek.com,KakaoTalk
+HOST-SUFFIX,antenna.co.kr,KakaoTalk
+HOST-SUFFIX,awesomeent.co.kr,KakaoTalk
+HOST-SUFFIX,bhent.co.kr,KakaoTalk
 HOST-SUFFIX,daum.net,KakaoTalk
 HOST-SUFFIX,daumcdn.net,KakaoTalk
 HOST-SUFFIX,daumkakao.io,KakaoTalk
+HOST-SUFFIX,daumpcbang.com,KakaoTalk
 HOST-SUFFIX,daumpotplayer.com,KakaoTalk
+HOST-SUFFIX,dolphiners.com,KakaoTalk
+HOST-SUFFIX,fashionbykakao.com,KakaoTalk
+HOST-SUFFIX,gleline.com,KakaoTalk
+HOST-SUFFIX,istent.co.kr,KakaoTalk
+HOST-SUFFIX,jwide.co.kr,KakaoTalk
 HOST-SUFFIX,kakao.co.kr,KakaoTalk
 HOST-SUFFIX,kakao.com,KakaoTalk
+HOST-SUFFIX,kakao.vc,KakaoTalk
+HOST-SUFFIX,kakaobank.com,KakaoTalk
+HOST-SUFFIX,kakaobank.io,KakaoTalk
+HOST-SUFFIX,kakaobankcontent.com,KakaoTalk
+HOST-SUFFIX,kakaobrain.com,KakaoTalk
 HOST-SUFFIX,kakaocdn.net,KakaoTalk
+HOST-SUFFIX,kakaocloud.com,KakaoTalk
 HOST-SUFFIX,kakaocorp.com,KakaoTalk
+HOST-SUFFIX,kakaoent.com,KakaoTalk
+HOST-SUFFIX,kakaoenterprise.com,KakaoTalk
+HOST-SUFFIX,kakaogamescorp.com,KakaoTalk
+HOST-SUFFIX,kakaohealthcare.com,KakaoTalk
+HOST-SUFFIX,kakaoilaas.com,KakaoTalk
+HOST-SUFFIX,kakaoinvestment.com,KakaoTalk
+HOST-SUFFIX,kakaomobility.com,KakaoTalk
+HOST-SUFFIX,kakaopay.com,KakaoTalk
+HOST-SUFFIX,kakaopaysec.com,KakaoTalk
+HOST-SUFFIX,kakaopiccoma.com,KakaoTalk
+HOST-SUFFIX,kakaostyle.com,KakaoTalk
+HOST-SUFFIX,kakaotalk.jp,KakaoTalk
+HOST-SUFFIX,kakaovx.com,KakaoTalk
+HOST-SUFFIX,karechat.ai,KakaoTalk
+HOST-SUFFIX,kgslb.com,KakaoTalk
+HOST-SUFFIX,kpinsurances.com,KakaoTalk
+HOST-SUFFIX,krosspictures.com,KakaoTalk
+HOST-SUFFIX,lionhearts.co.kr,KakaoTalk
+HOST-SUFFIX,logosfilm.co.kr,KakaoTalk
+HOST-SUFFIX,megamon.co.kr,KakaoTalk
+HOST-SUFFIX,melon.com,KakaoTalk
+HOST-SUFFIX,metabora.io,KakaoTalk
+HOST-SUFFIX,msoopent.com,KakaoTalk
+HOST-SUFFIX,onkakao.net,KakaoTalk
+HOST-SUFFIX,ootbstudio.co.kr,KakaoTalk
+HOST-SUFFIX,pastahealth.com,KakaoTalk
+HOST-SUFFIX,posty.kr,KakaoTalk
 HOST-SUFFIX,potplayer.tv,KakaoTalk
+HOST-SUFFIX,sena.co.kr,KakaoTalk
+HOST-SUFFIX,shownote.com,KakaoTalk
+HOST-SUFFIX,starship-ent.com,KakaoTalk
+HOST-SUFFIX,stuidok110.com,KakaoTalk
+HOST-SUFFIX,vastenm.com,KakaoTalk
+HOST-SUFFIX,zigzag.kr,KakaoTalk
+HOST-SUFFIX,zipcine.com,KakaoTalk
 IP-CIDR,1.201.0.0/24,KakaoTalk
 IP-CIDR,103.246.56.0/22,KakaoTalk
 IP-CIDR,103.27.148.0/22,KakaoTalk

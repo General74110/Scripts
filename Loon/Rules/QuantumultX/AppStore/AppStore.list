@@ -1,8 +1,111 @@
 # NAME: AppStore
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:10
-# HOST: 2
-# TOTAL: 2
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/itunes
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 50
+# DOMAIN-SUFFIX: 53
+# TOTAL: 103
+HOST,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,AppStore
+HOST,amp-api-edge-lb.itunes-apple.com.akadns.net,AppStore
+HOST,aod-ssl.itunes.apple.com,AppStore
+HOST,aod.itunes.apple.com,AppStore
 HOST,apps.apple.com,AppStore
+HOST,apptrailers.itunes.apple.com,AppStore
+HOST,bag-cdn.itunes-apple.com.akadns.net,AppStore
+HOST,bag.itunes.apple.com,AppStore
+HOST,bookkeeper.itunes.apple.com,AppStore
+HOST,client-api.itunes.apple.com,AppStore
+HOST,cma.itunes.apple.com,AppStore
+HOST,downloaddispatch.itunes.apple.com,AppStore
+HOST,entitlements-edge.itunes.apple.com,AppStore
+HOST,fpinit.itunes.apple.com,AppStore
+HOST,inappcheck-cn.itunes-apple.com.akadns.net,AppStore
+HOST,inappcheck-lb.itunes-apple.com.akadns.net,AppStore
+HOST,inappcheck.itunes.apple.com,AppStore
+HOST,init.itunes.apple.com,AppStore
+HOST,iosapps.itunes.apple.com,AppStore
+HOST,iosapps.itunes.g.aaplimg.com,AppStore
+HOST,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net,AppStore
+HOST,itunes-apple.com.akadns.net,AppStore
 HOST,itunes.apple.com,AppStore
+HOST,itunesconnect.apple.com,AppStore
+HOST,misc-assets.itunes.apple.com,AppStore
+HOST,musicstatus.itunes.apple.com,AppStore
+HOST,mvod.itunes.apple.com,AppStore
+HOST,myapp.itunes.apple.com,AppStore
+HOST,mzstorekit.itunes.apple.com,AppStore
+HOST,np-edge.itunes.apple.com,AppStore
+HOST,osxapps.itunes.apple.com,AppStore
+HOST,osxapps.itunes.g.aaplimg.com,AppStore
+HOST,pd-nk.itunes.apple.com,AppStore
+HOST,pd.itunes.apple.com,AppStore
+HOST,play-edge.itunes.apple.com,AppStore
+HOST,play.itunes.apple.com,AppStore
+HOST,podcasts.itunes.apple.com,AppStore
+HOST,radio.itunes.apple.com,AppStore
+HOST,sandbox.itunes.apple.com,AppStore
+HOST,se-edge.itunes.apple.com,AppStore
+HOST,se2.itunes.apple.com,AppStore
+HOST,search.itunes.apple.com,AppStore
+HOST,sf-api-token-service.itunes.apple.com,AppStore
+HOST,sp.itunes.apple.com,AppStore
+HOST,streamingaudio.itunes.apple.com,AppStore
+HOST,su.itunes.apple.com,AppStore
+HOST,sync.itunes.apple.com,AppStore
+HOST,tf-feedback.itunes.apple.com,AppStore
+HOST,universal-activity-service.itunes.apple.com,AppStore
+HOST,upp.itunes.apple.com,AppStore
+HOST-SUFFIX,12diasdepresentesdeitunes.com,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.cl,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.co,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.co.cr,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.co.ni,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.co.ve,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.com,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.com.co,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.com.hn,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.com.ni,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.com.ve,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.cr,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.gt,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.hn,AppStore
+HOST-SUFFIX,12diasderegalosdeitunes.pe,AppStore
+HOST-SUFFIX,12joursdecadeauxdeitunes.com,AppStore
+HOST-SUFFIX,apple-itunes.cn,AppStore
+HOST-SUFFIX,itun.es,AppStore
+HOST-SUFFIX,itunbes.com,AppStore
+HOST-SUFFIX,ituneas.com,AppStore
+HOST-SUFFIX,itunes-apple.cn,AppStore
+HOST-SUFFIX,itunes-apple.com.akadns.net,AppStore
+HOST-SUFFIX,itunes-radio.net,AppStore
+HOST-SUFFIX,itunes.apple.com,AppStore
+HOST-SUFFIX,itunes.ca,AppStore
+HOST-SUFFIX,itunes.co,AppStore
+HOST-SUFFIX,itunes.co.th,AppStore
+HOST-SUFFIX,itunes.com,AppStore
+HOST-SUFFIX,itunes.hk,AppStore
+HOST-SUFFIX,itunes.mx,AppStore
+HOST-SUFFIX,itunes.org,AppStore
+HOST-SUFFIX,itunes.rio,AppStore
+HOST-SUFFIX,itunes.us,AppStore
+HOST-SUFFIX,itunes12days.com,AppStore
+HOST-SUFFIX,itunesapple.cn,AppStore
+HOST-SUFFIX,itunesessentials.com,AppStore
+HOST-SUFFIX,itunesfestivals.com,AppStore
+HOST-SUFFIX,itunesiradio.com,AppStore
+HOST-SUFFIX,ituneslatino.com,AppStore
+HOST-SUFFIX,ituneslogin.net,AppStore
+HOST-SUFFIX,itunesmatch.com,AppStore
+HOST-SUFFIX,itunesparty.com,AppStore
+HOST-SUFFIX,itunesradio.cn,AppStore
+HOST-SUFFIX,itunesradio.com,AppStore
+HOST-SUFFIX,itunesradio.com.cn,AppStore
+HOST-SUFFIX,itunesradio.rio,AppStore
+HOST-SUFFIX,itunesradio.tv,AppStore
+HOST-SUFFIX,itunesradio.tw,AppStore
+HOST-SUFFIX,itunesstore.co,AppStore
+HOST-SUFFIX,itunesu.com,AppStore
+HOST-SUFFIX,itunesu.net,AppStore
+HOST-SUFFIX,iutunes.com,AppStore
+HOST-SUFFIX,wwwitunes.com,AppStore

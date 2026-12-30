@@ -1,21 +1,37 @@
 # NAME: Epic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST-SUFFIX: 15
-# TOTAL: 15
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/epicgames
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN-SUFFIX: 30
+# TOTAL: 30
+HOST-SUFFIX,3lateral.com,Epic
+HOST-SUFFIX,artstation.com,Epic
+HOST-SUFFIX,artstationmedia.com,Epic
 HOST-SUFFIX,battlebreakers.com,Epic
+HOST-SUFFIX,capturingreality.com,Epic
+HOST-SUFFIX,cubicmotion.com,Epic
 HOST-SUFFIX,eac-cdn.com,Epic
 HOST-SUFFIX,easy.ac,Epic
 HOST-SUFFIX,easyanticheat.net,Epic
+HOST-SUFFIX,egdownload.fastly-edge.com,Epic
 HOST-SUFFIX,epicgames.com,Epic
 HOST-SUFFIX,epicgames.dev,Epic
+HOST-SUFFIX,epicgamescdn.com,Epic
+HOST-SUFFIX,fab.com,Epic
+HOST-SUFFIX,fortnite-vod.akamaized.net,Epic
 HOST-SUFFIX,fortnite.com,Epic
-HOST-SUFFIX,helpshift.com,Epic
+HOST-SUFFIX,hyprsense.com,Epic
 HOST-SUFFIX,paragon.com,Epic
 HOST-SUFFIX,playparagon.com,Epic
+HOST-SUFFIX,quixel.com,Epic
+HOST-SUFFIX,quixel.se,Epic
+HOST-SUFFIX,radgametools.com,Epic
+HOST-SUFFIX,realityscan.com,Epic
 HOST-SUFFIX,roborecall.com,Epic
 HOST-SUFFIX,shadowcomplex.com,Epic
+HOST-SUFFIX,sketchfab.com,Epic
 HOST-SUFFIX,spyjinx.com,Epic
+HOST-SUFFIX,twinmotion.com,Epic
 HOST-SUFFIX,unrealengine.com,Epic
 HOST-SUFFIX,unrealtournament.com,Epic

@@ -1,20 +1,19 @@
 # NAME: Wikimedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:48
-# HOST-SUFFIX: 20
-# TOTAL: 20
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/wikimedia
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 18
+# TOTAL: 18
 HOST-SUFFIX,mediawiki.org,Wikimedia
 HOST-SUFFIX,toolforge.org,Wikimedia
 HOST-SUFFIX,w.wiki,Wikimedia
 HOST-SUFFIX,wikibooks.org,Wikimedia
 HOST-SUFFIX,wikidata.org,Wikimedia
-HOST-SUFFIX,wikileaks.org,Wikimedia
 HOST-SUFFIX,wikimedia.org,Wikimedia
 HOST-SUFFIX,wikimediacloud.org,Wikimedia
 HOST-SUFFIX,wikimediafoundation.org,Wikimedia
 HOST-SUFFIX,wikinews.org,Wikimedia
-HOST-SUFFIX,wikipedia.com,Wikimedia
 HOST-SUFFIX,wikipedia.org,Wikimedia
 HOST-SUFFIX,wikiquote.org,Wikimedia
 HOST-SUFFIX,wikisource.org,Wikimedia

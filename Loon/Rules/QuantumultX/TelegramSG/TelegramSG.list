@@ -1,10 +1,34 @@
 # NAME: TelegramSG
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:51
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/telegram
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 22
 # IP-CIDR: 2
-# IP6-CIDR: 1
-# TOTAL: 3
+# IP-CIDR6: 1
+# TOTAL: 25
+HOST-SUFFIX,cdn-telegram.org,TelegramSG
+HOST-SUFFIX,comments.app,TelegramSG
+HOST-SUFFIX,contest.com,TelegramSG
+HOST-SUFFIX,fragment.com,TelegramSG
+HOST-SUFFIX,graph.org,TelegramSG
+HOST-SUFFIX,quiz.directory,TelegramSG
+HOST-SUFFIX,stel.com,TelegramSG
+HOST-SUFFIX,t.me,TelegramSG
+HOST-SUFFIX,tdesktop.com,TelegramSG
+HOST-SUFFIX,telega.one,TelegramSG
+HOST-SUFFIX,telegra.ph,TelegramSG
+HOST-SUFFIX,telegram-cdn.org,TelegramSG
+HOST-SUFFIX,telegram.dog,TelegramSG
+HOST-SUFFIX,telegram.me,TelegramSG
+HOST-SUFFIX,telegram.org,TelegramSG
+HOST-SUFFIX,telegram.space,TelegramSG
+HOST-SUFFIX,telesco.pe,TelegramSG
+HOST-SUFFIX,tg.dev,TelegramSG
+HOST-SUFFIX,ton.org,TelegramSG
+HOST-SUFFIX,toncenter.com,TelegramSG
+HOST-SUFFIX,tx.me,TelegramSG
+HOST-SUFFIX,usercontent.dev,TelegramSG
 IP-CIDR,91.108.16.0/22,TelegramSG
 IP-CIDR,91.108.56.0/22,TelegramSG
 IP6-CIDR,2001:b28:f23f::/48,TelegramSG

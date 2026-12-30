@@ -1,10 +1,11 @@
 # NAME: BaiDuTieBa
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:19:14
-# HOST: 31
-# HOST-SUFFIX: 1
-# TOTAL: 32
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/baidu
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 31
+# DOMAIN-SUFFIX: 137
+# TOTAL: 168
 HOST,als.baidu.com,BaiDuTieBa
 HOST,cdn.hiphotos.baidu.com,BaiDuTieBa
 HOST,cpro.baidustatic.com,BaiDuTieBa
@@ -36,4 +37,140 @@ HOST,tbmsg.baidu.com,BaiDuTieBa
 HOST,tieba-ares.cdn.bcebos.com,BaiDuTieBa
 HOST,tiebac.baidu.com,BaiDuTieBa
 HOST,tiebapic.baidu.com,BaiDuTieBa
+HOST-SUFFIX,91.com,BaiDuTieBa
+HOST-SUFFIX,adscdn.baidu.com,BaiDuTieBa
+HOST-SUFFIX,adx.xiaodutv.com,BaiDuTieBa
+HOST-SUFFIX,afd.baidu.com,BaiDuTieBa
+HOST-SUFFIX,afdconf.baidu.com,BaiDuTieBa
+HOST-SUFFIX,aipage.cn,BaiDuTieBa
+HOST-SUFFIX,aipage.com,BaiDuTieBa
+HOST-SUFFIX,antpcdn.com,BaiDuTieBa
+HOST-SUFFIX,apollo.auto,BaiDuTieBa
+HOST-SUFFIX,baidu,BaiDuTieBa
+HOST-SUFFIX,baidu-cdn.cn,BaiDuTieBa
+HOST-SUFFIX,baidu-cdn.com,BaiDuTieBa
+HOST-SUFFIX,baidu-cdn.net,BaiDuTieBa
+HOST-SUFFIX,baidu.cn,BaiDuTieBa
+HOST-SUFFIX,baidu.com,BaiDuTieBa
+HOST-SUFFIX,baidu.com.cn,BaiDuTieBa
+HOST-SUFFIX,baiduapp.com,BaiDuTieBa
+HOST-SUFFIX,baidubce.com,BaiDuTieBa
+HOST-SUFFIX,baidubcr.com,BaiDuTieBa
+HOST-SUFFIX,baiducontent.com,BaiDuTieBa
+HOST-SUFFIX,baidupcs.com,BaiDuTieBa
+HOST-SUFFIX,baidustatic.com,BaiDuTieBa
+HOST-SUFFIX,baiduyijian.com,BaiDuTieBa
+HOST-SUFFIX,baiduyuncdn.cn,BaiDuTieBa
+HOST-SUFFIX,baiduyuncdn.com,BaiDuTieBa
+HOST-SUFFIX,baiduyuncdn.net,BaiDuTieBa
+HOST-SUFFIX,baifae.com,BaiDuTieBa
+HOST-SUFFIX,baifen.music.baidu.com,BaiDuTieBa
+HOST-SUFFIX,baifubao.com,BaiDuTieBa
+HOST-SUFFIX,bce-cdn.cn,BaiDuTieBa
+HOST-SUFFIX,bce-cdn.com,BaiDuTieBa
+HOST-SUFFIX,bce-cdn.net,BaiDuTieBa
+HOST-SUFFIX,bcebos.com,BaiDuTieBa
+HOST-SUFFIX,bcehost.com,BaiDuTieBa
+HOST-SUFFIX,bcelive.com,BaiDuTieBa
+HOST-SUFFIX,bdcloudapi.com,BaiDuTieBa
+HOST-SUFFIX,bdimg.com,BaiDuTieBa
+HOST-SUFFIX,bdstatic.com,BaiDuTieBa
+HOST-SUFFIX,bdtjrcv.com,BaiDuTieBa
+HOST-SUFFIX,bdurl.net,BaiDuTieBa
+HOST-SUFFIX,bdycdn.cn,BaiDuTieBa
+HOST-SUFFIX,bdycdn.net,BaiDuTieBa
+HOST-SUFFIX,bdydns.cn,BaiDuTieBa
+HOST-SUFFIX,bdydns.com,BaiDuTieBa
+HOST-SUFFIX,bdydns.net,BaiDuTieBa
+HOST-SUFFIX,bzclk.baidu.com,BaiDuTieBa
+HOST-SUFFIX,cb.baidu.com,BaiDuTieBa
+HOST-SUFFIX,cbjs.baidu.com,BaiDuTieBa
+HOST-SUFFIX,chuanke.com,BaiDuTieBa
+HOST-SUFFIX,cm.baidu.com,BaiDuTieBa
+HOST-SUFFIX,combofin.com,BaiDuTieBa
+HOST-SUFFIX,cpro.baidu.com,BaiDuTieBa
+HOST-SUFFIX,cpro.baidustatic.com,BaiDuTieBa
+HOST-SUFFIX,cpu.baidu.com,BaiDuTieBa
+HOST-SUFFIX,cstm.baidu.com,BaiDuTieBa
+HOST-SUFFIX,cysuo.com,BaiDuTieBa
+HOST-SUFFIX,dlnel.com,BaiDuTieBa
+HOST-SUFFIX,dlnel.org,BaiDuTieBa
+HOST-SUFFIX,drmcmm.baidu.com,BaiDuTieBa
+HOST-SUFFIX,duapp.com,BaiDuTieBa
+HOST-SUFFIX,duapp.net,BaiDuTieBa
+HOST-SUFFIX,duapps.com,BaiDuTieBa
+HOST-SUFFIX,duiwai.baidu.com,BaiDuTieBa
+HOST-SUFFIX,dup.baidustatic.com,BaiDuTieBa
+HOST-SUFFIX,duurl.cn,BaiDuTieBa
+HOST-SUFFIX,duxiaoman-int.com,BaiDuTieBa
+HOST-SUFFIX,duxiaoman.com,BaiDuTieBa
+HOST-SUFFIX,duxiaomanfintech.com,BaiDuTieBa
+HOST-SUFFIX,duxiaomanfund.com,BaiDuTieBa
+HOST-SUFFIX,duxiaomantech.com,BaiDuTieBa
+HOST-SUFFIX,dwz.cn,BaiDuTieBa
+HOST-SUFFIX,dxm-cdn.com,BaiDuTieBa
+HOST-SUFFIX,dxm-int.com,BaiDuTieBa
+HOST-SUFFIX,dxmbaoxian.com,BaiDuTieBa
+HOST-SUFFIX,dxmjinr.com,BaiDuTieBa
+HOST-SUFFIX,dxmlcf.com,BaiDuTieBa
+HOST-SUFFIX,dxmlcfintech.com,BaiDuTieBa
+HOST-SUFFIX,dxmpay.com,BaiDuTieBa
+HOST-SUFFIX,dxmstatic.com,BaiDuTieBa
+HOST-SUFFIX,dxmyqh.com,BaiDuTieBa
+HOST-SUFFIX,eclick.baidu.com,BaiDuTieBa
+HOST-SUFFIX,ecma.bdimg.com,BaiDuTieBa
+HOST-SUFFIX,ecmb.bdimg.com,BaiDuTieBa
+HOST-SUFFIX,ecmc.bdimg.com,BaiDuTieBa
+HOST-SUFFIX,eduad.baidu.com,BaiDuTieBa
+HOST-SUFFIX,eiv.baidu.com,BaiDuTieBa
+HOST-SUFFIX,fclick.baidu.com,BaiDuTieBa
+HOST-SUFFIX,fclog.baidu.com,BaiDuTieBa
+HOST-SUFFIX,h2tcbox.baidu.com,BaiDuTieBa
+HOST-SUFFIX,hao123.com,BaiDuTieBa
+HOST-SUFFIX,hao123img.com,BaiDuTieBa
+HOST-SUFFIX,hao123union.baidu.com,BaiDuTieBa
+HOST-SUFFIX,hao222.com,BaiDuTieBa
+HOST-SUFFIX,haokan.com,BaiDuTieBa
+HOST-SUFFIX,hm.baidu.com,BaiDuTieBa
+HOST-SUFFIX,hmma.baidu.com,BaiDuTieBa
+HOST-SUFFIX,imgstat.baidu.com,BaiDuTieBa
+HOST-SUFFIX,iwanad.baidu.com,BaiDuTieBa
+HOST-SUFFIX,jomocdn.cn,BaiDuTieBa
+HOST-SUFFIX,jomocdn.net,BaiDuTieBa
+HOST-SUFFIX,jomodns.cn,BaiDuTieBa
+HOST-SUFFIX,jomodns.com,BaiDuTieBa
+HOST-SUFFIX,jomodns.net,BaiDuTieBa
+HOST-SUFFIX,jomoxc.com,BaiDuTieBa
+HOST-SUFFIX,miaowu.baidu.com,BaiDuTieBa
+HOST-SUFFIX,mipcache.bdstatic.com,BaiDuTieBa
+HOST-SUFFIX,mipcdn.com,BaiDuTieBa
+HOST-SUFFIX,mobads-logs.baidu.com,BaiDuTieBa
+HOST-SUFFIX,mobads-pre-config.cdn.bcebos.com,BaiDuTieBa
+HOST-SUFFIX,mobads.baidu.com,BaiDuTieBa
+HOST-SUFFIX,mountain.zhidao.baidu.com,BaiDuTieBa
+HOST-SUFFIX,nsclick.baidu.com,BaiDuTieBa
+HOST-SUFFIX,nsclickvideo.baidu.com,BaiDuTieBa
+HOST-SUFFIX,nuomi.com,BaiDuTieBa
+HOST-SUFFIX,paydxm.com,BaiDuTieBa
+HOST-SUFFIX,pimlog.baidu.com,BaiDuTieBa
+HOST-SUFFIX,pos.baidu.com,BaiDuTieBa
+HOST-SUFFIX,quyaoya.com,BaiDuTieBa
+HOST-SUFFIX,sclick.baidu.com,BaiDuTieBa
+HOST-SUFFIX,shifen.com,BaiDuTieBa
+HOST-SUFFIX,smartapps.cn,BaiDuTieBa
+HOST-SUFFIX,spcode.baidu.com,BaiDuTieBa
+HOST-SUFFIX,tcbox.baidu.com,BaiDuTieBa
 HOST-SUFFIX,tieba.baidu.com,BaiDuTieBa
+HOST-SUFFIX,tieba.com,BaiDuTieBa
+HOST-SUFFIX,tiebaimg.com,BaiDuTieBa
+HOST-SUFFIX,ubmcvideo.baidustatic.com,BaiDuTieBa
+HOST-SUFFIX,union.baidu.com,BaiDuTieBa
+HOST-SUFFIX,unionimage.baidu.com,BaiDuTieBa
+HOST-SUFFIX,wangmeng.baidu.com,BaiDuTieBa
+HOST-SUFFIX,wkctj.baidu.com,BaiDuTieBa
+HOST-SUFFIX,wm.baidu.com,BaiDuTieBa
+HOST-SUFFIX,xdrtc.com,BaiDuTieBa
+HOST-SUFFIX,xianfae.com,BaiDuTieBa
+HOST-SUFFIX,xiaodutv.com,BaiDuTieBa
+HOST-SUFFIX,yoojia.com,BaiDuTieBa
+HOST-SUFFIX,zz.bdstatic.com,BaiDuTieBa

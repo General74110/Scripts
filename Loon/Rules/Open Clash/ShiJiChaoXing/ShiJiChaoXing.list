@@ -1,16 +1,19 @@
 # NAME: ShiJiChaoXing
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:25
-# DOMAIN-SUFFIX: 33
-# TOTAL: 33
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/chaoxing
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 36
+# TOTAL: 36
 DOMAIN-SUFFIX,16q.cn
 DOMAIN-SUFFIX,5read.com
 DOMAIN-SUFFIX,aichaoxing.com
 DOMAIN-SUFFIX,chaoxing.cc
 DOMAIN-SUFFIX,chaoxing.com
 DOMAIN-SUFFIX,chaoxingv.com
+DOMAIN-SUFFIX,cldisk.com
 DOMAIN-SUFFIX,cxbiji.com
+DOMAIN-SUFFIX,dayainfo.com
 DOMAIN-SUFFIX,hongbo100.com
 DOMAIN-SUFFIX,jikeiot.cloud
 DOMAIN-SUFFIX,lnlib.net
@@ -32,6 +35,7 @@ DOMAIN-SUFFIX,uonline-sh.net
 DOMAIN-SUFFIX,xuexi365.com
 DOMAIN-SUFFIX,xuexi365.com.cn
 DOMAIN-SUFFIX,xuexi365.net
+DOMAIN-SUFFIX,xuexitong.com
 DOMAIN-SUFFIX,xxtmail.com
 DOMAIN-SUFFIX,ylike.net
 DOMAIN-SUFFIX,zaifan.com

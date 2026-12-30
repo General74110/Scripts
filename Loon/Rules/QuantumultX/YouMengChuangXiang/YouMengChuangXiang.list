@@ -1,27 +1,60 @@
 # NAME: YouMengChuangXiang
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:40
-# HOST-SUFFIX: 21
-# TOTAL: 21
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/umeng
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 53
+# TOTAL: 53
 HOST-SUFFIX,97973.com,YouMengChuangXiang
 HOST-SUFFIX,97973.com.cn,YouMengChuangXiang
+HOST-SUFFIX,aaid.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,alog.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,alog.umengcloud.com,YouMengChuangXiang
+HOST-SUFFIX,alogs.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,alogus.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,ar.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,aspect-upush.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,audid.umeng.com,YouMengChuangXiang
 HOST-SUFFIX,carrydj.com,YouMengChuangXiang
+HOST-SUFFIX,ccs.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,cnlogs.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,cnlogs.umengcloud.com,YouMengChuangXiang
+HOST-SUFFIX,cnzz.com,YouMengChuangXiang
 HOST-SUFFIX,fldvz.cn,YouMengChuangXiang
 HOST-SUFFIX,hj-dog.com,YouMengChuangXiang
 HOST-SUFFIX,jyjqdn.cn,YouMengChuangXiang
 HOST-SUFFIX,lccnxn.cn,YouMengChuangXiang
 HOST-SUFFIX,ljnvb.cn,YouMengChuangXiang
+HOST-SUFFIX,log.umtrack.com,YouMengChuangXiang
 HOST-SUFFIX,lzcmm9x.cn,YouMengChuangXiang
 HOST-SUFFIX,maozhuar.cn,YouMengChuangXiang
 HOST-SUFFIX,maozhuar.com,YouMengChuangXiang
 HOST-SUFFIX,maozhuar.com.cn,YouMengChuangXiang
+HOST-SUFFIX,mobmore.com,YouMengChuangXiang
+HOST-SUFFIX,new-aaid.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,new-aaid.umeng.com.gds.alibabadns.com,YouMengChuangXiang
+HOST-SUFFIX,oc.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,plbslog.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,puata.info,YouMengChuangXiang
+HOST-SUFFIX,resolve.umeng.com,YouMengChuangXiang
 HOST-SUFFIX,shsyfzq.cn,YouMengChuangXiang
+HOST-SUFFIX,shujupie.com,YouMengChuangXiang
 HOST-SUFFIX,smmdn.cn,YouMengChuangXiang
 HOST-SUFFIX,sylqmn.cn,YouMengChuangXiang
+HOST-SUFFIX,ulogs.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,ulogs.umengcloud.com,YouMengChuangXiang
+HOST-SUFFIX,umeng.com,YouMengChuangXiang
+HOST-SUFFIX,umengcloud.com,YouMengChuangXiang
+HOST-SUFFIX,umsns.com,YouMengChuangXiang
+HOST-SUFFIX,umtrack.com,YouMengChuangXiang
+HOST-SUFFIX,utoken.umeng.com,YouMengChuangXiang
+HOST-SUFFIX,uyunad.com,YouMengChuangXiang
+HOST-SUFFIX,w.cnzz.com,YouMengChuangXiang
+HOST-SUFFIX,whalecloud.com,YouMengChuangXiang
 HOST-SUFFIX,xcmy0.cn,YouMengChuangXiang
 HOST-SUFFIX,xuanyaodang.cn,YouMengChuangXiang
 HOST-SUFFIX,xuanyaodang.com,YouMengChuangXiang
 HOST-SUFFIX,xuanyaodang.net,YouMengChuangXiang
 HOST-SUFFIX,yblxyp.cn,YouMengChuangXiang
 HOST-SUFFIX,youmengchuangxiang.com,YouMengChuangXiang
+HOST-SUFFIX,z.gds.cnzz.com,YouMengChuangXiang

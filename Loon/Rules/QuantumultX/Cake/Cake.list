@@ -1,14 +1,65 @@
 # NAME: Cake
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:50
-# HOST: 4
-# HOST-SUFFIX: 3
-# TOTAL: 7
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/naver
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 53
+# TOTAL: 57
 HOST,d1koerlbtsmkf8.cloudfront.net,Cake
 HOST,d31wl6mro6753i.cloudfront.net,Cake
 HOST,static-mycake.pstatic.net,Cake
 HOST,vstatic-mycake.pstatic.net,Cake
+HOST-SUFFIX,band.us,Cake
 HOST-SUFFIX,cake.day,Cake
 HOST-SUFFIX,cakeapp.me,Cake
+HOST-SUFFIX,clova.ai,Cake
+HOST-SUFFIX,gcld-line.com,Cake
+HOST-SUFFIX,grafolio.com,Cake
+HOST-SUFFIX,lin.ee,Cake
+HOST-SUFFIX,line-apps-beta.com,Cake
+HOST-SUFFIX,line-apps-rc.com,Cake
+HOST-SUFFIX,line-apps.com,Cake
+HOST-SUFFIX,line-beta.me,Cake
+HOST-SUFFIX,line-cdn.net,Cake
+HOST-SUFFIX,line-scdn.net,Cake
+HOST-SUFFIX,line.biz,Cake
+HOST-SUFFIX,line.me,Cake
+HOST-SUFFIX,line.naver.jp,Cake
+HOST-SUFFIX,linecorp.com,Cake
+HOST-SUFFIX,linefriends.com,Cake
+HOST-SUFFIX,linefriends.com.tw,Cake
+HOST-SUFFIX,linegame.jp,Cake
+HOST-SUFFIX,linemobile.com,Cake
+HOST-SUFFIX,linemyshop.com,Cake
+HOST-SUFFIX,lineshoppingseller.com,Cake
+HOST-SUFFIX,linetv.tw,Cake
+HOST-SUFFIX,modoo.at,Cake
 HOST-SUFFIX,mycake.me,Cake
+HOST-SUFFIX,naver.com,Cake
+HOST-SUFFIX,naver.com.akadns.net,Cake
+HOST-SUFFIX,naver.jp,Cake
+HOST-SUFFIX,naver.me,Cake
+HOST-SUFFIX,naver.net,Cake
+HOST-SUFFIX,naverads.com,Cake
+HOST-SUFFIX,naverads.com.akadns.net,Cake
+HOST-SUFFIX,navercloudcorp.com,Cake
+HOST-SUFFIX,navercorp.com,Cake
+HOST-SUFFIX,naverfincorp.com,Cake
+HOST-SUFFIX,naverlabs.com,Cake
+HOST-SUFFIX,naverncp.com,Cake
+HOST-SUFFIX,ncloud.com,Cake
+HOST-SUFFIX,nheos.com,Cake
+HOST-SUFFIX,nhncorp.jp,Cake
+HOST-SUFFIX,plug.game,Cake
+HOST-SUFFIX,prismlive.com,Cake
+HOST-SUFFIX,pstatic.net,Cake
+HOST-SUFFIX,snow.me,Cake
+HOST-SUFFIX,snowcorp.com,Cake
+HOST-SUFFIX,studiolico.com,Cake
+HOST-SUFFIX,studioncorp.com,Cake
+HOST-SUFFIX,vday.io,Cake
+HOST-SUFFIX,wattpad.com,Cake
+HOST-SUFFIX,webtoons.com,Cake
+HOST-SUFFIX,webtoonscorp.com,Cake
+HOST-SUFFIX,worksmobile.com,Cake

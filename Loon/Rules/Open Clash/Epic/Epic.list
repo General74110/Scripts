@@ -1,21 +1,41 @@
 # NAME: Epic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# DOMAIN-SUFFIX: 15
-# TOTAL: 15
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/epicgames
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN-SUFFIX: 30
+# DOMAIN-REGEX: 3
+# TOTAL: 33
+DOMAIN-SUFFIX,3lateral.com
+DOMAIN-SUFFIX,artstation.com
+DOMAIN-SUFFIX,artstationmedia.com
 DOMAIN-SUFFIX,battlebreakers.com
+DOMAIN-SUFFIX,capturingreality.com
+DOMAIN-SUFFIX,cubicmotion.com
 DOMAIN-SUFFIX,eac-cdn.com
 DOMAIN-SUFFIX,easy.ac
 DOMAIN-SUFFIX,easyanticheat.net
+DOMAIN-SUFFIX,egdownload.fastly-edge.com
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgames.dev
+DOMAIN-SUFFIX,epicgamescdn.com
+DOMAIN-SUFFIX,fab.com
+DOMAIN-SUFFIX,fortnite-vod.akamaized.net
 DOMAIN-SUFFIX,fortnite.com
-DOMAIN-SUFFIX,helpshift.com
+DOMAIN-SUFFIX,hyprsense.com
 DOMAIN-SUFFIX,paragon.com
 DOMAIN-SUFFIX,playparagon.com
+DOMAIN-SUFFIX,quixel.com
+DOMAIN-SUFFIX,quixel.se
+DOMAIN-SUFFIX,radgametools.com
+DOMAIN-SUFFIX,realityscan.com
 DOMAIN-SUFFIX,roborecall.com
 DOMAIN-SUFFIX,shadowcomplex.com
+DOMAIN-SUFFIX,sketchfab.com
 DOMAIN-SUFFIX,spyjinx.com
+DOMAIN-SUFFIX,twinmotion.com
 DOMAIN-SUFFIX,unrealengine.com
 DOMAIN-SUFFIX,unrealtournament.com
+DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$

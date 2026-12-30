@@ -1,16 +1,15 @@
 # NAME: HanYi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:34
-# HOST: 2
-# HOST-SUFFIX: 7
-# TOTAL: 9
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/hanyi
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 5
+# TOTAL: 7
 HOST,hellofontpreview.oss-cn-beijing.aliyuncs.com,HanYi
 HOST,hellowebfonts.oss-cn-beijing.aliyuncs.com,HanYi
 HOST-SUFFIX,fontstar.com.cn,HanYi
-HOST-SUFFIX,fontstudio.cn,HanYi
 HOST-SUFFIX,hanyi.com,HanYi
 HOST-SUFFIX,hanyi.com.cn,HanYi
+HOST-SUFFIX,hellofont.cn,HanYi
 HOST-SUFFIX,hellowebfont.com,HanYi
-HOST-SUFFIX,ifont.cn,HanYi
-HOST-SUFFIX,joytype.com,HanYi

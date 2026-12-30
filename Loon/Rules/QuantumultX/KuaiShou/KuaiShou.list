@@ -1,9 +1,14 @@
 # NAME: KuaiShou
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-09-26 02:09:25
-# HOST-SUFFIX: 678
-# TOTAL: 678
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/kuaishou
+# UPDATED: 2026-12-30 08:49:11
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 691
+# TOTAL: 694
+HOST,apilog-web.acfun.cn,KuaiShou
+HOST,log-sdk.gifshow.com,KuaiShou
+HOST,wlog.kuaishou.com,KuaiShou
 HOST-SUFFIX,00y9334535.com,KuaiShou
 HOST-SUFFIX,027g3nkf40.com,KuaiShou
 HOST-SUFFIX,02a5ji7vso.com,KuaiShou
@@ -119,13 +124,16 @@ HOST-SUFFIX,9qd0wul789.com,KuaiShou
 HOST-SUFFIX,a1t2w1lzfr.com,KuaiShou
 HOST-SUFFIX,aarkpbkc.com,KuaiShou
 HOST-SUFFIX,aatcmdvi.com,KuaiShou
+HOST-SUFFIX,ac.fun,KuaiShou
 HOST-SUFFIX,acfun.cn,KuaiShou
 HOST-SUFFIX,acfun.com,KuaiShou
+HOST-SUFFIX,acfun.net,KuaiShou
 HOST-SUFFIX,acfun.tv,KuaiShou
 HOST-SUFFIX,acfunchina.cn,KuaiShou
 HOST-SUFFIX,acfunchina.com,KuaiShou
 HOST-SUFFIX,acfunchina.net,KuaiShou
 HOST-SUFFIX,acguxhda.com,KuaiShou
+HOST-SUFFIX,adbkwai.com,KuaiShou
 HOST-SUFFIX,adkwai.com,KuaiShou
 HOST-SUFFIX,adukwai.com,KuaiShou
 HOST-SUFFIX,aievsge.com,KuaiShou
@@ -190,12 +198,15 @@ HOST-SUFFIX,dianmiao.cn,KuaiShou
 HOST-SUFFIX,diyiyt.com,KuaiShou
 HOST-SUFFIX,doutianshequ.com,KuaiShou
 HOST-SUFFIX,dqf14u8573.com,KuaiShou
+HOST-SUFFIX,e.kuaishou.cn,KuaiShou
+HOST-SUFFIX,e.kuaishou.com,KuaiShou
 HOST-SUFFIX,e1evh0lp4n.com,KuaiShou
 HOST-SUFFIX,e84p8174c7.com,KuaiShou
 HOST-SUFFIX,e9x51y8t91.com,KuaiShou
 HOST-SUFFIX,ec07yxgd11.com,KuaiShou
 HOST-SUFFIX,eckgxbfa.com,KuaiShou
 HOST-SUFFIX,eckwai.com,KuaiShou
+HOST-SUFFIX,ecukwai.com,KuaiShou
 HOST-SUFFIX,eczuafam.com,KuaiShou
 HOST-SUFFIX,egpctiz.com,KuaiShou
 HOST-SUFFIX,egqkxzd.com,KuaiShou
@@ -354,6 +365,7 @@ HOST-SUFFIX,kwairia4qs5e76v52z.com,KuaiShou
 HOST-SUFFIX,kwairpoewaum3s9z41.com,KuaiShou
 HOST-SUFFIX,kwairr9aw56vso581r.com,KuaiShou
 HOST-SUFFIX,kwaisczway7r4tz7m8.com,KuaiShou
+HOST-SUFFIX,kwaishop.com,KuaiShou
 HOST-SUFFIX,kwaishou.cn,KuaiShou
 HOST-SUFFIX,kwaishouapp.cn,KuaiShou
 HOST-SUFFIX,kwaishouapp.com,KuaiShou
@@ -363,6 +375,7 @@ HOST-SUFFIX,kwaitalk.com,KuaiShou
 HOST-SUFFIX,kwaitv.cn,KuaiShou
 HOST-SUFFIX,kwaitv.com,KuaiShou
 HOST-SUFFIX,kwaiww7t3qi8x217.com,KuaiShou
+HOST-SUFFIX,kwaixiaodian.com,KuaiShou
 HOST-SUFFIX,kwaiying.cn,KuaiShou
 HOST-SUFFIX,kwaiying.com,KuaiShou
 HOST-SUFFIX,kwaiymx64war5a7f.com,KuaiShou
@@ -391,6 +404,7 @@ HOST-SUFFIX,mgryekby.com,KuaiShou
 HOST-SUFFIX,miawycxs.com,KuaiShou
 HOST-SUFFIX,mitpgxvm.com,KuaiShou
 HOST-SUFFIX,mki7rxcwmfe7c.com,KuaiShou
+HOST-SUFFIX,mojidoc.com,KuaiShou
 HOST-SUFFIX,mok8uptsmk19.com,KuaiShou
 HOST-SUFFIX,mrqoxfvs.com,KuaiShou
 HOST-SUFFIX,ms7caryw5i48t.com,KuaiShou
@@ -459,6 +473,7 @@ HOST-SUFFIX,qeopzvgm.com,KuaiShou
 HOST-SUFFIX,qeyopxb.com,KuaiShou
 HOST-SUFFIX,qg3oed7882.com,KuaiShou
 HOST-SUFFIX,qgswvza.com,KuaiShou
+HOST-SUFFIX,qingque.cn,KuaiShou
 HOST-SUFFIX,qixayrvo.com,KuaiShou
 HOST-SUFFIX,qpmwg68cre9pci.com,KuaiShou
 HOST-SUFFIX,qq3xkm64kavh.com,KuaiShou
@@ -578,6 +593,7 @@ HOST-SUFFIX,vacepcvu.com,KuaiShou
 HOST-SUFFIX,vevsmize.com,KuaiShou
 HOST-SUFFIX,vg89qeas3xagd.com,KuaiShou
 HOST-SUFFIX,video-voip.com,KuaiShou
+HOST-SUFFIX,viviv.com,KuaiShou
 HOST-SUFFIX,vk6oqcevmd1a.com,KuaiShou
 HOST-SUFFIX,vkrtzzc.com,KuaiShou
 HOST-SUFFIX,vosvmamt.com,KuaiShou
@@ -598,6 +614,8 @@ HOST-SUFFIX,wodeyt.com,KuaiShou
 HOST-SUFFIX,wqszwhf.com,KuaiShou
 HOST-SUFFIX,wqzsc36ou356m.com,KuaiShou
 HOST-SUFFIX,wseqtza.com,KuaiShou
+HOST-SUFFIX,wskwai.com,KuaiShou
+HOST-SUFFIX,wsukwai.com,KuaiShou
 HOST-SUFFIX,wtg7ew8cvzxbk.com,KuaiShou
 HOST-SUFFIX,wvkygvmu.com,KuaiShou
 HOST-SUFFIX,wvmrczc.com,KuaiShou

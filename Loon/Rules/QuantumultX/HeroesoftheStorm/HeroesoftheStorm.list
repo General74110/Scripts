@@ -1,9 +1,37 @@
 # NAME: HeroesoftheStorm
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:49
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/blizzard
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 16
 # IP-CIDR: 9
-# TOTAL: 9
+# TOTAL: 34
+HOST,blizzard.nefficient.co.kr,HeroesoftheStorm
+HOST,blizzcon-a.akamaihd.net,HeroesoftheStorm
+HOST,blzddist1-a.akamaihd.net,HeroesoftheStorm
+HOST,blzddistkr1-a.akamaihd.net,HeroesoftheStorm
+HOST,blzmedia-a.akamaihd.net,HeroesoftheStorm
+HOST,blznav.akamaized.net,HeroesoftheStorm
+HOST,bnetcmsus-a.akamaihd.net,HeroesoftheStorm
+HOST,bnetproduct-a.akamaihd.net,HeroesoftheStorm
+HOST,bnetshopus.akamaized.net,HeroesoftheStorm
+HOST-SUFFIX,battle.net,HeroesoftheStorm
+HOST-SUFFIX,blizzard.com,HeroesoftheStorm
+HOST-SUFFIX,blizzardgearstore.com,HeroesoftheStorm
+HOST-SUFFIX,blz-contentstack.com,HeroesoftheStorm
+HOST-SUFFIX,diablo.com,HeroesoftheStorm
+HOST-SUFFIX,diablo3.com,HeroesoftheStorm
+HOST-SUFFIX,diablo4.com,HeroesoftheStorm
+HOST-SUFFIX,diabloimmortal.com,HeroesoftheStorm
+HOST-SUFFIX,firesidegatherings.com,HeroesoftheStorm
+HOST-SUFFIX,heroesofthestorm.com,HeroesoftheStorm
+HOST-SUFFIX,playhearthstone.com,HeroesoftheStorm
+HOST-SUFFIX,playoverwatch.com,HeroesoftheStorm
+HOST-SUFFIX,playwarcraft3.com,HeroesoftheStorm
+HOST-SUFFIX,starcraft.com,HeroesoftheStorm
+HOST-SUFFIX,starcraft2.com,HeroesoftheStorm
+HOST-SUFFIX,worldofwarcraft.com,HeroesoftheStorm
 IP-CIDR,103.4.114.233/32,HeroesoftheStorm
 IP-CIDR,182.162.116.1/32,HeroesoftheStorm
 IP-CIDR,185.60.112.157/32,HeroesoftheStorm

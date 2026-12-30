@@ -1,10 +1,19 @@
 # NAME: XiaoHongShu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:50
-# HOST-SUFFIX: 4
-# TOTAL: 4
-HOST-SUFFIX,fengkongcloud.com,XiaoHongShu
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/xiaohongshu
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+HOST-SUFFIX,askdiandian.com,XiaoHongShu
+HOST-SUFFIX,diandianlife.top,XiaoHongShu
+HOST-SUFFIX,redelight.cn,XiaoHongShu
+HOST-SUFFIX,rednote.com,XiaoHongShu
+HOST-SUFFIX,rednote.com.my,XiaoHongShu
+HOST-SUFFIX,rednotecdn.com,XiaoHongShu
+HOST-SUFFIX,rnote.com,XiaoHongShu
 HOST-SUFFIX,xhscdn.com,XiaoHongShu
 HOST-SUFFIX,xhscdn.net,XiaoHongShu
+HOST-SUFFIX,xhslink.com,XiaoHongShu
+HOST-SUFFIX,xhsrcdn.com,XiaoHongShu
 HOST-SUFFIX,xiaohongshu.com,XiaoHongShu

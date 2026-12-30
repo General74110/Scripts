@@ -1,10 +1,34 @@
 # NAME: TelegramNL
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:51
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/telegram
+# UPDATED: 2026-12-30 08:49:15
+# DOMAIN-SUFFIX: 22
 # IP-CIDR: 3
-# IP6-CIDR: 2
-# TOTAL: 5
+# IP-CIDR6: 2
+# TOTAL: 27
+HOST-SUFFIX,cdn-telegram.org,TelegramNL
+HOST-SUFFIX,comments.app,TelegramNL
+HOST-SUFFIX,contest.com,TelegramNL
+HOST-SUFFIX,fragment.com,TelegramNL
+HOST-SUFFIX,graph.org,TelegramNL
+HOST-SUFFIX,quiz.directory,TelegramNL
+HOST-SUFFIX,stel.com,TelegramNL
+HOST-SUFFIX,t.me,TelegramNL
+HOST-SUFFIX,tdesktop.com,TelegramNL
+HOST-SUFFIX,telega.one,TelegramNL
+HOST-SUFFIX,telegra.ph,TelegramNL
+HOST-SUFFIX,telegram-cdn.org,TelegramNL
+HOST-SUFFIX,telegram.dog,TelegramNL
+HOST-SUFFIX,telegram.me,TelegramNL
+HOST-SUFFIX,telegram.org,TelegramNL
+HOST-SUFFIX,telegram.space,TelegramNL
+HOST-SUFFIX,telesco.pe,TelegramNL
+HOST-SUFFIX,tg.dev,TelegramNL
+HOST-SUFFIX,ton.org,TelegramNL
+HOST-SUFFIX,toncenter.com,TelegramNL
+HOST-SUFFIX,tx.me,TelegramNL
+HOST-SUFFIX,usercontent.dev,TelegramNL
 IP-CIDR,149.154.160.0/20,TelegramNL
 IP-CIDR,91.108.4.0/22,TelegramNL
 IP-CIDR,91.108.8.0/22,TelegramNL

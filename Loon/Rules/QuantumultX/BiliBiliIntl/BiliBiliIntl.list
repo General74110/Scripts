@@ -1,7 +1,62 @@
 # NAME: BiliBiliIntl
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:52
-# HOST-SUFFIX: 1
-# TOTAL: 1
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/bilibili
+# UPDATED: 2026-12-30 08:49:01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 52
+# PROCESS-NAME: 1
+# TOTAL: 54
+HOST,upos-hz-mirrorakam.akamaized.net,BiliBiliIntl
+HOST-SUFFIX,acg.tv,BiliBiliIntl
+HOST-SUFFIX,acgvideo.com,BiliBiliIntl
+HOST-SUFFIX,animetamashi.cn,BiliBiliIntl
+HOST-SUFFIX,animetamashi.com,BiliBiliIntl
+HOST-SUFFIX,anitama.cn,BiliBiliIntl
+HOST-SUFFIX,anitama.net,BiliBiliIntl
+HOST-SUFFIX,b23.tv,BiliBiliIntl
+HOST-SUFFIX,bigfun.cn,BiliBiliIntl
+HOST-SUFFIX,bigfunapp.cn,BiliBiliIntl
+HOST-SUFFIX,bili22.cn,BiliBiliIntl
+HOST-SUFFIX,bili2233.cn,BiliBiliIntl
+HOST-SUFFIX,bili23.cn,BiliBiliIntl
+HOST-SUFFIX,bili33.cn,BiliBiliIntl
+HOST-SUFFIX,biliapi.com,BiliBiliIntl
+HOST-SUFFIX,biliapi.net,BiliBiliIntl
+HOST-SUFFIX,bilibili.cc,BiliBiliIntl
+HOST-SUFFIX,bilibili.cn,BiliBiliIntl
+HOST-SUFFIX,bilibili.com,BiliBiliIntl
+HOST-SUFFIX,bilibili.net,BiliBiliIntl
 HOST-SUFFIX,bilibili.tv,BiliBiliIntl
+HOST-SUFFIX,bilibiligame.cn,BiliBiliIntl
+HOST-SUFFIX,bilibiligame.co,BiliBiliIntl
+HOST-SUFFIX,bilibiligame.net,BiliBiliIntl
+HOST-SUFFIX,bilibilipay.cn,BiliBiliIntl
+HOST-SUFFIX,bilibilipay.com,BiliBiliIntl
+HOST-SUFFIX,bilicdn1.com,BiliBiliIntl
+HOST-SUFFIX,bilicdn2.com,BiliBiliIntl
+HOST-SUFFIX,bilicdn3.com,BiliBiliIntl
+HOST-SUFFIX,bilicdn4.com,BiliBiliIntl
+HOST-SUFFIX,bilicdn5.com,BiliBiliIntl
+HOST-SUFFIX,bilicomic.com,BiliBiliIntl
+HOST-SUFFIX,bilicomics.com,BiliBiliIntl
+HOST-SUFFIX,biligame.co,BiliBiliIntl
+HOST-SUFFIX,biligame.com,BiliBiliIntl
+HOST-SUFFIX,biligame.net,BiliBiliIntl
+HOST-SUFFIX,biligo.com,BiliBiliIntl
+HOST-SUFFIX,biliimg.com,BiliBiliIntl
+HOST-SUFFIX,biliintl.com,BiliBiliIntl
+HOST-SUFFIX,bilivideo.cn,BiliBiliIntl
+HOST-SUFFIX,bilivideo.com,BiliBiliIntl
+HOST-SUFFIX,bilivideo.net,BiliBiliIntl
+HOST-SUFFIX,dreamcast.hk,BiliBiliIntl
+HOST-SUFFIX,hdslb.com,BiliBiliIntl
+HOST-SUFFIX,hdslb.org,BiliBiliIntl
+HOST-SUFFIX,huasheng.cn,BiliBiliIntl
+HOST-SUFFIX,im9.com,BiliBiliIntl
+HOST-SUFFIX,maoer.com,BiliBiliIntl
+HOST-SUFFIX,maoercdn.com,BiliBiliIntl
+HOST-SUFFIX,mincdn.com,BiliBiliIntl
+HOST-SUFFIX,missevan.com,BiliBiliIntl
+HOST-SUFFIX,updream.cn,BiliBiliIntl
+HOST-SUFFIX,yo9.com,BiliBiliIntl

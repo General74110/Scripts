@@ -1,10 +1,13 @@
 # NAME: 36kr
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:30
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/36kr
+# UPDATED: 2026-12-30 08:48:48
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
 HOST-SUFFIX,36dianping.com,36kr
 HOST-SUFFIX,36kr.com,36kr
 HOST-SUFFIX,36krcdn.com,36kr
 HOST-SUFFIX,36krcnd.com,36kr
+HOST-SUFFIX,36linkr.com,36kr
+HOST-SUFFIX,adx.36kr.com,36kr

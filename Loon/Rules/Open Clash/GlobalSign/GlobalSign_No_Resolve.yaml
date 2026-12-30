@@ -1,20 +1,9 @@
 # NAME: GlobalSign
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:44
-# DOMAIN-SUFFIX: 13
-# TOTAL: 13
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/globalsign
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 19
+# TOTAL: 21
 payload:
-  - DOMAIN-SUFFIX,globalsign-media.com
-  - DOMAIN-SUFFIX,globalsign.be
-  - DOMAIN-SUFFIX,globalsign.ch
-  - DOMAIN-SUFFIX,globalsign.co.uk
-  - DOMAIN-SUFFIX,globalsign.com
-  - DOMAIN-SUFFIX,globalsign.com.au
-  - DOMAIN-SUFFIX,globalsign.com.hk
-  - DOMAIN-SUFFIX,globalsign.com.sg
-  - DOMAIN-SUFFIX,globalsign.es
-  - DOMAIN-SUFFIX,globalsign.eu
-  - DOMAIN-SUFFIX,globalsign.fr
-  - DOMAIN-SUFFIX,globalsign.net
-  - DOMAIN-SUFFIX,globalsign.nl

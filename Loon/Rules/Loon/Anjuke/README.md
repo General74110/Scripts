@@ -29,27 +29,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Anjuke/Anjuke.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/Anjuke/Anjuke.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Anjuke/Anjuke.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Loon/Anjuke/Anjuke.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Anjuke/Anjuke.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/Anjuke/Anjuke.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/Anjuke/Anjuke.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/Anjuke/Anjuke.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Loon/Anjuke/Anjuke.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Loon/Anjuke/Anjuke.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/Anjuke/Anjuke.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/Anjuke/Anjuke.list
 
 ## 子规则/排除规则
 
@@ -76,3 +76,19 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/58tongcheng`
+
+同步方式为与移植版取并集（上游为更宽的母类/补充源），覆盖面只增不减。
+
+v2fly 无本类专文件，上游为更宽的母类 data/58tongcheng，与移植版取并集，覆盖面只增不减。
+
+当前规则统计：DOMAIN-SUFFIX 52，共 52 条。
+
+<!-- rules-upstream:end -->

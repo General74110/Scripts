@@ -1,11 +1,16 @@
 # NAME: Gog
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST: 1
-# HOST-SUFFIX: 3
-# TOTAL: 4
-HOST,gog.salesmanago.com,Gog
+# AUTHOR: blackmatrix7 (original), maintained by General74110
+# REPO: https://github.com/General74110/Scripts
+# UPSTREAM: v2fly/domain-list-community data/gog
+# UPDATED: 2026-12-30 08:49:10
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 5
+# TOTAL: 8
+HOST,gog-cdn-lumen.secure2.footprint.net,Gog
+HOST,gog-cdn.akamaized.net,Gog
+HOST,gog.qtlglb.com,Gog
+HOST-SUFFIX,gog-services.com,Gog
 HOST-SUFFIX,gog-statics.com,Gog
 HOST-SUFFIX,gog.com,Gog
-HOST-SUFFIX,gog.qtlglb.com,Gog
+HOST-SUFFIX,gogalaxy.com,Gog
+HOST-SUFFIX,insights-collector.gog.com,Gog

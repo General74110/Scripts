@@ -35,27 +35,27 @@ ChinaMax排除相关IP规则版本
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
+https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
+https://cdn.jsdelivr.net/gh/General74110/Scripts@master/Loon/Rules/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
+https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Rules/Loon/ChinaMaxNoIP/ChinaMaxNoIP.list
 
 ## 子规则/排除规则
 
@@ -434,3 +434,15 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 ### 其他
 
 请不要对外宣传本项目。
+
+<!-- rules-upstream:start -->
+
+## 上游与维护
+
+原作者 blackmatrix7 已停止更新，本类由 GitHub Action 每日从以下上游同步生成，链接指向本仓库：
+
+- `v2fly/domain-list-community data/geolocation-cn`
+
+当前规则统计：DOMAIN 343，DOMAIN-KEYWORD 13，DOMAIN-REGEX 3，DOMAIN-SUFFIX 113000，PROCESS-NAME 12，USER-AGENT 65，共 113436 条。
+
+<!-- rules-upstream:end -->
