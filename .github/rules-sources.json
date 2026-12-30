@@ -1,0 +1,5779 @@
+{
+ "_comment": "每类规则的上游来源。mode: replace=域名以上游为准(保留移植版非域名规则); union=移植版与上游取并集; static=无活上游,冻结。原作者 blackmatrix7/ios_rule_script 已归档停更(2026-10-28)。",
+ "repo": "General74110/Scripts",
+ "base": "Loon/Rules",
+ "platforms": [
+  "AdGuard",
+  "Loon",
+  "Open Clash",
+  "QuantumultX",
+  "Surge"
+ ],
+ "categories": {
+  "115": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "115"
+    }
+   ]
+  },
+  "12306": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "1337x": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "1337x"
+    }
+   ]
+  },
+  "17173": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "178": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "17zuoye": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "17zuoye"
+    }
+   ]
+  },
+  "2KGames": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "2kgames"
+    }
+   ]
+  },
+  "360": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "qihoo360"
+    }
+   ],
+   "note": "v2fly 改名对应：data/qihoo360。"
+  },
+  "36kr": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "36kr"
+    }
+   ]
+  },
+  "3Type": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "3type"
+    }
+   ]
+  },
+  "3dm": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "3dm"
+    }
+   ]
+  },
+  "4399": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "4399"
+    }
+   ]
+  },
+  "4Paradigm": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "4paradigm"
+    }
+   ]
+  },
+  "4chan": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "4chan"
+    }
+   ]
+  },
+  "51Job": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "51job"
+    }
+   ]
+  },
+  "51nod": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "56": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "58TongCheng": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "58tongcheng"
+    }
+   ]
+  },
+  "6JianFang": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "6park": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "6park"
+    }
+   ]
+  },
+  "8btc": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "8btc"
+    }
+   ]
+  },
+  "9News": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "9news"
+    }
+   ]
+  },
+  "9to5": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "9to5"
+    }
+   ]
+  },
+  "ABC": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "abc"
+    }
+   ]
+  },
+  "AFP": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "afp"
+    }
+   ]
+  },
+  "ALJazeera": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "aljazeera"
+    }
+   ]
+  },
+  "AMD": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "amd"
+    }
+   ]
+  },
+  "AMP": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "amp"
+    }
+   ]
+  },
+  "AOL": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "yahoo"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/yahoo，与移植版取并集，覆盖面只增不减。"
+  },
+  "APKCombo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apkcombo"
+    }
+   ]
+  },
+  "ATTWatchTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "attwatchtv"
+    }
+   ]
+  },
+  "Abema": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "abema"
+    }
+   ]
+  },
+  "AbemaTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "abema"
+    }
+   ],
+   "note": "v2fly 改名对应：data/abema。"
+  },
+  "AcFun": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "acfun"
+    }
+   ]
+  },
+  "Accuweather": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "accuweather"
+    }
+   ]
+  },
+  "Acer": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "acer"
+    }
+   ]
+  },
+  "Acplay": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "acplay"
+    }
+   ]
+  },
+  "Actalis": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "actalis"
+    }
+   ]
+  },
+  "AdColony": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "adcolony-ads"
+    }
+   ],
+   "note": "v2fly 改名对应：data/adcolony-ads。"
+  },
+  "AdGuardSDNSFilter": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "abp",
+     "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
+    }
+   ],
+   "note": "AdGuard DNS filter 官方表。"
+  },
+  "AddToAny": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "addtoany"
+    }
+   ]
+  },
+  "Addthis": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "addthis"
+    }
+   ]
+  },
+  "Adidas": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "adidas"
+    }
+   ]
+  },
+  "Adobe": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "adobe"
+    }
+   ]
+  },
+  "AdobeActivation": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "adobe-activation"
+    }
+   ]
+  },
+  "Advertising": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-ads-all"
+    },
+    {
+     "type": "url",
+     "format": "domains",
+     "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt"
+    }
+   ],
+   "note": "上游为 v2fly category-ads-all + anti-AD，与移植版取并集，避免广告规则大幅缩水。"
+  },
+  "AdvertisingLite": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-ads"
+    }
+   ],
+   "note": "Lite 为原作者精简版，无精确对应上游，与 category-ads 取并集。"
+  },
+  "AdvertisingMiTV": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xiaomi-ads"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/xiaomi-ads，与移植版取并集，覆盖面只增不减。"
+  },
+  "AdvertisingTest": {
+   "mode": "static",
+   "sources": [],
+   "note": "原作者测试变体，无上游。"
+  },
+  "Aerogard": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "aerogard"
+    }
+   ]
+  },
+  "Afdian": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "afdian"
+    }
+   ]
+  },
+  "Agora": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "agora"
+    }
+   ]
+  },
+  "AiQiCha": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "aiqicha"
+    }
+   ]
+  },
+  "AirChina": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "airchina"
+    }
+   ]
+  },
+  "AirWick": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "airwick"
+    }
+   ]
+  },
+  "Akamai": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "akamai"
+    }
+   ]
+  },
+  "Ali213": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ali213"
+    }
+   ]
+  },
+  "AliPay": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "alibaba"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/alibaba，与移植版取并集，覆盖面只增不减。"
+  },
+  "Alibaba": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "alibaba"
+    }
+   ]
+  },
+  "All4": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Amazon": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "amazon"
+    }
+   ]
+  },
+  "AmazonCN": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "amazon"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/amazon，与移植版取并集，覆盖面只增不减。"
+  },
+  "AmazonIP": {
+   "mode": "static",
+   "sources": [],
+   "note": "IP 类无域名上游，冻结（IP 段保留移植版）。"
+  },
+  "AmazonPrimeVideo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "primevideo"
+    }
+   ],
+   "note": "v2fly 改名对应：data/primevideo。"
+  },
+  "AmazonTrust": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "amazontrust"
+    }
+   ]
+  },
+  "Americasvoice": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "AnTianKeJi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Anaconda": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "anaconda"
+    }
+   ]
+  },
+  "AnandTech": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "anandtech"
+    }
+   ]
+  },
+  "Android": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "android"
+    }
+   ]
+  },
+  "Anime": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "anime"
+    }
+   ]
+  },
+  "Anjuke": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "58tongcheng"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/58tongcheng，与移植版取并集，覆盖面只增不减。"
+  },
+  "Anonv": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "anon-v"
+    }
+   ]
+  },
+  "Anthropic": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "anthropic"
+    }
+   ]
+  },
+  "Antutu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "antutu"
+    }
+   ]
+  },
+  "Apifox": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apifox"
+    }
+   ]
+  },
+  "Apkpure": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apkpure"
+    }
+   ]
+  },
+  "AppLovin": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "applovin-ads"
+    }
+   ],
+   "note": "v2fly 改名对应：data/applovin-ads。"
+  },
+  "AppStore": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "itunes"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/itunes，与移植版取并集，覆盖面只增不减。"
+  },
+  "Apple": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ]
+  },
+  "AppleDaily": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "appledaily"
+    }
+   ]
+  },
+  "AppleDev": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple-dev"
+    }
+   ]
+  },
+  "AppleFirmware": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple-update"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple-update，与移植版取并集，覆盖面只增不减。"
+  },
+  "AppleHardware": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple，与移植版取并集，覆盖面只增不减。"
+  },
+  "AppleID": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple，与移植版取并集，覆盖面只增不减。"
+  },
+  "AppleMail": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "icloud"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/icloud，与移植版取并集，覆盖面只增不减。"
+  },
+  "AppleMedia": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple，与移植版取并集，覆盖面只增不减。"
+  },
+  "AppleMusic": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple，与移植版取并集，覆盖面只增不减。"
+  },
+  "AppleNews": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple，与移植版取并集，覆盖面只增不减。"
+  },
+  "AppleProxy": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "icloudprivaterelay"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/icloudprivaterelay，与移植版取并集，覆盖面只增不减。"
+  },
+  "AppleTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple-tvplus"
+    }
+   ],
+   "note": "v2fly 改名对应：data/apple-tvplus。"
+  },
+  "Arphic": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "arphic"
+    }
+   ]
+  },
+  "Asahi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "asahi"
+    }
+   ]
+  },
+  "AsianMedia": {
+   "mode": "static",
+   "sources": [],
+   "note": "无仍在维护的区域媒体聚合上游，冻结。"
+  },
+  "Assassin'sCreed": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ubisoft"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/ubisoft，与移植版取并集，覆盖面只增不减。"
+  },
+  "Atlassian": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "atlassian"
+    }
+   ]
+  },
+  "Atomdata": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "atom-data-ads"
+    }
+   ],
+   "note": "v2fly 改名对应：data/atom-data-ads。"
+  },
+  "BBC": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bbc"
+    }
+   ]
+  },
+  "BMW": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bmw"
+    }
+   ]
+  },
+  "BOC": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "boc"
+    }
+   ]
+  },
+  "BOCOM": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-bank-cn"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/category-bank-cn，与移植版取并集，覆盖面只增不减。"
+  },
+  "Bahamut": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bahamut"
+    }
+   ]
+  },
+  "BaiDuTieBa": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "baidu"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/baidu，与移植版取并集，覆盖面只增不减。"
+  },
+  "BaiFenDian": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "BaiShanYunKeJi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Baidu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "baidu"
+    }
+   ]
+  },
+  "BaoFengYingYin": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "BardAI": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "google-gemini"
+    }
+   ],
+   "note": "v2fly 改名对应：data/google-gemini。"
+  },
+  "Battle": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
+  },
+  "BeStore": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bestore"
+    }
+   ]
+  },
+  "Beats": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "beats"
+    }
+   ]
+  },
+  "BesTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bestv"
+    }
+   ]
+  },
+  "Bestbuy": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bestbuy"
+    }
+   ]
+  },
+  "BianFeng": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "BiliBili": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bilibili"
+    }
+   ]
+  },
+  "BiliBiliIntl": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bilibili"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/bilibili，与移植版取并集，覆盖面只增不减。"
+  },
+  "Binance": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "binance"
+    }
+   ]
+  },
+  "Bing": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bing"
+    }
+   ]
+  },
+  "Blizzard": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ]
+  },
+  "BlockHttpDNS": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "classical",
+     "url": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/HTTPDNS.Block.list"
+    },
+    {
+     "type": "v2fly",
+     "name": "category-httpdns-cn"
+    }
+   ]
+  },
+  "Bloomberg": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bloomberg"
+    }
+   ]
+  },
+  "Blued": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "BoXun": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "boxun"
+    }
+   ]
+  },
+  "Bootcss": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bootcss"
+    }
+   ]
+  },
+  "BrightCove": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "brightcove"
+    }
+   ]
+  },
+  "BritboxUK": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Buypass": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "buypass"
+    }
+   ]
+  },
+  "ByteDance": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bytedance"
+    }
+   ]
+  },
+  "CAS": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cas"
+    }
+   ]
+  },
+  "CBS": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cbs"
+    }
+   ]
+  },
+  "CCB": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ccb"
+    }
+   ]
+  },
+  "CCTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cctv"
+    }
+   ]
+  },
+  "CEB": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-bank-cn"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/category-bank-cn，与移植版取并集，覆盖面只增不减。"
+  },
+  "CETV": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "CGB": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-bank-cn"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/category-bank-cn，与移植版取并集，覆盖面只增不减。"
+  },
+  "CHT": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hinet"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/hinet，与移植版取并集，覆盖面只增不减。"
+  },
+  "CIBN": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "CKJR": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "CMB": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cmb"
+    }
+   ]
+  },
+  "CNKI": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cnki"
+    }
+   ]
+  },
+  "CNN": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cnn"
+    }
+   ]
+  },
+  "CNNIC": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "CSDN": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "csdn"
+    }
+   ]
+  },
+  "CWSeed": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "CableTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cabletv"
+    }
+   ]
+  },
+  "CaiNiao": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cainiao"
+    }
+   ]
+  },
+  "CaiXinChuanMei": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Cake": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "naver"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/naver，与移植版取并集，覆盖面只增不减。"
+  },
+  "Camera360": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Canon": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "canon"
+    }
+   ]
+  },
+  "ChengTongWangPan": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-netdisk-cn"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/category-netdisk-cn，与移植版取并集，覆盖面只增不减。"
+  },
+  "China": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cn"
+    },
+    {
+     "type": "url",
+     "format": "dnsmasq",
+     "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf"
+    }
+   ]
+  },
+  "ChinaASN": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "url",
+     "format": "classical",
+     "url": "https://raw.githubusercontent.com/missuo/ASN-China/main/ASN.China.list"
+    }
+   ]
+  },
+  "ChinaDNS": {
+   "mode": "static",
+   "sources": [],
+   "note": "无等价上游，冻结。"
+  },
+  "ChinaIPs": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "url",
+     "format": "cidr",
+     "url": "https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt"
+    },
+    {
+     "type": "url",
+     "format": "cidr",
+     "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt"
+    },
+    {
+     "type": "url",
+     "format": "cidr",
+     "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt"
+    }
+   ]
+  },
+  "ChinaIPsBGP": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "url",
+     "format": "cidr",
+     "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt"
+    },
+    {
+     "type": "url",
+     "format": "cidr",
+     "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt"
+    }
+   ],
+   "note": "gaoyifan china 集合为 BGP 派生，每日更新。"
+  },
+  "ChinaMax": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "geolocation-cn"
+    },
+    {
+     "type": "url",
+     "format": "cidr",
+     "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt"
+    },
+    {
+     "type": "url",
+     "format": "cidr",
+     "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt"
+    }
+   ],
+   "note": "由 geolocation-cn 域名 + 中国 IP 段派生。注意 MetaCubeX 的 geosite:cn 源自本类移植版，不作上游以免循环。"
+  },
+  "ChinaMaxNoIP": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "geolocation-cn"
+    }
+   ]
+  },
+  "ChinaMaxNoMedia": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "geolocation-cn"
+    }
+   ],
+   "note": "ChinaMaxNoIP 减 ChinaMedia 派生。",
+   "minus": [
+    "ChinaMedia"
+   ]
+  },
+  "ChinaMedia": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-media-cn"
+    },
+    {
+     "type": "url",
+     "format": "classical",
+     "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaMedia.list"
+    }
+   ]
+  },
+  "ChinaMobile": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "chinamobile"
+    }
+   ]
+  },
+  "ChinaNews": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "chinanews"
+    }
+   ]
+  },
+  "ChinaNoMedia": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cn"
+    }
+   ],
+   "note": "China 减 ChinaMedia 派生。",
+   "minus": [
+    "ChinaMedia"
+   ]
+  },
+  "ChinaTelecom": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "chinatelecom"
+    }
+   ]
+  },
+  "ChinaTest": {
+   "mode": "static",
+   "sources": [],
+   "note": "测试变体，冻结。"
+  },
+  "ChinaUnicom": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "chinaunicom"
+    }
+   ]
+  },
+  "Chromecast": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "google"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/google，与移植版取并集，覆盖面只增不减。"
+  },
+  "ChuangKeTie": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "ChunYou": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Cisco": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cisco"
+    }
+   ]
+  },
+  "Civitai": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Classic": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
+  },
+  "Claude": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "anthropic"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/anthropic，与移植版取并集，覆盖面只增不减。"
+  },
+  "Cloud": {
+   "mode": "static",
+   "sources": [],
+   "note": "复合类无单一上游，冻结。"
+  },
+  "Cloudflare": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cloudflare"
+    }
+   ]
+  },
+  "Cloudflarecn": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cloudflare-cn"
+    }
+   ]
+  },
+  "Clubhouse": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "clubhouse"
+    }
+   ]
+  },
+  "ClubhouseIP": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "clubhouse"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/clubhouse，与移植版取并集，覆盖面只增不减。"
+  },
+  "Cnet": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cnet"
+    }
+   ]
+  },
+  "Collabora": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "collabora"
+    }
+   ]
+  },
+  "Comodo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "comodo"
+    }
+   ]
+  },
+  "Contentful": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "contentful"
+    }
+   ]
+  },
+  "Coolapk": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "coolapk"
+    }
+   ]
+  },
+  "Copilot": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "microsoft"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/microsoft，与移植版取并集，覆盖面只增不减。"
+  },
+  "Crypto": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-cryptocurrency"
+    }
+   ],
+   "note": "v2fly 改名对应：data/category-cryptocurrency。"
+  },
+  "Cryptocurrency": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-cryptocurrency"
+    }
+   ],
+   "note": "v2fly 改名对应：data/category-cryptocurrency。"
+  },
+  "CyberTrust": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "cybertrust"
+    }
+   ]
+  },
+  "DAZN": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dazn"
+    }
+   ]
+  },
+  "DMM": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dmm"
+    }
+   ]
+  },
+  "DNS": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-doh"
+    }
+   ],
+   "note": "上游以 DoH 域名为主，普通 DNS 服务器 IP 保留移植版。"
+  },
+  "DaMai": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "alibaba"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/alibaba，与移植版取并集，覆盖面只增不减。"
+  },
+  "Dailymail": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dailymail"
+    }
+   ]
+  },
+  "Dailymotion": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dailymotion"
+    }
+   ]
+  },
+  "DanDanZan": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dandanzan"
+    }
+   ]
+  },
+  "Dandanplay": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "DangDang": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dangdang"
+    }
+   ]
+  },
+  "Dedao": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dedao"
+    }
+   ]
+  },
+  "Deepin": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "deepin"
+    }
+   ]
+  },
+  "Deezer": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Dell": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dell"
+    }
+   ]
+  },
+  "Developer": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-dev"
+    }
+   ]
+  },
+  "DiDi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "didi"
+    }
+   ]
+  },
+  "DiLianWangLuo": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "DiSiFanShi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "4paradigm"
+    }
+   ],
+   "note": "v2fly 改名对应：data/4paradigm。"
+  },
+  "DiabloIII": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
+  },
+  "DianCeWangKe": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "DigiCert": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "digicert"
+    }
+   ]
+  },
+  "DigitalOcean": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "digitalocean"
+    }
+   ]
+  },
+  "DingTalk": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dingtalk"
+    }
+   ]
+  },
+  "DingXiangYuan": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Direct": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "payload",
+     "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt"
+    }
+   ]
+  },
+  "Discord": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "discord"
+    }
+   ]
+  },
+  "DiscoveryPlus": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "discoveryplus"
+    }
+   ]
+  },
+  "Disney": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "disney"
+    }
+   ]
+  },
+  "Disqus": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "disqus"
+    }
+   ]
+  },
+  "Docker": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "docker"
+    }
+   ]
+  },
+  "Domob": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Dood": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "DouBan": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "douban"
+    }
+   ]
+  },
+  "DouYin": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bytedance"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/bytedance，与移植版取并集，覆盖面只增不减。"
+  },
+  "Douyu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "douyu"
+    }
+   ]
+  },
+  "Download": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "classical",
+     "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list"
+    }
+   ]
+  },
+  "Dropbox": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dropbox"
+    }
+   ]
+  },
+  "DtDNS": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Dubox": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Duckduckgo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "duckduckgo"
+    }
+   ]
+  },
+  "DuoWan": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "duowan"
+    }
+   ]
+  },
+  "Duolingo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "duolingo"
+    }
+   ]
+  },
+  "DynDNS": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "dyna"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/dyna，与移植版取并集，覆盖面只增不减。"
+  },
+  "Dynu": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "EA": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ea"
+    }
+   ]
+  },
+  "EHGallery": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ehentai"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/ehentai，与移植版取并集，覆盖面只增不减。"
+  },
+  "EastMoney": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "eastmoney"
+    }
+   ]
+  },
+  "EasyPrivacy": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "abp",
+     "url": "https://easylist.to/easylist/easyprivacy.txt"
+    }
+   ],
+   "note": "EasyPrivacy 官方表，仅提取域名规则。"
+  },
+  "Electron": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "electron"
+    }
+   ]
+  },
+  "Eleme": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "eleme"
+    }
+   ]
+  },
+  "Embl": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "embl"
+    }
+   ]
+  },
+  "Emby": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-emby"
+    }
+   ],
+   "note": "v2fly 改名对应：data/category-emby。"
+  },
+  "Emojipedia": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "emojipedia"
+    }
+   ]
+  },
+  "EncoreTVB": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tvb"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/tvb，与移植版取并集，覆盖面只增不减。"
+  },
+  "Entrust": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "entrust"
+    }
+   ]
+  },
+  "Epic": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "epicgames"
+    }
+   ],
+   "note": "v2fly 改名对应：data/epicgames。"
+  },
+  "Espn": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "espn"
+    }
+   ]
+  },
+  "FOXNOW": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "fox"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/fox，与移植版取并集，覆盖面只增不减。"
+  },
+  "FOXPlus": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "fox"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/fox，与移植版取并集，覆盖面只增不减。"
+  },
+  "Facebook": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "facebook"
+    }
+   ]
+  },
+  "FanFou": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "FangZhengDianZi": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "foundertype"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/foundertype，与移植版取并集，覆盖面只增不减。"
+  },
+  "Faronics": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "faronics"
+    }
+   ]
+  },
+  "FeiZhu": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "alibaba"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/alibaba，与移植版取并集，覆盖面只增不减。"
+  },
+  "FengHuangWang": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "FengXiaWangLuo": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Figma": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "figma"
+    }
+   ]
+  },
+  "Fiio": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "FindMy": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "icloud"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/icloud，与移植版取并集，覆盖面只增不减。"
+  },
+  "FitnessPlus": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple，与移植版取并集，覆盖面只增不减。"
+  },
+  "FlipBoard": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Flurry": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "flurry-ads"
+    }
+   ],
+   "note": "v2fly 改名对应：data/flurry-ads。"
+  },
+  "Fox": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "fox"
+    }
+   ]
+  },
+  "FreeCodeCamp": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "freecodecamp"
+    }
+   ]
+  },
+  "FuboTV": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Funshion": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Game": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-games"
+    }
+   ]
+  },
+  "GaoDe": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "amap"
+    }
+   ],
+   "note": "v2fly 改名对应：data/amap。"
+  },
+  "Garena": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "garena"
+    }
+   ]
+  },
+  "Geely": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Gemini": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "google-gemini"
+    }
+   ],
+   "note": "v2fly 改名对应：data/google-gemini。"
+  },
+  "Gettyimages": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "gettyimages"
+    }
+   ]
+  },
+  "Gigabyte": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "gigabyte"
+    }
+   ]
+  },
+  "GitBook": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "gitbook"
+    }
+   ]
+  },
+  "GitHub": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "github"
+    }
+   ]
+  },
+  "GitLab": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "gitlab"
+    }
+   ]
+  },
+  "Gitee": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "gitee"
+    }
+   ]
+  },
+  "Global": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "geolocation-!cn"
+    }
+   ]
+  },
+  "GlobalMedia": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "classical",
+     "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list"
+    },
+    {
+     "type": "v2fly",
+     "name": "category-media"
+    }
+   ]
+  },
+  "GlobalScholar": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-scholar-!cn"
+    }
+   ]
+  },
+  "GlobalSign": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "globalsign"
+    }
+   ]
+  },
+  "Gog": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "gog"
+    }
+   ]
+  },
+  "Google": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "google"
+    }
+   ]
+  },
+  "GoogleDrive": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "google"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/google，与移植版取并集，覆盖面只增不减。"
+  },
+  "GoogleEarth": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "google"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/google，与移植版取并集，覆盖面只增不减。"
+  },
+  "GoogleFCM": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "googlefcm"
+    }
+   ]
+  },
+  "GoogleSearch": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "google"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/google，与移植版取并集，覆盖面只增不减。"
+  },
+  "GoogleVoice": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "google"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/google，与移植版取并集，覆盖面只增不减。"
+  },
+  "GovCN": {
+   "mode": "static",
+   "sources": [],
+   "note": "无单一上游，冻结。"
+  },
+  "Gucci": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "gucci"
+    }
+   ]
+  },
+  "GuiGuDongLi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "HBO": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hbo"
+    }
+   ]
+  },
+  "HBOAsia": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hbo"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/hbo，与移植版取并集，覆盖面只增不减。"
+  },
+  "HBOHK": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hbo"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/hbo，与移植版取并集，覆盖面只增不减。"
+  },
+  "HBOUSA": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hbo"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/hbo，与移植版取并集，覆盖面只增不减。"
+  },
+  "HKBN": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hkbn"
+    }
+   ]
+  },
+  "HKOpenTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hkopentv"
+    }
+   ]
+  },
+  "HKedcity": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hkedcity"
+    }
+   ]
+  },
+  "HP": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hp"
+    }
+   ]
+  },
+  "HWTV": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "HaiNanHangKong": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hainanairlines"
+    }
+   ],
+   "note": "v2fly 改名对应：data/hainanairlines。"
+  },
+  "HamiVideo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hamivideo"
+    }
+   ]
+  },
+  "HanYi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hanyi"
+    }
+   ]
+  },
+  "HashiCorp": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hashicorp"
+    }
+   ]
+  },
+  "Haveibeenpwned": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "haveibeenpwned"
+    }
+   ]
+  },
+  "HeMa": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "alibaba"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/alibaba，与移植版取并集，覆盖面只增不减。"
+  },
+  "Hearthstone": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
+  },
+  "HeroesoftheStorm": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
+  },
+  "Heroku": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "heroku"
+    }
+   ]
+  },
+  "HibyMusic": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Hijacking": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "dnsmasq",
+     "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/bogus-nxdomain.china.conf"
+    }
+   ],
+   "note": "仅 NXDOMAIN 劫持 IP 部分有活上游，其余保留移植版。"
+  },
+  "Himalaya": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ximalaya"
+    }
+   ],
+   "note": "v2fly 改名对应：data/ximalaya。"
+  },
+  "Hkgolden": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hkgolden"
+    }
+   ]
+  },
+  "HoYoverse": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hoyoverse"
+    }
+   ]
+  },
+  "Hpplay": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "HuYa": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "huya"
+    }
+   ]
+  },
+  "HuaShuTV": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wasu"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/wasu，与移植版取并集，覆盖面只增不减。"
+  },
+  "HuanJu": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "yy"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/yy，与移植版取并集，覆盖面只增不减。"
+  },
+  "Huawei": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "huawei"
+    }
+   ]
+  },
+  "Huffpost": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "huffpost"
+    }
+   ]
+  },
+  "Hulu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hulu"
+    }
+   ]
+  },
+  "HuluJP": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hulu"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/hulu，与移植版取并集，覆盖面只增不减。"
+  },
+  "HuluUSA": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hulu"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/hulu，与移植版取并集，覆盖面只增不减。"
+  },
+  "HunanTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hunantv"
+    }
+   ]
+  },
+  "Hupu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "hupu"
+    }
+   ]
+  },
+  "IBM": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ibm"
+    }
+   ]
+  },
+  "ICBC": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "icbc"
+    }
+   ]
+  },
+  "IKEA": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ikea"
+    }
+   ]
+  },
+  "IMDB": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "imdb"
+    }
+   ]
+  },
+  "IPTVMainland": {
+   "mode": "static",
+   "sources": [],
+   "note": "IPTV 播放列表与分流规则不等价，无上游，冻结。"
+  },
+  "IPTVOther": {
+   "mode": "static",
+   "sources": [],
+   "note": "同 IPTVMainland，冻结。"
+  },
+  "ITV": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Identrust": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "identrust"
+    }
+   ]
+  },
+  "Imgur": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "imgur"
+    }
+   ]
+  },
+  "Instagram": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "instagram"
+    }
+   ]
+  },
+  "Intel": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "intel"
+    }
+   ]
+  },
+  "Intercom": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "intercom"
+    }
+   ]
+  },
+  "JOOX": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tencent"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/tencent，与移植版取并集，覆盖面只增不减。"
+  },
+  "Japonx": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "japonx"
+    }
+   ]
+  },
+  "Jetbrains": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jetbrains"
+    }
+   ]
+  },
+  "Jfrog": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jfrog"
+    }
+   ]
+  },
+  "JiGuangTuiSong": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jiguang"
+    }
+   ],
+   "note": "v2fly 改名对应：data/jiguang。"
+  },
+  "JianGuoYun": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-netdisk-cn"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/category-netdisk-cn，与移植版取并集，覆盖面只增不减。"
+  },
+  "JianShu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jianshu"
+    }
+   ]
+  },
+  "JinJiangWenXue": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jinjiang"
+    }
+   ],
+   "note": "v2fly 改名对应：data/jinjiang。"
+  },
+  "JingDong": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jd"
+    }
+   ],
+   "note": "v2fly 改名对应：data/jd。"
+  },
+  "Jquery": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jquery"
+    }
+   ]
+  },
+  "Jsdelivr": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jsdelivr"
+    }
+   ]
+  },
+  "JueJin": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "juejin"
+    }
+   ]
+  },
+  "Jwplayer": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "jwplayer"
+    }
+   ]
+  },
+  "KKBOX": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "kkbox"
+    }
+   ]
+  },
+  "KKTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "kktv"
+    }
+   ]
+  },
+  "KakaoTalk": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "kakao"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/kakao，与移植版取并集，覆盖面只增不减。"
+  },
+  "Kantv": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Keep": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "keep"
+    }
+   ]
+  },
+  "KingSmith": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Kingsoft": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "kingsoft"
+    }
+   ]
+  },
+  "KouDaiShiShang": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Ku6": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ku6"
+    }
+   ]
+  },
+  "KuKeMusic": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "KuaiDi100": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "kuaidi100"
+    }
+   ]
+  },
+  "KuaiShou": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "kuaishou"
+    }
+   ]
+  },
+  "KuangShi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "KugouKuwo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "kugou"
+    },
+    {
+     "type": "v2fly",
+     "name": "kuwo"
+    }
+   ],
+   "note": "酷狗+酷我两文件合并重建。"
+  },
+  "LG": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "lg"
+    }
+   ]
+  },
+  "Lan": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "classical",
+     "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list"
+    },
+    {
+     "type": "url",
+     "format": "payload",
+     "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt"
+    },
+    {
+     "type": "url",
+     "format": "payload",
+     "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt"
+    }
+   ]
+  },
+  "LanZouYun": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "lanzou"
+    }
+   ],
+   "note": "v2fly 改名对应：data/lanzou。"
+  },
+  "LastFM": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "lastfm"
+    }
+   ]
+  },
+  "LastPass": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "lastpass"
+    }
+   ]
+  },
+  "LeJu": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sina"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/sina，与移植版取并集，覆盖面只增不减。"
+  },
+  "LeTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "le"
+    }
+   ],
+   "note": "v2fly 改名对应：data/le。"
+  },
+  "Lenovo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "lenovo"
+    }
+   ]
+  },
+  "LiTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "litv"
+    }
+   ]
+  },
+  "LianMeng": {
+   "mode": "static",
+   "sources": [],
+   "note": "无单一上游，冻结。"
+  },
+  "Limelight": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "limelight"
+    }
+   ]
+  },
+  "Line": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "line"
+    }
+   ]
+  },
+  "LineTV": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "line"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/line，与移植版取并集，覆盖面只增不减。"
+  },
+  "Linguee": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "linguee"
+    }
+   ]
+  },
+  "LinkedIn": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "linkedin"
+    }
+   ]
+  },
+  "Linux": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "linux"
+    }
+   ]
+  },
+  "LivePerson": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Logitech": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "logitech"
+    }
+   ]
+  },
+  "LondonReal": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "londonreal"
+    }
+   ]
+  },
+  "LuDaShi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "LvMiLianChuang": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "MEGA": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "mega"
+    }
+   ]
+  },
+  "MIUIPrivacy": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xiaomi"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/xiaomi，与移植版取并集，覆盖面只增不减。"
+  },
+  "MOMOShop": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "MOOMusic": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "MOOV": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Mail": {
+   "mode": "static",
+   "sources": [],
+   "note": "无仍在维护的聚合上游，冻结。"
+  },
+  "Mailru": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "mailru"
+    }
+   ]
+  },
+  "Majsoul": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Manorama": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "manorama"
+    }
+   ]
+  },
+  "Maocloud": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "maocloud"
+    }
+   ]
+  },
+  "Marketing": {
+   "mode": "static",
+   "sources": [],
+   "note": "无单一上游，冻结。"
+  },
+  "McDonalds": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "mcdonalds"
+    }
+   ]
+  },
+  "MeWatch": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "MeiTu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "meitu"
+    }
+   ]
+  },
+  "MeiTuan": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "meituan"
+    }
+   ]
+  },
+  "MeiZu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "meizu"
+    }
+   ]
+  },
+  "MiWu": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Microsoft": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "microsoft"
+    }
+   ]
+  },
+  "MicrosoftEdge": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "microsoft"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/microsoft，与移植版取并集，覆盖面只增不减。"
+  },
+  "Migu": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "chinamobile"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/chinamobile，与移植版取并集，覆盖面只增不减。"
+  },
+  "MingLueZhaoHui": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Mogujie": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "mogujie"
+    }
+   ]
+  },
+  "Mojitianqi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "moji"
+    }
+   ],
+   "note": "v2fly 改名对应：data/moji。"
+  },
+  "Movefree": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "movefree"
+    }
+   ]
+  },
+  "Mozilla": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "mozilla"
+    }
+   ]
+  },
+  "My5": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "NBC": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nbcuniversal"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/nbcuniversal，与移植版取并集，覆盖面只增不减。"
+  },
+  "NGA": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nga"
+    }
+   ]
+  },
+  "NGAA": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "NTPService": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-ntp"
+    }
+   ],
+   "note": "v2fly 改名对应：data/category-ntp。"
+  },
+  "NYPost": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nypost"
+    }
+   ]
+  },
+  "NYTimes": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nytimes"
+    }
+   ]
+  },
+  "NaSDDNS": {
+   "mode": "static",
+   "sources": [],
+   "note": "无单一上游，冻结。"
+  },
+  "Naver": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "naver"
+    }
+   ]
+  },
+  "NaverTV": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "naver"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/naver，与移植版取并集，覆盖面只增不减。"
+  },
+  "NetEase": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "netease"
+    }
+   ]
+  },
+  "NetEaseMusic": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "netease"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/netease，与移植版取并集，覆盖面只增不减。"
+  },
+  "Netflix": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "netflix"
+    }
+   ]
+  },
+  "Niconico": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "niconico"
+    }
+   ]
+  },
+  "Nike": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nike"
+    }
+   ]
+  },
+  "Nikkei": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nikkei"
+    }
+   ]
+  },
+  "Nintendo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nintendo"
+    }
+   ]
+  },
+  "NivodTV": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Notion": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "notion"
+    }
+   ]
+  },
+  "NowE": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "now"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/now，与移植版取并集，覆盖面只增不减。"
+  },
+  "Npmjs": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "npmjs"
+    }
+   ]
+  },
+  "Nvidia": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nvidia"
+    }
+   ]
+  },
+  "OKX": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "okx"
+    }
+   ]
+  },
+  "OP": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "op"
+    }
+   ]
+  },
+  "OPPO": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "oppo"
+    }
+   ]
+  },
+  "Olevod": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "olevod"
+    }
+   ]
+  },
+  "OneDrive": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "onedrive"
+    }
+   ]
+  },
+  "OnePlus": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "oneplus"
+    }
+   ]
+  },
+  "OpenAI": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "openai"
+    }
+   ]
+  },
+  "Opera": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Oracle": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "oracle"
+    }
+   ]
+  },
+  "Oreilly": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "oreilly"
+    }
+   ]
+  },
+  "Origin": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "origin"
+    }
+   ]
+  },
+  "OuPeng": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Overcast": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Overwatch": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
+  },
+  "PBS": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pbs"
+    }
+   ]
+  },
+  "PCCW": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pccw"
+    }
+   ]
+  },
+  "PChome": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pchome"
+    }
+   ]
+  },
+  "PChomeTW": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pchome"
+    }
+   ],
+   "note": "v2fly 改名对应：data/pchome。"
+  },
+  "PPTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pptv"
+    }
+   ]
+  },
+  "PSBC": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-bank-cn"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/category-bank-cn，与移植版取并集，覆盖面只增不减。"
+  },
+  "Pandora": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "PandoraTV": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "ParamountPlus": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Patreon": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "patreon"
+    }
+   ]
+  },
+  "PayPal": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "paypal"
+    }
+   ]
+  },
+  "Peacock": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "nbcuniversal"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/nbcuniversal，与移植版取并集，覆盖面只增不减。"
+  },
+  "Picacg": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "picacg"
+    }
+   ]
+  },
+  "Picsee": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "picsee"
+    }
+   ]
+  },
+  "PikPak": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pikpak"
+    }
+   ]
+  },
+  "Pinduoduo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pinduoduo"
+    }
+   ]
+  },
+  "PingAn": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pingan"
+    }
+   ]
+  },
+  "Pinterest": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pinterest"
+    }
+   ]
+  },
+  "Pixiv": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pixiv"
+    }
+   ]
+  },
+  "Pixnet": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pixnet"
+    }
+   ]
+  },
+  "PlayStation": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "playstation"
+    }
+   ]
+  },
+  "PotatoChat": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "PrimeVideo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "primevideo"
+    }
+   ]
+  },
+  "Privacy": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "classical",
+     "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyPrivacy.list"
+    }
+   ]
+  },
+  "PrivateTracker": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-public-tracker"
+    },
+    {
+     "type": "url",
+     "format": "trackers",
+     "url": "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt"
+    }
+   ],
+   "note": "内容实为公共 tracker。"
+  },
+  "Protonmail": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "protonmail"
+    }
+   ]
+  },
+  "Proxy": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "payload",
+     "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt"
+    }
+   ]
+  },
+  "ProxyLite": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "classical",
+     "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyLite.list"
+    }
+   ]
+  },
+  "Pubmatic": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "pubmatic"
+    }
+   ]
+  },
+  "Purikonejp": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "purikonejp"
+    }
+   ]
+  },
+  "Python": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "python"
+    }
+   ]
+  },
+  "QiNiuYun": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "qiniu"
+    }
+   ],
+   "note": "v2fly 改名对应：data/qiniu。"
+  },
+  "QingCloud": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "qingcloud"
+    }
+   ]
+  },
+  "Qobuz": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Qualcomm": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "qualcomm"
+    }
+   ]
+  },
+  "QuickConnect": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "synology"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/synology，与移植版取并集，覆盖面只增不减。"
+  },
+  "Qyyjt": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "qyyjt"
+    }
+   ]
+  },
+  "RTHK": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "rthk"
+    }
+   ]
+  },
+  "Rakuten": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "rakuten"
+    }
+   ]
+  },
+  "Rarbg": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "rarbg"
+    }
+   ]
+  },
+  "Razer": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "razer"
+    }
+   ]
+  },
+  "Reabble": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "reabble"
+    }
+   ]
+  },
+  "Reddit": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "reddit"
+    }
+   ]
+  },
+  "RemoteDesktop": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-remote-control"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/category-remote-control，与移植版取并集，覆盖面只增不减。"
+  },
+  "Riot": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "riot"
+    }
+   ]
+  },
+  "Rockstar": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "rockstar"
+    }
+   ]
+  },
+  "RuanMei": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ruanmei"
+    }
+   ]
+  },
+  "SFExpress": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sf-express"
+    }
+   ]
+  },
+  "SMG": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "SMZDM": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "smzdm"
+    }
+   ]
+  },
+  "STUN": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "url",
+     "format": "domains",
+     "url": "https://raw.githubusercontent.com/pradt2/always-online-stun/master/valid_hosts.txt"
+    }
+   ]
+  },
+  "Salesforce": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "salesforce"
+    }
+   ]
+  },
+  "Samsung": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "samsung"
+    }
+   ]
+  },
+  "Scaleflex": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "scaleflex"
+    }
+   ]
+  },
+  "Scholar": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "category-scholar-!cn"
+    },
+    {
+     "type": "v2fly",
+     "name": "category-scholar-cn"
+    }
+   ]
+  },
+  "Sectigo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sectigo"
+    }
+   ]
+  },
+  "ShangHaiJuXiao": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Shanling": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Sharethis": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sharethis"
+    }
+   ]
+  },
+  "ShenMa": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "uc"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/uc，与移植版取并集，覆盖面只增不减。"
+  },
+  "ShiJiChaoXing": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "chaoxing"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/chaoxing，与移植版取并集，覆盖面只增不减。"
+  },
+  "ShiNongZhiKe": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Shopee": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "shopee"
+    }
+   ]
+  },
+  "Shopify": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "shopify"
+    }
+   ]
+  },
+  "Sina": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sina"
+    }
+   ]
+  },
+  "Siri": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple，与移植版取并集，覆盖面只增不减。"
+  },
+  "SkyGO": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sky"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/sky，与移植版取并集，覆盖面只增不减。"
+  },
+  "Slack": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "slack"
+    }
+   ]
+  },
+  "SlideShare": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "slideshare"
+    }
+   ]
+  },
+  "Sling": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sling"
+    }
+   ]
+  },
+  "SmarTone": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "smartone"
+    }
+   ]
+  },
+  "Snap": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "snap"
+    }
+   ]
+  },
+  "Sohu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sohu"
+    }
+   ]
+  },
+  "Sony": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sony"
+    }
+   ]
+  },
+  "SouFang": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "SoundCloud": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "soundcloud"
+    }
+   ]
+  },
+  "SourceForge": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sourceforge"
+    }
+   ]
+  },
+  "Spark": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Speedtest": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "speedtest"
+    }
+   ]
+  },
+  "Spotify": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "spotify"
+    }
+   ]
+  },
+  "Stackexchange": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "stackexchange"
+    }
+   ]
+  },
+  "StarCraftII": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
+  },
+  "Starbucks": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "starbucks"
+    }
+   ]
+  },
+  "Steam": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "steam"
+    }
+   ]
+  },
+  "SteamCN": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "steam"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/steam，与移植版取并集，覆盖面只增不减。"
+  },
+  "Stripe": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "stripe"
+    }
+   ]
+  },
+  "SuNing": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "suning"
+    }
+   ]
+  },
+  "SublimeText": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "SuiShiChuanMei": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Supercell": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "supercell"
+    }
+   ]
+  },
+  "Synology": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "synology"
+    }
+   ]
+  },
+  "SystemOTA": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "TCL": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "TIDAL": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tidal"
+    }
+   ]
+  },
+  "TVB": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tvb"
+    }
+   ]
+  },
+  "TVer": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tver"
+    }
+   ]
+  },
+  "TaiKang": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "taikang"
+    }
+   ]
+  },
+  "TaiWanGood": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "TaiheMusic": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "TapTap": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "taptap"
+    }
+   ]
+  },
+  "TeamViewer": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "teamviewer"
+    }
+   ]
+  },
+  "Teambition": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "teambition"
+    }
+   ]
+  },
+  "Teams": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "microsoft"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/microsoft，与移植版取并集，覆盖面只增不减。"
+  },
+  "Telegram": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "telegram"
+    }
+   ]
+  },
+  "TelegramNL": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "telegram"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/telegram，与移植版取并集，覆盖面只增不减。"
+  },
+  "TelegramSG": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "telegram"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/telegram，与移植版取并集，覆盖面只增不减。"
+  },
+  "TelegramUS": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "telegram"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/telegram，与移植版取并集，覆盖面只增不减。"
+  },
+  "Tencent": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tencent"
+    }
+   ]
+  },
+  "TencentVideo": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tencent"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/tencent，与移植版取并集，覆盖面只增不减。"
+  },
+  "TeraBox": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Tesla": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tesla"
+    }
+   ]
+  },
+  "TestFlight": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "apple"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/apple，与移植版取并集，覆盖面只增不减。"
+  },
+  "ThomsonReuters": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "thomsonreuters"
+    }
+   ]
+  },
+  "Threads": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "threads"
+    }
+   ]
+  },
+  "TianTianKanKan": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "TianWeiChengXin": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "TianYaForum": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "TigerFintech": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "TikTok": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tiktok"
+    }
+   ]
+  },
+  "Tmdb": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tmdb"
+    }
+   ]
+  },
+  "TongCheng": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tongcheng"
+    }
+   ]
+  },
+  "TrustWave": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "trustwave"
+    }
+   ]
+  },
+  "TruthSocial": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Tumblr": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tumblr"
+    }
+   ]
+  },
+  "Twitch": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "twitch"
+    }
+   ]
+  },
+  "Twitter": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "twitter"
+    }
+   ]
+  },
+  "U17": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "u17"
+    }
+   ]
+  },
+  "UBI": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ubisoft"
+    }
+   ],
+   "note": "v2fly 改名对应：data/ubisoft。"
+  },
+  "UC": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "uc"
+    }
+   ]
+  },
+  "UCloud": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ucloud"
+    }
+   ]
+  },
+  "UKMedia": {
+   "mode": "static",
+   "sources": [],
+   "note": "无仍在维护的区域媒体聚合上游，冻结。"
+  },
+  "UPYun": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "upai"
+    }
+   ],
+   "note": "v2fly 改名对应：data/upai。"
+  },
+  "USMedia": {
+   "mode": "static",
+   "sources": [],
+   "note": "无仍在维护的区域媒体聚合上游，冻结。"
+  },
+  "Ubisoft": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ubisoft"
+    }
+   ]
+  },
+  "Ubuntu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ubuntu"
+    }
+   ]
+  },
+  "Udacity": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "udacity"
+    }
+   ]
+  },
+  "UnionPay": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "unionpay"
+    }
+   ]
+  },
+  "Unity": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "unity"
+    }
+   ]
+  },
+  "VISA": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "visa"
+    }
+   ]
+  },
+  "VK": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "vk"
+    }
+   ]
+  },
+  "VOA": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "voanews"
+    }
+   ],
+   "note": "v2fly 改名对应：data/voanews。"
+  },
+  "Vancl": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "vancl"
+    }
+   ]
+  },
+  "Vercel": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "vercel"
+    }
+   ]
+  },
+  "Verisign": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "verisign"
+    }
+   ]
+  },
+  "Verizon": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "verizon"
+    }
+   ]
+  },
+  "VidolTV": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "VikACG": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Viki": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "rakuten"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/rakuten，与移植版取并集，覆盖面只增不减。"
+  },
+  "Vimeo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "vimeo"
+    }
+   ]
+  },
+  "VipShop": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "ViuTV": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "viu"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/viu，与移植版取并集，覆盖面只增不减。"
+  },
+  "Vivo": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "vivo"
+    }
+   ]
+  },
+  "Voxmedia": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "voxmedia"
+    }
+   ]
+  },
+  "W3schools": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "w3schools"
+    }
+   ]
+  },
+  "WIX": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wix"
+    }
+   ]
+  },
+  "WanKaHuanJu": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "WanMeiShiJie": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Wanfang": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wanfang"
+    }
+   ]
+  },
+  "WangSuKeJi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wangsu"
+    }
+   ],
+   "note": "v2fly 改名对应：data/wangsu。"
+  },
+  "WangXinKeJi": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xunlei"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/xunlei，与移植版取并集，覆盖面只增不减。"
+  },
+  "WeChat": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tencent"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/tencent，与移植版取并集，覆盖面只增不减。"
+  },
+  "WeTV": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tencent"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/tencent，与移植版取并集，覆盖面只增不减。"
+  },
+  "WeType": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "tencent"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/tencent，与移植版取并集，覆盖面只增不减。"
+  },
+  "WeiZhiYunDong": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Weibo": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sina"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/sina，与移植版取并集，覆盖面只增不减。"
+  },
+  "WenJuanXing": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wjx"
+    }
+   ],
+   "note": "v2fly 改名对应：data/wjx。"
+  },
+  "Westerndigital": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "westerndigital"
+    }
+   ]
+  },
+  "Whatsapp": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "whatsapp"
+    }
+   ]
+  },
+  "WiFiMaster": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Wikimedia": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wikimedia"
+    }
+   ]
+  },
+  "Wikipedia": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wikimedia"
+    }
+   ],
+   "note": "v2fly 改名对应：data/wikimedia。"
+  },
+  "WildRift": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "riot"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/riot，与移植版取并集，覆盖面只增不减。"
+  },
+  "WoLai": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wolai"
+    }
+   ]
+  },
+  "Wordpress": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wordpress"
+    }
+   ]
+  },
+  "WorldofWarcraft": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "blizzard"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
+  },
+  "Wteam": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "wteam-ads"
+    }
+   ],
+   "note": "v2fly 改名对应：data/wteam-ads。"
+  },
+  "Xbox": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xbox"
+    }
+   ]
+  },
+  "XiamiMusic": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "alibaba"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/alibaba，与移植版取并集，覆盖面只增不减。"
+  },
+  "XianYu": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "alibaba"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/alibaba，与移植版取并集，覆盖面只增不减。"
+  },
+  "XiaoGouKeJi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "XiaoHongShu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xiaohongshu"
+    }
+   ]
+  },
+  "XiaoMi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xiaomi"
+    }
+   ]
+  },
+  "XiaoYuanKeJi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "XieCheng": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ctrip"
+    }
+   ],
+   "note": "v2fly 改名对应：data/ctrip。"
+  },
+  "XingKongWuXian": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xingkongwuxianmedia"
+    }
+   ],
+   "note": "v2fly 改名对应：data/xingkongwuxianmedia。"
+  },
+  "XueErSi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xueersi"
+    }
+   ]
+  },
+  "XueQiu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xueqiu"
+    }
+   ]
+  },
+  "Xunlei": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "xunlei"
+    }
+   ]
+  },
+  "YYeTs": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Yandex": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "yandex"
+    }
+   ]
+  },
+  "YiChe": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "bitauto"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/bitauto，与移植版取并集，覆盖面只增不减。"
+  },
+  "YiXiaKeJi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "YiZhiBo": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "YouMengChuangXiang": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "umeng"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/umeng，与移植版取并集，覆盖面只增不减。"
+  },
+  "YouTube": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "youtube"
+    }
+   ]
+  },
+  "YouTubeMusic": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "youtube"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/youtube，与移植版取并集，覆盖面只增不减。"
+  },
+  "YouZan": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "youzan"
+    }
+   ]
+  },
+  "Youku": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "youku"
+    }
+   ]
+  },
+  "YuanFuDao": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "yuanfudao"
+    }
+   ]
+  },
+  "YunFanJiaSu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "yunfanjiasu"
+    }
+   ]
+  },
+  "ZDNS": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zdns"
+    }
+   ]
+  },
+  "Zalo": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Zee": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zee"
+    }
+   ]
+  },
+  "ZeeTV": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zeetv"
+    }
+   ]
+  },
+  "Zendesk": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zendesk"
+    }
+   ]
+  },
+  "ZhangYue": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "ZhiYinManKe": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "ZhiYunZhong": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "Zhihu": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zhihu"
+    }
+   ]
+  },
+  "ZhihuAds": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zhihu"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/zhihu，与移植版取并集，覆盖面只增不减。"
+  },
+  "ZhongGuoShiHua": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "sinopec"
+    }
+   ],
+   "note": "v2fly 改名对应：data/sinopec。"
+  },
+  "ZhongWeiShiJi": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "ZhongXingTongXun": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zte"
+    }
+   ],
+   "note": "v2fly 改名对应：data/zte。"
+  },
+  "ZhongYuanYiShang": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "ZhuanZhuan": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "58tongcheng"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/58tongcheng，与移植版取并集，覆盖面只增不减。"
+  },
+  "Zoho": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zoho"
+    }
+   ]
+  },
+  "aiXcoder": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "aixcoder"
+    }
+   ]
+  },
+  "eBay": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ebay"
+    }
+   ]
+  },
+  "friDay": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "iCloud": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "icloud"
+    }
+   ]
+  },
+  "iCloudPrivateRelay": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "icloudprivaterelay"
+    }
+   ]
+  },
+  "iFlytek": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "iflytek"
+    }
+   ]
+  },
+  "iQIYI": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "iqiyi"
+    }
+   ]
+  },
+  "iQIYIIntl": {
+   "mode": "union",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "iqiyi"
+    }
+   ],
+   "note": "v2fly 无本类专文件，上游为更宽的母类 data/iqiyi，与移植版取并集，覆盖面只增不减。"
+  },
+  "iTalkBB": {
+   "mode": "static",
+   "sources": [],
+   "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
+  },
+  "ifanr": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "ifanr"
+    }
+   ]
+  },
+  "myTVSUPER": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "mytvsuper"
+    }
+   ]
+  },
+  "zhanqi": {
+   "mode": "replace",
+   "sources": [
+    {
+     "type": "v2fly",
+     "name": "zhanqi"
+    }
+   ]
+  }
+ }
+}
