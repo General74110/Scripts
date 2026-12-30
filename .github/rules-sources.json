@@ -81,22 +81,14 @@
    ]
   },
   "3Type": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "3type"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "3dm": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "3dm"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "4399": {
    "mode": "replace",
@@ -108,13 +100,9 @@
    ]
   },
   "4Paradigm": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "4paradigm"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "4chan": {
    "mode": "replace",
@@ -314,13 +302,9 @@
    ]
   },
   "Acplay": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "acplay"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "Actalis": {
    "mode": "replace",
@@ -332,14 +316,9 @@
    ]
   },
   "AdColony": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "adcolony-ads"
-    }
-   ],
-   "note": "v2fly 改名对应：data/adcolony-ads。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "AdGuardSDNSFilter": {
    "mode": "union",
@@ -423,14 +402,9 @@
    "note": "Lite 为原作者精简版，无精确对应上游，与 category-ads 取并集。"
   },
   "AdvertisingMiTV": {
-   "mode": "union",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "xiaomi-ads"
-    }
-   ],
-   "note": "v2fly 无本类专文件，上游为更宽的母类 data/xiaomi-ads，与移植版取并集，覆盖面只增不减。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "AdvertisingTest": {
    "mode": "static",
@@ -501,13 +475,9 @@
    ]
   },
   "Ali213": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "ali213"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "AliPay": {
    "mode": "union",
@@ -651,13 +621,9 @@
    ]
   },
   "Antutu": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "antutu"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "Apifox": {
    "mode": "replace",
@@ -678,14 +644,9 @@
    ]
   },
   "AppLovin": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "applovin-ads"
-    }
-   ],
-   "note": "v2fly 改名对应：data/applovin-ads。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "AppStore": {
    "mode": "union",
@@ -857,14 +818,9 @@
    ]
   },
   "Atomdata": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "atom-data-ads"
-    }
-   ],
-   "note": "v2fly 改名对应：data/atom-data-ads。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "BBC": {
    "mode": "replace",
@@ -1091,13 +1047,9 @@
    ]
   },
   "Bootcss": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "bootcss"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "BrightCove": {
    "mode": "replace",
@@ -1805,14 +1757,9 @@
    "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
   },
   "DiSiFanShi": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "4paradigm"
-    }
-   ],
-   "note": "v2fly 改名对应：data/4paradigm。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "DiabloIII": {
    "mode": "union",
@@ -2183,14 +2130,9 @@
    "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
   },
   "FangZhengDianZi": {
-   "mode": "union",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "foundertype"
-    }
-   ],
-   "note": "v2fly 无本类专文件，上游为更宽的母类 data/foundertype，与移植版取并集，覆盖面只增不减。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "Faronics": {
    "mode": "replace",
@@ -2261,14 +2203,9 @@
    "note": "逐个核查 v2fly 等上游后无对应活源，冻结在移植版。"
   },
   "Flurry": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "flurry-ads"
-    }
-   ],
-   "note": "v2fly 改名对应：data/flurry-ads。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "Fox": {
    "mode": "replace",
@@ -2571,13 +2508,9 @@
    ]
   },
   "HKOpenTV": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "hkopentv"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "HKedcity": {
    "mode": "replace",
@@ -2993,14 +2926,9 @@
    ]
   },
   "JinJiangWenXue": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "jinjiang"
-    }
-   ],
-   "note": "v2fly 改名对应：data/jinjiang。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "JingDong": {
    "mode": "replace",
@@ -4162,13 +4090,9 @@
    "note": "v2fly 无本类专文件，上游为更宽的母类 data/synology，与移植版取并集，覆盖面只增不减。"
   },
   "Qyyjt": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "qyyjt"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "RTHK": {
    "mode": "replace",
@@ -4918,13 +4842,9 @@
    ]
   },
   "U17": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "u17"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "UBI": {
    "mode": "replace",
@@ -5338,14 +5258,9 @@
    "note": "v2fly 无本类专文件，上游为更宽的母类 data/blizzard，与移植版取并集，覆盖面只增不减。"
   },
   "Wteam": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "wteam-ads"
-    }
-   ],
-   "note": "v2fly 改名对应：data/wteam-ads。"
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   },
   "Xbox": {
    "mode": "replace",
@@ -5767,13 +5682,9 @@
    ]
   },
   "zhanqi": {
-   "mode": "replace",
-   "sources": [
-    {
-     "type": "v2fly",
-     "name": "zhanqi"
-    }
-   ]
+   "mode": "static",
+   "sources": [],
+   "note": "v2fly 上游已删除该分类（2026-12-30 核查 data/ 无此文件），冻结在移植版。"
   }
  }
 }

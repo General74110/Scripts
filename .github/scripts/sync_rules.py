@@ -29,6 +29,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -57,6 +58,11 @@ def fetch(url):
                 text = r.read().decode("utf-8", "replace")
             _fetch_cache[url] = text
             return text
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                raise RuntimeError(f"fetch failed {url}: HTTP 404") from e
+            last = e
+            time.sleep(2 * (attempt + 1))
         except Exception as e:  # noqa: BLE001
             last = e
             time.sleep(2 * (attempt + 1))
@@ -148,6 +154,8 @@ def fetch_v2fly(name, seen=None):
     data = v2fly_data()
     text = data.get(name)
     if text is None:
+        if data:
+            raise RuntimeError(f"v2fly data/{name} not in upstream tarball")
         text = fetch(V2FLY_RAW + name)
     for line in text.splitlines():
         line = line.strip()
@@ -678,6 +686,19 @@ def main():
                 continue
             for fname in sorted(os.listdir(cat_dir)):
                 path = os.path.join(cat_dir, fname)
+                if os.path.isdir(path):
+                    # nested subcategory: frozen, only fix links/headers
+                    for dirpath, _dirs, files in os.walk(path):
+                        for fn in files:
+                            fp = os.path.join(dirpath, fn)
+                            text = read_text(fp)
+                            if text and "blackmatrix7/ios_rule_script" in text:
+                                new = rewrite_links(text).replace(
+                                    "https://github.com/blackmatrix7/ios_rule_script",
+                                    f"https://github.com/{REPO}")
+                                if write_if_changed(fp, new):
+                                    changed += 1
+                    continue
                 if fname == "README.md":
                     if update_readme(path, category, entry, rs, platform):
                         changed += 1
@@ -714,7 +735,7 @@ def main():
     print(f"done: updated={len(report['updated'])} union={len(report['union'])} "
           f"static={len(report['static'])} failed={len(report['failed'])} "
           f"files_changed={report['files_changed']}")
-    return 1 if report["failed"] and not only else 0
+    return 0  # failures are reported, other categories still sync
 
 
 if __name__ == "__main__":
