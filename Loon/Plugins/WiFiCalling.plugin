@@ -2,7 +2,7 @@
 #!desc = 让英国号码 WiFi Calling 的 ePDG 流量走英国出口：ePDG 域名返回真实 IP 并走所选策略。安装时策略请选择英国节点（须支持 UDP 且节点已开 udp=true）；主配置里若有指向其他策略的 ePDG 本地规则（如 RELOC 链），本地规则优先级高于插件，必须先删除。需规则模式运行。
 #!author = General℡
 #!homepage = https://t.me/General74110_bot
-#!date = 2026-12-29
+#!date = 2026-12-30
 #!tag = WiFi Calling,EE,CTExcel
 
 # 前提（插件做不到、需手动确认）：
@@ -17,7 +17,12 @@ real-ip = *.pub.3gppnetwork.org
 
 [Rule]
 DOMAIN,www.ctexcel.com,DIRECT
+DOMAIN-SUFFIX,ctexcel.com,PROXY
+DOMAIN-SUFFIX,cmlink.com,PROXY
 DOMAIN,se.sim.ct.ee.co.uk,PROXY
+DOMAIN-SUFFIX,ee.co.uk,PROXY
+DOMAIN,config.rcs.mnc011.mcc460.pub.3gppnetwork.org,PROXY
+DOMAIN,gspe1-ssl.ls.apple.com,PROXY
 DOMAIN,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org,PROXY
 DOMAIN,epdg.epc.mnc031.mcc234.pub.3gppnetwork.org,PROXY
 DOMAIN,epdg.epc.mnc032.mcc234.pub.3gppnetwork.org,PROXY
@@ -38,3 +43,4 @@ IP-CIDR,46.68.59.19/32,PROXY
 IP-CIDR,46.68.57.32/32,PROXY
 IP-CIDR,46.68.58.10/32,PROXY
 IP-CIDR,109.249.0.0/16,PROXY
+IP-CIDR,31.94.0.0/16,PROXY
