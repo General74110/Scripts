@@ -80,7 +80,7 @@ function finish() {
 }
 
 function debug(...args) {
-    if (DEBUG) console.log("[DEBUG]", ...args);
+    if (DEBUG) console.log("[DEBUG] " + args.join(" "));
 }
 
 function notify(title, subtitle, body) {
