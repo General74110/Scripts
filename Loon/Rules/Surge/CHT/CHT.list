@@ -2,7 +2,17 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/hinet
-# UPDATED: 2026-12-30 08:49:01
+# UPDATED: 2026-12-30 08:59:38
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
-
+DOMAIN-SUFFIX,cht.com.tw
+DOMAIN-SUFFIX,chtf.org.tw
+DOMAIN-SUFFIX,eca.hinet.net
+DOMAIN-SUFFIX,emome.net
+DOMAIN-SUFFIX,gtlsca.nat.gov.tw
+DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,litv.tv
+DOMAIN-SUFFIX,pki.hinet.net
+DOMAIN-SUFFIX,publicca.hinet.net
+DOMAIN-SUFFIX,tls.hinet.net
+DOMAIN-SUFFIX,xuite.net

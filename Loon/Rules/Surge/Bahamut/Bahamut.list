@@ -2,9 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/bahamut
-# UPDATED: 2026-12-30 08:49:01
+# UPDATED: 2026-12-30 08:59:38
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 3
 # USER-AGENT: 1
 # TOTAL: 6
+DOMAIN,gamer-cds.cdn.hinet.net
+DOMAIN,gamer2-cds.cdn.hinet.net
+DOMAIN-SUFFIX,bahamut.akamaized.net
+DOMAIN-SUFFIX,bahamut.com.tw
+DOMAIN-SUFFIX,gamer.com.tw
 USER-AGENT,Anime*

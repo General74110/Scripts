@@ -2,11 +2,34 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/supercell
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-30 08:59:50
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 21
 # IP-CIDR: 22
 # TOTAL: 45
+DOMAIN,supercell.helpshift.com
+DOMAIN,supercell.zendesk.com
+DOMAIN-SUFFIX,boombeach.com
+DOMAIN-SUFFIX,brawlstars.com
+DOMAIN-SUFFIX,brawlstarsgame.com
+DOMAIN-SUFFIX,clash.com
+DOMAIN-SUFFIX,clashmini.com
+DOMAIN-SUFFIX,clashofclans.com
+DOMAIN-SUFFIX,clashroyale.com
+DOMAIN-SUFFIX,clashroyaleapp.com
+DOMAIN-SUFFIX,gamesfirsthelsinki.com
+DOMAIN-SUFFIX,hayday.com
+DOMAIN-SUFFIX,haydaygame.com
+DOMAIN-SUFFIX,mo.co
+DOMAIN-SUFFIX,seeurlpcl.com
+DOMAIN-SUFFIX,squadbusters.com
+DOMAIN-SUFFIX,supercell.com
+DOMAIN-SUFFIX,supercell.net
+DOMAIN-SUFFIX,supercellcreators.com
+DOMAIN-SUFFIX,supercellgames.com
+DOMAIN-SUFFIX,supercellid.com
+DOMAIN-SUFFIX,supercellstore.com
+DOMAIN-SUFFIX,supr.cl
 IP-CIDR,13.210.25.233/32
 IP-CIDR,13.212.170.102/32
 IP-CIDR,13.212.171.212/32

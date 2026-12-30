@@ -2,8 +2,33 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/chinaunicom
-# UPDATED: 2026-12-30 08:49:08
+# UPDATED: 2026-12-30 08:59:45
 # DOMAIN-SUFFIX: 25
 # IP-CIDR: 1
 # TOTAL: 26
+DOMAIN-SUFFIX,10010.com
+DOMAIN-SUFFIX,10010.com.cn
+DOMAIN-SUFFIX,10155.com
+DOMAIN-SUFFIX,114menhu.com
+DOMAIN-SUFFIX,169ol.com
+DOMAIN-SUFFIX,chinaunicom.cn
+DOMAIN-SUFFIX,chinaunicom.com
+DOMAIN-SUFFIX,chinaunicom.com.cn
+DOMAIN-SUFFIX,chinaunicom.com.hk
+DOMAIN-SUFFIX,chinaunicomglobal.com
+DOMAIN-SUFFIX,cuguplus.com
+DOMAIN-SUFFIX,cuniq.com
+DOMAIN-SUFFIX,cuniq.sg
+DOMAIN-SUFFIX,mychinaunicom.com
+DOMAIN-SUFFIX,smartont.net
+DOMAIN-SUFFIX,unicom
+DOMAIN-SUFFIX,unicompayment.com
+DOMAIN-SUFFIX,wo-adv.cn
+DOMAIN-SUFFIX,wo.cn
+DOMAIN-SUFFIX,wo.com.cn
+DOMAIN-SUFFIX,wo116114.com
+DOMAIN-SUFFIX,wocloud.com.cn
+DOMAIN-SUFFIX,woread.com.cn
+DOMAIN-SUFFIX,wosms.cn
+DOMAIN-SUFFIX,xn--8y0a063a
 IP-CIDR,113.200.56.63/32

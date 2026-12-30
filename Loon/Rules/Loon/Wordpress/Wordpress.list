@@ -2,8 +2,19 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/wordpress
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-30 08:59:50
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 10
 # TOTAL: 12
-
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
+DOMAIN-SUFFIX,videopress.com
+DOMAIN-SUFFIX,w.org
+DOMAIN-SUFFIX,wordcamp.org
+DOMAIN-SUFFIX,wordpress.com
+DOMAIN-SUFFIX,wordpress.net
+DOMAIN-SUFFIX,wordpress.org
+DOMAIN-SUFFIX,wordpress.tv
+DOMAIN-SUFFIX,wp-themes.com
+DOMAIN-SUFFIX,wp.com
+DOMAIN-SUFFIX,wpvip.com

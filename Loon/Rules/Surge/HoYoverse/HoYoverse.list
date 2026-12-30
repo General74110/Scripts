@@ -2,7 +2,16 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/hoyoverse
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
-
+DOMAIN-SUFFIX,genshinimpact.com
+DOMAIN-SUFFIX,honkaiimpact3.com
+DOMAIN-SUFFIX,honkaistarrail.com
+DOMAIN-SUFFIX,hoyo.link
+DOMAIN-SUFFIX,hoyolab.com
+DOMAIN-SUFFIX,hoyoverse.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
+DOMAIN-SUFFIX,n0vadesktop.com
+DOMAIN-SUFFIX,starrails.com
+DOMAIN-SUFFIX,zenlesszonezero.com

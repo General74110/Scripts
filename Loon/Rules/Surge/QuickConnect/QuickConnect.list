@@ -2,8 +2,32 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/synology
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-30 08:59:50
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 22
 # TOTAL: 25
-
+DOMAIN,account.synology.com
+DOMAIN,global.quickconnect.cn
+DOMAIN,sns.synology.com
+DOMAIN-SUFFIX,diskstation.me
+DOMAIN-SUFFIX,download.synology.com
+DOMAIN-SUFFIX,dscloud.biz
+DOMAIN-SUFFIX,dscloud.me
+DOMAIN-SUFFIX,dscloud.mobi
+DOMAIN-SUFFIX,dsmynas.com
+DOMAIN-SUFFIX,dsmynas.net
+DOMAIN-SUFFIX,dsmynas.org
+DOMAIN-SUFFIX,familyds.com
+DOMAIN-SUFFIX,familyds.net
+DOMAIN-SUFFIX,familyds.org
+DOMAIN-SUFFIX,gofile.me
+DOMAIN-SUFFIX,i234.me
+DOMAIN-SUFFIX,myds.me
+DOMAIN-SUFFIX,quickconnect.cn
+DOMAIN-SUFFIX,quickconnect.com
+DOMAIN-SUFFIX,quickconnect.to
+DOMAIN-SUFFIX,synology.cn
+DOMAIN-SUFFIX,synology.com
+DOMAIN-SUFFIX,synology.me
+DOMAIN-SUFFIX,synologydownload.com
+DOMAIN-SUFFIX,synologyupdate.com

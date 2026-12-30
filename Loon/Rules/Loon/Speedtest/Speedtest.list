@@ -2,11 +2,31 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/speedtest
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-30 08:59:50
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 19
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
 # TOTAL: 22
+DOMAIN,www.speedtest.net.cdn.cloudflare.net
+DOMAIN-SUFFIX,cdnst.net
+DOMAIN-SUFFIX,cellmaps.com
+DOMAIN-SUFFIX,ekahau.cloud
+DOMAIN-SUFFIX,ekahau.com
+DOMAIN-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk
+DOMAIN-SUFFIX,ookla.com
+DOMAIN-SUFFIX,ooklaserver.net
+DOMAIN-SUFFIX,pingtest.net
+DOMAIN-SUFFIX,speedtest.app
+DOMAIN-SUFFIX,speedtest.cc
+DOMAIN-SUFFIX,speedtest.co
+DOMAIN-SUFFIX,speedtest.ee
+DOMAIN-SUFFIX,speedtest.in
+DOMAIN-SUFFIX,speedtest.me
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,speedtest.ng
+DOMAIN-SUFFIX,speedtest.tv
+DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-SUFFIX,webtest.net
 DOMAIN-KEYWORD,speedtest
 USER-AGENT,SpeedTest*

@@ -2,7 +2,8 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/rthk
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-30 08:59:50
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
-
+DOMAIN-SUFFIX,etvonline.hk
+DOMAIN-SUFFIX,rthk.hk

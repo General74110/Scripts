@@ -2,8 +2,20 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/pchome
-# UPDATED: 2026-12-30 08:49:14
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 11
 # TOTAL: 13
-
+DOMAIN,ecapi-pchome.cdn.hinet.net
+DOMAIN,pchomeonline.com.tw
+DOMAIN-SUFFIX,ecimg.tw
+DOMAIN-SUFFIX,pchome.com.tw
+DOMAIN-SUFFIX,pchomeec.tw
+DOMAIN-SUFFIX,pchomeonline.com.tw
+DOMAIN-SUFFIX,pchomepay.com.tw
+DOMAIN-SUFFIX,pcloud.tw
+DOMAIN-SUFFIX,pcstore.com.tw
+DOMAIN-SUFFIX,piapp.com.tw
+DOMAIN-SUFFIX,rakuya.com.tw
+DOMAIN-SUFFIX,tagapie.com.tw
+DOMAIN-SUFFIX,toget.com.tw

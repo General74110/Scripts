@@ -2,11 +2,35 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/sky
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-30 08:59:50
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 21
 # DOMAIN-KEYWORD: 3
 # TOTAL: 27
+DOMAIN,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com
+DOMAIN,clientstream.launchdarkly.com
+DOMAIN,sky.com.ssl.d1.sc.omtrdc.net
+DOMAIN-SUFFIX,2cnt.net
+DOMAIN-SUFFIX,cn-cdn1.skymansion.net
+DOMAIN-SUFFIX,epgsky.com
+DOMAIN-SUFFIX,eu.ems.eos.comcast.com
+DOMAIN-SUFFIX,sky
+DOMAIN-SUFFIX,sky.com
+DOMAIN-SUFFIX,skyanywhere.com
+DOMAIN-SUFFIX,skyassets.com
+DOMAIN-SUFFIX,skycdp.com
+DOMAIN-SUFFIX,skygo.co.nz
+DOMAIN-SUFFIX,skymansion.net
+DOMAIN-SUFFIX,skyoceanrescue.com
+DOMAIN-SUFFIX,skyoceanrescue.de
+DOMAIN-SUFFIX,skyoceanrescue.it
+DOMAIN-SUFFIX,skysports.com
+DOMAIN-SUFFIX,skysports.fr
+DOMAIN-SUFFIX,skysports.ie
+DOMAIN-SUFFIX,skysportsonline.com
+DOMAIN-SUFFIX,skysportsracing.com
+DOMAIN-SUFFIX,xcal.tv
+DOMAIN-SUFFIX,xmidt-eu.comcast.net
 DOMAIN-KEYWORD,bskyb
 DOMAIN-KEYWORD,skygo
 DOMAIN-KEYWORD,skyliveuk

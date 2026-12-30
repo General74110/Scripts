@@ -2,7 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/apkpure
-# UPDATED: 2026-12-30 08:49:01
+# UPDATED: 2026-12-30 08:59:38
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
-
+DOMAIN-SUFFIX,apkpure.com
+DOMAIN-SUFFIX,apkpure.net
+DOMAIN-SUFFIX,apkpures.xyz
+DOMAIN-SUFFIX,cdnpure.com
+DOMAIN-SUFFIX,pureapk.com
+DOMAIN-SUFFIX,winudf.com

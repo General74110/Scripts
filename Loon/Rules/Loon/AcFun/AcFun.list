@@ -2,9 +2,17 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/acfun
-# UPDATED: 2026-12-30 08:48:48
+# UPDATED: 2026-12-30 08:59:25
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 7
 # USER-AGENT: 1
 # TOTAL: 9
+DOMAIN,apilog-web.acfun.cn
+DOMAIN-SUFFIX,ac.fun
+DOMAIN-SUFFIX,acfun.cn
+DOMAIN-SUFFIX,acfun.net
+DOMAIN-SUFFIX,acfunchina.cn
+DOMAIN-SUFFIX,acfunchina.com
+DOMAIN-SUFFIX,acfunchina.net
+DOMAIN-SUFFIX,aixifan.com
 USER-AGENT,AcFun*

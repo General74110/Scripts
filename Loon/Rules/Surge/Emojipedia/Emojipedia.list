@@ -2,7 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/emojipedia
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-30 08:59:47
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
-
+DOMAIN-SUFFIX,emojipedia.org
+DOMAIN-SUFFIX,worldemojiawards.com
+DOMAIN-SUFFIX,worldemojiday.com
+DOMAIN-SUFFIX,xn--yt8h.la

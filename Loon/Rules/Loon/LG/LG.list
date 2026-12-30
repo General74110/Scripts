@@ -2,12 +2,22 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/lg
-# UPDATED: 2026-12-30 08:49:11
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 9
 # IP-CIDR: 25
 # IP-CIDR6: 4
 # TOTAL: 39
+DOMAIN,lgelectronics.122.2o7.net
+DOMAIN-SUFFIX,lg.com
+DOMAIN-SUFFIX,lgappstv.com
+DOMAIN-SUFFIX,lge.co.kr
+DOMAIN-SUFFIX,lge.com
+DOMAIN-SUFFIX,lgecareers.com
+DOMAIN-SUFFIX,lghvac.com
+DOMAIN-SUFFIX,lghvacstory.com
+DOMAIN-SUFFIX,lgrecyclingprogram.com
+DOMAIN-SUFFIX,lgsalesportal.com
 IP-CIDR,103.226.96.0/22,no-resolve
 IP-CIDR,106.103.189.0/24,no-resolve
 IP-CIDR,106.103.191.0/24,no-resolve

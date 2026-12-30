@@ -2,11 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/discoveryplus
-# UPDATED: 2026-12-30 08:49:09
+# UPDATED: 2026-12-30 08:59:46
 # DOMAIN-SUFFIX: 3
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 2
 # TOTAL: 6
+DOMAIN-SUFFIX,content-ause1-ur-discovery1.uplynk.com
+DOMAIN-SUFFIX,disco-api.com
+DOMAIN-SUFFIX,discoveryplus.com
 DOMAIN-KEYWORD,discovery.uplynk.com
 USER-AGENT,DPlus*
 USER-AGENT,discovery+*

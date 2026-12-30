@@ -3,16 +3,16 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads-all
 # UPSTREAM: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
-# UPDATED: 2026-12-30 08:48:56
+# UPDATED: 2026-12-30 08:59:34
 # DOMAIN: 17417
 # DOMAIN-SUFFIX: 315686
 # DOMAIN-KEYWORD: 278
-# DOMAIN-REGEX: 10
+# DOMAIN-REGEX: 11
 # IP-CIDR: 486
 # IP-CIDR6: 3
 # AND: 1
 # URL-REGEX: 14
-# TOTAL: 333895
+# TOTAL: 333896
 payload:
   - DOMAIN-KEYWORD,-logging.nextmedia.com
   - DOMAIN-KEYWORD,-rtb.gravite.net
@@ -301,6 +301,7 @@ payload:
   - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
+  - DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2
   - DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
   - IP-CIDR,0.0.0.0/24,no-resolve
   - IP-CIDR,1.3.0.10/32,no-resolve

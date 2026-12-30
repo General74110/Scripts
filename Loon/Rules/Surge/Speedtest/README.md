@@ -91,6 +91,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/speedtest`
 
-当前规则统计：DOMAIN 1，DOMAIN-KEYWORD 1，DOMAIN-REGEX 1，DOMAIN-SUFFIX 19，USER-AGENT 1，共 23 条。
+当前规则统计：DOMAIN 1，DOMAIN-KEYWORD 1，DOMAIN-REGEX 2，DOMAIN-SUFFIX 19，USER-AGENT 1，共 24 条。
 
 <!-- rules-upstream:end -->

@@ -2,8 +2,17 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/olevod
-# UPDATED: 2026-12-30 08:49:13
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN-SUFFIX: 9
 # DOMAIN-KEYWORD: 1
 # TOTAL: 10
+DOMAIN-SUFFIX,haiwaikan.com
+DOMAIN-SUFFIX,iole.tv
+DOMAIN-SUFFIX,olehd.com
+DOMAIN-SUFFIX,olelive.com
+DOMAIN-SUFFIX,olemovienews.com
+DOMAIN-SUFFIX,olevod.com
+DOMAIN-SUFFIX,olevod.io
+DOMAIN-SUFFIX,olevod.tv
+DOMAIN-SUFFIX,olevodtv.com
 DOMAIN-KEYWORD,olevod

@@ -2,8 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/ximalaya
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN-SUFFIX: 5
 # USER-AGENT: 1
 # TOTAL: 6
+DOMAIN-SUFFIX,adbehavior.ximalaya.com
+DOMAIN-SUFFIX,adse.wsa.ximalaya.com
+DOMAIN-SUFFIX,adse.ximalaya.com
+DOMAIN-SUFFIX,ximalaya.com
+DOMAIN-SUFFIX,xmcdn.com
 USER-AGENT,Himalaya*

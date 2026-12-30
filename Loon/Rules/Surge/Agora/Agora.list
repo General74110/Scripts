@@ -2,7 +2,11 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/agora
-# UPDATED: 2026-12-30 08:49:01
+# UPDATED: 2026-12-30 08:59:38
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
-
+DOMAIN-SUFFIX,agora.io
+DOMAIN-SUFFIX,agoraio.cn
+DOMAIN-SUFFIX,agoralab.co
+DOMAIN-SUFFIX,easemob.com
+DOMAIN-SUFFIX,shengwang.cn

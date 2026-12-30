@@ -2,7 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/6park
-# UPDATED: 2026-12-30 08:48:48
+# UPDATED: 2026-12-30 08:59:25
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
-
+DOMAIN-SUFFIX,6park.com
+DOMAIN-SUFFIX,6parkbbs.com
+DOMAIN-SUFFIX,6parknews.com
+DOMAIN-SUFFIX,cool18.com
+DOMAIN-SUFFIX,parkvv.com
+DOMAIN-SUFFIX,popo8.com
+DOMAIN-SUFFIX,xwbo.com

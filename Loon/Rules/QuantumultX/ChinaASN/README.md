@@ -85,6 +85,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `https://raw.githubusercontent.com/missuo/ASN-China/main/ASN.China.list`
 
-当前规则统计：IP-ASN 5439，共 5439 条。
+当前规则统计：IP-ASN 5231，共 5231 条。
 
 <!-- rules-upstream:end -->

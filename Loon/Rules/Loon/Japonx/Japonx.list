@@ -2,9 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/japonx
-# UPDATED: 2026-12-30 08:49:11
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN-SUFFIX: 4
 # DOMAIN-KEYWORD: 2
 # TOTAL: 6
+DOMAIN-SUFFIX,x18r.co
+DOMAIN-SUFFIX,x18r.com
+DOMAIN-SUFFIX,z18r.co
+DOMAIN-SUFFIX,z18r.com
 DOMAIN-KEYWORD,japonx
 DOMAIN-KEYWORD,japronx

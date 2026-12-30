@@ -2,8 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/gitlab
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-30 08:59:47
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 4
 # TOTAL: 5
-
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab-static.net
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+DOMAIN-SUFFIX,gitlab.net

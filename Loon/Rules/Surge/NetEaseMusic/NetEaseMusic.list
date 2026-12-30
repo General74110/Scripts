@@ -2,12 +2,76 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/netease
-# UPDATED: 2026-12-30 08:49:11
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 63
 # USER-AGENT: 2
 # IP-CIDR: 18
 # TOTAL: 84
+DOMAIN,netease.ugcvideoss.ourdvs.com
+DOMAIN-SUFFIX,126.com
+DOMAIN-SUFFIX,126.link
+DOMAIN-SUFFIX,126.net
+DOMAIN-SUFFIX,127.com
+DOMAIN-SUFFIX,127.net
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,163cn.tv
+DOMAIN-SUFFIX,163industry.com
+DOMAIN-SUFFIX,163jiasu.com
+DOMAIN-SUFFIX,163mail.com
+DOMAIN-SUFFIX,163qiyukf.com
+DOMAIN-SUFFIX,163yun.com
+DOMAIN-SUFFIX,166.com
+DOMAIN-SUFFIX,166.net
+DOMAIN-SUFFIX,188.com
+DOMAIN-SUFFIX,321fenx.com
+DOMAIN-SUFFIX,a.youdao.com
+DOMAIN-SUFFIX,admusicpic.music.126.net
+DOMAIN-SUFFIX,ads.music.126.net
+DOMAIN-SUFFIX,analytics.163.com
+DOMAIN-SUFFIX,api.iplay.163.com
+DOMAIN-SUFFIX,crash.163.com
+DOMAIN-SUFFIX,crashlytics.163.com
+DOMAIN-SUFFIX,easebar.com
+DOMAIN-SUFFIX,g.163.com
+DOMAIN-SUFFIX,haowu.link
+DOMAIN-SUFFIX,hz.netease.com
+DOMAIN-SUFFIX,iadmat.nosdn.127.net
+DOMAIN-SUFFIX,iadmatapk.nosdn.127.net
+DOMAIN-SUFFIX,iadmusicmat.music.126.net
+DOMAIN-SUFFIX,iadmusicmatvideo.music.126.net
+DOMAIN-SUFFIX,icourse163.org
+DOMAIN-SUFFIX,kada.com
+DOMAIN-SUFFIX,lf126.net
+DOMAIN-SUFFIX,lf127.net
+DOMAIN-SUFFIX,lofter.com
+DOMAIN-SUFFIX,mam.netease.com
+DOMAIN-SUFFIX,music.126.com
+DOMAIN-SUFFIX,music.126.net
+DOMAIN-SUFFIX,music.163.com
+DOMAIN-SUFFIX,music.163.com.163jiasu.com
+DOMAIN-SUFFIX,nease.net
+DOMAIN-SUFFIX,netease-inc.com
+DOMAIN-SUFFIX,netease.com
+DOMAIN-SUFFIX,netease.im
+DOMAIN-SUFFIX,netstatic.net
+DOMAIN-SUFFIX,qiyukf.com
+DOMAIN-SUFFIX,qiyukf.net
+DOMAIN-SUFFIX,qiyukf.net.cn
+DOMAIN-SUFFIX,sentry.music.163.com
+DOMAIN-SUFFIX,static163.net
+DOMAIN-SUFFIX,weiyang.cn
+DOMAIN-SUFFIX,ydshengxue.com
+DOMAIN-SUFFIX,ydstatic.com
+DOMAIN-SUFFIX,yeah.net
+DOMAIN-SUFFIX,yjwujian.cn
+DOMAIN-SUFFIX,youdao.com
+DOMAIN-SUFFIX,youdaoads.com
+DOMAIN-SUFFIX,yun-app.net
+DOMAIN-SUFFIX,yunxindns.com
+DOMAIN-SUFFIX,yunxinfw.com
+DOMAIN-SUFFIX,yysls.cn
+DOMAIN-SUFFIX,zhuanzfx.com
 USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*
 USER-AGENT,NeteaseMusic*
 IP-CIDR,101.71.154.241/32,no-resolve

@@ -2,10 +2,18 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/dazn
-# UPDATED: 2026-12-30 08:49:08
+# UPDATED: 2026-12-30 08:59:45
 # DOMAIN-SUFFIX: 8
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
 # TOTAL: 10
+DOMAIN-SUFFIX,dazn-api.com
+DOMAIN-SUFFIX,dazn.com
+DOMAIN-SUFFIX,dazndn.com
+DOMAIN-SUFFIX,daznfeeds.com
+DOMAIN-SUFFIX,daznplayer.com
+DOMAIN-SUFFIX,daznservices.com
+DOMAIN-SUFFIX,indazn.com
+DOMAIN-SUFFIX,indaznlab.com
 DOMAIN-KEYWORD,voddazn
 USER-AGENT,DAZN*

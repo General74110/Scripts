@@ -2,12 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
-# UPDATED: 2026-12-30 08:49:09
+# UPDATED: 2026-12-30 08:59:46
 # DOMAIN-SUFFIX: 2
 # DOMAIN-KEYWORD: 5
 # PROCESS-NAME: 29
 # URL-REGEX: 7
 # TOTAL: 43
+DOMAIN-SUFFIX,qbittorrent.org
+DOMAIN-SUFFIX,smtp
 DOMAIN-KEYWORD,aria2
 DOMAIN-KEYWORD,thunder
 DOMAIN-KEYWORD,xlliveud

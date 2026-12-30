@@ -2,7 +2,26 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/ibm
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN-SUFFIX: 20
 # TOTAL: 20
-
+DOMAIN-SUFFIX,appdomain.cloud
+DOMAIN-SUFFIX,bluemix.com
+DOMAIN-SUFFIX,bluemix.net
+DOMAIN-SUFFIX,consul.io
+DOMAIN-SUFFIX,hashicorp.com
+DOMAIN-SUFFIX,ibm
+DOMAIN-SUFFIX,ibm.com
+DOMAIN-SUFFIX,ibm.eu
+DOMAIN-SUFFIX,ibm.net
+DOMAIN-SUFFIX,ibm.us
+DOMAIN-SUFFIX,nomadproject.io
+DOMAIN-SUFFIX,packer.io
+DOMAIN-SUFFIX,s-bluemix.net
+DOMAIN-SUFFIX,s81c.com
+DOMAIN-SUFFIX,terraform.io
+DOMAIN-SUFFIX,vagrantcloud.com
+DOMAIN-SUFFIX,vagrantup.com
+DOMAIN-SUFFIX,vaultproject.io
+DOMAIN-SUFFIX,weather
+DOMAIN-SUFFIX,weatherchannel

@@ -2,11 +2,17 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/zhihu
-# UPDATED: 2026-12-30 08:49:16
+# UPDATED: 2026-12-30 08:59:50
 # DOMAIN-SUFFIX: 6
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # TOTAL: 11
+DOMAIN-SUFFIX,crash2.zhihu.com
+DOMAIN-SUFFIX,laiyagushi.com
+DOMAIN-SUFFIX,vzuu.com
+DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
+DOMAIN-SUFFIX,zhihu.com
+DOMAIN-SUFFIX,zhimg.com
 IP-CIDR,103.41.167.226/32
 IP-CIDR,103.41.167.234/31
 IP-CIDR,103.41.167.236/32

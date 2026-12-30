@@ -2,16 +2,16 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads
-# UPDATED: 2026-12-30 08:48:58
+# UPDATED: 2026-12-30 08:59:37
 # DOMAIN: 24735
 # DOMAIN-SUFFIX: 22762
 # DOMAIN-KEYWORD: 187
-# DOMAIN-REGEX: 10
+# DOMAIN-REGEX: 11
 # IP-CIDR: 186
 # IP-CIDR6: 1
 # AND: 1
 # URL-REGEX: 2
-# TOTAL: 47884
+# TOTAL: 47885
 DOMAIN,00-gov.cn
 DOMAIN,0024aadd.com
 DOMAIN,0026645142c89aeb1.com
@@ -47705,6 +47705,7 @@ DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$
 DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
 DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
 DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
+DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2
 DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
 IP-CIDR,1.3.0.10/32,no-resolve
 IP-CIDR,10.72.25.0/24,no-resolve

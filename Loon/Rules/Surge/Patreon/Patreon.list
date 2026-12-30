@@ -2,8 +2,11 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/patreon
-# UPDATED: 2026-12-30 08:49:14
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 3
 # TOTAL: 4
-
+DOMAIN,live-patreon-marketing.pantheonsite.io
+DOMAIN-SUFFIX,patreon.com
+DOMAIN-SUFFIX,patreoncommunity.com
+DOMAIN-SUFFIX,patreonusercontent.com

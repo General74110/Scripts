@@ -2,7 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/wasu
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
-
+DOMAIN-SUFFIX,aichongzoo.cn
+DOMAIN-SUFFIX,hzcnc.com
+DOMAIN-SUFFIX,hzdtv.tv
+DOMAIN-SUFFIX,hzman.net
+DOMAIN-SUFFIX,wasu.cn
+DOMAIN-SUFFIX,wasu.tv
+DOMAIN-SUFFIX,wasumedia.cn

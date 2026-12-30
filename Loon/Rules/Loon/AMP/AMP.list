@@ -2,8 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/amp
-# UPDATED: 2026-12-30 08:48:48
+# UPDATED: 2026-12-30 08:59:25
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 4
 # TOTAL: 6
-
+DOMAIN,amp.akamaized.net
+DOMAIN,cdn.ampproject.org
+DOMAIN-SUFFIX,amp.dev
+DOMAIN-SUFFIX,ampproject.com
+DOMAIN-SUFFIX,ampproject.net
+DOMAIN-SUFFIX,ampproject.org

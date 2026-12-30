@@ -2,7 +2,20 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/9news
-# UPDATED: 2026-12-30 08:48:48
+# UPDATED: 2026-12-30 08:59:25
 # DOMAIN-SUFFIX: 14
 # TOTAL: 14
-
+DOMAIN-SUFFIX,9cdn.net
+DOMAIN-SUFFIX,9nation.com.au
+DOMAIN-SUFFIX,9news.com.au
+DOMAIN-SUFFIX,9now.com.au
+DOMAIN-SUFFIX,freeviewplus.net.au
+DOMAIN-SUFFIX,mi9.com.au
+DOMAIN-SUFFIX,mi9cdn.com
+DOMAIN-SUFFIX,nine.com.au
+DOMAIN-SUFFIX,nineentertainment.com.au
+DOMAIN-SUFFIX,nineentertainmentco.com.au
+DOMAIN-SUFFIX,ninemediaroom.com.au
+DOMAIN-SUFFIX,ninemsn.com.au
+DOMAIN-SUFFIX,static9.net.au
+DOMAIN-SUFFIX,yourtv.com.au

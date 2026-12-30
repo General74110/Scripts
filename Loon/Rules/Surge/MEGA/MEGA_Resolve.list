@@ -2,12 +2,19 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/mega
-# UPDATED: 2026-12-30 08:49:11
+# UPDATED: 2026-12-30 08:59:48
 # DOMAIN-SUFFIX: 7
 # PROCESS-NAME: 1
 # IP-CIDR: 3
 # IP-CIDR6: 7
 # TOTAL: 18
+DOMAIN-SUFFIX,mega.co.nz
+DOMAIN-SUFFIX,mega.io
+DOMAIN-SUFFIX,mega.nz
+DOMAIN-SUFFIX,megaad.nz
+DOMAIN-SUFFIX,megapay.nz
+DOMAIN-SUFFIX,megas4.com
+DOMAIN-SUFFIX,transfer.it
 PROCESS-NAME,mega.privacy.android.app
 IP-CIDR,185.206.24.0/22
 IP-CIDR,66.203.126.0/23

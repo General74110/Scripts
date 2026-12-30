@@ -2,8 +2,16 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/ehentai
-# UPDATED: 2026-12-30 08:49:09
+# UPDATED: 2026-12-30 08:59:46
 # DOMAIN-SUFFIX: 8
 # IP-CIDR: 1
 # TOTAL: 9
+DOMAIN-SUFFIX,e-hentai.org
+DOMAIN-SUFFIX,ehgt.org
+DOMAIN-SUFFIX,ehtracker.org
+DOMAIN-SUFFIX,ehwiki.org
+DOMAIN-SUFFIX,exhentai.org
+DOMAIN-SUFFIX,hath.network
+DOMAIN-SUFFIX,hentaiathome.net
+DOMAIN-SUFFIX,hentaiverse.org
 IP-CIDR,178.175.128.0/21

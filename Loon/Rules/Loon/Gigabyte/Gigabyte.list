@@ -2,8 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/gigabyte
-# UPDATED: 2026-12-30 08:49:10
+# UPDATED: 2026-12-30 08:59:47
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 4
 # TOTAL: 7
-
+DOMAIN,gigabyte2.azureedge.net
+DOMAIN,sa78gs.wpc.edgecastcdn.net
+DOMAIN,sni1dcb6gl.wpc.edgecastcdn.net
+DOMAIN-SUFFIX,aorus.com
+DOMAIN-SUFFIX,aoruszone.cn
+DOMAIN-SUFFIX,gigabyte.cn
+DOMAIN-SUFFIX,gigabyte.com

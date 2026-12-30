@@ -2,7 +2,43 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/xunlei
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2026-12-30 08:59:50
 # DOMAIN-SUFFIX: 37
 # TOTAL: 37
-
+DOMAIN-SUFFIX,00cdn.com
+DOMAIN-SUFFIX,0101cdn.com
+DOMAIN-SUFFIX,88cdn.com
+DOMAIN-SUFFIX,8uri.cn
+DOMAIN-SUFFIX,guangyacdn.com
+DOMAIN-SUFFIX,guangyapan.com
+DOMAIN-SUFFIX,hiveshared.com
+DOMAIN-SUFFIX,ionecloud.cn
+DOMAIN-SUFFIX,kanimg.com
+DOMAIN-SUFFIX,kuiniuca.com
+DOMAIN-SUFFIX,miuapp.com.cn
+DOMAIN-SUFFIX,onething.net
+DOMAIN-SUFFIX,onethingc.com
+DOMAIN-SUFFIX,onethingcloud.cn
+DOMAIN-SUFFIX,onethingcloud.com
+DOMAIN-SUFFIX,onethingd.com
+DOMAIN-SUFFIX,onethingn.com
+DOMAIN-SUFFIX,onethingpcs.com
+DOMAIN-SUFFIX,onethingtech.com.cn
+DOMAIN-SUFFIX,onethingtech.net
+DOMAIN-SUFFIX,p2cdn.com
+DOMAIN-SUFFIX,peiluyou.com
+DOMAIN-SUFFIX,sandai.net
+DOMAIN-SUFFIX,seekr.com.cn
+DOMAIN-SUFFIX,thundercdn.com
+DOMAIN-SUFFIX,thunderurl.com
+DOMAIN-SUFFIX,uhabo.com
+DOMAIN-SUFFIX,walk-live.com
+DOMAIN-SUFFIX,wezhibo.net
+DOMAIN-SUFFIX,wezhibo.tv
+DOMAIN-SUFFIX,wzhibo.net
+DOMAIN-SUFFIX,wzhibo.tv
+DOMAIN-SUFFIX,xunlei.com
+DOMAIN-SUFFIX,xunleioa.com
+DOMAIN-SUFFIX,xycdn.com
+DOMAIN-SUFFIX,xycloud.com
+DOMAIN-SUFFIX,xylive.tv
