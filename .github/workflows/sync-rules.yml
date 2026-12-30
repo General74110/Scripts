@@ -1,0 +1,78 @@
+name: Sync rules from upstreams
+
+on:
+  push:
+    paths:
+      - ".github/rules-sources.json"
+      - ".github/scripts/sync_rules.py"
+      - ".github/workflows/sync-rules.yml"
+  schedule:
+    # Daily 11:47 UTC / 19:47 Asia/Shanghai
+    - cron: "47 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-rules
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync rule categories from upstreams, rewrite links to this repo
+        run: python3 .github/scripts/sync_rules.py
+      - name: Commit if changed
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No upstream changes, nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Loon/Rules .github/rules-sync-report.json
+          git commit -m "同步规则上游更新 $(date -u +%Y-%m-%d)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Bark notify result
+        if: success()
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+          CHANGED: ${{ steps.commit.outputs.changed }}
+        run: |
+          [ -z "$BARK_KEY" ] && exit 0
+          python3 - <<'PYEOF'
+          import json, os, urllib.request
+          report = json.load(open(".github/rules-sync-report.json"))
+          if os.environ.get("CHANGED") == "true":
+              body = (f"更新 {len(report['updated'])} 类，并集 {len(report['union'])} 类，"
+                      f"冻结 {len(report['static'])} 类，失败 {len(report['failed'])} 类，"
+                      f"变更文件 {report['files_changed']} 个")
+              if report["failed"]:
+                  body += "\n失败: " + ", ".join(
+                      f["category"] for f in report["failed"][:20])
+          else:
+              body = "上游无更新"
+          payload = json.dumps({"device_key": os.environ["BARK_KEY"],
+                                "title": "规则同步完成", "body": body,
+                                "group": "GitHub"}).encode()
+          req = urllib.request.Request("https://api.day.app/push", data=payload,
+                                       headers={"Content-Type": "application/json"})
+          try:
+              urllib.request.urlopen(req, timeout=15).read()
+          except Exception as e:
+              print("bark failed:", e)
+          PYEOF
+      - name: Bark notify on failure
+        if: failure()
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+        run: |
+          [ -z "$BARK_KEY" ] && exit 0
+          curl -s --get --data-urlencode "group=GitHub" "https://api.day.app/$BARK_KEY/规则同步失败/请查看GitHub Actions日志" > /dev/null || true
