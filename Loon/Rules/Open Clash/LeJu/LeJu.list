@@ -2,9 +2,9 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/sina
-# UPDATED: 2026-12-30 08:49:11
-# DOMAIN-SUFFIX: 77
-# TOTAL: 77
+# UPDATED: 2027-01-01 03:05:43
+# DOMAIN-SUFFIX: 78
+# TOTAL: 78
 DOMAIN-SUFFIX,91leju.cn
 DOMAIN-SUFFIX,91leju.com.cn
 DOMAIN-SUFFIX,91leju.net
@@ -26,6 +26,7 @@ DOMAIN-SUFFIX,esfimg.com
 DOMAIN-SUFFIX,fangdudu.com
 DOMAIN-SUFFIX,hk.weibo.com
 DOMAIN-SUFFIX,houseimg.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,ileju.cn
 DOMAIN-SUFFIX,ileju.com
 DOMAIN-SUFFIX,jiajuimg.com

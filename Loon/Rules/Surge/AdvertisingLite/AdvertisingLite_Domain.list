@@ -2,16 +2,16 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads
-# UPDATED: 2026-12-31 02:46:29
+# UPDATED: 2027-01-01 03:05:33
 # DOMAIN: 24735
-# DOMAIN-SUFFIX: 22765
+# DOMAIN-SUFFIX: 22775
 # DOMAIN-KEYWORD: 187
 # DOMAIN-REGEX: 11
 # IP-CIDR: 186
 # IP-CIDR6: 1
 # AND: 1
 # URL-REGEX: 2
-# TOTAL: 47888
+# TOTAL: 47898
 .000dn.com
 .001union.com
 .0024aaaa.com
@@ -10448,6 +10448,7 @@
 .hskj.net
 .hslyqs.com
 .hsprepack.akamaized.net
+.hstong.com
 .hsz71.cn
 .ht.www.sogou.com
 .htfmbt.com
@@ -13955,6 +13956,7 @@
 .miot-spec.org
 .mip.yuelvxing.com
 .mipay.com
+.mipay.net
 .mipcache.bdstatic.com
 .mipcdn.com
 .mipujia.com
@@ -13977,6 +13979,7 @@
 .miwifi.com
 .mixer.cupid.ptqy.gitv.tv
 .mixer.sina.cn
+.mixiaojin.com
 .mixpanel.com
 .miyoushe.com
 .mj23.eulerian.com
@@ -16349,6 +16352,7 @@
 .qlssbq.cn
 .qmai.cn
 .qmai.com
+.qmail.com
 .qmimg.cn
 .qmkdy.com
 .qmlcdlo.cn
@@ -16824,6 +16828,7 @@
 .rtslgov.cn
 .rtt.campanja.com
 .rtx.com.cn
+.rtxapp.com
 .ru-moscow-1.myhuaweicloud.com
 .ru-northwest-2.myhuaweicloud.com
 .ru-northwest-201.myhuaweicloud.com
@@ -18748,12 +18753,15 @@
 .tencentid.com
 .tencentidentity.com
 .tencentmaas.com
+.tencentmeeting.cn
+.tencentmeeting.com
 .tencentmind.com
 .tencentmiying.com
 .tencentmusic.com
 .tencentproxy.com
 .tencentrio.com
 .tencentstart.com
+.tencentsuite.com
 .tencenttid.com
 .tencentwemeet.club
 .tencentwepark.com
@@ -21005,6 +21013,7 @@
 .wxvsj.com.cn
 .wxwm1.ikuailian.com
 .wxwm2.ikuailian.com
+.wxworklive.com
 .wxxfqc.com
 .wy.ce22d.cn
 .wyhzzy.com
@@ -21222,6 +21231,7 @@
 .xiaomi.cn
 .xiaomi.com
 .xiaomi.net
+.xiaomiauto.com
 .xiaomicp.com
 .xiaomidns.cn
 .xiaomidns.com

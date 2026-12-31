@@ -2,12 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/tencent
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2027-01-01 03:05:45
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 711
+# DOMAIN-SUFFIX: 717
 # IP-CIDR: 3
 # IP-CIDR6: 29
-# TOTAL: 758
+# TOTAL: 764
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 DOMAIN,17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net
 DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net
@@ -415,6 +415,7 @@ DOMAIN-SUFFIX,qeodns.net
 DOMAIN-SUFFIX,qidian.com
 DOMAIN-SUFFIX,qlivecdn.com
 DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,qmail.com
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qq.cn.com
 DOMAIN-SUFFIX,qq.com
@@ -444,6 +445,7 @@ DOMAIN-SUFFIX,robloxdev.cn
 DOMAIN-SUFFIX,roco.qq.com
 DOMAIN-SUFFIX,rongshuxia.com
 DOMAIN-SUFFIX,rtx.com.cn
+DOMAIN-SUFFIX,rtxapp.com
 DOMAIN-SUFFIX,rumt-sg.com
 DOMAIN-SUFFIX,rumt-us.com
 DOMAIN-SUFFIX,rumt-zh.com
@@ -612,11 +614,14 @@ DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentid.com
 DOMAIN-SUFFIX,tencentidentity.com
 DOMAIN-SUFFIX,tencentmaas.com
+DOMAIN-SUFFIX,tencentmeeting.cn
+DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmiying.com
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,tencentproxy.com
 DOMAIN-SUFFIX,tencentrio.com
 DOMAIN-SUFFIX,tencentstart.com
+DOMAIN-SUFFIX,tencentsuite.com
 DOMAIN-SUFFIX,tencenttid.com
 DOMAIN-SUFFIX,tencentwemeet.club
 DOMAIN-SUFFIX,tencentwepark.com
@@ -705,6 +710,7 @@ DOMAIN-SUFFIX,wxcloudrun.com
 DOMAIN-SUFFIX,wxgateway.com
 DOMAIN-SUFFIX,wxlivecdn.com
 DOMAIN-SUFFIX,wxmpurl.cn
+DOMAIN-SUFFIX,wxworklive.com
 DOMAIN-SUFFIX,xiangrikuijianzhan.com
 DOMAIN-SUFFIX,xiangrikuisite.com
 DOMAIN-SUFFIX,ximalaya.com

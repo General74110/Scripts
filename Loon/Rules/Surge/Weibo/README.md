@@ -93,6 +93,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 v2fly 无本类专文件，上游为更宽的母类 data/sina，与移植版取并集，覆盖面只增不减。
 
-当前规则统计：DOMAIN-KEYWORD 1，DOMAIN-SUFFIX 58，共 59 条。
+当前规则统计：DOMAIN-KEYWORD 1，DOMAIN-SUFFIX 59，共 60 条。
 
 <!-- rules-upstream:end -->

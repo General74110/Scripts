@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/sina
-# UPDATED: 2026-12-30 08:49:15
-# DOMAIN-SUFFIX: 58
+# UPDATED: 2027-01-01 03:05:45
+# DOMAIN-SUFFIX: 59
 # DOMAIN-KEYWORD: 1
-# TOTAL: 59
+# TOTAL: 60
 DOMAIN-SUFFIX,97973.com
 DOMAIN-SUFFIX,ad.sina.com.cn
 DOMAIN-SUFFIX,ad.us.sinaimg.cn
@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,biz.weibo.com
 DOMAIN-SUFFIX,click.uve.mobile.sina.cn
 DOMAIN-SUFFIX,click.uve.weibo.com
 DOMAIN-SUFFIX,hk.weibo.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,krcom.cn
 DOMAIN-SUFFIX,log.mix.sina.com.cn
 DOMAIN-SUFFIX,log.sina.cn

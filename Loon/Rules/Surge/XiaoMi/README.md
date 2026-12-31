@@ -96,6 +96,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/xiaomi`
 
-当前规则统计：DOMAIN-SUFFIX 77，IP-CIDR 9，PROCESS-NAME 2，共 88 条。
+当前规则统计：DOMAIN-SUFFIX 80，IP-CIDR 9，PROCESS-NAME 2，共 91 条。
 
 <!-- rules-upstream:end -->

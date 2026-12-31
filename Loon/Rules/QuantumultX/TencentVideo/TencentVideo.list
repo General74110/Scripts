@@ -2,12 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/tencent
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2027-01-01 03:05:45
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 711
+# DOMAIN-SUFFIX: 717
 # IP-CIDR: 3
 # IP-CIDR6: 29
-# TOTAL: 758
+# TOTAL: 764
 HOST,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net,TencentVideo
 HOST,17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net,TencentVideo
 HOST,apd-pcdnvodstat.teg.tencent-cloud.net,TencentVideo
@@ -415,6 +415,7 @@ HOST-SUFFIX,qeodns.net,TencentVideo
 HOST-SUFFIX,qidian.com,TencentVideo
 HOST-SUFFIX,qlivecdn.com,TencentVideo
 HOST-SUFFIX,qlogo.cn,TencentVideo
+HOST-SUFFIX,qmail.com,TencentVideo
 HOST-SUFFIX,qpic.cn,TencentVideo
 HOST-SUFFIX,qq.cn.com,TencentVideo
 HOST-SUFFIX,qq.com,TencentVideo
@@ -444,6 +445,7 @@ HOST-SUFFIX,robloxdev.cn,TencentVideo
 HOST-SUFFIX,roco.qq.com,TencentVideo
 HOST-SUFFIX,rongshuxia.com,TencentVideo
 HOST-SUFFIX,rtx.com.cn,TencentVideo
+HOST-SUFFIX,rtxapp.com,TencentVideo
 HOST-SUFFIX,rumt-sg.com,TencentVideo
 HOST-SUFFIX,rumt-us.com,TencentVideo
 HOST-SUFFIX,rumt-zh.com,TencentVideo
@@ -612,11 +614,14 @@ HOST-SUFFIX,tencentgames.com,TencentVideo
 HOST-SUFFIX,tencentid.com,TencentVideo
 HOST-SUFFIX,tencentidentity.com,TencentVideo
 HOST-SUFFIX,tencentmaas.com,TencentVideo
+HOST-SUFFIX,tencentmeeting.cn,TencentVideo
+HOST-SUFFIX,tencentmeeting.com,TencentVideo
 HOST-SUFFIX,tencentmiying.com,TencentVideo
 HOST-SUFFIX,tencentmusic.com,TencentVideo
 HOST-SUFFIX,tencentproxy.com,TencentVideo
 HOST-SUFFIX,tencentrio.com,TencentVideo
 HOST-SUFFIX,tencentstart.com,TencentVideo
+HOST-SUFFIX,tencentsuite.com,TencentVideo
 HOST-SUFFIX,tencenttid.com,TencentVideo
 HOST-SUFFIX,tencentwemeet.club,TencentVideo
 HOST-SUFFIX,tencentwepark.com,TencentVideo
@@ -705,6 +710,7 @@ HOST-SUFFIX,wxcloudrun.com,TencentVideo
 HOST-SUFFIX,wxgateway.com,TencentVideo
 HOST-SUFFIX,wxlivecdn.com,TencentVideo
 HOST-SUFFIX,wxmpurl.cn,TencentVideo
+HOST-SUFFIX,wxworklive.com,TencentVideo
 HOST-SUFFIX,xiangrikuijianzhan.com,TencentVideo
 HOST-SUFFIX,xiangrikuisite.com,TencentVideo
 HOST-SUFFIX,ximalaya.com,TencentVideo

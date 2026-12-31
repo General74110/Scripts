@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/xiaomi
-# UPDATED: 2026-12-30 08:49:11
+# UPDATED: 2027-01-01 03:05:43
 # DOMAIN: 29
-# DOMAIN-SUFFIX: 77
-# TOTAL: 106
+# DOMAIN-SUFFIX: 80
+# TOTAL: 109
 HOST,a0.app.xiaomi.com,MIUIPrivacy
 HOST,api.installer.xiaomi.com,MIUIPrivacy
 HOST,api.jr.mi.com,MIUIPrivacy
@@ -72,10 +72,12 @@ HOST-SUFFIX,mimo.xiaomi.com,MIUIPrivacy
 HOST-SUFFIX,mioffice.cn,MIUIPrivacy
 HOST-SUFFIX,miot-spec.org,MIUIPrivacy
 HOST-SUFFIX,mipay.com,MIUIPrivacy
+HOST-SUFFIX,mipay.net,MIUIPrivacy
 HOST-SUFFIX,misc.in.duokanbox.com,MIUIPrivacy
 HOST-SUFFIX,mitvos.com,MIUIPrivacy
 HOST-SUFFIX,miui.com,MIUIPrivacy
 HOST-SUFFIX,miwifi.com,MIUIPrivacy
+HOST-SUFFIX,mixiaojin.com,MIUIPrivacy
 HOST-SUFFIX,sentry.d.mi.com,MIUIPrivacy
 HOST-SUFFIX,sentry.d.xiaomi.net,MIUIPrivacy
 HOST-SUFFIX,stats.music.xiaomi.com,MIUIPrivacy
@@ -88,6 +90,7 @@ HOST-SUFFIX,xiaoaiassist.com,MIUIPrivacy
 HOST-SUFFIX,xiaomi.cn,MIUIPrivacy
 HOST-SUFFIX,xiaomi.com,MIUIPrivacy
 HOST-SUFFIX,xiaomi.net,MIUIPrivacy
+HOST-SUFFIX,xiaomiauto.com,MIUIPrivacy
 HOST-SUFFIX,xiaomicp.com,MIUIPrivacy
 HOST-SUFFIX,xiaomidns.cn,MIUIPrivacy
 HOST-SUFFIX,xiaomidns.com,MIUIPrivacy

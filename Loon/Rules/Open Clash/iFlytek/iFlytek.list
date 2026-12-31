@@ -2,9 +2,9 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/iflytek
-# UPDATED: 2026-12-30 08:49:16
-# DOMAIN-SUFFIX: 152
-# TOTAL: 152
+# UPDATED: 2027-01-01 03:05:45
+# DOMAIN-SUFFIX: 155
+# TOTAL: 155
 DOMAIN-SUFFIX,4006806555.com
 DOMAIN-SUFFIX,51diyring.com
 DOMAIN-SUFFIX,51lesheng.cn
@@ -63,11 +63,13 @@ DOMAIN-SUFFIX,iflyauto-solution.com
 DOMAIN-SUFFIX,iflybi.cn
 DOMAIN-SUFFIX,iflydatahub.com
 DOMAIN-SUFFIX,iflydocs.com
+DOMAIN-SUFFIX,iflyhealth.com
 DOMAIN-SUFFIX,iflyink.com
 DOMAIN-SUFFIX,iflyinsure.cn
 DOMAIN-SUFFIX,iflyiot.com
 DOMAIN-SUFFIX,iflynote.com
 DOMAIN-SUFFIX,iflyos.cn
+DOMAIN-SUFFIX,iflypix.com
 DOMAIN-SUFFIX,iflyread.cn
 DOMAIN-SUFFIX,iflyread.com
 DOMAIN-SUFFIX,iflyrec.com
@@ -144,6 +146,7 @@ DOMAIN-SUFFIX,xsmart.link
 DOMAIN-SUFFIX,xunfei.cn
 DOMAIN-SUFFIX,xunfeia.com
 DOMAIN-SUFFIX,xunfeib.com
+DOMAIN-SUFFIX,xunfeihealthcare.com
 DOMAIN-SUFFIX,xunfeixxj.com
 DOMAIN-SUFFIX,xx-sapce.com
 DOMAIN-SUFFIX,yanshiservice.cn

@@ -3,15 +3,15 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/cn
 # UPSTREAM: https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf
-# UPDATED: 2026-12-31 02:46:32
+# UPDATED: 2027-01-01 03:05:35
 # DOMAIN: 96
-# DOMAIN-SUFFIX: 111548
+# DOMAIN-SUFFIX: 111604
 # DOMAIN-KEYWORD: 9
 # DOMAIN-REGEX: 3
 # USER-AGENT: 31
 # IP-CIDR: 17
 # IP-CIDR6: 4
-# TOTAL: 111708
+# TOTAL: 111764
 .0.xn--czrs0t
 .0.xn--unup4y
 .0.zone
@@ -4022,6 +4022,7 @@
 .3hmedicalgroup.com
 .3hmlg.com
 .3ili6.cn
+.3imx.cn
 .3incloud.com
 .3ins.net
 .3j3f.com
@@ -8808,6 +8809,7 @@
 .abcerikk8.com
 .abcfintech.com
 .abchina.com
+.abchina.com.cn
 .abchinalife.com
 .abcjiaoyu.com
 .abckantu.com
@@ -12533,6 +12535,7 @@
 .autopeitao.com
 .autophagy.net
 .autoqingdao.com
+.autoreview.com.cn
 .autosemo.com
 .autosey.com
 .autoshafa.com
@@ -14510,6 +14513,7 @@
 .bestbeibao.com
 .bestblower.com
 .bestcdn.vip
+.bestcem.cn
 .bestcem.com
 .bestchoiceco.com
 .bestcloudcdn.com
@@ -14943,6 +14947,7 @@
 .bigdatasafe.org
 .bigdatastudy.net
 .bigdatawuhan.com
+.bigdataxy.com
 .bigddg.com
 .bige0.com
 .bigecko.com
@@ -16903,6 +16908,7 @@
 .btdos.com
 .btdy.com
 .btechina.com
+.btg.com.cn
 .btgame.com
 .btghotels.com
 .btgljt.com
@@ -17206,6 +17212,7 @@
 .byd.auto
 .byd.com
 .bydauto.com
+.bydauto.com.cn
 .bydglobal.com
 .bydhaiyang.com
 .bydit.com
@@ -17509,6 +17516,7 @@
 .c-lodop.com
 .c-markaudio.com
 .c-nbh.com
+.c-ncap.org.cn
 .c-nfa.jd.com
 .c-nin.com
 .c-ps.net
@@ -17601,6 +17609,7 @@
 .caagei.com
 .caagov.com
 .caaladi.com
+.caam.org.cn
 .caanb.com
 .caapa.org
 .caasai.com
@@ -18142,6 +18151,9 @@
 .cat898.com
 .catalike.com
 .catalyst-loading.com
+.catarc.ac.cn
+.catarc.org.cn
+.catarc.tech
 .catcat321.com
 .catchingdoll.com
 .catchyrime.com
@@ -18182,6 +18194,7 @@
 .cazx.net
 .cb-h.com
 .cb.baidu.com
+.cb.com.cn
 .cbaleague.com
 .cbarpay.com
 .cbbn.net
@@ -18219,6 +18232,7 @@
 .cbitft.com
 .cbivisa.com
 .cbj1998.com
+.cbjai.com.cn
 .cbjq.com
 .cbjs.baidu.com
 .cbjuice.com
@@ -18232,6 +18246,7 @@
 .cbn.me
 .cbndata.com
 .cbndata.org
+.cbnet.com.cn
 .cbnri.org
 .cbnweek.com
 .cbquan.com
@@ -22100,6 +22115,7 @@
 .citic-prudential.com.cn
 .citic-wealth.com
 .citic.com
+.citicaibank.cn
 .citicbank.citic
 .citicbank.com
 .citiccapital.com
@@ -23327,6 +23343,7 @@
 .cnibx.com
 .cniceberg.com
 .cnicif.com
+.cnii.com.cn
 .cniiib.com
 .cnimg.elex.com
 .cnimporter.com
@@ -24402,6 +24419,7 @@
 .cpcell.com
 .cpcep.com
 .cpciei.org
+.cpcn.com.cn
 .cpcni.net
 .cpcphone.com
 .cpcw.com
@@ -25169,11 +25187,13 @@
 .crazyphper.com
 .crazyrtc.com
 .crazywong.com
+.crbank.com.cn
 .crbbg.com
 .crbc.com
 .crbeverage.com
 .crbiopharm.com
 .crbybosh.com
+.crc.com.cn
 .crc.com.hk
 .crc.hk
 .crc81.com
@@ -28368,6 +28388,7 @@
 .didimobility.com
 .didiopenapi.com
 .didipai.com
+.didipayment.com.cn
 .didiqiche.com
 .didispace.com
 .didistatic.com
@@ -30009,6 +30030,7 @@
 .dui88.com
 .duia.com
 .duiai.com
+.duiba.cn
 .duiba.com.cn
 .duibiao.com
 .duibiao.org
@@ -32758,6 +32780,7 @@
 .ezhu.com
 .ezhun.com
 .ezhupei.com
+.ezijing.com
 .eziot.com
 .ezjhw.com
 .ezlippi.com
@@ -36073,6 +36096,7 @@
 .gaotang.cc
 .gaotangwang.com
 .gaotieshike.com
+.gaotu.cn
 .gaotu006.club
 .gaotu007.club
 .gaotu100.com
@@ -46261,6 +46285,7 @@
 .hsay.com
 .hsayi.com
 .hsbank.cc
+.hsbank.com.cn
 .hsbbs.com
 .hsbc.com.cn
 .hsbcinsurance.com.cn
@@ -49605,6 +49630,7 @@
 .iflyink.com
 .iflyiot.com
 .iflynote.com
+.iflypix.com
 .iflyread.com
 .iflyrec.com
 .iflyresearch.com
@@ -51185,6 +51211,7 @@
 .itailai.com
 .itaiping.com
 .itakeeasy.com
+.italent.cn
 .italyvisacenterd.com
 .itamt.com
 .itangsoft.com
@@ -52377,6 +52404,7 @@
 .jhltsl.com
 .jhm2012.com
 .jhmnew.com
+.jhnews.com.cn
 .jhnsh.com
 .jhnsyh.com
 .jhonge.net
@@ -53383,6 +53411,7 @@
 .jinhongchina.com
 .jinhonggroup.com
 .jinhu.me
+.jinhua.com.cn
 .jinhuapp.com
 .jinhuatv.com
 .jinhuawatch.com
@@ -54771,6 +54800,7 @@
 .jsbank.org
 .jsbc.com
 .jsbcfl.com
+.jsbchina.cn
 .jsbeiyang.com
 .jsbestop.com
 .jsbexam.com
@@ -56799,6 +56829,7 @@
 .kchile.com
 .kchuhai.com
 .kci-gz.com
+.kcimg.cn
 .kciptv.com
 .kcjpharma.com
 .kcloudidc.com
@@ -56826,6 +56857,7 @@
 .kdclub.net
 .kdcnu.com
 .kdf.ink
+.kdfpy.com
 .kdgalaxy.com
 .kdgcsoft.com
 .kdhaf.com
@@ -57282,6 +57314,8 @@
 .kingdee.com
 .kingdee.com.tw
 .kingdee.org
+.kingdeect.com
+.kingdeepay.com
 .kingdeestar.com
 .kingdeeyun.com
 .kingdelgc.com
@@ -65086,6 +65120,7 @@
 .mingjiudu.com
 .mingjuyoupin.com
 .minglian.com
+.mingluji.com
 .minglunlaw.com
 .minglv.cc
 .minglv.com
@@ -66255,6 +66290,7 @@
 .mt-viki.com
 .mt-wire.com
 .mt.cc
+.mt.cn
 .mt180.com
 .mt3.com
 .mt77.com
@@ -67357,6 +67393,7 @@
 .nbbiao.com
 .nbbjack.com
 .nbbuxiutie.com
+.nbcb.com.cn
 .nbcbd.com
 .nbchao.com
 .nbchen.com
@@ -67972,6 +68009,7 @@
 .nflsxl.com
 .nfmedia.com
 .nfmrtfv.com
+.nfncb.cn
 .nfnews.com
 .nfoservers.com
 .nfpeople.com
@@ -69827,6 +69865,7 @@
 .oachee.com
 .oacrm.com
 .oadz.com
+.oafimg.cn
 .oafocus.net
 .oahelp.com
 .oahelp.net
@@ -70420,6 +70459,7 @@
 .openappfilter.com
 .openasic.org
 .openatom.club
+.openatom.cn
 .openbayes.com
 .openbcs.com
 .openbitfun.com
@@ -70457,6 +70497,7 @@
 .openlearning.com
 .openlink.cc
 .openloong.org
+.openloongarch.cn
 .openloongson.org
 .openluat.com
 .openmidas.com
@@ -70474,6 +70515,7 @@
 .opensoce.com
 .opensplendid.com
 .openssw.com
+.openstorage.cn
 .opentrust.net
 .openve.cn
 .openvela.com
@@ -76918,6 +76960,7 @@
 .rmjtxw.com
 .rmk6.com
 .rmlinking.com
+.rmlt.com.cn
 .rmny.tech
 .rmonitor.qq.com
 .rmrbwc.com
@@ -81529,6 +81572,7 @@
 .shuicao.cc
 .shuichan.cc
 .shuichuyu.com
+.shuidi.cn
 .shuidichou.com
 .shuididabingchou.net
 .shuidigongyi.com
@@ -83820,6 +83864,7 @@
 .spsicloudport.com
 .spsisctgroup.com
 .spsisncl.com
+.spsspro.com
 .spst1.com
 .spst2.com
 .spsy.org
@@ -84654,6 +84699,7 @@
 .sumedu.com
 .sumeme.com
 .sumer.work
+.sumg.com.cn
 .sumgotea.com
 .sumian.com
 .sumiao.net
@@ -87780,6 +87826,7 @@
 .tencentmaas.com
 .tencentmail.com
 .tencentmdb.com
+.tencentmeeting.cn
 .tencentmeeting.com
 .tencentmfa.com
 .tencentmind.com
@@ -89980,6 +90027,7 @@
 .treeyee.com
 .trekin.space
 .trellocdn.com
+.trendforce.cn
 .trendiano.com
 .trendimedia.com
 .trendingstar.tech
@@ -95147,6 +95195,7 @@
 .whattheybuy.com
 .whaty.com
 .whaudio.com
+.whb.cn
 .whbahyxh.com
 .whbaishitong.com
 .whbbs.com
@@ -97851,6 +97900,7 @@
 .xcao.win
 .xcape.cc
 .xcar.com
+.xcar.com.cn
 .xcarimg.com
 .xcb-family.com
 .xcbank.com
@@ -98088,6 +98138,7 @@
 .xfannix.com
 .xfaqwlw.com
 .xfb315.com
+.xfb365.com
 .xfbst.com
 .xfcjn.com
 .xfcn.com
@@ -98782,6 +98833,7 @@
 .xiaomi.org
 .xiaomi.tw
 .xiaomiaozai.com
+.xiaomiauto.com
 .xiaomicorp.com
 .xiaomicorp.net
 .xiaomicp.com
@@ -101249,6 +101301,7 @@
 .xunfan.net
 .xunfang.com
 .xunfei.cn
+.xunfeihealthcare.com
 .xunfeivr.com
 .xunfeixxj.com
 .xungejiang.com
@@ -104537,6 +104590,7 @@
 .yonjan.com
 .yonkersz.com
 .yonlive.com
+.yonsuite.com
 .yonthin.com
 .yonyou.com
 .yonyouaud.com
@@ -105843,6 +105897,7 @@
 .yundangnet.com
 .yundaomen.com
 .yundasys.com
+.yundeeiot.com
 .yundianseo.com
 .yundiantech.com
 .yundingdun.com
@@ -108323,6 +108378,7 @@
 .zhihuihub.com
 .zhihuihuiwu.com
 .zhihuihutong.com
+.zhihuiji.cn
 .zhihuiji.com
 .zhihuijingyingba.com
 .zhihuikangyang.com

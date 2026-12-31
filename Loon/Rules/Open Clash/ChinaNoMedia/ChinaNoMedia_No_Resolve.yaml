@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/cn
-# UPDATED: 2026-12-31 02:46:49
+# UPDATED: 2027-01-01 03:05:47
 # DOMAIN: 94
-# DOMAIN-SUFFIX: 9061
+# DOMAIN-SUFFIX: 9187
 # DOMAIN-KEYWORD: 9
 # DOMAIN-REGEX: 3
 # IP-CIDR: 11
 # IP-CIDR6: 4
-# TOTAL: 9182
+# TOTAL: 9308
 payload:
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn

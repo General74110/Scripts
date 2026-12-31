@@ -2,11 +2,11 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/xiaomi
-# UPDATED: 2026-12-30 08:49:15
-# DOMAIN-SUFFIX: 77
+# UPDATED: 2027-01-01 03:05:45
+# DOMAIN-SUFFIX: 80
 # PROCESS-NAME: 2
 # IP-CIDR: 9
-# TOTAL: 88
+# TOTAL: 91
 HOST-SUFFIX,a.market.xiaomi.com,XiaoMi
 HOST-SUFFIX,account.xiaomi.com,XiaoMi
 HOST-SUFFIX,ad.intl.xiaomi.com,XiaoMi
@@ -44,10 +44,12 @@ HOST-SUFFIX,mimo.xiaomi.com,XiaoMi
 HOST-SUFFIX,mioffice.cn,XiaoMi
 HOST-SUFFIX,miot-spec.org,XiaoMi
 HOST-SUFFIX,mipay.com,XiaoMi
+HOST-SUFFIX,mipay.net,XiaoMi
 HOST-SUFFIX,misc.in.duokanbox.com,XiaoMi
 HOST-SUFFIX,mitvos.com,XiaoMi
 HOST-SUFFIX,miui.com,XiaoMi
 HOST-SUFFIX,miwifi.com,XiaoMi
+HOST-SUFFIX,mixiaojin.com,XiaoMi
 HOST-SUFFIX,sentry.d.mi.com,XiaoMi
 HOST-SUFFIX,sentry.d.xiaomi.net,XiaoMi
 HOST-SUFFIX,stats.music.xiaomi.com,XiaoMi
@@ -60,6 +62,7 @@ HOST-SUFFIX,xiaoaiassist.com,XiaoMi
 HOST-SUFFIX,xiaomi.cn,XiaoMi
 HOST-SUFFIX,xiaomi.com,XiaoMi
 HOST-SUFFIX,xiaomi.net,XiaoMi
+HOST-SUFFIX,xiaomiauto.com,XiaoMi
 HOST-SUFFIX,xiaomicp.com,XiaoMi
 HOST-SUFFIX,xiaomidns.cn,XiaoMi
 HOST-SUFFIX,xiaomidns.com,XiaoMi

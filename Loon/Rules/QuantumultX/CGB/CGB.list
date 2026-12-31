@@ -2,9 +2,9 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-bank-cn
-# UPDATED: 2026-12-30 08:49:01
-# DOMAIN-SUFFIX: 195
-# TOTAL: 195
+# UPDATED: 2027-01-01 03:05:34
+# DOMAIN-SUFFIX: 203
+# TOTAL: 203
 HOST-SUFFIX,8008205555.cn,CGB
 HOST-SUFFIX,8008205555.com,CGB
 HOST-SUFFIX,95508.com,CGB
@@ -13,6 +13,8 @@ HOST-SUFFIX,95516.net,CGB
 HOST-SUFFIX,95588.com,CGB
 HOST-SUFFIX,95588.com.cn,CGB
 HOST-SUFFIX,abchina.com,CGB
+HOST-SUFFIX,abchina.com.cn,CGB
+HOST-SUFFIX,aibank.com,CGB
 HOST-SUFFIX,bank-of-china.com,CGB
 HOST-SUFFIX,bankcomm.cn,CGB
 HOST-SUFFIX,bankcomm.com,CGB
@@ -74,6 +76,7 @@ HOST-SUFFIX,cignacmbamc.com,CGB
 HOST-SUFFIX,citibank.com.cn,CGB
 HOST-SUFFIX,citic,CGB
 HOST-SUFFIX,citic-prudential.com.cn,CGB
+HOST-SUFFIX,citicaibank.cn,CGB
 HOST-SUFFIX,citicbank.com,CGB
 HOST-SUFFIX,citiccapital.com,CGB
 HOST-SUFFIX,citiciam.com,CGB
@@ -99,6 +102,7 @@ HOST-SUFFIX,cmf.ltd,CGB
 HOST-SUFFIX,cmfchina.com,CGB
 HOST-SUFFIX,cmfunds.cn,CGB
 HOST-SUFFIX,cncbinternational.com,CGB
+HOST-SUFFIX,crbank.com.cn,CGB
 HOST-SUFFIX,csc108.com,CGB
 HOST-SUFFIX,csci.hk,CGB
 HOST-SUFFIX,csxbank.com,CGB
@@ -108,6 +112,7 @@ HOST-SUFFIX,dccnet.com.cn,CGB
 HOST-SUFFIX,ecitic.com,CGB
 HOST-SUFFIX,fbank.com,CGB
 HOST-SUFFIX,gdb.com.cn,CGB
+HOST-SUFFIX,hsbank.com.cn,CGB
 HOST-SUFFIX,hsbc.com.cn,CGB
 HOST-SUFFIX,hsbcinsurance.com.cn,CGB
 HOST-SUFFIX,hsbcqh.com.cn,CGB
@@ -169,10 +174,12 @@ HOST-SUFFIX,icbcthai.com,CGB
 HOST-SUFFIX,icbkfs.com,CGB
 HOST-SUFFIX,icbkus.com,CGB
 HOST-SUFFIX,joying.com,CGB
+HOST-SUFFIX,jsbchina.cn,CGB
 HOST-SUFFIX,kcbebank.com,CGB
 HOST-SUFFIX,kshbank.cn,CGB
 HOST-SUFFIX,ms-bank.cn,CGB
 HOST-SUFFIX,mybank.cn,CGB
+HOST-SUFFIX,nbcb.com.cn,CGB
 HOST-SUFFIX,newupbank.com,CGB
 HOST-SUFFIX,njcb.com.cn,CGB
 HOST-SUFFIX,onebank.com.cn,CGB
@@ -180,6 +187,7 @@ HOST-SUFFIX,psbc.com,CGB
 HOST-SUFFIX,shrbank.com,CGB
 HOST-SUFFIX,spdb.com.cn,CGB
 HOST-SUFFIX,suningbank.com,CGB
+HOST-SUFFIX,suzhoubank.com,CGB
 HOST-SUFFIX,tctpwebankcdn.net,CGB
 HOST-SUFFIX,test-cignacmb.com,CGB
 HOST-SUFFIX,unionpay.com,CGB

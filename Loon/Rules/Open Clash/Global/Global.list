@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-!cn
-# UPDATED: 2026-12-31 02:46:42
+# UPDATED: 2027-01-01 03:05:42
 # DOMAIN: 1445
-# DOMAIN-SUFFIX: 24584
+# DOMAIN-SUFFIX: 24585
 # DOMAIN-KEYWORD: 36
 # DOMAIN-REGEX: 164
 # PROCESS-NAME: 1
 # IP-CIDR: 115
 # IP-CIDR6: 4
-# TOTAL: 26349
+# TOTAL: 26350
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -22750,6 +22750,7 @@ DOMAIN-SUFFIX,tsumino.com
 DOMAIN-SUFFIX,tsundora.com
 DOMAIN-SUFFIX,tsuradou.noonvob.com
 DOMAIN-SUFFIX,tsyum.com
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttoverseaus.net

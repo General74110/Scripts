@@ -84,6 +84,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 v2fly 无本类专文件，上游为更宽的母类 data/tencent，与移植版取并集，覆盖面只增不减。
 
-当前规则统计：DOMAIN 2，DOMAIN-SUFFIX 707，共 709 条。
+当前规则统计：DOMAIN 2，DOMAIN-SUFFIX 713，共 715 条。
 
 <!-- rules-upstream:end -->

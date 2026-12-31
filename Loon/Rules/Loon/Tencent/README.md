@@ -93,6 +93,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/tencent`
 
-当前规则统计：DOMAIN 1，DOMAIN-SUFFIX 2744，IP-CIDR 20，USER-AGENT 5，共 2770 条。
+当前规则统计：DOMAIN 1，DOMAIN-SUFFIX 2745，IP-CIDR 20，USER-AGENT 5，共 2771 条。
 
 <!-- rules-upstream:end -->

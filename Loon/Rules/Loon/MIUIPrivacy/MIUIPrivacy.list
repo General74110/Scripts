@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/xiaomi
-# UPDATED: 2026-12-30 08:59:48
+# UPDATED: 2027-01-01 03:05:43
 # DOMAIN: 29
-# DOMAIN-SUFFIX: 77
-# TOTAL: 106
+# DOMAIN-SUFFIX: 80
+# TOTAL: 109
 DOMAIN,a0.app.xiaomi.com
 DOMAIN,api.installer.xiaomi.com
 DOMAIN,api.jr.mi.com
@@ -72,10 +72,12 @@ DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,mioffice.cn
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,misc.in.duokanbox.com
 DOMAIN-SUFFIX,mitvos.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,sentry.d.xiaomi.net
 DOMAIN-SUFFIX,stats.music.xiaomi.com
@@ -88,6 +90,7 @@ DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaomi.cn
 DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,xiaomicp.com
 DOMAIN-SUFFIX,xiaomidns.cn
 DOMAIN-SUFFIX,xiaomidns.com

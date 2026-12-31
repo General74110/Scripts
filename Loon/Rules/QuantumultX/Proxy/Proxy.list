@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
-# UPDATED: 2026-12-31 02:46:46
+# UPDATED: 2027-01-01 03:05:45
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 29758
+# DOMAIN-SUFFIX: 29764
 # DOMAIN-KEYWORD: 26
 # USER-AGENT: 8
 # IP-CIDR: 96
 # IP-CIDR6: 4
-# TOTAL: 29901
+# TOTAL: 29907
 HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
 HOST,assets-priconne-redive-us.akamaized.net,Proxy
@@ -1069,6 +1069,7 @@ HOST-SUFFIX,adsadvisor.io,Proxy
 HOST-SUFFIX,adsapp.dahlmessenger.com,Proxy
 HOST-SUFFIX,adsapp.stage.telega.info,Proxy
 HOST-SUFFIX,adsapp.telega.info,Proxy
+HOST-SUFFIX,adsbygoogle.com,Proxy
 HOST-SUFFIX,adsdk.yandex.ru,Proxy
 HOST-SUFFIX,adsense.com,Proxy
 HOST-SUFFIX,adsensecustomsearchads.com,Proxy
@@ -4373,6 +4374,7 @@ HOST-SUFFIX,blurams.app,Proxy
 HOST-SUFFIX,blurams.com,Proxy
 HOST-SUFFIX,blylq.buzz,Proxy
 HOST-SUFFIX,blz-contentstack.com,Proxy
+HOST-SUFFIX,blzstatic.com,Proxy
 HOST-SUFFIX,bm-bank.ru,Proxy
 HOST-SUFFIX,bmdru.com,Proxy
 HOST-SUFFIX,bmfinn.com,Proxy
@@ -19093,6 +19095,7 @@ HOST-SUFFIX,nudekenya.com,Proxy
 HOST-SUFFIX,nudelive.com,Proxy
 HOST-SUFFIX,nudematurewomenpics.com,Proxy
 HOST-SUFFIX,nudemilfporn.com,Proxy
+HOST-SUFFIX,nudeov.com,Proxy
 HOST-SUFFIX,nudes7.com,Proxy
 HOST-SUFFIX,nudespree.com,Proxy
 HOST-SUFFIX,nudeteen.org,Proxy
@@ -21198,6 +21201,7 @@ HOST-SUFFIX,prostoporno.net,Proxy
 HOST-SUFFIX,prostores.com,Proxy
 HOST-SUFFIX,prostudiobeatscybersale.com,Proxy
 HOST-SUFFIX,prothots.com,Proxy
+HOST-SUFFIX,protobuf.dev,Proxy
 HOST-SUFFIX,proton.me,Proxy
 HOST-SUFFIX,protondb.com,Proxy
 HOST-SUFFIX,protonmail.ch,Proxy
@@ -22561,6 +22565,7 @@ HOST-SUFFIX,screenwisetrends.com,Proxy
 HOST-SUFFIX,screenwisetrendspanel.com,Proxy
 HOST-SUFFIX,screw-my-wife.com,Proxy
 HOST-SUFFIX,scribd.com,Proxy
+HOST-SUFFIX,scriptcat.org,Proxy
 HOST-SUFFIX,scripts-for-ucoz.ru,Proxy
 HOST-SUFFIX,scriptspot.com,Proxy
 HOST-SUFFIX,scrolller.com,Proxy
@@ -27998,6 +28003,7 @@ HOST-SUFFIX,wordpress.org,Proxy
 HOST-SUFFIX,wordpress.tv,Proxy
 HOST-SUFFIX,work2icu.org,Proxy
 HOST-SUFFIX,workatruna.com,Proxy
+HOST-SUFFIX,workbuddy.ai,Proxy
 HOST-SUFFIX,workerdemo.org.hk,Proxy
 HOST-SUFFIX,workerempowerment.org,Proxy
 HOST-SUFFIX,workers.dev,Proxy

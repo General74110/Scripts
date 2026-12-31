@@ -92,7 +92,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/iflytek`
 
-当前规则统计：DOMAIN-SUFFIX 152，共 152 条。
+当前规则统计：DOMAIN-SUFFIX 155，共 155 条。
 
 ### OpenClash / Mihomo 引用示例
 

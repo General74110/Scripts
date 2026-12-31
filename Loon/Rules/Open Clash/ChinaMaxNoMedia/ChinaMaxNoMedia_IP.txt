@@ -2,16 +2,16 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-cn
-# UPDATED: 2026-12-31 02:46:48
+# UPDATED: 2027-01-01 03:05:46
 # DOMAIN: 341
-# DOMAIN-SUFFIX: 112660
+# DOMAIN-SUFFIX: 112705
 # DOMAIN-KEYWORD: 11
 # DOMAIN-REGEX: 3
 # PROCESS-NAME: 12
 # IP-CIDR: 8244
 # IP-CIDR6: 4312
 # IP-ASN: 1
-# TOTAL: 125584
+# TOTAL: 125629
 DOMAIN-KEYWORD,.tmall.com
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay

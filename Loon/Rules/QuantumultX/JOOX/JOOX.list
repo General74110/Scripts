@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/tencent
-# UPDATED: 2026-12-30 08:49:11
+# UPDATED: 2027-01-01 03:05:43
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 710
+# DOMAIN-SUFFIX: 716
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 2
 # PROCESS-NAME: 1
 # IP-CIDR: 2
-# TOTAL: 717
+# TOTAL: 723
 HOST,wetv.qq.com,JOOX
 HOST-SUFFIX,17roco.com,JOOX
 HOST-SUFFIX,97ting.com,JOOX
@@ -405,6 +405,7 @@ HOST-SUFFIX,qeodns.net,JOOX
 HOST-SUFFIX,qidian.com,JOOX
 HOST-SUFFIX,qlivecdn.com,JOOX
 HOST-SUFFIX,qlogo.cn,JOOX
+HOST-SUFFIX,qmail.com,JOOX
 HOST-SUFFIX,qpic.cn,JOOX
 HOST-SUFFIX,qq.cn.com,JOOX
 HOST-SUFFIX,qq.com,JOOX
@@ -433,6 +434,7 @@ HOST-SUFFIX,robloxdev.cn,JOOX
 HOST-SUFFIX,roco.qq.com,JOOX
 HOST-SUFFIX,rongshuxia.com,JOOX
 HOST-SUFFIX,rtx.com.cn,JOOX
+HOST-SUFFIX,rtxapp.com,JOOX
 HOST-SUFFIX,rumt-sg.com,JOOX
 HOST-SUFFIX,rumt-us.com,JOOX
 HOST-SUFFIX,rumt-zh.com,JOOX
@@ -602,11 +604,14 @@ HOST-SUFFIX,tencentgames.com,JOOX
 HOST-SUFFIX,tencentid.com,JOOX
 HOST-SUFFIX,tencentidentity.com,JOOX
 HOST-SUFFIX,tencentmaas.com,JOOX
+HOST-SUFFIX,tencentmeeting.cn,JOOX
+HOST-SUFFIX,tencentmeeting.com,JOOX
 HOST-SUFFIX,tencentmiying.com,JOOX
 HOST-SUFFIX,tencentmusic.com,JOOX
 HOST-SUFFIX,tencentproxy.com,JOOX
 HOST-SUFFIX,tencentrio.com,JOOX
 HOST-SUFFIX,tencentstart.com,JOOX
+HOST-SUFFIX,tencentsuite.com,JOOX
 HOST-SUFFIX,tencenttid.com,JOOX
 HOST-SUFFIX,tencentwemeet.club,JOOX
 HOST-SUFFIX,tencentwepark.com,JOOX
@@ -692,6 +697,7 @@ HOST-SUFFIX,wxcloudrun.com,JOOX
 HOST-SUFFIX,wxgateway.com,JOOX
 HOST-SUFFIX,wxlivecdn.com,JOOX
 HOST-SUFFIX,wxmpurl.cn,JOOX
+HOST-SUFFIX,wxworklive.com,JOOX
 HOST-SUFFIX,xiangrikuijianzhan.com,JOOX
 HOST-SUFFIX,xiangrikuisite.com,JOOX
 HOST-SUFFIX,ximalaya.com,JOOX

@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-!cn
-# UPDATED: 2026-12-31 02:46:42
+# UPDATED: 2027-01-01 03:05:42
 # DOMAIN: 1445
-# DOMAIN-SUFFIX: 24584
+# DOMAIN-SUFFIX: 24585
 # DOMAIN-KEYWORD: 36
 # USER-AGENT: 46
 # PROCESS-NAME: 1
 # IP-CIDR: 115
 # IP-CIDR6: 4
-# TOTAL: 26231
+# TOTAL: 26232
 .01.org
 .02weqj32.com
 .04647.club
@@ -21305,6 +21305,7 @@
 .tsundora.com
 .tsuradou.noonvob.com
 .tsyum.com
+.tt.ru
 .ttcdn-us.com
 .ttlivecdn.com
 .ttoverseaus.net

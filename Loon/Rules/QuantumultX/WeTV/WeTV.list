@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/tencent
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2027-01-01 03:05:45
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 710
+# DOMAIN-SUFFIX: 716
 # USER-AGENT: 1
 # PROCESS-NAME: 2
 # IP-CIDR: 1
-# TOTAL: 715
+# TOTAL: 721
 HOST,wetv.qq.com,WeTV
 HOST-SUFFIX,17roco.com,WeTV
 HOST-SUFFIX,97ting.com,WeTV
@@ -404,6 +404,7 @@ HOST-SUFFIX,qeodns.net,WeTV
 HOST-SUFFIX,qidian.com,WeTV
 HOST-SUFFIX,qlivecdn.com,WeTV
 HOST-SUFFIX,qlogo.cn,WeTV
+HOST-SUFFIX,qmail.com,WeTV
 HOST-SUFFIX,qpic.cn,WeTV
 HOST-SUFFIX,qq.cn.com,WeTV
 HOST-SUFFIX,qq.com,WeTV
@@ -432,6 +433,7 @@ HOST-SUFFIX,robloxdev.cn,WeTV
 HOST-SUFFIX,roco.qq.com,WeTV
 HOST-SUFFIX,rongshuxia.com,WeTV
 HOST-SUFFIX,rtx.com.cn,WeTV
+HOST-SUFFIX,rtxapp.com,WeTV
 HOST-SUFFIX,rumt-sg.com,WeTV
 HOST-SUFFIX,rumt-us.com,WeTV
 HOST-SUFFIX,rumt-zh.com,WeTV
@@ -600,11 +602,14 @@ HOST-SUFFIX,tencentgames.com,WeTV
 HOST-SUFFIX,tencentid.com,WeTV
 HOST-SUFFIX,tencentidentity.com,WeTV
 HOST-SUFFIX,tencentmaas.com,WeTV
+HOST-SUFFIX,tencentmeeting.cn,WeTV
+HOST-SUFFIX,tencentmeeting.com,WeTV
 HOST-SUFFIX,tencentmiying.com,WeTV
 HOST-SUFFIX,tencentmusic.com,WeTV
 HOST-SUFFIX,tencentproxy.com,WeTV
 HOST-SUFFIX,tencentrio.com,WeTV
 HOST-SUFFIX,tencentstart.com,WeTV
+HOST-SUFFIX,tencentsuite.com,WeTV
 HOST-SUFFIX,tencenttid.com,WeTV
 HOST-SUFFIX,tencentwemeet.club,WeTV
 HOST-SUFFIX,tencentwepark.com,WeTV
@@ -691,6 +696,7 @@ HOST-SUFFIX,wxcloudrun.com,WeTV
 HOST-SUFFIX,wxgateway.com,WeTV
 HOST-SUFFIX,wxlivecdn.com,WeTV
 HOST-SUFFIX,wxmpurl.cn,WeTV
+HOST-SUFFIX,wxworklive.com,WeTV
 HOST-SUFFIX,xiangrikuijianzhan.com,WeTV
 HOST-SUFFIX,xiangrikuisite.com,WeTV
 HOST-SUFFIX,ximalaya.com,WeTV

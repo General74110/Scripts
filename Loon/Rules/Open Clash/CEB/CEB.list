@@ -2,9 +2,9 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-bank-cn
-# UPDATED: 2026-12-30 08:49:01
-# DOMAIN-SUFFIX: 207
-# TOTAL: 207
+# UPDATED: 2027-01-01 03:05:34
+# DOMAIN-SUFFIX: 215
+# TOTAL: 215
 DOMAIN-SUFFIX,8008205555.cn
 DOMAIN-SUFFIX,8008205555.com
 DOMAIN-SUFFIX,95508.com
@@ -13,6 +13,8 @@ DOMAIN-SUFFIX,95516.net
 DOMAIN-SUFFIX,95588.com
 DOMAIN-SUFFIX,95588.com.cn
 DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abchina.com.cn
+DOMAIN-SUFFIX,aibank.com
 DOMAIN-SUFFIX,bank-of-china.com
 DOMAIN-SUFFIX,bankcomm.cn
 DOMAIN-SUFFIX,bankcomm.com
@@ -74,6 +76,7 @@ DOMAIN-SUFFIX,cignacmbamc.com
 DOMAIN-SUFFIX,citibank.com.cn
 DOMAIN-SUFFIX,citic
 DOMAIN-SUFFIX,citic-prudential.com.cn
+DOMAIN-SUFFIX,citicaibank.cn
 DOMAIN-SUFFIX,citicbank.com
 DOMAIN-SUFFIX,citiccapital.com
 DOMAIN-SUFFIX,citiciam.com
@@ -99,6 +102,7 @@ DOMAIN-SUFFIX,cmf.ltd
 DOMAIN-SUFFIX,cmfchina.com
 DOMAIN-SUFFIX,cmfunds.cn
 DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,crbank.com.cn
 DOMAIN-SUFFIX,csc108.com
 DOMAIN-SUFFIX,csci.hk
 DOMAIN-SUFFIX,csxbank.com
@@ -118,6 +122,7 @@ DOMAIN-SUFFIX,ebtrust.com
 DOMAIN-SUFFIX,ecitic.com
 DOMAIN-SUFFIX,everbright.com
 DOMAIN-SUFFIX,fbank.com
+DOMAIN-SUFFIX,hsbank.com.cn
 DOMAIN-SUFFIX,hsbc.com.cn
 DOMAIN-SUFFIX,hsbcinsurance.com.cn
 DOMAIN-SUFFIX,hsbcqh.com.cn
@@ -179,10 +184,12 @@ DOMAIN-SUFFIX,icbcthai.com
 DOMAIN-SUFFIX,icbkfs.com
 DOMAIN-SUFFIX,icbkus.com
 DOMAIN-SUFFIX,joying.com
+DOMAIN-SUFFIX,jsbchina.cn
 DOMAIN-SUFFIX,kcbebank.com
 DOMAIN-SUFFIX,kshbank.cn
 DOMAIN-SUFFIX,ms-bank.cn
 DOMAIN-SUFFIX,mybank.cn
+DOMAIN-SUFFIX,nbcb.com.cn
 DOMAIN-SUFFIX,newupbank.com
 DOMAIN-SUFFIX,njcb.com.cn
 DOMAIN-SUFFIX,onebank.com.cn
@@ -192,6 +199,7 @@ DOMAIN-SUFFIX,shrbank.com
 DOMAIN-SUFFIX,spdb.com.cn
 DOMAIN-SUFFIX,suningbank.com
 DOMAIN-SUFFIX,sunlife-everbright.com
+DOMAIN-SUFFIX,suzhoubank.com
 DOMAIN-SUFFIX,tctpwebankcdn.net
 DOMAIN-SUFFIX,test-cignacmb.com
 DOMAIN-SUFFIX,unionpay.com

@@ -92,7 +92,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 v2fly 改名对应：data/ctrip。
 
-当前规则统计：DOMAIN-SUFFIX 46，共 46 条。
+当前规则统计：DOMAIN-SUFFIX 47，共 47 条。
 
 ### OpenClash / Mihomo 引用示例
 

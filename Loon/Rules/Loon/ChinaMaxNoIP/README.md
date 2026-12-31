@@ -443,6 +443,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/geolocation-cn`
 
-当前规则统计：DOMAIN 343，DOMAIN-KEYWORD 13，DOMAIN-REGEX 3，DOMAIN-SUFFIX 113003，PROCESS-NAME 12，USER-AGENT 65，共 113439 条。
+当前规则统计：DOMAIN 343，DOMAIN-KEYWORD 13，DOMAIN-REGEX 3，DOMAIN-SUFFIX 113059，PROCESS-NAME 12，USER-AGENT 65，共 113495 条。
 
 <!-- rules-upstream:end -->

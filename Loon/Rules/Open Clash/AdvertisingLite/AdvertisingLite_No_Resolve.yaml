@@ -2,16 +2,16 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads
-# UPDATED: 2026-12-31 02:46:29
+# UPDATED: 2027-01-01 03:05:33
 # DOMAIN: 24735
-# DOMAIN-SUFFIX: 22765
+# DOMAIN-SUFFIX: 22775
 # DOMAIN-KEYWORD: 187
 # DOMAIN-REGEX: 11
 # IP-CIDR: 186
 # IP-CIDR6: 1
 # AND: 1
 # URL-REGEX: 2
-# TOTAL: 47888
+# TOTAL: 47898
 payload:
   - DOMAIN-KEYWORD,112wan
   - DOMAIN-KEYWORD,789htbet

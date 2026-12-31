@@ -2,9 +2,9 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/iflytek
-# UPDATED: 2026-12-30 08:49:16
-# DOMAIN-SUFFIX: 152
-# TOTAL: 152
+# UPDATED: 2027-01-01 03:05:45
+# DOMAIN-SUFFIX: 155
+# TOTAL: 155
 HOST-SUFFIX,4006806555.com,iFlytek
 HOST-SUFFIX,51diyring.com,iFlytek
 HOST-SUFFIX,51lesheng.cn,iFlytek
@@ -63,11 +63,13 @@ HOST-SUFFIX,iflyauto-solution.com,iFlytek
 HOST-SUFFIX,iflybi.cn,iFlytek
 HOST-SUFFIX,iflydatahub.com,iFlytek
 HOST-SUFFIX,iflydocs.com,iFlytek
+HOST-SUFFIX,iflyhealth.com,iFlytek
 HOST-SUFFIX,iflyink.com,iFlytek
 HOST-SUFFIX,iflyinsure.cn,iFlytek
 HOST-SUFFIX,iflyiot.com,iFlytek
 HOST-SUFFIX,iflynote.com,iFlytek
 HOST-SUFFIX,iflyos.cn,iFlytek
+HOST-SUFFIX,iflypix.com,iFlytek
 HOST-SUFFIX,iflyread.cn,iFlytek
 HOST-SUFFIX,iflyread.com,iFlytek
 HOST-SUFFIX,iflyrec.com,iFlytek
@@ -144,6 +146,7 @@ HOST-SUFFIX,xsmart.link,iFlytek
 HOST-SUFFIX,xunfei.cn,iFlytek
 HOST-SUFFIX,xunfeia.com,iFlytek
 HOST-SUFFIX,xunfeib.com,iFlytek
+HOST-SUFFIX,xunfeihealthcare.com,iFlytek
 HOST-SUFFIX,xunfeixxj.com,iFlytek
 HOST-SUFFIX,xx-sapce.com,iFlytek
 HOST-SUFFIX,yanshiservice.cn,iFlytek

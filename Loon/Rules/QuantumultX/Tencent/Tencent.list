@@ -2,12 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/tencent
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2027-01-01 03:05:45
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 2744
+# DOMAIN-SUFFIX: 2745
 # USER-AGENT: 5
 # IP-CIDR: 20
-# TOTAL: 2770
+# TOTAL: 2771
 HOST,wetv.qq.com,Tencent
 HOST-SUFFIX,001dl.cn,Tencent
 HOST-SUFFIX,002dl.cn,Tencent
@@ -2043,6 +2043,7 @@ HOST-SUFFIX,tencentmaas.com,Tencent
 HOST-SUFFIX,tencentmdb.cn,Tencent
 HOST-SUFFIX,tencentmdb.com,Tencent
 HOST-SUFFIX,tencentmdb.com.cn,Tencent
+HOST-SUFFIX,tencentmeeting.cn,Tencent
 HOST-SUFFIX,tencentmeeting.com,Tencent
 HOST-SUFFIX,tencentmfa.cn,Tencent
 HOST-SUFFIX,tencentmfa.com,Tencent

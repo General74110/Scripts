@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
-# UPDATED: 2026-12-31 02:46:46
+# UPDATED: 2027-01-01 03:05:45
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 29758
+# DOMAIN-SUFFIX: 29764
 # DOMAIN-KEYWORD: 26
 # USER-AGENT: 8
 # IP-CIDR: 96
 # IP-CIDR6: 4
-# TOTAL: 29901
+# TOTAL: 29907
 .000webhost.com
 .01.org
 .02weqj32.com
@@ -1060,6 +1060,7 @@
 .adsapp.dahlmessenger.com
 .adsapp.stage.telega.info
 .adsapp.telega.info
+.adsbygoogle.com
 .adsdk.yandex.ru
 .adsense.com
 .adsensecustomsearchads.com
@@ -4364,6 +4365,7 @@
 .blurams.com
 .blylq.buzz
 .blz-contentstack.com
+.blzstatic.com
 .bm-bank.ru
 .bmdru.com
 .bmfinn.com
@@ -19084,6 +19086,7 @@
 .nudelive.com
 .nudematurewomenpics.com
 .nudemilfporn.com
+.nudeov.com
 .nudes7.com
 .nudespree.com
 .nudeteen.org
@@ -21189,6 +21192,7 @@
 .prostores.com
 .prostudiobeatscybersale.com
 .prothots.com
+.protobuf.dev
 .proton.me
 .protondb.com
 .protonmail.ch
@@ -22552,6 +22556,7 @@
 .screenwisetrendspanel.com
 .screw-my-wife.com
 .scribd.com
+.scriptcat.org
 .scripts-for-ucoz.ru
 .scriptspot.com
 .scrolller.com
@@ -27989,6 +27994,7 @@
 .wordpress.tv
 .work2icu.org
 .workatruna.com
+.workbuddy.ai
 .workerdemo.org.hk
 .workerempowerment.org
 .workers.dev

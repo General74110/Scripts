@@ -3,15 +3,15 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads-all
 # UPSTREAM: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
-# UPDATED: 2026-12-31 02:46:21
+# UPDATED: 2027-01-01 03:05:28
 # DOMAIN: 17417
-# DOMAIN-SUFFIX: 315688
+# DOMAIN-SUFFIX: 315698
 # DOMAIN-KEYWORD: 278
 # IP-CIDR: 486
 # IP-CIDR6: 3
 # AND: 1
 # URL-REGEX: 14
-# TOTAL: 333887
+# TOTAL: 333897
 .0.avmarket.rs
 .0.myikas.com
 .0.net.easyjet.com
@@ -120075,6 +120075,7 @@
 .hstbrt.xyz
 .hsteve.racechip.it
 .hstew.moosmann.de
+.hstong.com
 .hstpnetwork.com
 .hstrck.com
 .hstvlfnnrjgll.space
@@ -170291,6 +170292,7 @@
 .mipagerank.com
 .mipay.com
 .mipay.fr
+.mipay.net
 .mipcache.bdstatic.com
 .mipcdn.com
 .mipengine.baidu.com
@@ -170604,6 +170606,7 @@
 .mixhillvedism.com
 .mixi.media
 .mixi.mn
+.mixiaojin.com
 .mixmarket.biz
 .mixneedful.com
 .mixnewsbest.com
@@ -204176,6 +204179,7 @@
 .qmahepzo.one
 .qmai.cn
 .qmai.com
+.qmail.com
 .qmainwjxeremn.online
 .qmaixqtbcbapj.site
 .qmajkwvzedcfi.site
@@ -214230,6 +214234,7 @@
 .rtwgvkozpvicu.website
 .rtwvcb.kissmyketo.com
 .rtx.com.cn
+.rtxapp.com
 .rtxbdugpeumpmye.xyz
 .rtxfeed.com
 .rtxfpe.trtltravel.com
@@ -266208,12 +266213,15 @@
 .tencentid.com
 .tencentidentity.com
 .tencentmaas.com
+.tencentmeeting.cn
+.tencentmeeting.com
 .tencentmind.com
 .tencentmiying.com
 .tencentmusic.com
 .tencentproxy.com
 .tencentrio.com
 .tencentstart.com
+.tencentsuite.com
 .tencenttid.com
 .tencentwemeet.club
 .tencentwepark.com
@@ -302701,6 +302709,7 @@
 .wxwjidcqfsakq.space
 .wxwm1.ikuailian.com
 .wxwm2.ikuailian.com
+.wxworklive.com
 .wxwsmt.matsmart.fi
 .wxx776sxqk.com
 .wxxfqc.com
@@ -304248,6 +304257,7 @@
 .xiaomi.com
 .xiaomi.m.cn.miaozhen.com
 .xiaomi.net
+.xiaomiauto.com
 .xiaomicp.com
 .xiaomidns.cn
 .xiaomidns.com

@@ -91,7 +91,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/didi`
 
-当前规则统计：DOMAIN-SUFFIX 12，共 12 条。
+当前规则统计：DOMAIN-SUFFIX 13，共 13 条。
 
 ### OpenClash / Mihomo 引用示例
 

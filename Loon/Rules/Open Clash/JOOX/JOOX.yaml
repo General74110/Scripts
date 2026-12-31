@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/tencent
-# UPDATED: 2026-12-30 08:49:11
+# UPDATED: 2027-01-01 03:05:43
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 710
+# DOMAIN-SUFFIX: 716
 # DOMAIN-KEYWORD: 1
 # PROCESS-NAME: 1
 # IP-CIDR: 2
-# TOTAL: 715
+# TOTAL: 721
 payload:
   - DOMAIN-KEYWORD,jooxweb-api
   - PROCESS-NAME,com.tencent.ibg.joox

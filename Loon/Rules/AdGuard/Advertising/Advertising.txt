@@ -1,8 +1,8 @@
 ! Title: Advertising
 ! Author: blackmatrix7 (original), maintained by General74110
 ! Homepage: https://github.com/General74110/Scripts
-! Updated: 2026-12-31 02:46:20
-! Total: 333105
+! Updated: 2027-01-01 03:05:27
+! Total: 333115
 ! Upstream: v2fly/domain-list-community data/category-ads-all
 ! Upstream: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 
@@ -125990,6 +125990,7 @@
 ||hstbrt.xyz^
 ||hsteve.racechip.it^
 ||hstew.moosmann.de^
+||hstong.com^
 ||hstpnetwork.com^
 ||hstrck.com^
 ||hstvlfnnrjgll.space^
@@ -178292,6 +178293,7 @@
 ||mipagerank.com^
 ||mipay.com^
 ||mipay.fr^
+||mipay.net^
 ||mipcache.bdstatic.com^
 ||mipcdn.com^
 ||mipengine.baidu.com^
@@ -178617,6 +178619,7 @@
 ||mixhillvedism.com^
 ||mixi.media^
 ||mixi.mn^
+||mixiaojin.com^
 ||mixmarket.biz^
 ||mixneedful.com^
 ||mixnewsbest.com^
@@ -214181,6 +214184,7 @@
 ||qmahepzo.one^
 ||qmai.cn^
 ||qmai.com^
+||qmail.com^
 ||qmainwjxeremn.online^
 ||qmaixqtbcbapj.site^
 ||qmajkwvzedcfi.site^
@@ -224774,6 +224778,7 @@
 ||rtwgvkozpvicu.website^
 ||rtwvcb.kissmyketo.com^
 ||rtx.com.cn^
+||rtxapp.com^
 ||rtxbdugpeumpmye.xyz^
 ||rtxfeed.com^
 ||rtxfpe.trtltravel.com^
@@ -277941,12 +277946,15 @@
 ||tencentid.com^
 ||tencentidentity.com^
 ||tencentmaas.com^
+||tencentmeeting.cn^
+||tencentmeeting.com^
 ||tencentmind.com^
 ||tencentmiying.com^
 ||tencentmusic.com^
 ||tencentproxy.com^
 ||tencentrio.com^
 ||tencentstart.com^
+||tencentsuite.com^
 ||tencenttid.com^
 ||tencentwemeet.club^
 ||tencentwepark.com^
@@ -316907,6 +316915,7 @@
 ||wxwjidcqfsakq.space^
 ||wxwm1.ikuailian.com^
 ||wxwm2.ikuailian.com^
+||wxworklive.com^
 ||wxwsmt.matsmart.fi^
 ||wxx776sxqk.com^
 ||wxxfqc.com^
@@ -318582,6 +318591,7 @@
 ||xiaomi.m.cn.miaozhen.com^
 ||xiaomi.net^
 ||xiaomiaoquan.com^
+||xiaomiauto.com^
 ||xiaomicp.com^
 ||xiaomidns.cn^
 ||xiaomidns.com.cn^

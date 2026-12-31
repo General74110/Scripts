@@ -111,6 +111,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 China 减 ChinaMedia 派生。
 
-当前规则统计：DOMAIN 94，DOMAIN-KEYWORD 9，DOMAIN-REGEX 3，DOMAIN-SUFFIX 9061，IP-CIDR 11，IP-CIDR6 4，USER-AGENT 31，共 9213 条。
+当前规则统计：DOMAIN 94，DOMAIN-KEYWORD 9，DOMAIN-REGEX 3，DOMAIN-SUFFIX 9187，IP-CIDR 11，IP-CIDR6 4，USER-AGENT 31，共 9339 条。
 
 <!-- rules-upstream:end -->

@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/tencent
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2027-01-01 03:05:45
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 707
-# TOTAL: 709
+# DOMAIN-SUFFIX: 713
+# TOTAL: 715
 HOST,wetv.qq.com,WeType
 HOST,wetype.weixin.qq.com,WeType
 HOST-SUFFIX,17roco.com,WeType
@@ -400,6 +400,7 @@ HOST-SUFFIX,qeodns.net,WeType
 HOST-SUFFIX,qidian.com,WeType
 HOST-SUFFIX,qlivecdn.com,WeType
 HOST-SUFFIX,qlogo.cn,WeType
+HOST-SUFFIX,qmail.com,WeType
 HOST-SUFFIX,qpic.cn,WeType
 HOST-SUFFIX,qq.cn.com,WeType
 HOST-SUFFIX,qq.com,WeType
@@ -428,6 +429,7 @@ HOST-SUFFIX,robloxdev.cn,WeType
 HOST-SUFFIX,roco.qq.com,WeType
 HOST-SUFFIX,rongshuxia.com,WeType
 HOST-SUFFIX,rtx.com.cn,WeType
+HOST-SUFFIX,rtxapp.com,WeType
 HOST-SUFFIX,rumt-sg.com,WeType
 HOST-SUFFIX,rumt-us.com,WeType
 HOST-SUFFIX,rumt-zh.com,WeType
@@ -596,11 +598,14 @@ HOST-SUFFIX,tencentgames.com,WeType
 HOST-SUFFIX,tencentid.com,WeType
 HOST-SUFFIX,tencentidentity.com,WeType
 HOST-SUFFIX,tencentmaas.com,WeType
+HOST-SUFFIX,tencentmeeting.cn,WeType
+HOST-SUFFIX,tencentmeeting.com,WeType
 HOST-SUFFIX,tencentmiying.com,WeType
 HOST-SUFFIX,tencentmusic.com,WeType
 HOST-SUFFIX,tencentproxy.com,WeType
 HOST-SUFFIX,tencentrio.com,WeType
 HOST-SUFFIX,tencentstart.com,WeType
+HOST-SUFFIX,tencentsuite.com,WeType
 HOST-SUFFIX,tencenttid.com,WeType
 HOST-SUFFIX,tencentwemeet.club,WeType
 HOST-SUFFIX,tencentwepark.com,WeType
@@ -686,6 +691,7 @@ HOST-SUFFIX,wxcloudrun.com,WeType
 HOST-SUFFIX,wxgateway.com,WeType
 HOST-SUFFIX,wxlivecdn.com,WeType
 HOST-SUFFIX,wxmpurl.cn,WeType
+HOST-SUFFIX,wxworklive.com,WeType
 HOST-SUFFIX,xiangrikuijianzhan.com,WeType
 HOST-SUFFIX,xiangrikuisite.com,WeType
 HOST-SUFFIX,ximalaya.com,WeType

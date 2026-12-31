@@ -3,15 +3,15 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads-all
 # UPSTREAM: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
-# UPDATED: 2026-12-31 02:46:26
+# UPDATED: 2027-01-01 03:05:31
 # DOMAIN: 17417
-# DOMAIN-SUFFIX: 315688
+# DOMAIN-SUFFIX: 315698
 # DOMAIN-KEYWORD: 278
 # IP-CIDR: 486
 # IP-CIDR6: 3
 # AND: 1
 # URL-REGEX: 14
-# TOTAL: 333887
+# TOTAL: 333897
 HOST,0.code.cotsta.ru,Advertising
 HOST,00-gov.cn,Advertising
 HOST,0026645142c89aeb1.com,Advertising
@@ -137492,6 +137492,7 @@ HOST-SUFFIX,hstatstest.hepsiburada.com,Advertising
 HOST-SUFFIX,hstbrt.xyz,Advertising
 HOST-SUFFIX,hsteve.racechip.it,Advertising
 HOST-SUFFIX,hstew.moosmann.de,Advertising
+HOST-SUFFIX,hstong.com,Advertising
 HOST-SUFFIX,hstpnetwork.com,Advertising
 HOST-SUFFIX,hstrck.com,Advertising
 HOST-SUFFIX,hstvlfnnrjgll.space,Advertising
@@ -187708,6 +187709,7 @@ HOST-SUFFIX,mip37c9nf.com,Advertising
 HOST-SUFFIX,mipagerank.com,Advertising
 HOST-SUFFIX,mipay.com,Advertising
 HOST-SUFFIX,mipay.fr,Advertising
+HOST-SUFFIX,mipay.net,Advertising
 HOST-SUFFIX,mipcache.bdstatic.com,Advertising
 HOST-SUFFIX,mipcdn.com,Advertising
 HOST-SUFFIX,mipengine.baidu.com,Advertising
@@ -188021,6 +188023,7 @@ HOST-SUFFIX,mixeukcscwlcp.site,Advertising
 HOST-SUFFIX,mixhillvedism.com,Advertising
 HOST-SUFFIX,mixi.media,Advertising
 HOST-SUFFIX,mixi.mn,Advertising
+HOST-SUFFIX,mixiaojin.com,Advertising
 HOST-SUFFIX,mixmarket.biz,Advertising
 HOST-SUFFIX,mixneedful.com,Advertising
 HOST-SUFFIX,mixnewsbest.com,Advertising
@@ -221593,6 +221596,7 @@ HOST-SUFFIX,qmaetxaxtapqa.online,Advertising
 HOST-SUFFIX,qmahepzo.one,Advertising
 HOST-SUFFIX,qmai.cn,Advertising
 HOST-SUFFIX,qmai.com,Advertising
+HOST-SUFFIX,qmail.com,Advertising
 HOST-SUFFIX,qmainwjxeremn.online,Advertising
 HOST-SUFFIX,qmaixqtbcbapj.site,Advertising
 HOST-SUFFIX,qmajkwvzedcfi.site,Advertising
@@ -231647,6 +231651,7 @@ HOST-SUFFIX,rtwdzxstpanmn.com,Advertising
 HOST-SUFFIX,rtwgvkozpvicu.website,Advertising
 HOST-SUFFIX,rtwvcb.kissmyketo.com,Advertising
 HOST-SUFFIX,rtx.com.cn,Advertising
+HOST-SUFFIX,rtxapp.com,Advertising
 HOST-SUFFIX,rtxbdugpeumpmye.xyz,Advertising
 HOST-SUFFIX,rtxfeed.com,Advertising
 HOST-SUFFIX,rtxfpe.trtltravel.com,Advertising
@@ -283625,12 +283630,15 @@ HOST-SUFFIX,tencentgames.com,Advertising
 HOST-SUFFIX,tencentid.com,Advertising
 HOST-SUFFIX,tencentidentity.com,Advertising
 HOST-SUFFIX,tencentmaas.com,Advertising
+HOST-SUFFIX,tencentmeeting.cn,Advertising
+HOST-SUFFIX,tencentmeeting.com,Advertising
 HOST-SUFFIX,tencentmind.com,Advertising
 HOST-SUFFIX,tencentmiying.com,Advertising
 HOST-SUFFIX,tencentmusic.com,Advertising
 HOST-SUFFIX,tencentproxy.com,Advertising
 HOST-SUFFIX,tencentrio.com,Advertising
 HOST-SUFFIX,tencentstart.com,Advertising
+HOST-SUFFIX,tencentsuite.com,Advertising
 HOST-SUFFIX,tencenttid.com,Advertising
 HOST-SUFFIX,tencentwemeet.club,Advertising
 HOST-SUFFIX,tencentwepark.com,Advertising
@@ -320118,6 +320126,7 @@ HOST-SUFFIX,wxwdpvolofgdt.site,Advertising
 HOST-SUFFIX,wxwjidcqfsakq.space,Advertising
 HOST-SUFFIX,wxwm1.ikuailian.com,Advertising
 HOST-SUFFIX,wxwm2.ikuailian.com,Advertising
+HOST-SUFFIX,wxworklive.com,Advertising
 HOST-SUFFIX,wxwsmt.matsmart.fi,Advertising
 HOST-SUFFIX,wxx776sxqk.com,Advertising
 HOST-SUFFIX,wxxfqc.com,Advertising
@@ -321665,6 +321674,7 @@ HOST-SUFFIX,xiaomi.cn,Advertising
 HOST-SUFFIX,xiaomi.com,Advertising
 HOST-SUFFIX,xiaomi.m.cn.miaozhen.com,Advertising
 HOST-SUFFIX,xiaomi.net,Advertising
+HOST-SUFFIX,xiaomiauto.com,Advertising
 HOST-SUFFIX,xiaomicp.com,Advertising
 HOST-SUFFIX,xiaomidns.cn,Advertising
 HOST-SUFFIX,xiaomidns.com,Advertising

@@ -3,15 +3,15 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-media-cn
 # UPSTREAM: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaMedia.list
-# UPDATED: 2026-12-30 08:49:08
+# UPDATED: 2027-01-01 03:05:40
 # DOMAIN: 74
-# DOMAIN-SUFFIX: 680
+# DOMAIN-SUFFIX: 704
 # DOMAIN-KEYWORD: 2
 # PROCESS-NAME: 6
 # IP-CIDR: 56
 # IP-CIDR6: 29
 # URL-REGEX: 1
-# TOTAL: 848
+# TOTAL: 872
 payload:
   - DOMAIN-KEYWORD,bilibili
   - DOMAIN-KEYWORD,qiyi

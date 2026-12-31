@@ -2,9 +2,9 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/didi
-# UPDATED: 2026-12-30 08:49:08
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2027-01-01 03:05:41
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 HOST-SUFFIX,didi-food.com,DiDi
 HOST-SUFFIX,didi.cn,DiDi
 HOST-SUFFIX,didialift.com,DiDi
@@ -12,6 +12,7 @@ HOST-SUFFIX,didiaustralia.blog,DiDi
 HOST-SUFFIX,didichuxing.com,DiDi
 HOST-SUFFIX,didiglobal.com,DiDi
 HOST-SUFFIX,didimobility.co.jp,DiDi
+HOST-SUFFIX,didipayment.com.cn,DiDi
 HOST-SUFFIX,didistatic.com,DiDi
 HOST-SUFFIX,diditaxi.com.cn,DiDi
 HOST-SUFFIX,hongyibo.com.cn,DiDi

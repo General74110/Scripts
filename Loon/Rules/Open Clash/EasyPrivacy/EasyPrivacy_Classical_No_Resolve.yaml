@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://easylist.to/easylist/easyprivacy.txt
-# UPDATED: 2026-12-31 02:46:41
+# UPDATED: 2027-01-01 03:05:42
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 48387
-# TOTAL: 48395
+# DOMAIN-SUFFIX: 48401
+# TOTAL: 48409
 payload:
   - DOMAIN,109.123.233.251
   - DOMAIN,185.193.38.148
@@ -6478,6 +6478,7 @@ payload:
   - DOMAIN-SUFFIX,aperio.leicabiosystems.com
   - DOMAIN-SUFFIX,apexstats.com
   - DOMAIN-SUFFIX,apextag.com
+  - DOMAIN-SUFFIX,apextheme.com
   - DOMAIN-SUFFIX,apextwo.com
   - DOMAIN-SUFFIX,apfbrk.butorline.hu
   - DOMAIN-SUFFIX,apharponloun.com
@@ -8331,6 +8332,7 @@ payload:
   - DOMAIN-SUFFIX,beautylulu.com
   - DOMAIN-SUFFIX,bebpon.zetronix.com
   - DOMAIN-SUFFIX,becanium.com
+  - DOMAIN-SUFFIX,becksted.net
   - DOMAIN-SUFFIX,becomemummy.com
   - DOMAIN-SUFFIX,beddingdownbaby.com
   - DOMAIN-SUFFIX,bedsberry.com
@@ -8748,6 +8750,7 @@ payload:
   - DOMAIN-SUFFIX,bot.cdn.adeo.cloud
   - DOMAIN-SUFFIX,bot.stackbots.com
   - DOMAIN-SUFFIX,bot.streaktrivia.com
+  - DOMAIN-SUFFIX,botanicalray.com
   - DOMAIN-SUFFIX,botb.rtl2.de
   - DOMAIN-SUFFIX,botdetection.hbrsd.com
   - DOMAIN-SUFFIX,botdetector.ru
@@ -8977,6 +8980,7 @@ payload:
   - DOMAIN-SUFFIX,brespark.eccocar.com
   - DOMAIN-SUFFIX,brevnet.eccocar.com
   - DOMAIN-SUFFIX,brewthing.com
+  - DOMAIN-SUFFIX,brewtropic.com
   - DOMAIN-SUFFIX,brfeneval.eccocar.com
   - DOMAIN-SUFFIX,brfree2move.eccocar.com
   - DOMAIN-SUFFIX,brgoazen.eccocar.com
@@ -9185,6 +9189,7 @@ payload:
   - DOMAIN-SUFFIX,butterburst.com
   - DOMAIN-SUFFIX,buttonladybug.com
   - DOMAIN-SUFFIX,buyer.okiela.com
+  - DOMAIN-SUFFIX,buyerlogy.com
   - DOMAIN-SUFFIX,buzz.logility.com
   - DOMAIN-SUFFIX,buzz.neilsonmarketing.com
   - DOMAIN-SUFFIX,buzz.vocus.com
@@ -9603,6 +9608,7 @@ payload:
   - DOMAIN-SUFFIX,cdn-sitegainer.com
   - DOMAIN-SUFFIX,cdn-vitals.com
   - DOMAIN-SUFFIX,cdn.9gtb.com
+  - DOMAIN-SUFFIX,cdn.arborai.xyz
   - DOMAIN-SUFFIX,cdn.arcstudiopro.com
   - DOMAIN-SUFFIX,cdn.c-i.as
   - DOMAIN-SUFFIX,cdn.debugbear.com
@@ -15819,6 +15825,7 @@ payload:
   - DOMAIN-SUFFIX,foxlagoon.com
   - DOMAIN-SUFFIX,foxpush.com
   - DOMAIN-SUFFIX,foxpush.net
+  - DOMAIN-SUFFIX,foxstacks.net
   - DOMAIN-SUFFIX,foxt.actonservice.com
   - DOMAIN-SUFFIX,foxtinfo.foxt.com
   - DOMAIN-SUFFIX,fp-cdn.azureedge.net
@@ -16628,6 +16635,7 @@ payload:
   - DOMAIN-SUFFIX,gkopqp.coccodrillo.eu
   - DOMAIN-SUFFIX,gksqdt.reitmans.com
   - DOMAIN-SUFFIX,gl5g98t0vfjb.panprices.com
+  - DOMAIN-SUFFIX,gladiatordab.com
   - DOMAIN-SUFFIX,gladysway.com
   - DOMAIN-SUFFIX,glam.com
   - DOMAIN-SUFFIX,glamhawk.com
@@ -20729,6 +20737,7 @@ payload:
   - DOMAIN-SUFFIX,keyade.com
   - DOMAIN-SUFFIX,keyade.ooreka.fr
   - DOMAIN-SUFFIX,keyade.uniqlo.com
+  - DOMAIN-SUFFIX,keyclubs.com
   - DOMAIN-SUFFIX,keyes.myre.io
   - DOMAIN-SUFFIX,keymetric.net
   - DOMAIN-SUFFIX,keymono.net
@@ -27857,6 +27866,7 @@ payload:
   - DOMAIN-SUFFIX,nukktn.dorko.hu
   - DOMAIN-SUFFIX,nullitics.com
   - DOMAIN-SUFFIX,nullnorth.com
+  - DOMAIN-SUFFIX,nullpoantenna.com
   - DOMAIN-SUFFIX,nullradar.com
   - DOMAIN-SUFFIX,nuloox.com
   - DOMAIN-SUFFIX,numative.com
@@ -31437,6 +31447,7 @@ payload:
   - DOMAIN-SUFFIX,runconverge.com
   - DOMAIN-SUFFIX,rup5.destinia.ru
   - DOMAIN-SUFFIX,ruralrobin.com
+  - DOMAIN-SUFFIX,rushkit.net
   - DOMAIN-SUFFIX,rusticfrench.com
   - DOMAIN-SUFFIX,rusticprice.com
   - DOMAIN-SUFFIX,rutarget.ru
@@ -33045,6 +33056,7 @@ payload:
   - DOMAIN-SUFFIX,sedotracker.de
   - DOMAIN-SUFFIX,see.wasteorshare.com
   - DOMAIN-SUFFIX,see.yousoon.com
+  - DOMAIN-SUFFIX,seecoderun.com
   - DOMAIN-SUFFIX,seedr.ru
   - DOMAIN-SUFFIX,seedscissors.com
   - DOMAIN-SUFFIX,seehits.com
@@ -41329,6 +41341,7 @@ payload:
   - DOMAIN-SUFFIX,thrillasoft.com
   - DOMAIN-SUFFIX,thrive.metagenics.com
   - DOMAIN-SUFFIX,thrivingmarketplace.com
+  - DOMAIN-SUFFIX,thrownstone.net
   - DOMAIN-SUFFIX,thsnvv.hollywoodschaukel-paradies.de
   - DOMAIN-SUFFIX,thtk.temu.com
   - DOMAIN-SUFFIX,thumbs.net.anwalt.de
@@ -44726,6 +44739,7 @@ payload:
   - DOMAIN-SUFFIX,twcount.com
   - DOMAIN-SUFFIX,twcouponcenter.com
   - DOMAIN-SUFFIX,twdhec.marioeletro.com
+  - DOMAIN-SUFFIX,tweetbuddy.com
   - DOMAIN-SUFFIX,tweetdeck.net.anwalt.de
   - DOMAIN-SUFFIX,twelvedawn.com
   - DOMAIN-SUFFIX,twentyerr.com

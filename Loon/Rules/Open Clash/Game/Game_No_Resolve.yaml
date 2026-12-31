@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-games
-# UPDATED: 2026-12-31 02:46:42
+# UPDATED: 2027-01-01 03:05:42
 # DOMAIN: 100
-# DOMAIN-SUFFIX: 1137
+# DOMAIN-SUFFIX: 1139
 # DOMAIN-KEYWORD: 4
 # DOMAIN-REGEX: 4
 # IP-CIDR: 58
-# TOTAL: 1303
+# TOTAL: 1305
 payload:
   - DOMAIN-KEYWORD,epicgames
   - DOMAIN-KEYWORD,steambroadcast

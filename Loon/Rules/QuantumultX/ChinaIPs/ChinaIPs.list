@@ -4,10 +4,10 @@
 # UPSTREAM: https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt
 # UPSTREAM: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt
 # UPSTREAM: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt
-# UPDATED: 2026-12-31 02:46:33
-# IP-CIDR: 14963
-# IP-CIDR6: 6655
-# TOTAL: 21618
+# UPDATED: 2027-01-01 03:05:37
+# IP-CIDR: 14964
+# IP-CIDR6: 6664
+# TOTAL: 21628
 IP-CIDR,1.0.1.0/24,ChinaIPs
 IP-CIDR,1.0.2.0/23,ChinaIPs
 IP-CIDR,1.0.32.0/19,ChinaIPs
@@ -4077,6 +4077,7 @@ IP-CIDR,110.203.0.0/23,ChinaIPs
 IP-CIDR,110.204.0.0/14,ChinaIPs
 IP-CIDR,110.208.0.0/12,ChinaIPs
 IP-CIDR,110.211.0.0/16,ChinaIPs
+IP-CIDR,110.211.0.0/22,ChinaIPs
 IP-CIDR,110.211.0.0/23,ChinaIPs
 IP-CIDR,110.218.0.0/15,ChinaIPs
 IP-CIDR,110.228.0.0/14,ChinaIPs
@@ -19796,6 +19797,15 @@ IP6-CIDR,240a:a040::/26,ChinaIPs
 IP6-CIDR,240a:a080::/25,ChinaIPs
 IP6-CIDR,240a:a100::/24,ChinaIPs
 IP6-CIDR,240a:a200::/23,ChinaIPs
+IP6-CIDR,240a:a200::/24,ChinaIPs
+IP6-CIDR,240a:a300::/26,ChinaIPs
+IP6-CIDR,240a:a340::/31,ChinaIPs
+IP6-CIDR,240a:a342::/32,ChinaIPs
+IP6-CIDR,240a:a344::/30,ChinaIPs
+IP6-CIDR,240a:a348::/29,ChinaIPs
+IP6-CIDR,240a:a350::/28,ChinaIPs
+IP6-CIDR,240a:a360::/27,ChinaIPs
+IP6-CIDR,240a:a380::/25,ChinaIPs
 IP6-CIDR,240a:a400::/22,ChinaIPs
 IP6-CIDR,240a:a800::/31,ChinaIPs
 IP6-CIDR,240a:a804::/31,ChinaIPs

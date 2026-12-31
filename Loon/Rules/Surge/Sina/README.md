@@ -94,6 +94,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/sina`
 
-当前规则统计：DOMAIN-KEYWORD 1，DOMAIN-SUFFIX 58，共 59 条。
+当前规则统计：DOMAIN-KEYWORD 1，DOMAIN-SUFFIX 59，共 60 条。
 
 <!-- rules-upstream:end -->

@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://easylist.to/easylist/easyprivacy.txt
-# UPDATED: 2026-12-31 02:46:42
+# UPDATED: 2027-01-01 03:05:42
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 48387
-# TOTAL: 48395
+# DOMAIN-SUFFIX: 48401
+# TOTAL: 48409
 +.0.0.0.0
 +.0.0.0.1
 +.0.myikas.com
@@ -6469,6 +6469,7 @@
 +.aperio.leicabiosystems.com
 +.apexstats.com
 +.apextag.com
++.apextheme.com
 +.apextwo.com
 +.apfbrk.butorline.hu
 +.apharponloun.com
@@ -8322,6 +8323,7 @@
 +.beautylulu.com
 +.bebpon.zetronix.com
 +.becanium.com
++.becksted.net
 +.becomemummy.com
 +.beddingdownbaby.com
 +.bedsberry.com
@@ -8739,6 +8741,7 @@
 +.bot.cdn.adeo.cloud
 +.bot.stackbots.com
 +.bot.streaktrivia.com
++.botanicalray.com
 +.botb.rtl2.de
 +.botdetection.hbrsd.com
 +.botdetector.ru
@@ -8968,6 +8971,7 @@
 +.brespark.eccocar.com
 +.brevnet.eccocar.com
 +.brewthing.com
++.brewtropic.com
 +.brfeneval.eccocar.com
 +.brfree2move.eccocar.com
 +.brgoazen.eccocar.com
@@ -9176,6 +9180,7 @@
 +.butterburst.com
 +.buttonladybug.com
 +.buyer.okiela.com
++.buyerlogy.com
 +.buzz.logility.com
 +.buzz.neilsonmarketing.com
 +.buzz.vocus.com
@@ -9594,6 +9599,7 @@
 +.cdn-sitegainer.com
 +.cdn-vitals.com
 +.cdn.9gtb.com
++.cdn.arborai.xyz
 +.cdn.arcstudiopro.com
 +.cdn.c-i.as
 +.cdn.debugbear.com
@@ -15810,6 +15816,7 @@
 +.foxlagoon.com
 +.foxpush.com
 +.foxpush.net
++.foxstacks.net
 +.foxt.actonservice.com
 +.foxtinfo.foxt.com
 +.fp-cdn.azureedge.net
@@ -16619,6 +16626,7 @@
 +.gkopqp.coccodrillo.eu
 +.gksqdt.reitmans.com
 +.gl5g98t0vfjb.panprices.com
++.gladiatordab.com
 +.gladysway.com
 +.glam.com
 +.glamhawk.com
@@ -20720,6 +20728,7 @@
 +.keyade.com
 +.keyade.ooreka.fr
 +.keyade.uniqlo.com
++.keyclubs.com
 +.keyes.myre.io
 +.keymetric.net
 +.keymono.net
@@ -27848,6 +27857,7 @@
 +.nukktn.dorko.hu
 +.nullitics.com
 +.nullnorth.com
++.nullpoantenna.com
 +.nullradar.com
 +.nuloox.com
 +.numative.com
@@ -31428,6 +31438,7 @@
 +.runconverge.com
 +.rup5.destinia.ru
 +.ruralrobin.com
++.rushkit.net
 +.rusticfrench.com
 +.rusticprice.com
 +.rutarget.ru
@@ -33036,6 +33047,7 @@
 +.sedotracker.de
 +.see.wasteorshare.com
 +.see.yousoon.com
++.seecoderun.com
 +.seedr.ru
 +.seedscissors.com
 +.seehits.com
@@ -41320,6 +41332,7 @@
 +.thrillasoft.com
 +.thrive.metagenics.com
 +.thrivingmarketplace.com
++.thrownstone.net
 +.thsnvv.hollywoodschaukel-paradies.de
 +.thtk.temu.com
 +.thumbs.net.anwalt.de
@@ -44717,6 +44730,7 @@
 +.twcount.com
 +.twcouponcenter.com
 +.twdhec.marioeletro.com
++.tweetbuddy.com
 +.tweetdeck.net.anwalt.de
 +.twelvedawn.com
 +.twentyerr.com

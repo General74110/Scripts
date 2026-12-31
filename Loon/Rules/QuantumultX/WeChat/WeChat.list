@@ -2,12 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/tencent
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2027-01-01 03:05:45
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 720
+# DOMAIN-SUFFIX: 726
 # USER-AGENT: 2
 # IP-ASN: 1
-# TOTAL: 732
+# TOTAL: 738
 HOST,apd-pcdnwxlogin.teg.tencent-cloud.net,WeChat
 HOST,btrace.qq.com,WeChat
 HOST,dldir1.qq.com,WeChat
@@ -411,6 +411,7 @@ HOST-SUFFIX,qeodns.net,WeChat
 HOST-SUFFIX,qidian.com,WeChat
 HOST-SUFFIX,qlivecdn.com,WeChat
 HOST-SUFFIX,qlogo.cn,WeChat
+HOST-SUFFIX,qmail.com,WeChat
 HOST-SUFFIX,qpic.cn,WeChat
 HOST-SUFFIX,qq.cn.com,WeChat
 HOST-SUFFIX,qq.com,WeChat
@@ -439,6 +440,7 @@ HOST-SUFFIX,robloxdev.cn,WeChat
 HOST-SUFFIX,roco.qq.com,WeChat
 HOST-SUFFIX,rongshuxia.com,WeChat
 HOST-SUFFIX,rtx.com.cn,WeChat
+HOST-SUFFIX,rtxapp.com,WeChat
 HOST-SUFFIX,rumt-sg.com,WeChat
 HOST-SUFFIX,rumt-us.com,WeChat
 HOST-SUFFIX,rumt-zh.com,WeChat
@@ -607,11 +609,14 @@ HOST-SUFFIX,tencentgames.com,WeChat
 HOST-SUFFIX,tencentid.com,WeChat
 HOST-SUFFIX,tencentidentity.com,WeChat
 HOST-SUFFIX,tencentmaas.com,WeChat
+HOST-SUFFIX,tencentmeeting.cn,WeChat
+HOST-SUFFIX,tencentmeeting.com,WeChat
 HOST-SUFFIX,tencentmiying.com,WeChat
 HOST-SUFFIX,tencentmusic.com,WeChat
 HOST-SUFFIX,tencentproxy.com,WeChat
 HOST-SUFFIX,tencentrio.com,WeChat
 HOST-SUFFIX,tencentstart.com,WeChat
+HOST-SUFFIX,tencentsuite.com,WeChat
 HOST-SUFFIX,tencenttid.com,WeChat
 HOST-SUFFIX,tencentwemeet.club,WeChat
 HOST-SUFFIX,tencentwepark.com,WeChat
@@ -707,6 +712,7 @@ HOST-SUFFIX,wxgateway.com,WeChat
 HOST-SUFFIX,wxlivecdn.com,WeChat
 HOST-SUFFIX,wxmpurl.cn,WeChat
 HOST-SUFFIX,wxs.qq.com,WeChat
+HOST-SUFFIX,wxworklive.com,WeChat
 HOST-SUFFIX,xiangrikuijianzhan.com,WeChat
 HOST-SUFFIX,xiangrikuisite.com,WeChat
 HOST-SUFFIX,ximalaya.com,WeChat

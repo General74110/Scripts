@@ -2,9 +2,9 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/meituan
-# UPDATED: 2026-12-30 08:59:48
-# DOMAIN-SUFFIX: 19
-# TOTAL: 19
+# UPDATED: 2027-01-01 03:05:43
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,51ping.com
 DOMAIN-SUFFIX,baobaoaichi.cn
@@ -21,6 +21,8 @@ DOMAIN-SUFFIX,imaicai.mobi
 DOMAIN-SUFFIX,maoyan.com
 DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,mt.cn
 DOMAIN-SUFFIX,mtyun.com
 DOMAIN-SUFFIX,neixin.cn
+DOMAIN-SUFFIX,qiandai.com
 DOMAIN-SUFFIX,sankuai.com

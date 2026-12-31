@@ -3,16 +3,16 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-media-cn
 # UPSTREAM: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaMedia.list
-# UPDATED: 2026-12-30 08:59:45
+# UPDATED: 2027-01-01 03:05:40
 # DOMAIN: 74
-# DOMAIN-SUFFIX: 680
+# DOMAIN-SUFFIX: 704
 # DOMAIN-KEYWORD: 2
 # USER-AGENT: 35
 # PROCESS-NAME: 6
 # IP-CIDR: 56
 # IP-CIDR6: 29
 # URL-REGEX: 1
-# TOTAL: 883
+# TOTAL: 907
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com
@@ -210,9 +210,15 @@ DOMAIN-SUFFIX,bowangcaijing.cn
 DOMAIN-SUFFIX,btime.com
 DOMAIN-SUFFIX,caijing.com.cn
 DOMAIN-SUFFIX,cailianpress.com
+DOMAIN-SUFFIX,caiwennews.com
 DOMAIN-SUFFIX,caixin.com
 DOMAIN-SUFFIX,cankaoxiaoxi.com
+DOMAIN-SUFFIX,cb.com.cn
 DOMAIN-SUFFIX,cbinews.com
+DOMAIN-SUFFIX,cbjai.com.cn
+DOMAIN-SUFFIX,cbndata.com
+DOMAIN-SUFFIX,cbnet.com.cn
+DOMAIN-SUFFIX,cbnweek.com
 DOMAIN-SUFFIX,ccidcom.com
 DOMAIN-SUFFIX,ccn.com.cn
 DOMAIN-SUFFIX,ccreports.com.cn
@@ -265,10 +271,13 @@ DOMAIN-SUFFIX,cm.fancyapi.com
 DOMAIN-SUFFIX,cmgadx.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cneo.com.cn
+DOMAIN-SUFFIX,cnfin.com
 DOMAIN-SUFFIX,cnfol.com
 DOMAIN-SUFFIX,cnfolimg.com
 DOMAIN-SUFFIX,cnfood.cn
 DOMAIN-SUFFIX,cnhubei.com
+DOMAIN-SUFFIX,cnii.com.cn
+DOMAIN-SUFFIX,cnledw.com
 DOMAIN-SUFFIX,cnmo.com
 DOMAIN-SUFFIX,cnms.net.cn
 DOMAIN-SUFFIX,cnpharm.com
@@ -325,7 +334,9 @@ DOMAIN-SUFFIX,domesticmediagame.net
 DOMAIN-SUFFIX,domesticmediapay.cn
 DOMAIN-SUFFIX,domesticmediapay.com
 DOMAIN-SUFFIX,donews.com
+DOMAIN-SUFFIX,dramx.com
 DOMAIN-SUFFIX,dreamcast.hk
+DOMAIN-SUFFIX,dtcj.com
 DOMAIN-SUFFIX,dutenews.com
 DOMAIN-SUFFIX,dyhgames.com
 DOMAIN-SUFFIX,dzh.com.cn
@@ -452,6 +463,7 @@ DOMAIN-SUFFIX,ixigua.com
 DOMAIN-SUFFIX,jcrb.com
 DOMAIN-SUFFIX,jfdaily.com
 DOMAIN-SUFFIX,jfdaily.com.cn
+DOMAIN-SUFFIX,jhnews.com.cn
 DOMAIN-SUFFIX,jiangbing.cn
 DOMAIN-SUFFIX,jianyuweb.com
 DOMAIN-SUFFIX,jiemian.com
@@ -460,6 +472,7 @@ DOMAIN-SUFFIX,jin10.com
 DOMAIN-SUFFIX,jinantimes.com.cn
 DOMAIN-SUFFIX,jingjiribao.cn
 DOMAIN-SUFFIX,jingpt.com
+DOMAIN-SUFFIX,jinhua.com.cn
 DOMAIN-SUFFIX,jiqizhixin.com
 DOMAIN-SUFFIX,jjrbs.cn
 DOMAIN-SUFFIX,jrj.com.cn
@@ -505,10 +518,12 @@ DOMAIN-SUFFIX,liangtv.cn
 DOMAIN-SUFFIX,lifeweek.com.cn
 DOMAIN-SUFFIX,livechina.cn
 DOMAIN-SUFFIX,livechina.com
+DOMAIN-SUFFIX,lmtw.com
 DOMAIN-SUFFIX,m.aty.sohu.com
 DOMAIN-SUFFIX,maoercdn.com
 DOMAIN-SUFFIX,mcbbs.net
 DOMAIN-SUFFIX,mcndata.cn
+DOMAIN-SUFFIX,mengya.com
 DOMAIN-SUFFIX,mgtv.com
 DOMAIN-SUFFIX,miercn.com
 DOMAIN-SUFFIX,migu.cn
@@ -533,7 +548,10 @@ DOMAIN-SUFFIX,news.cn
 DOMAIN-SUFFIX,newscdn.cn
 DOMAIN-SUFFIX,newsimg.cn
 DOMAIN-SUFFIX,newssc.org
+DOMAIN-SUFFIX,nfncb.cn
+DOMAIN-SUFFIX,nfnews.com
 DOMAIN-SUFFIX,nfpeople.com
+DOMAIN-SUFFIX,nfzmy.com
 DOMAIN-SUFFIX,noxagile.duapp.com
 DOMAIN-SUFFIX,ns6mitkxo.cn
 DOMAIN-SUFFIX,oeeee.com
@@ -595,6 +613,7 @@ DOMAIN-SUFFIX,qzwb.com
 DOMAIN-SUFFIX,radio.cn
 DOMAIN-SUFFIX,rednet.cn
 DOMAIN-SUFFIX,reke.at.sohu.com
+DOMAIN-SUFFIX,rmlt.com.cn
 DOMAIN-SUFFIX,ruanmei.com
 DOMAIN-SUFFIX,s.zampdsp.com
 DOMAIN-SUFFIX,saayaa.com
@@ -638,6 +657,7 @@ DOMAIN-SUFFIX,stcn.com
 DOMAIN-SUFFIX,stdaily.com
 DOMAIN-SUFFIX,stockstar.com
 DOMAIN-SUFFIX,suike.cn
+DOMAIN-SUFFIX,sumg.com.cn
 DOMAIN-SUFFIX,sxtvs.com
 DOMAIN-SUFFIX,szhk.com
 DOMAIN-SUFFIX,sznews.com
@@ -667,6 +687,7 @@ DOMAIN-SUFFIX,toodaylab.com
 DOMAIN-SUFFIX,topnews.cn
 DOMAIN-SUFFIX,track.sohu.com
 DOMAIN-SUFFIX,traveldaily.cn
+DOMAIN-SUFFIX,trendforce.cn
 DOMAIN-SUFFIX,tudou.com
 DOMAIN-SUFFIX,tvcc.cn
 DOMAIN-SUFFIX,tvcc.com.cn
@@ -689,8 +710,10 @@ DOMAIN-SUFFIX,vv.video.qq.com
 DOMAIN-SUFFIX,wallstcn.com
 DOMAIN-SUFFIX,wallstreetcn.com
 DOMAIN-SUFFIX,weiphone.net
+DOMAIN-SUFFIX,weiyangx.com
 DOMAIN-SUFFIX,wenyupages.com
 DOMAIN-SUFFIX,wfdata.club
+DOMAIN-SUFFIX,whb.cn
 DOMAIN-SUFFIX,win7china.com
 DOMAIN-SUFFIX,win8china.com
 DOMAIN-SUFFIX,wingsmobiletek.cn
@@ -721,6 +744,7 @@ DOMAIN-SUFFIX,y.qq.com
 DOMAIN-SUFFIX,yangshipin.cn
 DOMAIN-SUFFIX,yangtse.com
 DOMAIN-SUFFIX,ycwb.com
+DOMAIN-SUFFIX,yemacaijing.com
 DOMAIN-SUFFIX,yesky.com
 DOMAIN-SUFFIX,yeyou.com
 DOMAIN-SUFFIX,yeyoucdn.com

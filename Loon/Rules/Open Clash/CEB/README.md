@@ -94,7 +94,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 v2fly 无本类专文件，上游为更宽的母类 data/category-bank-cn，与移植版取并集，覆盖面只增不减。
 
-当前规则统计：DOMAIN-SUFFIX 207，共 207 条。
+当前规则统计：DOMAIN-SUFFIX 215，共 215 条。
 
 ### OpenClash / Mihomo 引用示例
 

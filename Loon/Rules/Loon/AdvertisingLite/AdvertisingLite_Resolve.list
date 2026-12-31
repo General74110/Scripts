@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads
-# UPDATED: 2026-12-31 02:46:28
+# UPDATED: 2027-01-01 03:05:33
 # DOMAIN: 24735
-# DOMAIN-SUFFIX: 22765
+# DOMAIN-SUFFIX: 22775
 # DOMAIN-KEYWORD: 187
 # IP-CIDR: 186
 # IP-CIDR6: 1
 # AND: 1
 # URL-REGEX: 2
-# TOTAL: 47877
+# TOTAL: 47887
 DOMAIN,00-gov.cn
 DOMAIN,0024aadd.com
 DOMAIN,0026645142c89aeb1.com
@@ -35182,6 +35182,7 @@ DOMAIN-SUFFIX,hsfacebook.com
 DOMAIN-SUFFIX,hskj.net
 DOMAIN-SUFFIX,hslyqs.com
 DOMAIN-SUFFIX,hsprepack.akamaized.net
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,hsz71.cn
 DOMAIN-SUFFIX,ht.www.sogou.com
 DOMAIN-SUFFIX,htfmbt.com
@@ -38689,6 +38690,7 @@ DOMAIN-SUFFIX,mioffice.cn
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mip.yuelvxing.com
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,mipcache.bdstatic.com
 DOMAIN-SUFFIX,mipcdn.com
 DOMAIN-SUFFIX,mipujia.com
@@ -38711,6 +38713,7 @@ DOMAIN-SUFFIX,mivideo.g.mi.com
 DOMAIN-SUFFIX,miwifi.com
 DOMAIN-SUFFIX,mixer.cupid.ptqy.gitv.tv
 DOMAIN-SUFFIX,mixer.sina.cn
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,mixpanel.com
 DOMAIN-SUFFIX,miyoushe.com
 DOMAIN-SUFFIX,mj23.eulerian.com
@@ -41083,6 +41086,7 @@ DOMAIN-SUFFIX,qlonglong.com
 DOMAIN-SUFFIX,qlssbq.cn
 DOMAIN-SUFFIX,qmai.cn
 DOMAIN-SUFFIX,qmai.com
+DOMAIN-SUFFIX,qmail.com
 DOMAIN-SUFFIX,qmimg.cn
 DOMAIN-SUFFIX,qmkdy.com
 DOMAIN-SUFFIX,qmlcdlo.cn
@@ -41558,6 +41562,7 @@ DOMAIN-SUFFIX,rtn.thestar.com
 DOMAIN-SUFFIX,rtslgov.cn
 DOMAIN-SUFFIX,rtt.campanja.com
 DOMAIN-SUFFIX,rtx.com.cn
+DOMAIN-SUFFIX,rtxapp.com
 DOMAIN-SUFFIX,ru-moscow-1.myhuaweicloud.com
 DOMAIN-SUFFIX,ru-northwest-2.myhuaweicloud.com
 DOMAIN-SUFFIX,ru-northwest-201.myhuaweicloud.com
@@ -43482,12 +43487,15 @@ DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentid.com
 DOMAIN-SUFFIX,tencentidentity.com
 DOMAIN-SUFFIX,tencentmaas.com
+DOMAIN-SUFFIX,tencentmeeting.cn
+DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmind.com
 DOMAIN-SUFFIX,tencentmiying.com
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,tencentproxy.com
 DOMAIN-SUFFIX,tencentrio.com
 DOMAIN-SUFFIX,tencentstart.com
+DOMAIN-SUFFIX,tencentsuite.com
 DOMAIN-SUFFIX,tencenttid.com
 DOMAIN-SUFFIX,tencentwemeet.club
 DOMAIN-SUFFIX,tencentwepark.com
@@ -45739,6 +45747,7 @@ DOMAIN-SUFFIX,wxtz.houmags.com
 DOMAIN-SUFFIX,wxvsj.com.cn
 DOMAIN-SUFFIX,wxwm1.ikuailian.com
 DOMAIN-SUFFIX,wxwm2.ikuailian.com
+DOMAIN-SUFFIX,wxworklive.com
 DOMAIN-SUFFIX,wxxfqc.com
 DOMAIN-SUFFIX,wy.ce22d.cn
 DOMAIN-SUFFIX,wyhzzy.com
@@ -45956,6 +45965,7 @@ DOMAIN-SUFFIX,xiaoluzhidian.com
 DOMAIN-SUFFIX,xiaomi.cn
 DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,xiaomicp.com
 DOMAIN-SUFFIX,xiaomidns.cn
 DOMAIN-SUFFIX,xiaomidns.com

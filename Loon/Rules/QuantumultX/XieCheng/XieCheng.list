@@ -2,9 +2,9 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/ctrip
-# UPDATED: 2026-12-30 08:49:15
-# DOMAIN-SUFFIX: 46
-# TOTAL: 46
+# UPDATED: 2027-01-01 03:05:45
+# DOMAIN-SUFFIX: 47
+# TOTAL: 47
 HOST-SUFFIX,ak-p.tripcdn.com,XieCheng
 HOST-SUFFIX,ak-s-cw.tripcdn.com,XieCheng
 HOST-SUFFIX,ak-s.tripcdn.com,XieCheng
@@ -35,6 +35,7 @@ HOST-SUFFIX,hhtravel.com,XieCheng
 HOST-SUFFIX,hhtravel.com.tw,XieCheng
 HOST-SUFFIX,izuchebao.com,XieCheng
 HOST-SUFFIX,lvtds.com,XieCheng
+HOST-SUFFIX,occpay.com,XieCheng
 HOST-SUFFIX,opsai.cn,XieCheng
 HOST-SUFFIX,qunaer.com,XieCheng
 HOST-SUFFIX,qunar.com,XieCheng

@@ -1,8 +1,8 @@
 ! Title: AdvertisingLite
 ! Author: blackmatrix7 (original), maintained by General74110
 ! Homepage: https://github.com/General74110/Scripts
-! Updated: 2026-12-31 02:46:28
-! Total: 47500
+! Updated: 2027-01-01 03:05:32
+! Total: 47510
 ! Upstream: v2fly/domain-list-community data/category-ads
 
 ||00-gov.cn^
@@ -20364,6 +20364,7 @@
 ||hsqujerwg.com^
 ||hsslx.com^
 ||hst-19-33.splius.lt^
+||hstong.com^
 ||hstpnetwork.com^
 ||hstrck.com^
 ||hsxftwpltcmil.com^
@@ -27396,6 +27397,7 @@
 ||mioxtidzcrh.com^
 ||mip.yuelvxing.com^
 ||mipay.com^
+||mipay.net^
 ||mipcache.bdstatic.com^
 ||mipcdn.com^
 ||mipengine.baidu.com^
@@ -27435,6 +27437,7 @@
 ||mixers.sina.cn^
 ||mixi.media^
 ||mixi.mn^
+||mixiaojin.com^
 ||mixmarket.biz^
 ||mixpanel.com^
 ||mixpo.com^
@@ -33229,6 +33232,7 @@
 ||qlzn6i1l.com^
 ||qmai.cn^
 ||qmai.com^
+||qmail.com^
 ||qmhigtmwikvzin.com^
 ||qmiiqzfk.com^
 ||qmimg.cn^
@@ -34596,6 +34600,7 @@
 ||rtt.campanja.com^
 ||rttrack.ddxq.mobi^
 ||rtx.com.cn^
+||rtxapp.com^
 ||rtypxhlfvmez.com^
 ||ru-moscow-1.myhuaweicloud.com^
 ||ru-northwest-2.myhuaweicloud.com^
@@ -38814,12 +38819,15 @@
 ||tencentid.com^
 ||tencentidentity.com^
 ||tencentmaas.com^
+||tencentmeeting.cn^
+||tencentmeeting.com^
 ||tencentmind.com^
 ||tencentmiying.com^
 ||tencentmusic.com^
 ||tencentproxy.com^
 ||tencentrio.com^
 ||tencentstart.com^
+||tencentsuite.com^
 ||tencenttid.com^
 ||tencentwemeet.club^
 ||tencentwepark.com^
@@ -44223,6 +44231,7 @@
 ||wxwbvytlvabs.com^
 ||wxwm1.ikuailian.com^
 ||wxwm2.ikuailian.com^
+||wxworklive.com^
 ||wxxfqc.com^
 ||wy.ce22d.cn^
 ||wy213.com^
@@ -44630,6 +44639,7 @@
 ||xiaomi.com^
 ||xiaomi.net^
 ||xiaomiaoquan.com^
+||xiaomiauto.com^
 ||xiaomicp.com^
 ||xiaomidns.cn^
 ||xiaomidns.com.cn^

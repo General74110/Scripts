@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-ads
-# UPDATED: 2026-12-31 02:46:29
+# UPDATED: 2027-01-01 03:05:33
 # DOMAIN: 24735
-# DOMAIN-SUFFIX: 22765
+# DOMAIN-SUFFIX: 22775
 # DOMAIN-KEYWORD: 187
 # IP-CIDR: 186
 # IP-CIDR6: 1
 # AND: 1
 # URL-REGEX: 2
-# TOTAL: 47877
+# TOTAL: 47887
 HOST,00-gov.cn,AdvertisingLite
 HOST,0024aadd.com,AdvertisingLite
 HOST,0026645142c89aeb1.com,AdvertisingLite
@@ -35182,6 +35182,7 @@ HOST-SUFFIX,hsfacebook.com,AdvertisingLite
 HOST-SUFFIX,hskj.net,AdvertisingLite
 HOST-SUFFIX,hslyqs.com,AdvertisingLite
 HOST-SUFFIX,hsprepack.akamaized.net,AdvertisingLite
+HOST-SUFFIX,hstong.com,AdvertisingLite
 HOST-SUFFIX,hsz71.cn,AdvertisingLite
 HOST-SUFFIX,ht.www.sogou.com,AdvertisingLite
 HOST-SUFFIX,htfmbt.com,AdvertisingLite
@@ -38689,6 +38690,7 @@ HOST-SUFFIX,mioffice.cn,AdvertisingLite
 HOST-SUFFIX,miot-spec.org,AdvertisingLite
 HOST-SUFFIX,mip.yuelvxing.com,AdvertisingLite
 HOST-SUFFIX,mipay.com,AdvertisingLite
+HOST-SUFFIX,mipay.net,AdvertisingLite
 HOST-SUFFIX,mipcache.bdstatic.com,AdvertisingLite
 HOST-SUFFIX,mipcdn.com,AdvertisingLite
 HOST-SUFFIX,mipujia.com,AdvertisingLite
@@ -38711,6 +38713,7 @@ HOST-SUFFIX,mivideo.g.mi.com,AdvertisingLite
 HOST-SUFFIX,miwifi.com,AdvertisingLite
 HOST-SUFFIX,mixer.cupid.ptqy.gitv.tv,AdvertisingLite
 HOST-SUFFIX,mixer.sina.cn,AdvertisingLite
+HOST-SUFFIX,mixiaojin.com,AdvertisingLite
 HOST-SUFFIX,mixpanel.com,AdvertisingLite
 HOST-SUFFIX,miyoushe.com,AdvertisingLite
 HOST-SUFFIX,mj23.eulerian.com,AdvertisingLite
@@ -41083,6 +41086,7 @@ HOST-SUFFIX,qlonglong.com,AdvertisingLite
 HOST-SUFFIX,qlssbq.cn,AdvertisingLite
 HOST-SUFFIX,qmai.cn,AdvertisingLite
 HOST-SUFFIX,qmai.com,AdvertisingLite
+HOST-SUFFIX,qmail.com,AdvertisingLite
 HOST-SUFFIX,qmimg.cn,AdvertisingLite
 HOST-SUFFIX,qmkdy.com,AdvertisingLite
 HOST-SUFFIX,qmlcdlo.cn,AdvertisingLite
@@ -41558,6 +41562,7 @@ HOST-SUFFIX,rtn.thestar.com,AdvertisingLite
 HOST-SUFFIX,rtslgov.cn,AdvertisingLite
 HOST-SUFFIX,rtt.campanja.com,AdvertisingLite
 HOST-SUFFIX,rtx.com.cn,AdvertisingLite
+HOST-SUFFIX,rtxapp.com,AdvertisingLite
 HOST-SUFFIX,ru-moscow-1.myhuaweicloud.com,AdvertisingLite
 HOST-SUFFIX,ru-northwest-2.myhuaweicloud.com,AdvertisingLite
 HOST-SUFFIX,ru-northwest-201.myhuaweicloud.com,AdvertisingLite
@@ -43482,12 +43487,15 @@ HOST-SUFFIX,tencentgames.com,AdvertisingLite
 HOST-SUFFIX,tencentid.com,AdvertisingLite
 HOST-SUFFIX,tencentidentity.com,AdvertisingLite
 HOST-SUFFIX,tencentmaas.com,AdvertisingLite
+HOST-SUFFIX,tencentmeeting.cn,AdvertisingLite
+HOST-SUFFIX,tencentmeeting.com,AdvertisingLite
 HOST-SUFFIX,tencentmind.com,AdvertisingLite
 HOST-SUFFIX,tencentmiying.com,AdvertisingLite
 HOST-SUFFIX,tencentmusic.com,AdvertisingLite
 HOST-SUFFIX,tencentproxy.com,AdvertisingLite
 HOST-SUFFIX,tencentrio.com,AdvertisingLite
 HOST-SUFFIX,tencentstart.com,AdvertisingLite
+HOST-SUFFIX,tencentsuite.com,AdvertisingLite
 HOST-SUFFIX,tencenttid.com,AdvertisingLite
 HOST-SUFFIX,tencentwemeet.club,AdvertisingLite
 HOST-SUFFIX,tencentwepark.com,AdvertisingLite
@@ -45739,6 +45747,7 @@ HOST-SUFFIX,wxtz.houmags.com,AdvertisingLite
 HOST-SUFFIX,wxvsj.com.cn,AdvertisingLite
 HOST-SUFFIX,wxwm1.ikuailian.com,AdvertisingLite
 HOST-SUFFIX,wxwm2.ikuailian.com,AdvertisingLite
+HOST-SUFFIX,wxworklive.com,AdvertisingLite
 HOST-SUFFIX,wxxfqc.com,AdvertisingLite
 HOST-SUFFIX,wy.ce22d.cn,AdvertisingLite
 HOST-SUFFIX,wyhzzy.com,AdvertisingLite
@@ -45956,6 +45965,7 @@ HOST-SUFFIX,xiaoluzhidian.com,AdvertisingLite
 HOST-SUFFIX,xiaomi.cn,AdvertisingLite
 HOST-SUFFIX,xiaomi.com,AdvertisingLite
 HOST-SUFFIX,xiaomi.net,AdvertisingLite
+HOST-SUFFIX,xiaomiauto.com,AdvertisingLite
 HOST-SUFFIX,xiaomicp.com,AdvertisingLite
 HOST-SUFFIX,xiaomidns.cn,AdvertisingLite
 HOST-SUFFIX,xiaomidns.com,AdvertisingLite

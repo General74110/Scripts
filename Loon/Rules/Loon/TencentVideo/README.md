@@ -97,6 +97,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 v2fly 无本类专文件，上游为更宽的母类 data/tencent，与移植版取并集，覆盖面只增不减。
 
-当前规则统计：DOMAIN 15，DOMAIN-SUFFIX 711，IP-CIDR 3，IP-CIDR6 29，共 758 条。
+当前规则统计：DOMAIN 15，DOMAIN-SUFFIX 717，IP-CIDR 3，IP-CIDR6 29，共 764 条。
 
 <!-- rules-upstream:end -->

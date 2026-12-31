@@ -88,6 +88,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/meituan`
 
-当前规则统计：DOMAIN-SUFFIX 19，共 19 条。
+当前规则统计：DOMAIN-SUFFIX 21，共 21 条。
 
 <!-- rules-upstream:end -->
