@@ -2,7 +2,7 @@
   "id": "General℡",
   "name": "General℡ 脚本订阅",
   "author": "@General74110",
-  "icon": "https://raw.githubusercontent.com/General74110/Scripts/master/images/profile.png",
+  "icon": "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/profile.png",
   "repo": "https://github.com/General74110/Scripts",
   "apps": [
     {
@@ -42,8 +42,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/General74110/Scripts/master/images/kuwo.png",
-        "https://raw.githubusercontent.com/General74110/Scripts/master/images/kuwo.png"
+        "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/kuwo.png",
+        "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/kuwo.png"
       ]
     },
     {
@@ -65,8 +65,8 @@
       ],
       "script": "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/QQreader.js",
       "icons": [
-        "https://raw.githubusercontent.com/General74110/Scripts/master/images/qqreader.png",
-        "https://raw.githubusercontent.com/General74110/Scripts/master/images/qqreader.png"
+        "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/qqreader.png",
+        "https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/qqreader.png"
       ]
     }
   ]

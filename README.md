@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/General74110/Scripts/master/images/avatar.gif" alt="General℡" width="160">
+  <img src="https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/avatar.gif" alt="General℡" width="160">
 </p>
 
 <h1 align="center">General℡ Scripts</h1>

@@ -2,7 +2,7 @@
 #!desc = 酷我音乐、QQ阅读。成功后关闭对应开关或停用插件，避免无意义的 MitM。具体获取方法见各脚本头部注释。
 #!author = General℡
 #!homepage = https://github.com/General74110/Scripts
-#!icon = https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/KQS.png
+#!icon = https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/fmz200/Twoandz9/KQS.png
 #!tag = 获取Cookies
 #!type = normal
 

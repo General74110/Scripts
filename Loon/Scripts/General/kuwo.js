@@ -28,12 +28,12 @@
 🎯重写脚本:
  在网页酷我音乐上登陆，手机端需切换到桌面版才有登录口，登陆成功后切回移动版，成功获取Cookies！
   [Script]
-http-request ^https:\/\/.*\/(newh5app\/singers\/0\?|openapi\/v1\/www\/search\/searchKey\?) script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kuwo_Cookies.js, requires-body=true, timeout=60, enabled=false, tag=酷我音乐(积分)获取Cookies, images-url=https://raw.githubusercontent.com/deezertidal/private/main/icons/kuwosvip.png
+http-request ^https:\/\/.*\/(newh5app\/singers\/0\?|openapi\/v1\/www\/search\/searchKey\?) script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kuwo_Cookies.js, requires-body=true, timeout=60, enabled=false, tag=酷我音乐(积分)获取Cookies, images-url=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/kuwosvip.png
 [MITM]
 hostname = *.kuwo.cn
 ⏰定时任务:
   cron "*每12分钟运行一次" script-path=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/Scripts/kuwo.js,
-   timeout=3000, tag=酷我音乐(积分), images-url=https://raw.githubusercontent.com/deezertidal/private/main/icons/kuwosvip.png
+   timeout=3000, tag=酷我音乐(积分), images-url=https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/kuwosvip.png
 🔍手动抓包: 
   开启抓包,进入网页登陆后的界面
   搜索url记录关键词"configuration\/signature"请求头中的Cookies里的 userid和 websid 分别填入BoxJs（userid=loginUid，websid=loginSid）
