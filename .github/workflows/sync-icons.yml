@@ -1,0 +1,79 @@
+name: Sync icons from upstreams
+
+on:
+  push:
+    paths:
+      - ".github/icon-sources.json"
+      - ".github/scripts/sync_icons.py"
+      - ".github/workflows/sync-icons.yml"
+  schedule:
+    # Every 7 days (Mondays 04:37 UTC / 12:37 Asia/Shanghai)
+    - cron: "37 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-icons
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull icon sets from upstreams, rebuild icons-all.json
+        run: python3 .github/scripts/sync_icons.py
+      - name: Commit if changed
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No upstream changes, nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Loon/IconSet .github/icon-sync-report.json
+          git commit -m "同步图标上游更新 $(date -u +%Y-%m-%d)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Bark notify result
+        if: success()
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+          CHANGED: ${{ steps.commit.outputs.changed }}
+        run: |
+          [ -z "$BARK_KEY" ] && exit 0
+          python3 - <<'PYEOF'
+          import json, os, urllib.request
+          report = json.load(open(".github/icon-sync-report.json"))
+          if os.environ.get("CHANGED") == "true":
+              body = (f"共 {report['total_icons']} 个图标，"
+                      f"同步 {len(report['synced'])} 个图标集，"
+                      f"失败 {len(report['failed'])} 个，"
+                      f"变更文件 {report['files_changed']} 个")
+              if report["failed"]:
+                  body += "\n失败: " + ", ".join(
+                      f["dir"] for f in report["failed"])
+          else:
+              body = f"上游无更新，共 {report['total_icons']} 个图标"
+          payload = json.dumps({"device_key": os.environ["BARK_KEY"],
+                                "title": "图标同步完成", "body": body,
+                                "group": "GitHub"}).encode()
+          req = urllib.request.Request("https://api.day.app/push", data=payload,
+                                       headers={"Content-Type": "application/json"})
+          try:
+              urllib.request.urlopen(req, timeout=15).read()
+          except Exception as e:
+              print("bark failed:", e)
+          PYEOF
+      - name: Bark notify on failure
+        if: failure()
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+        run: |
+          [ -z "$BARK_KEY" ] && exit 0
+          curl -s --get --data-urlencode "group=GitHub" "https://api.day.app/$BARK_KEY/图标同步失败/请查看GitHub Actions日志" > /dev/null || true
