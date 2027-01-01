@@ -21,8 +21,6 @@ https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/icons
 
 ## 鸣谢
 
-感谢以上各位作者的图标作品：fmz200、Toperlock、Krystal0798、
-Semporia。图标版权归原作者及各品牌所有，本仓库仅做整合与镜像，
-如有侵权请联系删除。每 7 天由 GitHub Action 从各上游仓库自动拉取更新。
+感谢以上各位作者的图标作品：fmz200、Toperlock、Krystal0798、Semporia。图标版权归原作者及各品牌所有，本仓库仅做整合与镜像，如有侵权请联系删除。每 7 天由 GitHub Action 从各上游仓库自动拉取更新。
 
 <!-- icon-sources:end -->

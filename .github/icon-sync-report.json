@@ -1,0 +1,35 @@
+{
+ "synced": [
+  {
+   "dir": "fmz200",
+   "count": 2325,
+   "changed": 0
+  },
+  {
+   "dir": "Toperlock",
+   "count": 1756,
+   "changed": 0
+  },
+  {
+   "dir": "Krystal0798/zishi",
+   "count": 40,
+   "changed": 0
+  },
+  {
+   "dir": "Krystal0798/zishi-cs",
+   "count": 40,
+   "changed": 0
+  },
+  {
+   "dir": "Semporia",
+   "count": 787,
+   "changed": 21
+  }
+ ],
+ "local": [
+  "General"
+ ],
+ "failed": [],
+ "files_changed": 22,
+ "total_icons": 4963
+}
