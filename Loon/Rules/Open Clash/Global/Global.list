@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-!cn
-# UPDATED: 2027-01-01 03:05:42
+# UPDATED: 2027-01-02 03:05:54
 # DOMAIN: 1445
-# DOMAIN-SUFFIX: 24585
+# DOMAIN-SUFFIX: 24587
 # DOMAIN-KEYWORD: 36
 # DOMAIN-REGEX: 164
 # PROCESS-NAME: 1
 # IP-CIDR: 115
 # IP-CIDR6: 4
-# TOTAL: 26350
+# TOTAL: 26352
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -2722,6 +2722,7 @@ DOMAIN-SUFFIX,alexa.com
 DOMAIN-SUFFIX,alexafund.cn
 DOMAIN-SUFFIX,alexafund.com.cn
 DOMAIN-SUFFIX,alexanderstreet.com
+DOMAIN-SUFFIX,alfa.fp.f6.security
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alfabank.ru
 DOMAIN-SUFFIX,alfabank.sale
@@ -24079,6 +24080,7 @@ DOMAIN-SUFFIX,vsphere.net
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com
+DOMAIN-SUFFIX,vtb.fp.f6.security
 DOMAIN-SUFFIX,vtb.ru
 DOMAIN-SUFFIX,vtbbo.ru
 DOMAIN-SUFFIX,vtbglobalperspectives.com

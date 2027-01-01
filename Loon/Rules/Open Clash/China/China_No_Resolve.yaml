@@ -3,14 +3,14 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/cn
 # UPSTREAM: https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf
-# UPDATED: 2027-01-01 03:05:35
+# UPDATED: 2027-01-02 03:05:47
 # DOMAIN: 96
-# DOMAIN-SUFFIX: 111604
+# DOMAIN-SUFFIX: 111638
 # DOMAIN-KEYWORD: 9
 # DOMAIN-REGEX: 3
 # IP-CIDR: 17
 # IP-CIDR6: 4
-# TOTAL: 111733
+# TOTAL: 111767
 payload:
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn

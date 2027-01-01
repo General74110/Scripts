@@ -3,12 +3,12 @@
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/category-public-tracker
 # UPSTREAM: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt
-# UPDATED: 2026-12-30 08:49:15
+# UPDATED: 2027-01-02 03:05:56
 # DOMAIN: 282
-# DOMAIN-SUFFIX: 195
+# DOMAIN-SUFFIX: 196
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 3
-# TOTAL: 484
+# TOTAL: 485
 payload:
   - DOMAIN-KEYWORD,announce
   - DOMAIN-KEYWORD,chdbits

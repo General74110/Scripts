@@ -117,6 +117,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 上游为 v2fly category-ads-all + anti-AD，与移植版取并集，避免广告规则大幅缩水。
 
-当前规则统计：AND 1，DOMAIN 17417，DOMAIN-KEYWORD 278，DOMAIN-REGEX 11，DOMAIN-SUFFIX 315698，IP-CIDR 486，IP-CIDR6 3，URL-REGEX 14，共 333908 条。
+当前规则统计：AND 1，DOMAIN 17417，DOMAIN-KEYWORD 278，DOMAIN-REGEX 11，DOMAIN-SUFFIX 316723，IP-CIDR 486，IP-CIDR6 3，URL-REGEX 14，共 334933 条。
 
 <!-- rules-upstream:end -->

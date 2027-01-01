@@ -121,6 +121,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 - `v2fly/domain-list-community data/geolocation-!cn`
 
-当前规则统计：DOMAIN 1445，DOMAIN-KEYWORD 36，DOMAIN-REGEX 164，DOMAIN-SUFFIX 24585，IP-CIDR 115，IP-CIDR6 4，PROCESS-NAME 1，USER-AGENT 46，共 26396 条。
+当前规则统计：DOMAIN 1445，DOMAIN-KEYWORD 36，DOMAIN-REGEX 164，DOMAIN-SUFFIX 24587，IP-CIDR 115，IP-CIDR6 4，PROCESS-NAME 1，USER-AGENT 46，共 26398 条。
 
 <!-- rules-upstream:end -->

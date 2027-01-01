@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
-# UPDATED: 2027-01-01 03:05:45
+# UPDATED: 2027-01-02 03:05:56
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 29764
+# DOMAIN-SUFFIX: 29765
 # DOMAIN-KEYWORD: 26
 # USER-AGENT: 8
 # IP-CIDR: 96
 # IP-CIDR6: 4
-# TOTAL: 29907
+# TOTAL: 29908
 .000webhost.com
 .01.org
 .02weqj32.com
@@ -25639,6 +25639,7 @@
 .tsuradou.noonvob.com
 .tsyum.com
 .tt-rss.org
+.tt.ru
 .tt1069.com
 .ttcdn-us.com
 .ttl.com.tw

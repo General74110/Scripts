@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://easylist.to/easylist/easyprivacy.txt
-# UPDATED: 2027-01-01 03:05:42
+# UPDATED: 2027-01-02 03:05:54
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 48401
-# TOTAL: 48409
+# DOMAIN-SUFFIX: 48418
+# TOTAL: 48426
 payload:
   - DOMAIN,109.123.233.251
   - DOMAIN,185.193.38.148
@@ -8509,6 +8509,7 @@ payload:
   - DOMAIN-SUFFIX,biminibliss.rwbimini.com
   - DOMAIN-SUFFIX,binarycrest.com
   - DOMAIN-SUFFIX,binarykite.com
+  - DOMAIN-SUFFIX,binaryshine.com
   - DOMAIN-SUFFIX,bing.com
   - DOMAIN-SUFFIX,binocule21c.merriam-webster.com
   - DOMAIN-SUFFIX,binspiredtees.com
@@ -9367,6 +9368,7 @@ payload:
   - DOMAIN-SUFFIX,calypsocapsule.com
   - DOMAIN-SUFFIX,camagess.carte-gr.total.fr
   - DOMAIN-SUFFIX,camel.headfarming.com
+  - DOMAIN-SUFFIX,camelean.com
   - DOMAIN-SUFFIX,camelsfestival.com
   - DOMAIN-SUFFIX,camelspark.com
   - DOMAIN-SUFFIX,camisado.actonservice.com
@@ -10116,6 +10118,7 @@ payload:
   - DOMAIN-SUFFIX,cltxxq.cruises.united.com
   - DOMAIN-SUFFIX,clubcollector.com
   - DOMAIN-SUFFIX,clumsycar.com
+  - DOMAIN-SUFFIX,clustershy.com
   - DOMAIN-SUFFIX,clutchcourses.com
   - DOMAIN-SUFFIX,clyexf.decathlon.ie
   - DOMAIN-SUFFIX,cm-exchange.toast.com
@@ -11066,6 +11069,7 @@ payload:
   - DOMAIN-SUFFIX,couponbright.com
   - DOMAIN-SUFFIX,couponrail.com
   - DOMAIN-SUFFIX,courageousbaby.com
+  - DOMAIN-SUFFIX,coursecolors.com
   - DOMAIN-SUFFIX,covenant.psjhealth.org
   - DOMAIN-SUFFIX,coverlayer.com
   - DOMAIN-SUFFIX,cowbelltime.com
@@ -13018,6 +13022,7 @@ payload:
   - DOMAIN-SUFFIX,discoverorg.actonservice.com
   - DOMAIN-SUFFIX,discovertrail.net
   - DOMAIN-SUFFIX,discreetfield.com
+  - DOMAIN-SUFFIX,discreetmath.com
   - DOMAIN-SUFFIX,discreetquarter.com
   - DOMAIN-SUFFIX,discusfishinfo.com
   - DOMAIN-SUFFIX,dispatchunique.com
@@ -15316,6 +15321,7 @@ payload:
   - DOMAIN-SUFFIX,fahmta.racefans.net
   - DOMAIN-SUFFIX,fahmta.theaa.com
   - DOMAIN-SUFFIX,faibl.org
+  - DOMAIN-SUFFIX,faileveryday.com
   - DOMAIN-SUFFIX,fairanalytics.de
   - DOMAIN-SUFFIX,fairdatacenter.de
   - DOMAIN-SUFFIX,fairfeeling.com
@@ -16010,6 +16016,7 @@ payload:
   - DOMAIN-SUFFIX,frogator.com
   - DOMAIN-SUFFIX,froglytics.eventfrog.ch
   - DOMAIN-SUFFIX,fromhttptohttps.atea.fi
+  - DOMAIN-SUFFIX,fromscratchmag.com
   - DOMAIN-SUFFIX,frontierconsul02.tsunagaru-office.com
   - DOMAIN-SUFFIX,frontiermetal.actonservice.com
   - DOMAIN-SUFFIX,fronttoad.com
@@ -16085,6 +16092,7 @@ payload:
   - DOMAIN-SUFFIX,fulmar.net.anwalt.de
   - DOMAIN-SUFFIX,fumblingform.com
   - DOMAIN-SUFFIX,fun-hits.com
+  - DOMAIN-SUFFIX,funbabyshower.com
   - DOMAIN-SUFFIX,functionalcrown.com
   - DOMAIN-SUFFIX,functionalfeather.com
   - DOMAIN-SUFFIX,fundguidebook.com
@@ -17625,6 +17633,7 @@ payload:
   - DOMAIN-SUFFIX,hauzdj.quellogiusto.it
   - DOMAIN-SUFFIX,havasedge.com
   - DOMAIN-SUFFIX,haveamint.com
+  - DOMAIN-SUFFIX,haverooms.com
   - DOMAIN-SUFFIX,haxdym.min-breeder.com
   - DOMAIN-SUFFIX,haymarketstat.de
   - DOMAIN-SUFFIX,hayweb.net
@@ -18005,6 +18014,7 @@ payload:
   - DOMAIN-SUFFIX,hotrank.com.tw
   - DOMAIN-SUFFIX,hottraffic.nl
   - DOMAIN-SUFFIX,houseahoy.com
+  - DOMAIN-SUFFIX,houseinto.com
   - DOMAIN-SUFFIX,housewheels.com
   - DOMAIN-SUFFIX,houston-content.cresa.com
   - DOMAIN-SUFFIX,houston.advgo.net
@@ -19938,6 +19948,7 @@ payload:
   - DOMAIN-SUFFIX,instantfox.co
   - DOMAIN-SUFFIX,instapage.com
   - DOMAIN-SUFFIX,instapagemetrics.com
+  - DOMAIN-SUFFIX,instassociate.com
   - DOMAIN-SUFFIX,instore.biz
   - DOMAIN-SUFFIX,instreamatic.com
   - DOMAIN-SUFFIX,insulatech.com
@@ -23123,6 +23134,7 @@ payload:
   - DOMAIN-SUFFIX,mandant.net.anwalt.de
   - DOMAIN-SUFFIX,mandrillapp.zola.com
   - DOMAIN-SUFFIX,mangamad.com
+  - DOMAIN-SUFFIX,mangopinion.com
   - DOMAIN-SUFFIX,manilazoo.com
   - DOMAIN-SUFFIX,mansempire.com
   - DOMAIN-SUFFIX,mansionroar.com
@@ -29692,6 +29704,7 @@ payload:
   - DOMAIN-SUFFIX,poisedfuel.com
   - DOMAIN-SUFFIX,poisedpig.com
   - DOMAIN-SUFFIX,poisonoussnakes.com
+  - DOMAIN-SUFFIX,poketrials.com
   - DOMAIN-SUFFIX,pol3.cheque-domicile.fr
   - DOMAIN-SUFFIX,polaranalytics.com
   - DOMAIN-SUFFIX,polarcdn-pentos.com
@@ -31497,6 +31510,7 @@ payload:
   - DOMAIN-SUFFIX,rztrkr.com
   - DOMAIN-SUFFIX,s-adobe.wacoal.jp
   - DOMAIN-SUFFIX,s-adobeanalytics.vice.com
+  - DOMAIN-SUFFIX,s-cdn.anthropic.com
   - DOMAIN-SUFFIX,s-omniture.yell.com
   - DOMAIN-SUFFIX,s-onetag.com
   - DOMAIN-SUFFIX,s-sitecatalyst.work.shiseido.co.jp
@@ -33791,6 +33805,7 @@ payload:
   - DOMAIN-SUFFIX,smarterremarketer.net
   - DOMAIN-SUFFIX,smartico.ai
   - DOMAIN-SUFFIX,smartiwheel.com
+  - DOMAIN-SUFFIX,smartlifecafe.com
   - DOMAIN-SUFFIX,smartlook.com
   - DOMAIN-SUFFIX,smartmetrics.co.uk
   - DOMAIN-SUFFIX,smartnews-ads.com
@@ -37431,6 +37446,7 @@ payload:
   - DOMAIN-SUFFIX,specialscissors.com
   - DOMAIN-SUFFIX,specialstat.com
   - DOMAIN-SUFFIX,specialtypin.com
+  - DOMAIN-SUFFIX,specialyeti.com
   - DOMAIN-SUFFIX,speciesjewelry.com
   - DOMAIN-SUFFIX,spectacularstamp.com
   - DOMAIN-SUFFIX,spectate.com
@@ -45921,6 +45937,7 @@ payload:
   - DOMAIN-SUFFIX,visitping.rossel.be
   - DOMAIN-SUFFIX,visits.lt
   - DOMAIN-SUFFIX,visitstreamer.com
+  - DOMAIN-SUFFIX,visitthefix.com
   - DOMAIN-SUFFIX,visma.e-conomic.dk
   - DOMAIN-SUFFIX,vismaturva.visma.fi
   - DOMAIN-SUFFIX,visor.sberbank.ru

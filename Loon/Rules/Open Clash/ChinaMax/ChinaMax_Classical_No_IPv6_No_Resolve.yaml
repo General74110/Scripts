@@ -4,16 +4,16 @@
 # UPSTREAM: v2fly/domain-list-community data/geolocation-cn
 # UPSTREAM: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt
 # UPSTREAM: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt
-# UPDATED: 2027-01-01 03:05:38
+# UPDATED: 2027-01-02 03:05:50
 # DOMAIN: 344
 # DOMAIN-SUFFIX: 113329
 # DOMAIN-KEYWORD: 13
 # DOMAIN-REGEX: 3
 # PROCESS-NAME: 12
-# IP-CIDR: 10795
+# IP-CIDR: 10799
 # IP-CIDR6: 5397
 # IP-ASN: 1
-# TOTAL: 129894
+# TOTAL: 129898
 payload:
   - DOMAIN,1-fss24-s0.streamhoster.com
   - DOMAIN,14033.live.streamtheworld.com
@@ -121971,6 +121971,7 @@ payload:
   - IP-CIDR,223.122.29.0/24,no-resolve
   - IP-CIDR,223.122.5.0/24,no-resolve
   - IP-CIDR,223.122.6.0/23,no-resolve
+  - IP-CIDR,223.123.122.0/23,no-resolve
   - IP-CIDR,223.123.176.0/22,no-resolve
   - IP-CIDR,223.123.180.0/23,no-resolve
   - IP-CIDR,223.123.182.0/24,no-resolve
@@ -121978,6 +121979,9 @@ payload:
   - IP-CIDR,223.123.206.0/23,no-resolve
   - IP-CIDR,223.123.208.0/20,no-resolve
   - IP-CIDR,223.123.224.0/19,no-resolve
+  - IP-CIDR,223.123.50.0/23,no-resolve
+  - IP-CIDR,223.123.52.0/23,no-resolve
+  - IP-CIDR,223.123.68.0/23,no-resolve
   - IP-CIDR,223.124.0.0/14,no-resolve
   - IP-CIDR,223.128.0.0/15,no-resolve
   - IP-CIDR,223.144.0.0/12,no-resolve

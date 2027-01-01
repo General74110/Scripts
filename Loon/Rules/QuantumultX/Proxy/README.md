@@ -107,6 +107,6 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 同步方式为与移植版取并集（上游为更宽的母类/补充源），覆盖面只增不减。
 
-当前规则统计：DOMAIN 9，DOMAIN-KEYWORD 26，DOMAIN-SUFFIX 29764，IP-CIDR 96，IP-CIDR6 4，USER-AGENT 8，共 29907 条。
+当前规则统计：DOMAIN 9，DOMAIN-KEYWORD 26，DOMAIN-SUFFIX 29765，IP-CIDR 96，IP-CIDR6 4，USER-AGENT 8，共 29908 条。
 
 <!-- rules-upstream:end -->

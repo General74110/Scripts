@@ -2,15 +2,15 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: v2fly/domain-list-community data/geolocation-!cn
-# UPDATED: 2027-01-01 03:05:43
+# UPDATED: 2027-01-02 03:05:54
 # DOMAIN: 1445
-# DOMAIN-SUFFIX: 24585
+# DOMAIN-SUFFIX: 24587
 # DOMAIN-KEYWORD: 36
 # DOMAIN-REGEX: 164
 # PROCESS-NAME: 1
 # IP-CIDR: 115
 # IP-CIDR6: 4
-# TOTAL: 26350
+# TOTAL: 26352
 payload:
   - DOMAIN-KEYWORD,1drv
   - DOMAIN-KEYWORD,1e100

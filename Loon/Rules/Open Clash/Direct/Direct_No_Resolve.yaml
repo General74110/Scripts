@@ -2,12 +2,12 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
-# UPDATED: 2026-12-30 08:49:09
+# UPDATED: 2027-01-02 03:05:53
 # DOMAIN: 56
-# DOMAIN-SUFFIX: 108696
+# DOMAIN-SUFFIX: 108743
 # DOMAIN-KEYWORD: 36
 # PROCESS-NAME: 36
-# TOTAL: 108824
+# TOTAL: 108871
 payload:
   - DOMAIN-KEYWORD,amp-api.podcasts.apple.com
   - DOMAIN-KEYWORD,anti-ad.net

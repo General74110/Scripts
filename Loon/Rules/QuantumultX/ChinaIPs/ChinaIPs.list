@@ -4,10 +4,10 @@
 # UPSTREAM: https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt
 # UPSTREAM: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt
 # UPSTREAM: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt
-# UPDATED: 2027-01-01 03:05:37
-# IP-CIDR: 14964
+# UPDATED: 2027-01-02 03:05:48
+# IP-CIDR: 14968
 # IP-CIDR6: 6664
-# TOTAL: 21628
+# TOTAL: 21632
 IP-CIDR,1.0.1.0/24,ChinaIPs
 IP-CIDR,1.0.2.0/23,ChinaIPs
 IP-CIDR,1.0.32.0/19,ChinaIPs
@@ -12340,6 +12340,7 @@ IP-CIDR,223.122.28.0/23,ChinaIPs
 IP-CIDR,223.122.29.0/24,ChinaIPs
 IP-CIDR,223.122.5.0/24,ChinaIPs
 IP-CIDR,223.122.6.0/23,ChinaIPs
+IP-CIDR,223.123.122.0/23,ChinaIPs
 IP-CIDR,223.123.128.0/17,ChinaIPs
 IP-CIDR,223.123.176.0/22,ChinaIPs
 IP-CIDR,223.123.180.0/23,ChinaIPs
@@ -12350,6 +12351,9 @@ IP-CIDR,223.123.204.0/22,ChinaIPs
 IP-CIDR,223.123.206.0/23,ChinaIPs
 IP-CIDR,223.123.208.0/20,ChinaIPs
 IP-CIDR,223.123.224.0/19,ChinaIPs
+IP-CIDR,223.123.50.0/23,ChinaIPs
+IP-CIDR,223.123.52.0/23,ChinaIPs
+IP-CIDR,223.123.68.0/23,ChinaIPs
 IP-CIDR,223.124.0.0/14,ChinaIPs
 IP-CIDR,223.128.0.0/15,ChinaIPs
 IP-CIDR,223.144.0.0/12,ChinaIPs

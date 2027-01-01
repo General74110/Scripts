@@ -101,7 +101,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 内容实为公共 tracker。
 
-当前规则统计：DOMAIN 282，DOMAIN-KEYWORD 4，DOMAIN-SUFFIX 195，IP-CIDR 3，共 484 条。
+当前规则统计：DOMAIN 282，DOMAIN-KEYWORD 4，DOMAIN-SUFFIX 196，IP-CIDR 3，共 485 条。
 
 ### OpenClash / Mihomo 引用示例
 
