@@ -2,7 +2,8 @@
   <img src="https://raw.githubusercontent.com/General74110/Scripts/master/Loon/IconSet/General/avatar.gif" alt="General℡" width="160">
 </p>
 
-<h1 align="center">General℡ Scripts</h1>
+<h1 align="center"> General℡ </h1>
+<h1 align="center"> Scripts </h1>
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/General74110/Scripts?style=flat-square" alt="stars">
