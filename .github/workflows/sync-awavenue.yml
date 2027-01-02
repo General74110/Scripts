@@ -2,8 +2,8 @@ name: Sync AWAvenue Loon modules
 
 on:
   schedule:
-    # Daily 04:17 UTC / 12:17 Asia/Shanghai
-    - cron: "17 4 * * *"
+    # Every 7 days (Mondays 04:17 UTC / 12:17 Asia/Shanghai)
+    - cron: "17 4 * * 1"
   workflow_dispatch:
 
 permissions:
