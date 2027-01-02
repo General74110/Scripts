@@ -1,0 +1,63 @@
+name: Sync AWAvenue Loon modules
+
+on:
+  schedule:
+    # Daily 04:17 UTC / 12:17 Asia/Shanghai
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirror AWAvenue Loon modules
+        run: python3 .github/scripts/sync_awavenue.py
+      - name: Commit if changed
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No upstream changes, nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Loon/Plugins/awavenue
+          git commit -m "同步秋风广告规则 Loon 版 $(date -u +%Y-%m-%d)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Bark notify result
+        if: success()
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+          CHANGED: ${{ steps.commit.outputs.changed }}
+        run: |
+          [ -z "$BARK_KEY" ] && exit 0
+          python3 - <<'PYEOF'
+          import json, os, subprocess, urllib.request
+          if os.environ.get("CHANGED") == "true":
+              diff = subprocess.check_output(["git", "diff", "--name-status", "HEAD~1"], text=True)
+              body = "\n".join(diff.splitlines())
+              title = "秋风广告规则同步完成"
+          else:
+              title, body = "秋风广告规则同步完成", "上游无更新"
+          payload = json.dumps({"device_key": os.environ["BARK_KEY"], "title": title,
+                                "body": body, "group": "GitHub"}).encode()
+          req = urllib.request.Request("https://api.day.app/push", data=payload,
+                                       headers={"Content-Type": "application/json"})
+          try:
+              urllib.request.urlopen(req, timeout=15).read()
+          except Exception as e:
+              print("bark failed:", e)
+          PYEOF
+      - name: Bark notify on failure
+        if: failure()
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+        run: |
+          [ -z "$BARK_KEY" ] && exit 0
+          curl -s --get --data-urlencode "group=GitHub" "https://api.day.app/$BARK_KEY/秋风广告规则同步失败/请查看GitHub Actions日志" > /dev/null || true
