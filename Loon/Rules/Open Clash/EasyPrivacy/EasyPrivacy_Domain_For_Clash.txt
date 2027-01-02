@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://easylist.to/easylist/easyprivacy.txt
-# UPDATED: 2027-01-02 03:05:54
+# UPDATED: 2027-01-03 01:35:41
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 48418
-# TOTAL: 48426
+# DOMAIN-SUFFIX: 48440
+# TOTAL: 48448
 +.0.0.0.0
 +.0.0.0.1
 +.0.myikas.com
@@ -7613,6 +7613,7 @@
 +.assets.datarize.ai
 +.assets.eafit.edu.co
 +.assets.estudioseconomicos.co
++.assets.experticity.com
 +.assets.garron.blog
 +.assets.garron.me
 +.assets.mikeroulston.com
@@ -8041,6 +8042,7 @@
 +.azwucq.locservice.fr
 +.azwxpp.nequittezpas.jp
 +.azxhnt.uniformadvantage.com
++.b-0.hexagon-cdn.com
 +.b.aecf.org
 +.b.allsecur.nl
 +.b.arenum.games
@@ -9618,6 +9620,7 @@
 +.cdn.usefathom.com
 +.cdn.visits.dqapis.com
 +.cdn1.skrill.com
++.cdn2.pantheon.io
 +.cdn7.baunetz.de
 +.cdnaffs.com
 +.cdnhst.xyz
@@ -10946,6 +10949,7 @@
 +.cosmosjackson.com
 +.cosplaygalaxy.com
 +.cost1action.com
++.costatips.com
 +.costumeoffers.com
 +.costwinner.com
 +.cotemaison.np6.com
@@ -11637,6 +11641,7 @@
 +.d2oh4tlt9mrke9.cloudfront.net
 +.d2pozfvrp52dk4.cloudfront.net
 +.d2pt12ct4kmq21.cloudfront.net
++.d2q7q67367cbre.cloudfront.net
 +.d2r1yp2w7bby2u.cloudfront.net
 +.d2rnkf2kqy5m6h.cloudfront.net
 +.d2t77mnxyo7adj.cloudfront.net
@@ -13950,6 +13955,7 @@
 +.electronics.sony-latin.com
 +.electronics.tradeshow.globalsources.com
 +.elegantboulevard.com
++.elfbean.com
 +.elgas.actonservice.com
 +.elgreco.openapp.link
 +.elia.thermofisher.com
@@ -15614,6 +15620,7 @@
 +.flashstats.libsyn.com
 +.flashtexting.com
 +.flatpebble.com
++.flauntsocial.com
 +.flavors.firmenich.com
 +.flcounter.com
 +.fldoai.municipal.com
@@ -16300,6 +16307,7 @@
 +.gea-exchange-03.net.jumia.ug
 +.gear.echovisuals.com
 +.gearbubbles.com
++.gearhero.net
 +.gecfnc.foresight.jp
 +.geckohost.net
 +.gedozw.autoscout24.cz
@@ -17509,6 +17517,7 @@
 +.guq9.vente-unique.it
 +.gurgle.pcmag.com
 +.gurgle.spiceworks.com
++.guruinsiders.com
 +.gus.host
 +.gustocooking.com
 +.gustygrandmother.com
@@ -26706,6 +26715,7 @@
 +.miexgq.forevernew.co.nz
 +.mightyspiders.com
 +.mikelperaia.openapp.link
++.mikesvilla.com
 +.mill-all.actonservice.com
 +.millhouses.com
 +.millswell.com
@@ -29158,6 +29168,7 @@
 +.petametrics.com
 +.petitechili.com
 +.pets.channeladvisor.com
++.petsofas.com
 +.pevftg.shopee.sg
 +.peyqvn.falke.com
 +.pf.a23.in
@@ -29873,6 +29884,7 @@
 +.prime.net.jumia.co.tz
 +.prime.rambler.ru
 +.primer.typekit.net
++.primesfocus.com
 +.princessbeak.com
 +.printasylum.com
 +.priority-app.hotdoc.com.au
@@ -29923,6 +29935,7 @@
 +.prod.ew.srp.navigacloud.com
 +.prod.fennec.atp.fox
 +.prod.nitrosniffer.ottogroup.io
++.prod.pyxis.atp.fox
 +.prod.tahoe-analytics.publishers.advertising.a2z.com
 +.prod.tracking.refinitiv.com
 +.proditor.sparda.de
@@ -30244,6 +30257,7 @@
 +.pyramidarts.net
 +.pyrexar.actonservice.com
 +.pyrkxp.novafotograf.com
++.pythonedge.com
 +.pytxsn.najlacnejsisport.sk
 +.pywiia.lfmall.co.kr
 +.pyxjkx.springjapan.com
@@ -30737,6 +30751,7 @@
 +.recipediner.com
 +.recipepile.net
 +.recipepin.com
++.recklesscoffee.com
 +.reco.target2sell.com
 +.recognified.net
 +.reconditeprison.com
@@ -31571,6 +31586,7 @@
 +.s.metrics.skyandtelescope.com
 +.s.metroland.com
 +.s.mississauga.com
++.s.mozzartbet.com
 +.s.musicradio.com
 +.s.muskokaregion.com
 +.s.mygl.in
@@ -32247,6 +32263,7 @@
 +.sb.mynewplace.com
 +.sbbanalytics.com
 +.sbc-app-links.specialized.com
++.sbc.digitalocean.com
 +.sbcomniture.focus.de
 +.sbdhdq.zeeman.com
 +.sbeacon.sina.com.cn
@@ -33808,6 +33825,7 @@
 +.smartworksforme.actonservice.com
 +.smartytouch.co
 +.smartzonessva.com
++.smashingants.com
 +.smashquartz.com
 +.smashshoe.com
 +.smashsurprise.com
@@ -37942,6 +37960,7 @@
 +.sst.colemanfurniture.com
 +.sst.cooperativa.cl
 +.sst.fdiintelligence.com
++.sst.gocar.be
 +.sst.koelewijn.nl
 +.sst.leroymerlin.pl
 +.sst.merchology.com
@@ -39516,6 +39535,7 @@
 +.stockerator.com
 +.stockingsleet.com
 +.stockingsneeze.com
++.stockspairs.com
 +.stocktheme.com
 +.stomachscience.com
 +.stonecalcom.com
@@ -39593,6 +39613,7 @@
 +.strawroute.com
 +.stream-log.dditscdn.com
 +.stream.corporatefinanceinstitute.com
++.stream.sociofyme.com
 +.streams.cablecar.sph.com.sg
 +.streamsend.com
 +.streamstats.prd.dlive.tv
@@ -44715,6 +44736,7 @@
 +.tuinfra.com
 +.tulip18.com
 +.tumbleicicle.com
++.tundraprime.com
 +.tune.sckmediatv.com
 +.tuneupcoffee.com
 +.tunnl.com

@@ -2,10 +2,10 @@
 # AUTHOR: blackmatrix7 (original), maintained by General74110
 # REPO: https://github.com/General74110/Scripts
 # UPSTREAM: https://easylist.to/easylist/easyprivacy.txt
-# UPDATED: 2027-01-02 03:05:54
+# UPDATED: 2027-01-03 01:35:41
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 48418
-# TOTAL: 48426
+# DOMAIN-SUFFIX: 48440
+# TOTAL: 48448
 payload:
   - DOMAIN,109.123.233.251
   - DOMAIN,185.193.38.148
@@ -7622,6 +7622,7 @@ payload:
   - DOMAIN-SUFFIX,assets.datarize.ai
   - DOMAIN-SUFFIX,assets.eafit.edu.co
   - DOMAIN-SUFFIX,assets.estudioseconomicos.co
+  - DOMAIN-SUFFIX,assets.experticity.com
   - DOMAIN-SUFFIX,assets.garron.blog
   - DOMAIN-SUFFIX,assets.garron.me
   - DOMAIN-SUFFIX,assets.mikeroulston.com
@@ -8050,6 +8051,7 @@ payload:
   - DOMAIN-SUFFIX,azwucq.locservice.fr
   - DOMAIN-SUFFIX,azwxpp.nequittezpas.jp
   - DOMAIN-SUFFIX,azxhnt.uniformadvantage.com
+  - DOMAIN-SUFFIX,b-0.hexagon-cdn.com
   - DOMAIN-SUFFIX,b.aecf.org
   - DOMAIN-SUFFIX,b.allsecur.nl
   - DOMAIN-SUFFIX,b.arenum.games
@@ -9627,6 +9629,7 @@ payload:
   - DOMAIN-SUFFIX,cdn.usefathom.com
   - DOMAIN-SUFFIX,cdn.visits.dqapis.com
   - DOMAIN-SUFFIX,cdn1.skrill.com
+  - DOMAIN-SUFFIX,cdn2.pantheon.io
   - DOMAIN-SUFFIX,cdn7.baunetz.de
   - DOMAIN-SUFFIX,cdnaffs.com
   - DOMAIN-SUFFIX,cdnhst.xyz
@@ -10955,6 +10958,7 @@ payload:
   - DOMAIN-SUFFIX,cosmosjackson.com
   - DOMAIN-SUFFIX,cosplaygalaxy.com
   - DOMAIN-SUFFIX,cost1action.com
+  - DOMAIN-SUFFIX,costatips.com
   - DOMAIN-SUFFIX,costumeoffers.com
   - DOMAIN-SUFFIX,costwinner.com
   - DOMAIN-SUFFIX,cotemaison.np6.com
@@ -11646,6 +11650,7 @@ payload:
   - DOMAIN-SUFFIX,d2oh4tlt9mrke9.cloudfront.net
   - DOMAIN-SUFFIX,d2pozfvrp52dk4.cloudfront.net
   - DOMAIN-SUFFIX,d2pt12ct4kmq21.cloudfront.net
+  - DOMAIN-SUFFIX,d2q7q67367cbre.cloudfront.net
   - DOMAIN-SUFFIX,d2r1yp2w7bby2u.cloudfront.net
   - DOMAIN-SUFFIX,d2rnkf2kqy5m6h.cloudfront.net
   - DOMAIN-SUFFIX,d2t77mnxyo7adj.cloudfront.net
@@ -13959,6 +13964,7 @@ payload:
   - DOMAIN-SUFFIX,electronics.sony-latin.com
   - DOMAIN-SUFFIX,electronics.tradeshow.globalsources.com
   - DOMAIN-SUFFIX,elegantboulevard.com
+  - DOMAIN-SUFFIX,elfbean.com
   - DOMAIN-SUFFIX,elgas.actonservice.com
   - DOMAIN-SUFFIX,elgreco.openapp.link
   - DOMAIN-SUFFIX,elia.thermofisher.com
@@ -15623,6 +15629,7 @@ payload:
   - DOMAIN-SUFFIX,flashstats.libsyn.com
   - DOMAIN-SUFFIX,flashtexting.com
   - DOMAIN-SUFFIX,flatpebble.com
+  - DOMAIN-SUFFIX,flauntsocial.com
   - DOMAIN-SUFFIX,flavors.firmenich.com
   - DOMAIN-SUFFIX,flcounter.com
   - DOMAIN-SUFFIX,fldoai.municipal.com
@@ -16309,6 +16316,7 @@ payload:
   - DOMAIN-SUFFIX,gea-exchange-03.net.jumia.ug
   - DOMAIN-SUFFIX,gear.echovisuals.com
   - DOMAIN-SUFFIX,gearbubbles.com
+  - DOMAIN-SUFFIX,gearhero.net
   - DOMAIN-SUFFIX,gecfnc.foresight.jp
   - DOMAIN-SUFFIX,geckohost.net
   - DOMAIN-SUFFIX,gedozw.autoscout24.cz
@@ -17518,6 +17526,7 @@ payload:
   - DOMAIN-SUFFIX,guq9.vente-unique.it
   - DOMAIN-SUFFIX,gurgle.pcmag.com
   - DOMAIN-SUFFIX,gurgle.spiceworks.com
+  - DOMAIN-SUFFIX,guruinsiders.com
   - DOMAIN-SUFFIX,gus.host
   - DOMAIN-SUFFIX,gustocooking.com
   - DOMAIN-SUFFIX,gustygrandmother.com
@@ -26715,6 +26724,7 @@ payload:
   - DOMAIN-SUFFIX,miexgq.forevernew.co.nz
   - DOMAIN-SUFFIX,mightyspiders.com
   - DOMAIN-SUFFIX,mikelperaia.openapp.link
+  - DOMAIN-SUFFIX,mikesvilla.com
   - DOMAIN-SUFFIX,mill-all.actonservice.com
   - DOMAIN-SUFFIX,millhouses.com
   - DOMAIN-SUFFIX,millswell.com
@@ -29167,6 +29177,7 @@ payload:
   - DOMAIN-SUFFIX,petametrics.com
   - DOMAIN-SUFFIX,petitechili.com
   - DOMAIN-SUFFIX,pets.channeladvisor.com
+  - DOMAIN-SUFFIX,petsofas.com
   - DOMAIN-SUFFIX,pevftg.shopee.sg
   - DOMAIN-SUFFIX,peyqvn.falke.com
   - DOMAIN-SUFFIX,pf.a23.in
@@ -29882,6 +29893,7 @@ payload:
   - DOMAIN-SUFFIX,prime.net.jumia.co.tz
   - DOMAIN-SUFFIX,prime.rambler.ru
   - DOMAIN-SUFFIX,primer.typekit.net
+  - DOMAIN-SUFFIX,primesfocus.com
   - DOMAIN-SUFFIX,princessbeak.com
   - DOMAIN-SUFFIX,printasylum.com
   - DOMAIN-SUFFIX,priority-app.hotdoc.com.au
@@ -29932,6 +29944,7 @@ payload:
   - DOMAIN-SUFFIX,prod.ew.srp.navigacloud.com
   - DOMAIN-SUFFIX,prod.fennec.atp.fox
   - DOMAIN-SUFFIX,prod.nitrosniffer.ottogroup.io
+  - DOMAIN-SUFFIX,prod.pyxis.atp.fox
   - DOMAIN-SUFFIX,prod.tahoe-analytics.publishers.advertising.a2z.com
   - DOMAIN-SUFFIX,prod.tracking.refinitiv.com
   - DOMAIN-SUFFIX,proditor.sparda.de
@@ -30253,6 +30266,7 @@ payload:
   - DOMAIN-SUFFIX,pyramidarts.net
   - DOMAIN-SUFFIX,pyrexar.actonservice.com
   - DOMAIN-SUFFIX,pyrkxp.novafotograf.com
+  - DOMAIN-SUFFIX,pythonedge.com
   - DOMAIN-SUFFIX,pytxsn.najlacnejsisport.sk
   - DOMAIN-SUFFIX,pywiia.lfmall.co.kr
   - DOMAIN-SUFFIX,pyxjkx.springjapan.com
@@ -30746,6 +30760,7 @@ payload:
   - DOMAIN-SUFFIX,recipediner.com
   - DOMAIN-SUFFIX,recipepile.net
   - DOMAIN-SUFFIX,recipepin.com
+  - DOMAIN-SUFFIX,recklesscoffee.com
   - DOMAIN-SUFFIX,reco.target2sell.com
   - DOMAIN-SUFFIX,recognified.net
   - DOMAIN-SUFFIX,reconditeprison.com
@@ -31580,6 +31595,7 @@ payload:
   - DOMAIN-SUFFIX,s.metrics.skyandtelescope.com
   - DOMAIN-SUFFIX,s.metroland.com
   - DOMAIN-SUFFIX,s.mississauga.com
+  - DOMAIN-SUFFIX,s.mozzartbet.com
   - DOMAIN-SUFFIX,s.musicradio.com
   - DOMAIN-SUFFIX,s.muskokaregion.com
   - DOMAIN-SUFFIX,s.mygl.in
@@ -32256,6 +32272,7 @@ payload:
   - DOMAIN-SUFFIX,sb.mynewplace.com
   - DOMAIN-SUFFIX,sbbanalytics.com
   - DOMAIN-SUFFIX,sbc-app-links.specialized.com
+  - DOMAIN-SUFFIX,sbc.digitalocean.com
   - DOMAIN-SUFFIX,sbcomniture.focus.de
   - DOMAIN-SUFFIX,sbdhdq.zeeman.com
   - DOMAIN-SUFFIX,sbeacon.sina.com.cn
@@ -33817,6 +33834,7 @@ payload:
   - DOMAIN-SUFFIX,smartworksforme.actonservice.com
   - DOMAIN-SUFFIX,smartytouch.co
   - DOMAIN-SUFFIX,smartzonessva.com
+  - DOMAIN-SUFFIX,smashingants.com
   - DOMAIN-SUFFIX,smashquartz.com
   - DOMAIN-SUFFIX,smashshoe.com
   - DOMAIN-SUFFIX,smashsurprise.com
@@ -37951,6 +37969,7 @@ payload:
   - DOMAIN-SUFFIX,sst.colemanfurniture.com
   - DOMAIN-SUFFIX,sst.cooperativa.cl
   - DOMAIN-SUFFIX,sst.fdiintelligence.com
+  - DOMAIN-SUFFIX,sst.gocar.be
   - DOMAIN-SUFFIX,sst.koelewijn.nl
   - DOMAIN-SUFFIX,sst.leroymerlin.pl
   - DOMAIN-SUFFIX,sst.merchology.com
@@ -39525,6 +39544,7 @@ payload:
   - DOMAIN-SUFFIX,stockerator.com
   - DOMAIN-SUFFIX,stockingsleet.com
   - DOMAIN-SUFFIX,stockingsneeze.com
+  - DOMAIN-SUFFIX,stockspairs.com
   - DOMAIN-SUFFIX,stocktheme.com
   - DOMAIN-SUFFIX,stomachscience.com
   - DOMAIN-SUFFIX,stonecalcom.com
@@ -39602,6 +39622,7 @@ payload:
   - DOMAIN-SUFFIX,strawroute.com
   - DOMAIN-SUFFIX,stream-log.dditscdn.com
   - DOMAIN-SUFFIX,stream.corporatefinanceinstitute.com
+  - DOMAIN-SUFFIX,stream.sociofyme.com
   - DOMAIN-SUFFIX,streams.cablecar.sph.com.sg
   - DOMAIN-SUFFIX,streamsend.com
   - DOMAIN-SUFFIX,streamstats.prd.dlive.tv
@@ -44724,6 +44745,7 @@ payload:
   - DOMAIN-SUFFIX,tuinfra.com
   - DOMAIN-SUFFIX,tulip18.com
   - DOMAIN-SUFFIX,tumbleicicle.com
+  - DOMAIN-SUFFIX,tundraprime.com
   - DOMAIN-SUFFIX,tune.sckmediatv.com
   - DOMAIN-SUFFIX,tuneupcoffee.com
   - DOMAIN-SUFFIX,tunnl.com

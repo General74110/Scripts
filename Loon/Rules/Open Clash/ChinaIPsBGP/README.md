@@ -125,7 +125,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/General74110/Scripts/maste
 
 gaoyifan china 集合为 BGP 派生，每日更新。
 
-当前规则统计：IP-CIDR 4710，IP-CIDR6 1315，共 6025 条。
+当前规则统计：IP-CIDR 4710，IP-CIDR6 1579，共 6289 条。
 
 ### OpenClash / Mihomo 引用示例
 

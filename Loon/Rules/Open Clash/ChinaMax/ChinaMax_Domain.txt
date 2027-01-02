@@ -4,16 +4,16 @@
 # UPSTREAM: v2fly/domain-list-community data/geolocation-cn
 # UPSTREAM: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt
 # UPSTREAM: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt
-# UPDATED: 2027-01-02 03:05:50
+# UPDATED: 2027-01-03 01:35:36
 # DOMAIN: 344
 # DOMAIN-SUFFIX: 113329
 # DOMAIN-KEYWORD: 13
 # DOMAIN-REGEX: 3
 # PROCESS-NAME: 12
 # IP-CIDR: 10799
-# IP-CIDR6: 5397
+# IP-CIDR6: 5661
 # IP-ASN: 1
-# TOTAL: 129898
+# TOTAL: 130162
 .0.zone
 .00.net
 .000.link
