@@ -48,12 +48,6 @@ hostname = *.kuwo.cn
 */
 
 const $ = new Env('酷我音乐');
-// 通知和日志设置
-let tz = $.getval('tz') || '1'; // 通知设置：0关闭通知，1开启通知
-const logs = 0; // 日志设置：0关闭日志，1开启日志
-const notify = $.isNode() ? require('./sendNotify') : '';
-let notifyMsg = []; // 声明 notifyMsg 数组，用于存储任务信息
-const Clear = $.getval("Clear") || 0;
 // 检查是否在 Node.js 环境中
 const isNode = typeof process !== "undefined" && process.env;
 
@@ -63,6 +57,16 @@ if (isNode) {
     dotenv.config();
 }
 
+// 通知和日志设置
+let tz = $.getval('tz') || '1'; // 通知设置：0关闭通知，1开启通知
+// 调试开关：青龙环境变量 _DEBUG=1，或 BoxJs/持久化变量 _debug=1
+// 调试开：所有任务都做（无视时间段与当日时段已执行标记），输出完整调试日志
+// 调试关：按脚本内时间段运行（整点打卡/定时宝箱 7-20 点整点，每日任务 6:30-7:30、19:30-20:30 各一次）
+const DEBUG = String(((typeof process !== 'undefined' && process.env && (process.env._DEBUG)) || $.getval('_debug') || $.getval('debug') || $.getval('kuwo_debug') || '0')) === '1';
+const logs = DEBUG ? 1 : 0; // 日志设置：调试开输出完整日志
+const notify = $.isNode() ? require('./sendNotify') : '';
+let notifyMsg = []; // 声明 notifyMsg 数组，用于存储任务信息
+const Clear = $.getval("Clear") || 0;
 // 获取环境变量ID，适配不同环境
 let accounts = $.getdata('Kuwo_cookies') || ($.isNode() ? process.env.KUWO_COOKIE : ''); // 在不同环境下处理
 if (logs) console.log(`读取到的 ID: ${accounts}`);
@@ -85,11 +89,11 @@ const kw_headers = {
     'Sec-Fetch-Mode' : `cors`,
     'Accept' : `application/json, text/plain, */*`,
     'Host' : `integralapi.kuwo.cn`,
-    'User-Agent' : `Mozilla/5.0 (iPhone; CPU iPhone OS 18_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 KWMusic/12.2.8.0 DeviceModel/iPhone15,3 NetType/WIFI kuwopage`,
+    'User-Agent' : `Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 KWMusic/12.3.0.0 DeviceModel/iPhone17,2 NetType/WIFI kuwopage`,
     'Sec-Fetch-Site' : `same-site`,
     'Referer' : `https://h5app.kuwo.cn/`,
     'Sec-Fetch-Dest' : `empty`,
-    'Accept-Language' : `zh-CN,zh-Hans;q=0.9`
+    'Accept-Language' : `zh-SG,zh-CN;q=0.9,zh-Hans;q=0.8`
 };
 
 !(async () => {
@@ -150,17 +154,27 @@ const kw_headers = {
 // 执行任务逻辑
 async function executeTasks(ID, displayName) {
     $.log(`\n开始执行任务 - 账户：${displayName}`);
+    // 单个任务失败不中断其余任务，错误打进日志
+    const safe = async (name, fn) => {
+        try { await fn(); }
+        catch (e) {
+            const msg = `❌ ${name} 任务失败: ${(e && (e.message || e.code)) || e}`;
+            $.log(msg);
+            if (logs === 1 && e && e.response) console.log(`${name} 失败响应体：`, e.response.body);
+            notifyMsg.push(msg);
+        }
+    };
 
 
 
     //查询积分
-    await getAsset(ID, displayName);
-    await VipExtime(ID, displayName);
+    await safe('查询资产', () => getAsset(ID, displayName));
+    await safe('会员到期', () => VipExtime(ID, displayName));
     //兑换会员
-    const Property = $.asset.data.remainScore
+    const Property = $.asset && $.asset.data ? $.asset.data.remainScore : 0
 
     if (Property >= 150000) {
-        await Convert (ID); // 每15万积分兑换会员
+        await safe('兑换会员', () => Convert(ID)); // 每15万积分兑换会员
     }
 
 
@@ -170,12 +184,12 @@ async function executeTasks(ID, displayName) {
     const currentMinute = now.getMinutes();
 
 // 只在 7:00 - 20:00 的整点运行
-    if (currentHour >= 7 && currentHour <= 20 && currentMinute === 0) {
-        console.log(`🟢 当前时间 ${currentHour}:00，符合条件，执行 Clockin 任务`);
-        await Clockin(ID);//整点打卡
-        await box(ID);  //定时宝箱 ’不再传递 `time` 参数‘
+    if (DEBUG || (currentHour >= 7 && currentHour <= 20 && currentMinute === 0)) {
+        console.log(DEBUG ? '🐛 调试模式：无视时间段，执行整点打卡/定时宝箱' : `🟢 当前时间 ${currentHour}:00，符合条件，执行 Clockin 任务`);
+        await safe('整点打卡', () => Clockin(ID));
+        await safe('定时宝箱', () => box(ID));
     }
-        await BoxTask(ID);// 新宝箱金币，每十分钟开宝箱
+        await safe('活动宝箱', () => BoxTask(ID));// 新宝箱金币，每十分钟开宝箱
     //以下只在6.30-7.30和19.30-20.30运行
     const currentTotalMinutes = currentHour * 60 + currentMinute;
 
@@ -198,8 +212,8 @@ async function executeTasks(ID, displayName) {
         timeSlot = 'evening';
     }
 
-    if (timeSlot) {
-        console.log(`🟢 当前时间 ${currentHour}:${currentMinute}，属于 ${timeSlot} 时段`);
+    if (DEBUG || timeSlot) {
+        console.log(DEBUG ? '🐛 调试模式：无视时间段，执行全部每日任务' : `🟢 当前时间 ${currentHour}:${currentMinute}，属于 ${timeSlot} 时段`);
 
        // if (logs === 1) {
           //  $.setval('{}', 'executedTasks');
@@ -207,32 +221,32 @@ async function executeTasks(ID, displayName) {
       //  }
 
         // 如果当前账号当天该时段已经执行过，就跳过
-            if (!executedTasks[today][timeSlot].includes(ID)) {
+            if (DEBUG || !executedTasks[today][timeSlot].includes(ID)) {
 
             // 执行任务
-            await novel(ID);
-            await mobile(ID);
-            await Listen(ID);
-            await Earning(ID);
-            await collect(ID);
-            await loterry_free(ID);
-            await new_sign(ID);
-            await sign(ID);
+            await safe('每日小说', () => novel(ID));
+            await safe('每日听歌', () => mobile(ID));
+            await safe('听歌任务', () => Listen(ID));
+            await safe('累计奖励', () => Earning(ID));
+            await safe('每日收藏', () => collect(ID));
+            await safe('免费抽奖', () => loterry_free(ID));
+            await safe('每日签到new', () => new_sign(ID));
+            await safe('每日签到', () => sign(ID));
 
-            for (let i = 0; i < 20; i++) await video(ID);
-            for (let k = 0; k < 8; k++) await loterry_video(ID);
+            for (let i = 0; i < 20; i++) await safe('创意视频', () => video(ID));
+            for (let k = 0; k < 8; k++) await safe('视频抽奖', () => loterry_video(ID));
 
-            // 标记该账号该时段已执行
-            executedTasks[today][timeSlot].push(ID);
-
-            // 保存执行状态
-           $.setval(JSON.stringify(executedTasks), 'executedTasks');
+            // 标记该账号该时段已执行（调试模式不标记，避免影响正常时段运行）
+            if (!DEBUG && timeSlot) {
+                executedTasks[today][timeSlot].push(ID);
+                $.setval(JSON.stringify(executedTasks), 'executedTasks');
+            }
         }
     }
 
     for (let j = 0; j < 1; j++) {
         await $.wait(1000); // 延迟1秒再调用
-        await surprise(ID);//惊喜任务
+        await safe('惊喜任务', () => surprise(ID));
     }
 
 }
@@ -811,20 +825,20 @@ async function surprise(ID, time) {
     }
 
     // 限制每天最多 5 次
-    if (state.runCount >= 6) {
+    if (!DEBUG && state.runCount >= 6) {
         $.log(`🚫 惊喜任务已达今日最大运行次数(6次)，跳过...`);
         return;
     }
 
     // 限制运行间隔 (30~60 分钟随机)
     const nowTime = now.getTime();
-    if (state.lastRunTime && (nowTime - state.lastRunTime) < state.currentMinInterval * 60 * 1000) {
+    if (!DEBUG && state.lastRunTime && (nowTime - state.lastRunTime) < state.currentMinInterval * 60 * 1000) {
         $.log(`⏳上次运行间隔不足 ${state.currentMinInterval} 分钟，跳过...`);
         return;
     }
 
     // 检查是否在允许的时间段内
-    if (!isAllowedTime()) {
+    if (!DEBUG && !isAllowedTime()) {
         $.log(`⏰ 当前时间不在 07:00~12:00 之间，跳过惊喜任务...`);
         return;
     }
@@ -854,8 +868,8 @@ async function surprise(ID, time) {
             else if (desc === "用户未登录") desc = `🔴惊喜任务: ${desc}`;
             else desc = `⚠️惊喜任务: ${desc}`;
 
-            // 更新运行次数和时间
-            state.runCount++;
+            // 更新运行次数和时间（调试模式不计数）
+            if (!DEBUG) state.runCount++;
             state.lastRunTime = nowTime;
             state.currentMinInterval = getRandomInterval();  // 更新为新的随机间隔
             saveAccountState(ID, state);
@@ -1109,6 +1123,13 @@ function Env(t, s) {
         }
         send(t, s = "GET") {
             t = "string" == typeof t ? { url: t } : t;
+            // 补齐 App 真实请求参数（抓包对比：缺 devId/appUid 时任务接口回「账号完成失败」/429）
+            if (t.url && t.url.includes("integralapi.kuwo.cn") && !t.url.includes("devId=")) {
+                const devId = "XBETXG9VXVdsWwBNX0BOW2ZWX1RnDgMYU0MWV24GWVY=";
+                const appUid = "2922290608";
+                t.url += (t.url.includes("?") ? "&" : "?") +
+                    `devId=${encodeURIComponent(devId)}&appUid=${appUid}&jfencv=devId&apiVer=3&version=12.3.0.0&source=kwplayer_ip_1`;
+            }
             let e = this.get;
             return (
                 "POST" === s && (e = this.post),
