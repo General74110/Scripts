@@ -42,11 +42,11 @@
 
 ### ⏰ Task（定时任务）
 
-| 脚本 | 说明                                       | 状态 | 平台 |
-|------|------------------------------------------|:----:|------|
-| [QQreader.js](Loon/Scripts/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱/三连广告/广告抽奖、等级权益与高阶夺宝、抽奖 | 🟢 | Loon / QX / Node |
-| [kuwo.js](Loon/Scripts/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改）               | 🟢 | Loon / QX / Node |
-| [Kuwomusic.js](Loon/Scripts/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长                          | 🟢 | Loon / QX / Node |
+| 脚本 | 说明                                                             | 状态 | 平台 |
+|------|----------------------------------------------------------------|:----:|------|
+| [QQreader.js](Loon/Scripts/QQreader.js) | QQ阅读签到、阅读/听书奖励、宝箱/三连广告/广告抽奖、等级权益与高阶夺宝、抽奖                       | 🟢 | Loon / QX / Node |
+| [kuwo.js](Loon/Scripts/kuwo.js) | 酷我音乐签到、听歌、收藏、抽奖、宝箱等（原大圣，改）由于长时间脚本运行，导致账号被429限流（原因不明)，如遇到请停止运行！ | 🟡 | Loon / QX / Node |
+| [Kuwomusic.js](Loon/Scripts/Kuwomusic.js) | 酷我音乐看广告获取免费听歌时长                                                | 🟢 | Loon / QX / Node |
 
 
 ## 🔌 Loon 插件
